@@ -1,0 +1,11 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {join} from 'node:path';
+const directory='public/data/catalog-20261020';
+const parts=await Promise.all(Array.from({length:64},(_,i)=>readFile(join(directory,`part${String(i).padStart(2,'0')}.bin`))));
+const data=Buffer.concat(parts);
+const hash=createHash('sha256').update(data).digest('hex');
+if(hash!=='136ac04d06ad9a46088f52643a12a01ac56846a780e5328bd8291212d496631e') throw Error('院校目录完整性校验失败，请检查数据分片');
+await mkdir('public/data',{recursive:true});
+await writeFile('public/data/universities.json.gz',data);
+console.log(`Institution catalog assembled: ${data.length} bytes`);
