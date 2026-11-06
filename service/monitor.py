@@ -67,10 +67,19 @@ def database_call(base,key,path,method='GET',data=None):
  if key.startswith('eyJ'):headers['Authorization']='Bearer '+key
  if data is not None:headers['Prefer']='return=minimal'
  req=request.Request(base+'/rest/v1/'+path,headers=headers,method=method,data=None if data is None else json.dumps(data,ensure_ascii=False).encode('utf-8'))
- with OPENER.open(req,timeout=TIMEOUT) as resp:
-  body=resp.read(200_001)
-  if len(body)>200_000:raise ValueError('database response too large')
-  return json.loads(body) if body else None
+ try:
+  with OPENER.open(req,timeout=TIMEOUT) as resp:
+   body=resp.read(200_001)
+   if len(body)>200_000:raise ValueError('database response too large')
+   return json.loads(body) if body else None
+ except error.HTTPError as exc:
+  # Expose only numeric HTTP status and a vetted database error code, never response text or credentials.
+  code='unknown'
+  try:
+   raw=json.loads(exc.read(10000)).get('code','')
+   if isinstance(raw,str) and re.fullmatch(r'[A-Z0-9]{3,12}',raw):code=raw
+  except (ValueError,UnicodeDecodeError,AttributeError):pass
+  raise RuntimeError(f'database HTTP {exc.code} code {code}') from None
 
 def run():
  key=os.environ.get('SUPABASE_SECRET_KEY','').strip()
@@ -86,8 +95,10 @@ def run():
   except Exception:
    failures+=1;status,digest,detail='error',None,'获取或比较失败；请查看来源与网络状态'
   try:database_call(base,key,'monitor_checks','POST',{'source_key':source_key,'source_name':name,'source_url':url,'status':status,'digest':digest,'detail':detail})
-  except Exception:
-   failures+=1;print('Unable to persist check for '+source_key,file=sys.stderr);continue
+  except Exception as exc:
+   failures+=1
+   detail=str(exc) if isinstance(exc,RuntimeError) and str(exc).startswith('database HTTP ') else 'connection or response failure'
+   print('Unable to persist check for '+source_key+': '+detail,file=sys.stderr);continue
   print(source_key+': '+status)
   time.sleep(2)
  return 1 if failures else 0
