@@ -15,6 +15,8 @@ jobs:
     env:
       SUPABASE_URL: ${{ secrets.MONITOR_SUPABASE_URL }}
       SUPABASE_SECRET_KEY: ${{ secrets.MONITOR_SUPABASE_SECRET_KEY }}
+      # Enable only after applying the source_candidates migration.
+      ENABLE_SOURCE_DISCOVERY: ${{ vars.ENABLE_SOURCE_DISCOVERY }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Check configuration without revealing secrets

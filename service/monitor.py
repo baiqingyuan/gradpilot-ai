@@ -10,6 +10,10 @@ import re
 import sys
 import time
 from urllib import error, parse, request, robotparser
+try:
+ from service.discovery import extract_candidates
+except ModuleNotFoundError:
+ from discovery import extract_candidates
 
 USER_AGENT = 'GradPilotMonitor/1.0 (+https://github.com/baiqingyuan/gradpilot-ai)'
 # Fixed official HTTPS URLs; no database-provided URLs or redirects are followed.
@@ -61,11 +65,11 @@ def database_url():
   raise ValueError('SUPABASE_URL must be a Supabase project HTTPS origin')
  return value
 
-def database_call(base,key,path,method='GET',data=None):
+def database_call(base,key,path,method='GET',data=None,ignore_duplicates=False):
  # Key remains in headers and is never printed or returned to the browser.
  headers={'apikey':key,'Content-Type':'application/json'}
  if key.startswith('eyJ'):headers['Authorization']='Bearer '+key
- if data is not None:headers['Prefer']='return=minimal'
+ if data is not None:headers['Prefer']='return=minimal'+(',resolution=ignore-duplicates' if ignore_duplicates else '')
  req=request.Request(base+'/rest/v1/'+path,headers=headers,method=method,data=None if data is None else json.dumps(data,ensure_ascii=False).encode('utf-8'))
  try:
   with OPENER.open(req,timeout=TIMEOUT) as resp:
@@ -91,7 +95,11 @@ def run():
    previous=rows[0]['digest'] if rows else None
    if not allowed(url): status,digest,detail='blocked',None,'robots.txt 不允许访问或不可验证'
    else:
-    digest=content_hash(fetch(url));status=classify(digest,previous);detail=None
+    body=fetch(url);digest=content_hash(body);status=classify(digest,previous);detail=None
+    if os.environ.get('ENABLE_SOURCE_DISCOVERY') == 'true':
+     candidates=extract_candidates(source_key,name,url,body)
+     if candidates:
+      database_call(base,key,'source_candidates?on_conflict=source_key,url',method='POST',data=candidates,ignore_duplicates=True)
   except Exception:
    failures+=1;status,digest,detail='error',None,'获取或比较失败；请查看来源与网络状态'
   try:database_call(base,key,'monitor_checks','POST',{'source_key':source_key,'source_name':name,'source_url':url,'status':status,'digest':digest,'detail':detail})

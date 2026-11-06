@@ -34,3 +34,29 @@ class MonitorRunTests(unittest.TestCase):
    self.assertEqual(monitor.run(),1)
   self.assertEqual([r['status'] for r in records],['changed','blocked','error'])
   self.assertIsNone(records[1]['digest']); self.assertIsNone(records[2]['digest'])
+
+class DiscoveryTests(unittest.TestCase):
+ def test_candidates_stay_on_source_domain_and_are_not_invented(self):
+  from service.discovery import extract_candidates
+  html='''<a href="/notice/123#section">2027年研究生招生公告</a><a href="/notice/123">重复招生公告</a><a href="https://evil.example/a">2027年硕士招生公告</a><a href="http://uni.example/a">2027年研究生招生公告</a><a href="javascript:alert(1)">2027年研究生招生公告</a><a href="/other">联系方式</a>'''.encode()
+  rows=extract_candidates('one','大学','https://uni.example/notice/',html)
+  self.assertEqual(len(rows),1);self.assertEqual(rows[0]['url'],'https://uni.example/notice/123');self.assertEqual(rows[0]['title'],'2027年研究生招生公告')
+ def test_gb18030_and_limit(self):
+  from service.discovery import extract_candidates
+  html=''.join(f'<a href="/{i}">2027年硕士研究生招生公告{i}</a>' for i in range(40)).encode('gb18030')
+  self.assertEqual(len(extract_candidates('one','大学','https://uni.example/list',html)),30)
+
+class DiscoveryIntegrationTests(unittest.TestCase):
+ def test_enabled_discovery_also_processes_unchanged_pages(self):
+  from service import monitor
+  writes=[]
+  body=b'<a href="/admission">Graduate Admissions Applications 2027</a>'
+  def db(base,key,path,method='GET',data=None,ignore_duplicates=False):
+   if method=='GET': return [{'digest':monitor.content_hash(body)}]
+   writes.append((path,data,ignore_duplicates))
+  sources=(('one','University','https://uni.example/list'),)
+  with patch.object(monitor,'SOURCES',sources), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'allowed',return_value=True), patch.object(monitor,'fetch',return_value=body), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key','ENABLE_SOURCE_DISCOVERY':'true'}):
+   self.assertEqual(monitor.run(),0)
+  self.assertEqual(writes[0][0],'source_candidates?on_conflict=source_key,url')
+  self.assertTrue(writes[0][2]);self.assertEqual(writes[0][1][0]['url'],'https://uni.example/admission')
+  self.assertEqual(writes[1][1]['status'],'unchanged')
