@@ -1,0 +1,97 @@
+"""Scheduled, allowlisted source change detector. It never publishes content.
+
+Set SUPABASE_URL and SUPABASE_SECRET_KEY in a trusted job, not the browser.
+A changed hash is only an investigation signal, not a verified admission change.
+"""
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+from urllib import error, parse, request, robotparser
+
+USER_AGENT = 'GradPilotMonitor/1.0 (+https://github.com/baiqingyuan/gradpilot-ai)'
+# Fixed official HTTPS URLs; no database-provided URLs or redirects are followed.
+SOURCES = (
+ ('scu-jwc', '四川大学教务处通知', 'https://jwc.scu.edu.cn/tzgg.htm'),
+ ('thu-recommendation', '清华研究生推免栏目', 'https://yz.tsinghua.edu.cn/zsxx/sszs/tjms.htm'),
+ ('pku-cs-graduate', '北京大学计算机学院研究生招生', 'https://cs.pku.edu.cn/zsxx/yjszs.htm'),
+ ('nus-mcomp-fees', 'NUS MComp General Track 费用', 'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/'),
+)
+MAX_BYTES = 1024 * 1024
+TIMEOUT = 15
+
+class NoRedirect(request.HTTPRedirectHandler):
+ def redirect_request(self, req, fp, code, msg, headers, newurl):
+  return None
+
+OPENER = request.build_opener(NoRedirect())
+
+def fetch(url, limit=MAX_BYTES):
+ req = request.Request(url, headers={'User-Agent':USER_AGENT, 'Accept':'text/html,text/plain;q=0.9'})
+ with OPENER.open(req, timeout=TIMEOUT) as resp:
+  body=resp.read(limit+1)
+  if len(body)>limit: raise ValueError('response too large')
+  return body
+
+def allowed(url):
+ parsed=parse.urlsplit(url)
+ robots=f'{parsed.scheme}://{parsed.netloc}/robots.txt'
+ try: content=fetch(robots, 200_000).decode('utf-8',errors='replace')
+ except error.HTTPError as e:
+  if e.code == 404: return True
+  return False
+ except (OSError,ValueError): return False
+ parser=robotparser.RobotFileParser();parser.set_url(robots);parser.parse(content.splitlines())
+ return parser.can_fetch(USER_AGENT, url)
+
+def content_hash(body):
+ # Normalize whitespace only; dynamic page changes may still create false positives.
+ return hashlib.sha256(re.sub(rb'\s+',b' ',body).strip()).hexdigest()
+
+def classify(digest, previous):
+ if previous is None:return 'baseline'
+ return 'unchanged' if digest==previous else 'changed'
+
+def database_url():
+ value=os.environ.get('SUPABASE_URL','').strip().rstrip('/')
+ u=parse.urlsplit(value)
+ if u.scheme!='https' or not u.hostname or not u.hostname.endswith('.supabase.co') or u.username or u.password or u.port or u.path or u.query or u.fragment:
+  raise ValueError('SUPABASE_URL must be a Supabase project HTTPS origin')
+ return value
+
+def database_call(base,key,path,method='GET',data=None):
+ # Key remains in headers and is never printed or returned to the browser.
+ headers={'apikey':key,'Content-Type':'application/json'}
+ if key.startswith('eyJ'):headers['Authorization']='Bearer '+key
+ if data is not None:headers['Prefer']='return=minimal'
+ req=request.Request(base+'/rest/v1/'+path,headers=headers,method=method,data=None if data is None else json.dumps(data,ensure_ascii=False).encode('utf-8'))
+ with OPENER.open(req,timeout=TIMEOUT) as resp:
+  body=resp.read(200_001)
+  if len(body)>200_000:raise ValueError('database response too large')
+  return json.loads(body) if body else None
+
+def run():
+ key=os.environ.get('SUPABASE_SECRET_KEY','').strip()
+ if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
+ base=database_url(); failures=0
+ for source_key,name,url in SOURCES:
+  try:
+   rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
+   previous=rows[0]['digest'] if rows else None
+   if not allowed(url): status,digest,detail='blocked',None,'robots.txt 不允许访问或不可验证'
+   else:
+    digest=content_hash(fetch(url));status=classify(digest,previous);detail=None
+  except Exception:
+   failures+=1;status,digest,detail='error',None,'获取或比较失败；请查看来源与网络状态'
+  try:database_call(base,key,'monitor_checks','POST',{'source_key':source_key,'source_name':name,'source_url':url,'status':status,'digest':digest,'detail':detail})
+  except Exception:
+   failures+=1;print('Unable to persist check for '+source_key,file=sys.stderr);continue
+  print(source_key+': '+status)
+  time.sleep(2)
+ return 1 if failures else 0
+
+if __name__=='__main__':
+ try:sys.exit(run())
+ except ValueError as exc:print(str(exc),file=sys.stderr);sys.exit(1)

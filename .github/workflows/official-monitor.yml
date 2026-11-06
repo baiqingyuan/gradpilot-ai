@@ -1,0 +1,32 @@
+name: Official source monitor
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: official-source-monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      SUPABASE_URL: ${{ secrets.MONITOR_SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.MONITOR_SUPABASE_SECRET_KEY }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Check configuration without revealing secrets
+        id: configured
+        shell: bash
+        run: |
+          if [[ -n "$SUPABASE_URL" && -n "$SUPABASE_SECRET_KEY" ]]; then
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+            echo 'Monitor is not configured; no requests were made.'
+          fi
+      - name: Check official sources
+        if: steps.configured.outputs.ready == 'true'
+        run: python3 service/monitor.py
