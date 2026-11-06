@@ -7,5 +7,5 @@ const {radarSources}=await import(`data:text/javascript;base64,${Buffer.from(cod
 test('official source catalog identifies unique HTTPS links and reviewed categories',()=>{
  const ids=new Set();const urls=new Set(); const allowed=new Set(['jwc.scu.edu.cn','yz.tsinghua.edu.cn','cs.pku.edu.cn','csd.cs.cmu.edu','www.comp.nus.edu.sg']);
  for(const item of radarSources){assert.ok(!ids.has(item.id));ids.add(item.id);assert.ok(!urls.has(item.url));urls.add(item.url);const url=new URL(item.url);assert.equal(url.protocol,'https:');assert.ok(allowed.has(url.hostname));assert.match(item.verified,/^\d{4}-\d{2}-\d{2}$/);if(item.kind==='历史通知')assert.ok(item.published);}
- for(const group of ['本校推免资格','国内院校接收','海外申请'])assert.ok(radarSources.some(x=>x.category===group));
+ for(const group of ['四川大学推免资格','国内院校接收','海外申请'])assert.ok(radarSources.some(x=>x.category===group));
 });
