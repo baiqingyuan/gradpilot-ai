@@ -2,6 +2,7 @@
 import {useEffect,useMemo,useState} from 'react';
 import {ArrowUpRight, Building2} from 'lucide-react';
 import {mentors} from '@/lib/people';
+import {loadCatalog} from '@/lib/catalog-cache';
 import type {Program} from '@/lib/program';
 type School={id:string;name:string;country:string;subregion:string;city:string;aliases:string[];website:string;tags:string[];source:'moe-2026'|'moe-history'|'ror';ror?:string};
 const norm=(s:string)=>s.trim().toLocaleLowerCase().replace(/\s+/g,' ');
@@ -11,7 +12,7 @@ const sourceLink=(s:School)=>s.source==='ror'?s.ror||'https://ror.org/':s.source
 const sourceLabel=(s:School)=>s.source==='ror'?'ROR 教育类机构记录':s.source==='moe-history'?'历史名单待关联':'教育部 2026 普通高校名单';
 export default function SchoolExplorer({programs,onProgram}:{programs:Program[];onProgram:(id:string)=>void}){
  const [q,Q]=useState(''),[country,Country]=useState('全部'),[province,Province]=useState('全部'),[tag,Tag]=useState('全部'),[page,Page]=useState(1),[selected,Select]=useState<School|null>(null),[data,Data]=useState<School[]>([]),[status,Status]=useState('loading'),[reload,Reload]=useState(0);
- useEffect(()=>{let active=true;Status('loading');fetch('/data/universities.json.gz').then(async r=>{if(!r.ok)throw Error();const bytes=new Uint8Array(await r.arrayBuffer());if(bytes[0]===31&&bytes[1]===139){if(typeof DecompressionStream==='undefined')throw Error('browser unsupported');const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));return new Response(stream).json()}return JSON.parse(new TextDecoder().decode(bytes))}).then((v:unknown)=>{if(!Array.isArray(v))throw Error();if(active){Data(v);Status('ready')}}).catch(()=>{if(active)Status('error')});return ()=>{active=false}},[reload]);
+ useEffect(()=>{let active=true;Status('loading');loadCatalog().then(v=>{if(active){Data(v as School[]);Status('ready')}}).catch(()=>{if(active)Status('error')});return ()=>{active=false}},[reload]);
  const countries=useMemo(()=>{const preferred=['中国内地','美国','英国','澳大利亚','中国香港','新加坡'];return Array.from(new Set(data.map(s=>s.country).filter(Boolean))).sort((a,b)=>{const ai=preferred.indexOf(a),bi=preferred.indexOf(b);return (ai<0?99:ai)-(bi<0?99:bi)||a.localeCompare(b,'zh-CN')})},[data]);
  const provinces=useMemo(()=>country==='全部'?[]:Array.from(new Set(data.filter(s=>s.country===country).map(s=>s.subregion).filter(Boolean))).sort((a,b)=>a.localeCompare(b,'zh-CN')),[data,country]);
  const schools=useMemo(()=>{const n=norm(q);return data.filter(s=>(country==='全部'||s.country===country)&&(province==='全部'||s.subregion===province)&&(tag==='全部'||s.tags.some(t=>t.startsWith(tag)))&&(!n||[s.name,...s.aliases,s.city,s.subregion].some(x=>norm(x).includes(n))))},[data,q,country,province,tag]);

@@ -6,6 +6,8 @@ const parts=await Promise.all(Array.from({length:64},(_,i)=>readFile(join(direct
 const data=Buffer.concat(parts);
 const hash=createHash('sha256').update(data).digest('hex');
 if(hash!=='136ac04d06ad9a46088f52643a12a01ac56846a780e5328bd8291212d496631e') throw Error('院校目录完整性校验失败，请检查数据分片');
+const clientCache=await readFile('lib/catalog-cache.ts','utf8');
+if(!clientCache.includes(`universities.json.gz?v=${hash.slice(0,16)}`)) throw Error('院校目录版本号不匹配，请同步更新 lib/catalog-cache.ts');
 await mkdir('public/data',{recursive:true});
 await writeFile('public/data/universities.json.gz',data);
 console.log(`Institution catalog assembled: ${data.length} bytes`);
