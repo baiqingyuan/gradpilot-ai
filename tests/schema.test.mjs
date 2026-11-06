@@ -1,0 +1,2 @@
+import {readFileSync} from 'node:fs'; import {test} from 'node:test'; import {strict as assert} from 'node:assert';
+test('migration enables RLS for every table',()=>{const s=readFileSync('supabase/migrations/202611060001_initial.sql','utf8'); for(const name of ['profiles','admins','programs','sources','notices','favorites','tasks']) assert.match(s,new RegExp(`alter table public\\.${name} enable row level security`));});

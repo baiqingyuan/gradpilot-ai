@@ -1,0 +1,5 @@
+-- Manually checked against official pages on 2026-11-06; not live and subject to change.
+-- Run once after migrations; review the official pages before reusing.
+insert into public.programs (school,name,region,direction,degree,requirements,cost,is_demo,published,intake,deadline,deadline_url,cost_url,verified_at) values
+('Carnegie Mellon University','Master of Science in Computer Science','海外','计算机科学','硕士','GRE 强烈建议；语言和材料要求见官网。','申请费：早申每项目 80 美元；2026-11-18 后每项目 100 美元。学费另查官网。',false,true,'官网所列 2026 年申请周期','最终截止 2026-12-09 15:00 美国东部时间','https://csd.cs.cmu.edu/academics/masters/admissions','https://csd.cs.cmu.edu/academics/masters/admissions','2026-11-06T00:00:00+08:00'),
+('National University of Singapore','Master of Computing (General Track)','海外','计算机科学','硕士','申请要求请查官网。','2027 年 8 月入学起：学费 S$76,409（含 9% GST，最多 52 units）；申请费 S$109，其他费用另计。',false,true,'2027 年 8 月入学','2027-01-31（官网未注明具体时间）','https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/','https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/','2026-11-06T00:00:00+08:00');
