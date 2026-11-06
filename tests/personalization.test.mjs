@@ -5,3 +5,22 @@ import ts from 'typescript';
 async function load(path){const code=ts.transpileModule(await readFile(path,'utf8'),{compilerOptions:{module:ts.ModuleKind.ESNext}}).outputText;return import(`data:text/javascript;base64,${Buffer.from(code).toString('base64')}`)}
 test('advice uses the selected background and route without defaulting to one university',async()=>{const {blankProfile,profileTips}=await load('lib/profile.ts');assert.ok(profileTips(blankProfile).every(t=>!t.includes('四川大学')));const advice=profileTips({school:'测试大学',major:'化学',year:'大二',goal:'海外申请'});assert.match(advice[0],/测试大学/);assert.match(advice[1],/化学/);assert.match(advice[2],/语言/)});
 test('mentor records have distinct verified official profile links',async()=>{const {mentors}=await load('lib/people.ts');assert.equal(new Set(mentors.map(m=>m.id)).size,mentors.length);for(const m of mentors){assert.equal(new URL(m.source).protocol,'https:');assert.ok(m.name&&m.school&&m.fields.length);assert.match(m.checked,/^\d{4}-\d{2}-\d{2}$/)}});
+test('profile ordering is explainable and does not infer admission chances',async()=>{
+ const {relevance}=await load('lib/relevance.ts');
+ const p={school:'北京大学',major:'计算机科学与技术',year:'大一',goal:'国内推免'};
+ const match=relevance(p,{school:'北京大学',text:'机器学习系统',region:'国内'});assert.deepEqual(match.reasons,['与你填写的学校相同','与所学专业关键词相关','符合所选路径']);
+ assert.equal(relevance(p,{school:'其他学校',text:'化学',region:'海外'}).score,0);
+ assert.equal(relevance({...p,major:'化学'},{school:'其他学校',text:'化学工程',region:'海外'}).score,2);
+});
+test('directory priority preserves requested order and does not infer 211 from absent tags',async()=>{
+ const {institutionPriority}=await load('lib/institution-priority.ts');const item=(name,tags=[])=>({name,country:'中国内地',tags});
+ assert.ok(institutionPriority(item('清华大学'))<institutionPriority(item('复旦大学')));
+ assert.ok(institutionPriority(item('复旦大学'))<institutionPriority(item('哈尔滨工业大学')));
+ assert.ok(institutionPriority(item('哈尔滨工业大学'))<institutionPriority(item('四川大学',['985（2006名单）'])));
+ assert.ok(institutionPriority(item('四川大学',['985（2006名单）']))<institutionPriority(item('安徽大学',['211（2005名单）'])));
+ assert.ok(institutionPriority(item('安徽大学',['211（2005名单）']))<institutionPriority(item('未标记大学')));
+});
+test('institution sources are explicit official HTTPS links',async()=>{
+ const {institutionSources}=await load('lib/institution-insights.ts');assert.equal(institutionSources('未知大学').length,0);
+ for(const school of ['四川大学','北京大学','清华大学','University of Oxford'])for(const s of institutionSources(school)){assert.equal(new URL(s.url).protocol,'https:');assert.match(s.checked,/^\d{4}-\d{2}-\d{2}$/)}
+});
