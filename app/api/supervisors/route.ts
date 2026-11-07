@@ -5,6 +5,7 @@ import ustcSeed from '@/data/ustc-cs-professors.json';
 import ustcAssociateSeed from '@/data/ustc-cs-associate-professors.json';
 import njuSeed from '@/data/nju-cs-professors.json';
 import njuAssociateSeed from '@/data/nju-cs-associate-list.json';
+import oxfordSeed from '@/data/oxford-cs-faculty.json';
 export const dynamic='force-dynamic';
 type Entry={name:string;profile_url:string;direction:string;role:string};
 type Snapshot={source_key:string;source_url:string;entries:Entry[];retrieved_at:string};
@@ -15,8 +16,9 @@ const specs:Record<string,{school:string;department:string;major:string;kind:'su
  'ustc-cs-associate-professors':{school:'中国科学技术大学',department:'计算机科学与技术学院',major:'',kind:'faculty'},
  'nju-cs-professors':{school:'南京大学',department:'计算机学院',major:'',kind:'faculty'},
  'nju-cs-associate-list':{school:'南京大学',department:'计算机学院',major:'',kind:'faculty'},
+ 'oxford-cs-faculty':{school:'University of Oxford',department:'Department of Computer Science',major:'',kind:'faculty'},
 };
-const seeds=[scuSeed,ustcSeed,ustcAssociateSeed,njuSeed,njuAssociateSeed];
+const seeds=[scuSeed,ustcSeed,ustcAssociateSeed,njuSeed,njuAssociateSeed,oxfordSeed];
 function toRecords(snapshots:Snapshot[]){return snapshots.flatMap(snapshot=>{
  const spec=specs[snapshot.source_key];if(!spec||!Array.isArray(snapshot.entries))return [];
  return snapshot.entries.map(x=>({name:x.name,...spec,direction:x.direction,listed_role:x.role,profile_url:x.profile_url,source_url:snapshot.source_url,retrieved_at:snapshot.retrieved_at}));
@@ -25,7 +27,7 @@ export async function GET(){
  const c=config();
  if(!c)return NextResponse.json({status:'partial',records:toRecords(seeds)},{headers:{'Cache-Control':'no-store'}});
  try{
-  const r=await fetch(`${c.url}/rest/v1/official_supervisor_snapshots?select=source_key,source_url,entries,retrieved_at&source_key=in.(pku-cs-supervisors,scu-ai-faculty,ustc-cs-professors,ustc-cs-associate-professors,nju-cs-professors,nju-cs-associate-list)&limit=6`,{headers:{apikey:c.key},next:{revalidate:3600},signal:AbortSignal.timeout(8000)});
+  const r=await fetch(`${c.url}/rest/v1/official_supervisor_snapshots?select=source_key,source_url,entries,retrieved_at&source_key=in.(pku-cs-supervisors,scu-ai-faculty,ustc-cs-professors,ustc-cs-associate-professors,nju-cs-professors,nju-cs-associate-list,oxford-cs-faculty)&limit=7`,{headers:{apikey:c.key},next:{revalidate:3600},signal:AbortSignal.timeout(8000)});
   if(!r.ok)throw Error();const snapshots=await r.json();if(!Array.isArray(snapshots))throw Error();
   for(const seed of seeds)if(!snapshots.some((s:Snapshot)=>s.source_key===seed.source_key))snapshots.push(seed);
   return NextResponse.json({status:'connected',records:toRecords(snapshots)},{headers:{'Cache-Control':'public, max-age=300, s-maxage=3600'}});

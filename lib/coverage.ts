@@ -8,4 +8,5 @@ export const sourceCoverage=[
  {key:'scu-faculty',title:'四川大学 · 人工智能学院教授',scope:'初始快照 10 条教师记录；不代表招生资格',url:'https://ai.scu.edu.cn/szdw1/js_j_.htm',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
  {key:'ustc-prof',title:'中国科大 · 计算机学院教授',scope:'初始快照 32 条教师记录；不代表招生资格',url:'https://cs.ustc.edu.cn/js_23235/list.psp',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
  {key:'ustc-associate',title:'中国科大 · 计算机学院副教授',scope:'初始快照 36 条教师记录；不代表招生资格',url:'https://cs.ustc.edu.cn/fjs_23239/list.htm',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
+ {key:'oxford-faculty',title:'牛津大学 · 计算机系教师',scope:'初始快照 81 条教师记录；不代表招生资格',url:'https://www.cs.ox.ac.uk/people/faculty.html',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
 ];
