@@ -17,3 +17,8 @@ test('rejects unsafe links and avoids showing a manually curated duplicate',()=>
  const base={name:'测试老师',school:'北京大学',department:'计算机学院',major:'计算机',direction:'软件工程',listed_role:'硕士指导教师',profile_url:'https://cs.pku.edu.cn/info/1',source_url:'https://cs.pku.edu.cn/list',retrieved_at:'2026-11-07'};
  const a=groupSupervisors([base,{...base,profile_url:'javascript:alert(1)'}]);assert.equal(a.length,1);assert.equal(mergeSupervisors(a).length,1);
 });
+test('faculty records are not presented as supervisor appointments',()=>{
+ const {groupSupervisors}=moduleFor();
+ const [person]=groupSupervisors([{name:'测试老师',school:'四川大学',department:'人工智能学院',major:'人工智能',kind:'faculty',direction:'机器学习',listed_role:'',profile_url:'https://ai.scu.edu.cn/info/1237/1.htm',source_url:'https://ai.scu.edu.cn/szdw1/js_j_.htm',retrieved_at:'2026-11-07T00:00:00Z'}]);
+ assert.equal(person.kind,'faculty');assert.equal(person.listings.length,0);assert.ok(person.fields.includes('机器学习'));
+});

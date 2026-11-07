@@ -65,11 +65,11 @@ def database_url():
   raise ValueError('SUPABASE_URL must be a Supabase project HTTPS origin')
  return value
 
-def database_call(base,key,path,method='GET',data=None,ignore_duplicates=False):
+def database_call(base,key,path,method='GET',data=None,ignore_duplicates=False,merge_duplicates=False):
  # Key remains in headers and is never printed or returned to the browser.
  headers={'apikey':key,'Content-Type':'application/json'}
  if key.startswith('eyJ'):headers['Authorization']='Bearer '+key
- if data is not None:headers['Prefer']='return=minimal'+(',resolution=ignore-duplicates' if ignore_duplicates else '')
+ if data is not None:headers['Prefer']='return=minimal'+(',resolution=ignore-duplicates' if ignore_duplicates else ',resolution=merge-duplicates' if merge_duplicates else '')
  req=request.Request(base+'/rest/v1/'+path,headers=headers,method=method,data=None if data is None else json.dumps(data,ensure_ascii=False).encode('utf-8'))
  try:
   with OPENER.open(req,timeout=TIMEOUT) as resp:

@@ -32,3 +32,9 @@ test('specific majors do not match unrelated directions simply because the schoo
  assert.equal(textRelated('软件工程','计算机科学与技术 系统软件'),true);
  assert.equal(textRelated('计算机科学与技术','人工智能学院 机器学习'),true);
 });
+test('faculty directory sources are distinct official HTTPS links with explicit scope',async()=>{
+ const {facultyDirectories,directoriesFor}=await load('lib/faculty-directories.ts');
+ assert.ok(facultyDirectories.length>=10);assert.equal(new Set(facultyDirectories.map(x=>x.url)).size,facultyDirectories.length);
+ for(const d of facultyDirectories){assert.equal(new URL(d.url).protocol,'https:');assert.ok(d.school&&d.title&&d.scope);assert.match(d.checked,/^\d{4}-\d{2}-\d{2}$/)}
+ assert.equal(directoriesFor('不存在的大学').length,0);
+});

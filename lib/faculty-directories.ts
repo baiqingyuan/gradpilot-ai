@@ -1,0 +1,15 @@
+/** Official faculty entry points; links are not a verified supervisor or admissions list. */
+export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
+export const facultyDirectories:FacultyDirectory[]=[
+ {school:'北京大学',title:'计算机学院导师信息',url:'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm',checked:'2026-11-07',scope:'计算机学院导师名单，具体周期须核实'},
+ {school:'清华大学',title:'计算机系教师名录',url:'https://www.cs.tsinghua.edu.cn/szzk/jzgml.htm',checked:'2026-11-07',scope:'页面标注 2020 年更新，需核实时效'},
+ {school:'上海交通大学',title:'计算机学院教师名录',url:'https://www.cs.sjtu.edu.cn/jiaoshiml',checked:'2026-11-07',scope:'计算机学院教师目录'},
+ {school:'复旦大学',title:'教师名录（存档）',url:'https://cs.fudan.edu.cn/50021/list.htm',checked:'2026-11-07',scope:'官网标注为存档，需核实时效'},
+ {school:'南京大学',title:'计算机学院师资队伍',url:'https://cs.nju.edu.cn/1651/listm.htm',checked:'2026-11-07',scope:'计算机学院师资目录'},
+ {school:'中国科学技术大学',title:'计算机学院教授目录',url:'https://cs.ustc.edu.cn/js_23235/listm1.htm',checked:'2026-11-07',scope:'仅教授目录，非全部师资'},
+ {school:'哈尔滨工业大学',title:'计算学部教师名录',url:'https://www.cs.hit.edu.cn/jsml/list.htm',checked:'2026-11-07',scope:'计算学部教师目录'},
+ {school:'西安交通大学',title:'计算机学院硕士生导师',url:'https://www.cs.xjtu.edu.cn/szdw/sssds.htm',checked:'2026-11-07',scope:'硕士生导师栏目，具体周期须核实'},
+ {school:'四川大学',title:'人工智能学院教授名录',url:'https://ai.scu.edu.cn/szdw1/js_j_.htm',checked:'2026-11-07',scope:'仅人工智能学院教授名录，非全部师资'},
+ {school:'University of Oxford',title:'计算机系教师名录',url:'https://www.cs.ox.ac.uk/people/faculty.html',checked:'2026-11-07',scope:'计算机系教师目录'},
+];
+export function directoriesFor(school:string){return facultyDirectories.filter(x=>x.school===school)}
