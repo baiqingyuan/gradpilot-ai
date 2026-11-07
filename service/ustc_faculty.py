@@ -16,6 +16,9 @@ except ModuleNotFoundError:
 INDEX='https://cs.ustc.edu.cn/js_23235/list.psp'
 PAGES=[INDEX, 'https://cs.ustc.edu.cn/js_23235/list2.htm']
 KEY='ustc-cs-professors'
+ASSOCIATE_INDEX='https://cs.ustc.edu.cn/fjs_23239/list.htm'
+ASSOCIATE_PAGES=[ASSOCIATE_INDEX, 'https://cs.ustc.edu.cn/fjs_23239/list2.htm']
+ASSOCIATE_KEY='ustc-cs-associate-professors'
 
 class Directory(HTMLParser):
  def __init__(self):
@@ -41,7 +44,7 @@ class Directory(HTMLParser):
   self.depth-=1
   if self.depth==0:self.rows.append(self.item);self.item=None
 
-def parse_pages(bodies):
+def parse_pages(bodies, index=INDEX, column="23235"):
  if len(bodies)!=2:raise ValueError('unexpected page count')
  records=[];seen=set();expected=None
  for body in bodies:
@@ -55,15 +58,15 @@ def parse_pages(bodies):
   parser=Directory();parser.feed(html)
   if not parser.rows:raise ValueError('directory rows missing')
   for row in parser.rows:
-   url=urljoin(INDEX,row['url']);p=urlsplit(url);name=row['name'];direction='；'.join(row['directions'])
-   if not re.fullmatch(r'[\u4e00-\u9fff·]{2,12}',name) or p.scheme!='https' or p.hostname!='cs.ustc.edu.cn' or not re.fullmatch(r'/\d{4}/\d{4}/c23235a\d+/page\.htm',p.path) or p.query or p.fragment:raise ValueError('invalid official profile')
+   url=urljoin(index,row['url']);p=urlsplit(url);name=row['name'];direction='；'.join(row['directions'])
+   if not re.fullmatch(r'[\u4e00-\u9fff·]{2,12}',name) or p.scheme!='https' or p.hostname!='cs.ustc.edu.cn' or not re.fullmatch(rf'/\d{{4}}/\d{{4}}/c{column}a\d+/page\.htm',p.path) or p.query or p.fragment:raise ValueError('invalid official profile')
    if not direction or len(direction)>200 or '@' in direction:raise ValueError('invalid research direction')
    if url in seen:raise ValueError('duplicate profile')
    seen.add(url);records.append({'name':name,'profile_url':url,'direction':direction,'role':''})
  if len(records)!=expected:raise ValueError('incomplete professor directory')
  return records
 
-def collect():
+def collect(pages=PAGES, index=INDEX, column="23235"):
  try:body=fetch('https://cs.ustc.edu.cn/robots.txt',200000).decode('utf-8',errors='replace')
  except error.HTTPError as e:
   if e.code!=404:raise
@@ -76,18 +79,20 @@ def collect():
   if rate and rate.requests:delay=max(delay,rate.seconds/rate.requests)
  if delay>60:raise ValueError('robots request interval exceeds supported limit')
  bodies=[]
- for url in PAGES:
+ for url in pages:
   if rules and not rules.can_fetch(USER_AGENT,url):raise ValueError('robots.txt disallows directory')
   time.sleep(delay);bodies.append(fetch(url))
- return parse_pages(bodies)
+ return parse_pages(bodies,index,column)
 
 def run():
  key=os.environ.get('SUPABASE_SECRET_KEY','').strip()
  if '--preview' not in sys.argv and not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
- records=collect();payload={'source_key':KEY,'source_url':INDEX,'retrieved_at':datetime.now(timezone.utc).isoformat(),'entries':records}
+ associate='--associate' in sys.argv
+ pages,index,key_name,column=(ASSOCIATE_PAGES,ASSOCIATE_INDEX,ASSOCIATE_KEY,'23239') if associate else (PAGES,INDEX,KEY,'23235')
+ records=collect(pages,index,column);payload={'source_key':key_name,'source_url':index,'retrieved_at':datetime.now(timezone.utc).isoformat(),'entries':records}
  if '--preview' in sys.argv:print(json.dumps(payload,ensure_ascii=False));return
  database_call(database_url(),key,'official_supervisor_snapshots?on_conflict=source_key',method='POST',data=payload,merge_duplicates=True)
- print(f'{KEY}: refreshed {len(records)} professors; supervision and admissions status unknown')
+ print(f'{key_name}: refreshed {len(records)} faculty; supervision and admissions status unknown')
 if __name__=='__main__':
  try:run()
  except Exception as e:print('USTC faculty refresh failed: '+str(e)[:180],file=sys.stderr);sys.exit(1)

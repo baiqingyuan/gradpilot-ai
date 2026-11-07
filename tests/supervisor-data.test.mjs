@@ -22,3 +22,8 @@ test('faculty records are not presented as supervisor appointments',()=>{
  const [person]=groupSupervisors([{name:'测试老师',school:'四川大学',department:'人工智能学院',major:'人工智能',kind:'faculty',direction:'机器学习',listed_role:'',profile_url:'https://ai.scu.edu.cn/info/1237/1.htm',source_url:'https://ai.scu.edu.cn/szdw1/js_j_.htm',retrieved_at:'2026-11-07T00:00:00Z'}]);
  assert.equal(person.kind,'faculty');assert.equal(person.listings.length,0);assert.ok(person.fields.includes('机器学习'));
 });
+test('faculty profiles without research directions remain visible without inventing one',()=>{
+ const {groupSupervisors}=moduleFor();
+ const [p]=groupSupervisors([{name:'测试老师',school:'南京大学',department:'计算机学院',major:'',kind:'faculty',direction:'',listed_role:'',profile_url:'https://cs.nju.edu.cn/test',source_url:'https://cs.nju.edu.cn/list',retrieved_at:'2026-11-07T00:00:00Z'}]);
+ assert.equal(p.kind,'faculty');assert.equal(p.fields.length,0);assert.equal(p.listings.length,0);
+});

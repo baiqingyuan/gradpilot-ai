@@ -5,11 +5,11 @@ function isHttps(value:string){try{return new URL(value).protocol==='https:'}cat
 export function groupSupervisors(records:RawSupervisor[]):Person[]{
  const byUrl=new Map<string,Person>();
  for(const r of records){
-  if(!r.name||!r.school||!r.direction||(r.kind!=='faculty'&&!r.listed_role)||!isHttps(r.profile_url)||!isHttps(r.source_url))continue;
+  if(!r.name||!r.school||(r.kind!=='faculty'&&(!r.direction||!r.listed_role))||!isHttps(r.profile_url)||!isHttps(r.source_url))continue;
   const key=r.school+'|'+r.name+'|'+r.profile_url;
   let p=byUrl.get(key);
   if(!p){p={id:key,name:r.name,school:r.school,department:r.department,major:r.major,fields:[],listings:[],source:r.profile_url,listUrl:r.source_url,checked:r.retrieved_at,automatic:true,kind:r.kind==='faculty'?'faculty':'supervisor'};byUrl.set(key,p)}
-  if(!p.fields.includes(r.direction))p.fields.push(r.direction);
+  if(r.direction&&!p.fields.includes(r.direction))p.fields.push(r.direction);
   if(r.kind!=='faculty'&&!p.listings.some(l=>l.direction===r.direction&&l.role===r.listed_role))p.listings.push({direction:r.direction,role:r.listed_role});
  }
  return [...byUrl.values()];

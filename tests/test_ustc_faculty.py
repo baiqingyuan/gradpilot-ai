@@ -18,3 +18,9 @@ class UstcTests(unittest.TestCase):
  def test_external_profile_or_duplicate_fails_closed(self):
   with self.assertRaises(ValueError):parse_pages([page(0).replace(b'/2020/0426/c23235a0/page.htm',b'https://evil.example/x'),page(10)])
   with self.assertRaises(ValueError):parse_pages([page(0),page(0)])
+ def test_associate_directory_uses_its_own_official_column(self):
+  from service.ustc_faculty import ASSOCIATE_INDEX
+  first=page(0).replace(b'c23235a',b'c23239a')
+  second=page(10).replace(b'c23235a',b'c23239a')
+  self.assertEqual(len(parse_pages([first,second],ASSOCIATE_INDEX,'23239')),20)
+  with self.assertRaises(ValueError):parse_pages([first,second])
