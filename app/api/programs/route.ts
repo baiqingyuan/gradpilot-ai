@@ -1,13 +1,22 @@
 import { NextResponse } from 'next/server';
 import { config } from '@/lib/admin';
 import njuCatalogue from '@/data/nju-masters-2027.json';
+import hitCatalogue from '@/data/hit-masters-2027-exam.json';
 export const dynamic='force-dynamic';
-const cataloguePrograms=njuCatalogue.entries.map(entry=>({
- id:entry.id,school:njuCatalogue.school,name:`${entry.department} · ${entry.name}（${entry.code}）`,
- region:'国内',direction:'',degree:'硕士',requirements:'招生方式、报考资格及材料要求请核对该年度招生章程与目录。',
- cost:'待核实',is_demo:false,deadline:null,deadline_url:njuCatalogue.source_url,cost_url:null,
- verified_at:njuCatalogue.retrieved_at,intake:'2027 年硕士招生目录',source_kind:'catalogue_snapshot',
-}));
+const cataloguePrograms=[
+ ...njuCatalogue.entries.map(entry=>({
+  id:entry.id,school:njuCatalogue.school,name:`${entry.department} · ${entry.name}（${entry.code}）`,
+  region:'国内',direction:'',degree:'硕士',requirements:'招生方式、报考资格及材料要求请核对该年度招生章程与目录。',
+  cost:'待核实',is_demo:false,deadline:null,deadline_url:njuCatalogue.source_url,cost_url:null,
+  verified_at:njuCatalogue.retrieved_at,intake:'2027 年硕士招生目录',source_kind:'catalogue_snapshot',
+ })),
+ ...hitCatalogue.entries.map(entry=>({
+  id:entry.id,school:hitCatalogue.school,name:`${entry.department} · ${entry.name}（${entry.code}，统考）`,
+  region:'国内',direction:'',degree:'硕士',requirements:'该条目来自统考招生目录；推免接收资格与具体方向请另查当年官网。',
+  cost:'待核实',is_demo:false,deadline:null,deadline_url:hitCatalogue.source_url,cost_url:null,
+  verified_at:hitCatalogue.retrieved_at,intake:'2027 年统考硕士招生目录',source_kind:'catalogue_snapshot',
+ })),
+];
 export async function GET(){
  const c=config();
  if(!c)return NextResponse.json({status:'partial',programs:cataloguePrograms},{headers:{'Cache-Control':'no-store'}});

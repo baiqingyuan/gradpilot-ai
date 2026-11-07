@@ -22,6 +22,8 @@ SOURCES = (
  ('thu-recommendation', '清华研究生推免栏目', 'https://yz.tsinghua.edu.cn/zsxx/sszs/tjms.htm'),
  ('nju-masters-catalog', '南京大学硕士招生目录栏目', 'https://yzb.nju.edu.cn/47862/list.htm'),
  ('nju-masters-2027-pdf', '南京大学2027硕士招生目录文件', 'https://yzb.nju.edu.cn/_upload/article/files/ca/9c/e07f9a8d44fdbde04eee166daf24/3459d4b1-0014-49b8-8ef6-f0ceef74b9d1.pdf'),
+ ('hit-masters-2027-page', '哈工大2027统考硕士目录页面', 'https://yzb.hit.edu.cn/2026/0924/c22272a401989/page.htm'),
+ ('hit-masters-2027-pdf', '哈工大2027统考硕士目录文件', 'https://yzb.hit.edu.cn/_upload/article/files/12/cb/333643d84636a30ab6b586266704/501748af-b6cb-4851-8931-49196a409f82.pdf'),
  ('pku-cs-graduate', '北京大学计算机学院研究生招生', 'https://cs.pku.edu.cn/zsxx/yjszs.htm'),
  ('nus-mcomp-fees', 'NUS MComp General Track 费用', 'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/'),
 )

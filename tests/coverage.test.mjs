@@ -1,0 +1,14 @@
+import {readFile} from 'node:fs/promises';
+import {strict as assert} from 'node:assert';
+import {test} from 'node:test';
+import ts from 'typescript';
+import vm from 'node:vm';
+const code=ts.transpileModule(await readFile('lib/coverage.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText;
+const exports={};vm.runInNewContext(code,{exports});
+test('published coverage counts and source links match initial snapshots',async()=>{
+ const paths={'nju-masters':'nju-masters-2027.json','hit-masters':'hit-masters-2027-exam.json','nju-faculty':'nju-cs-professors.json','scu-faculty':'scu-ai-faculty.json','ustc-prof':'ustc-cs-professors.json','ustc-associate':'ustc-cs-associate-professors.json'};
+ for(const [key,path] of Object.entries(paths)){
+  const entry=exports.sourceCoverage.find(x=>x.key===key);const data=JSON.parse(await readFile(`data/${path}`,'utf8'));
+  assert.ok(entry);assert.ok(entry.scope.includes(String(data.entries.length)));assert.equal(entry.url,data.source_url);assert.equal(entry.date,data.retrieved_at.slice(0,10));
+ }
+});

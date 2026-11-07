@@ -1,0 +1,2 @@
+import {sourceCoverage} from '@/lib/coverage';
+export default function SourceCoverage(){return <details className="card mb-5"><summary className="font-bold">查看已收录范围与更新方式</summary><p className="muted mt-3">以下仅列出已经提取记录的来源。其他学校可能只有官网入口，不代表已采集完整院系、专业或导师。计划更新可能延迟或失败；招生信息请核对原文。</p>{sourceCoverage.map(s=><div className="detail-row" key={s.key}><b>{s.title}</b><span>{s.scope}；{s.method}{s.date?`；初始快照 ${s.date}`:''}</span><a className="text-link" href={s.url} target="_blank" rel="noopener noreferrer">查看官方来源 ↗</a></div>)}</details>}
