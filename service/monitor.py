@@ -20,6 +20,8 @@ USER_AGENT = 'GradPilotMonitor/1.0 (+https://github.com/baiqingyuan/gradpilot-ai
 SOURCES = (
  ('scu-jwc', '四川大学教务处通知', 'https://jwc.scu.edu.cn/tzgg.htm'),
  ('thu-recommendation', '清华研究生推免栏目', 'https://yz.tsinghua.edu.cn/zsxx/sszs/tjms.htm'),
+ ('nju-masters-catalog', '南京大学硕士招生目录栏目', 'https://yzb.nju.edu.cn/47862/list.htm'),
+ ('nju-masters-2027-pdf', '南京大学2027硕士招生目录文件', 'https://yzb.nju.edu.cn/_upload/article/files/ca/9c/e07f9a8d44fdbde04eee166daf24/3459d4b1-0014-49b8-8ef6-f0ceef74b9d1.pdf'),
  ('pku-cs-graduate', '北京大学计算机学院研究生招生', 'https://cs.pku.edu.cn/zsxx/yjszs.htm'),
  ('nus-mcomp-fees', 'NUS MComp General Track 费用', 'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/'),
 )
@@ -52,7 +54,7 @@ def allowed(url):
 
 def content_hash(body):
  # Normalize whitespace only; dynamic page changes may still create false positives.
- return hashlib.sha256(re.sub(rb'\s+',b' ',body).strip()).hexdigest()
+ return hashlib.sha256(body if body.startswith(b'%PDF-') else re.sub(rb'\s+',b' ',body).strip()).hexdigest()
 
 def classify(digest, previous):
  if previous is None:return 'baseline'
@@ -96,7 +98,7 @@ def run():
    if not allowed(url): status,digest,detail='blocked',None,'robots.txt 不允许访问或不可验证'
    else:
     body=fetch(url);digest=content_hash(body);status=classify(digest,previous);detail=None
-    if os.environ.get('ENABLE_SOURCE_DISCOVERY') == 'true':
+    if os.environ.get('ENABLE_SOURCE_DISCOVERY') == 'true' and not body.startswith(b'%PDF-'):
      candidates=extract_candidates(source_key,name,url,body)
      if candidates:
       database_call(base,key,'source_candidates?on_conflict=source_key,url',method='POST',data=candidates,ignore_duplicates=True)

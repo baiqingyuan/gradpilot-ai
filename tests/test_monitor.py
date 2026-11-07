@@ -60,3 +60,7 @@ class DiscoveryIntegrationTests(unittest.TestCase):
   self.assertEqual(writes[0][0],'source_candidates?on_conflict=source_key,url')
   self.assertTrue(writes[0][2]);self.assertEqual(writes[0][1][0]['url'],'https://uni.example/admission')
   self.assertEqual(writes[1][1]['status'],'unchanged')
+
+class BinaryMonitorTests(unittest.TestCase):
+ def test_pdf_hash_preserves_whitespace_changes(self):
+  self.assertNotEqual(content_hash(b'%PDF-1.4\na  b'),content_hash(b'%PDF-1.4\na b'))

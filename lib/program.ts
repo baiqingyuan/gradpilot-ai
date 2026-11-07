@@ -1,1 +1,1 @@
-export type Program={id:string;school:string;name:string;region:string;direction:string;degree:string;cost:string;requirement:string;isDemo?:boolean;deadline?:string;deadlineUrl?:string;costUrl?:string;verifiedAt?:string;intake?:string};
+export type Program={id:string;school:string;name:string;region:string;direction:string;degree:string;cost:string;requirement:string;isDemo?:boolean;sourceKind?:string;deadline?:string;deadlineUrl?:string;costUrl?:string;verifiedAt?:string;intake?:string};

@@ -3,6 +3,7 @@ const checked='2026-11-06';
 const sources:Record<string,Entry[]>={
  '四川大学':[{title:'人工智能学院教授名录（部分）',url:'https://ai.scu.edu.cn/szdw1/js_j_.htm',checked:'2026-11-07'},{title:'研究生招生网',url:'https://yz.scu.edu.cn/home/index',checked},{title:'硕士专业目录',url:'https://yz.scu.edu.cn/sszyml',checked},{title:'教务处推免栏目',url:'https://jwc.scu.edu.cn/jxgl/tmyjs.htm',checked}],
  '北京大学':[{title:'计算机学院研究生招生',url:'https://cs.pku.edu.cn/zsxx/yjszs.htm',checked},{title:'计算机学院师资目录（部分）',url:'https://cs.pku.edu.cn/szdw/jyxl/amz/ALL/6.htm',checked}],
+ '南京大学':[{title:'2027年硕士研究生招生目录（含专业）',url:'https://yzb.nju.edu.cn/e7/17/c47862a845591/page.htm',checked:'2026-11-07'},{title:'研究生招生简章目录',url:'https://yzb.nju.edu.cn/47862/list.htm',checked:'2026-11-07'}],
  '清华大学':[{title:'研究生推免招生栏目',url:'https://yz.tsinghua.edu.cn/zsxx/sszs/tjms.htm',checked},{title:'计算机系师资目录（2020年）',url:'https://www.cs.tsinghua.edu.cn/szzk/jzgml.htm',checked}],
  'University of Oxford':[{title:'高级计算机科学硕士项目',url:'https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science',checked},{title:'计算机系教师目录',url:'https://www.cs.ox.ac.uk/people/faculty.html',checked}],
  'Carnegie Mellon University':[{title:'计算机科学硕士申请',url:'https://csd.cs.cmu.edu/academics/masters/admissions',checked},{title:'计算机学院硕士项目目录',url:'https://www.cs.cmu.edu/education/masters/',checked}],
