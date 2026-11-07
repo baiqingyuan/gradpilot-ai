@@ -4,6 +4,7 @@ export const sourceCoverage=[
  {key:'hit-masters',title:'哈尔滨工业大学 · 统考硕士专业',scope:'2027 年统考目录；99 条院系和专业组合、312 条方向记录',url:'https://yzb.hit.edu.cn/2026/0924/c22272a401989/page.htm',date:'2026-11-07',method:'随网站发布的统考目录快照；不代表推免资格'},
  {key:'pku-faculty',title:'北京大学 · 计算机学院导师',scope:'官网按方向和导师类别列出；不保证当前有招生名额',url:'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm',date:'',method:'配置每日更新；实际运行状态以后台为准'},
  {key:'nju-faculty',title:'南京大学 · 计算机学院教授',scope:'初始快照 67 条教师记录；不代表招生资格',url:'https://cs.nju.edu.cn/2639/listm.htm',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
+ {key:'nju-associate',title:'南京大学 · 计算机学院副教授栏目',scope:'初始快照 16 条教师记录，栏目含高级讲师；1 条链接待核验',url:'https://cs.nju.edu.cn/2640/listm.htm',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
  {key:'scu-faculty',title:'四川大学 · 人工智能学院教授',scope:'初始快照 10 条教师记录；不代表招生资格',url:'https://ai.scu.edu.cn/szdw1/js_j_.htm',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
  {key:'ustc-prof',title:'中国科大 · 计算机学院教授',scope:'初始快照 32 条教师记录；不代表招生资格',url:'https://cs.ustc.edu.cn/js_23235/list.psp',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
  {key:'ustc-associate',title:'中国科大 · 计算机学院副教授',scope:'初始快照 36 条教师记录；不代表招生资格',url:'https://cs.ustc.edu.cn/fjs_23239/list.htm',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},

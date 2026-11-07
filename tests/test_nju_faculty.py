@@ -11,3 +11,10 @@ class NjuTests(unittest.TestCase):
  def test_invalid_link_and_incomplete_directory_are_rejected(self):
   with self.assertRaises(ValueError):parse_index(fixture().replace(b'/ab/cd/c2639a0/pagem.htm',b'https://evil.example/x'))
   with self.assertRaises(ValueError):parse_index(fixture().replace(b'>30</em>',b'>31</em>'))
+
+ def test_associate_directory_skips_only_the_known_unverified_redirect(self):
+  from service.nju_faculty import ASSOCIATE_INDEX
+  rows=fixture().replace(b'c2639a',b'c2640a').replace(b'>30</em>',b'>31</em>')
+  extra='<span class="Article_Title"><a href="/_redirect?siteId=66&amp;columnId=2640&amp;articleId=51673">马骏</a></span>'.encode()
+  self.assertEqual(len(parse_index(rows+extra,ASSOCIATE_INDEX,'2640',10)),30)
+  with self.assertRaises(ValueError):parse_index(rows+extra.replace(b'51673',b'51674'),ASSOCIATE_INDEX,'2640',10)

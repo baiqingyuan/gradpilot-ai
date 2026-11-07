@@ -7,6 +7,7 @@ export const facultyDirectories:FacultyDirectory[]=[
  {school:'复旦大学',title:'教师名录（存档）',url:'https://cs.fudan.edu.cn/50021/list.htm',checked:'2026-11-07',scope:'官网标注为存档，需核实时效'},
  {school:'南京大学',title:'计算机学院师资队伍',url:'https://cs.nju.edu.cn/1651/listm.htm',checked:'2026-11-07',scope:'计算机学院师资目录'},
  {school:'南京大学',title:'计算机学院教授目录',url:'https://cs.nju.edu.cn/2639/listm.htm',checked:'2026-11-07',scope:'仅教授名录，研究方向需查看个人官网'},
+ {school:'南京大学',title:'计算机学院副教授栏目',url:'https://cs.nju.edu.cn/2640/listm.htm',checked:'2026-11-07',scope:'栏目含高级讲师，研究方向需查看个人官网'},
  {school:'中国科学技术大学',title:'计算机学院教授目录',url:'https://cs.ustc.edu.cn/js_23235/listm1.htm',checked:'2026-11-07',scope:'仅教授目录，非全部师资'},
  {school:'中国科学技术大学',title:'计算机学院副教授目录',url:'https://cs.ustc.edu.cn/fjs_23239/list.htm',checked:'2026-11-07',scope:'仅副教授目录，非全部师资'},
  {school:'哈尔滨工业大学',title:'计算学部教师名录',url:'https://www.cs.hit.edu.cn/jsml/list.htm',checked:'2026-11-07',scope:'计算学部教师目录'},
