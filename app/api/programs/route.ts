@@ -12,7 +12,7 @@ const cataloguePrograms=[
  })),
  ...hitCatalogue.entries.map(entry=>({
   id:entry.id,school:hitCatalogue.school,name:`${entry.department} · ${entry.name}（${entry.code}，统考）`,
-  region:'国内',direction:'',degree:'硕士',requirements:'该条目来自统考招生目录；推免接收资格与具体方向请另查当年官网。',
+  region:'国内',direction:'',directions:entry.directions,degree:'硕士',requirements:'该条目来自统考招生目录；推免接收资格及具体要求请另查当年官网。',
   cost:'待核实',is_demo:false,deadline:null,deadline_url:hitCatalogue.source_url,cost_url:null,
   verified_at:hitCatalogue.retrieved_at,intake:'2027 年统考硕士招生目录',source_kind:'catalogue_snapshot',
  })),
