@@ -24,3 +24,11 @@ test('institution sources are explicit official HTTPS links',async()=>{
  const {institutionSources}=await load('lib/institution-insights.ts');assert.equal(institutionSources('未知大学').length,0);
  for(const school of ['四川大学','北京大学','清华大学','University of Oxford'])for(const s of institutionSources(school)){assert.equal(new URL(s.url).protocol,'https:');assert.match(s.checked,/^\d{4}-\d{2}-\d{2}$/)}
 });
+test('specific majors do not match unrelated directions simply because the school is a computer department',async()=>{
+ const {textRelated}=await load('lib/relevance.ts');
+ assert.equal(textRelated('人工智能','计算机科学与技术 计算理论'),false);
+ assert.equal(textRelated('人工智能','计算机科学与技术 机器学习'),true);
+ assert.equal(textRelated('软件工程','计算机科学与技术 计算理论'),false);
+ assert.equal(textRelated('软件工程','计算机科学与技术 系统软件'),true);
+ assert.equal(textRelated('计算机科学与技术','人工智能学院 机器学习'),true);
+});

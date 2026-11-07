@@ -1,0 +1,29 @@
+import {mentors} from './people';
+export type RawSupervisor={name:string;school:string;department:string;major:string;direction:string;listed_role:string;profile_url:string;source_url:string;retrieved_at:string};
+export type Person={id:string;name:string;school:string;department:string;major:string;fields:string[];listings:{direction:string;role:string}[];source:string;listUrl?:string;checked:string;automatic:boolean};
+function isHttps(value:string){try{return new URL(value).protocol==='https:'}catch{return false}}
+export function groupSupervisors(records:RawSupervisor[]):Person[]{
+ const byUrl=new Map<string,Person>();
+ for(const r of records){
+  if(!r.name||!r.school||!r.direction||!r.listed_role||!isHttps(r.profile_url)||!isHttps(r.source_url))continue;
+  const key=r.school+'|'+r.name+'|'+r.profile_url;
+  let p=byUrl.get(key);
+  if(!p){p={id:key,name:r.name,school:r.school,department:r.department,major:r.major,fields:[],listings:[],source:r.profile_url,listUrl:r.source_url,checked:r.retrieved_at,automatic:true};byUrl.set(key,p)}
+  if(!p.fields.includes(r.direction))p.fields.push(r.direction);
+  if(!p.listings.some(l=>l.direction===r.direction&&l.role===r.listed_role))p.listings.push({direction:r.direction,role:r.listed_role});
+ }
+ return [...byUrl.values()];
+}
+export function mergeSupervisors(automatic:Person[]):Person[]{
+ const added=new Set(automatic.map(m=>m.school+'|'+m.name));
+ return [...automatic,...mentors.filter(m=>!added.has(m.school+'|'+m.name)).map(m=>({...m,major:'',listings:[],automatic:false}))];
+}
+// Shares one request between the school detail and mentor page within a browser session.
+let pending:Promise<{status:string;people:Person[]}>|null=null;
+let cached:{status:string;people:Person[]}|null=null;
+let expiresAt=0;
+export function loadSupervisors():Promise<{status:string;people:Person[]}>{
+ if(cached&&Date.now()<expiresAt)return Promise.resolve(cached);
+ if(!pending)pending=fetch('/api/supervisors').then(async r=>{if(!r.ok)throw Error();const data=await r.json();if(!Array.isArray(data.records))throw Error();const result={status:data.status,people:groupSupervisors(data.records)};cached=result;expiresAt=Date.now()+300000;return result}).finally(()=>{pending=null});
+ return pending;
+}

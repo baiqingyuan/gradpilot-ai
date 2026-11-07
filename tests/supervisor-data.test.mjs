@@ -1,0 +1,19 @@
+import {readFile} from 'node:fs/promises';
+import {strict as assert} from 'node:assert';
+import {test} from 'node:test';
+import ts from 'typescript';
+import vm from 'node:vm';
+const code=ts.transpileModule(await readFile('lib/supervisor-data.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
+function moduleFor(mentors=[]){const exports={};vm.runInNewContext(code,{exports,require:(id)=>{assert.equal(id,'./people');return {mentors}},URL,Map,Set,Date,Promise,fetch});return exports}
+test('keeps each official direction associated with its own listed degree',()=>{
+ const {groupSupervisors}=moduleFor();const base={name:'测试老师',school:'北京大学',department:'计算机学院',major:'计算机科学与技术',profile_url:'https://cs.pku.edu.cn/info/1',source_url:'https://cs.pku.edu.cn/list',retrieved_at:'2026-11-07T00:00:00Z'};
+ const people=groupSupervisors([{...base,direction:'软件工程',listed_role:'硕士指导教师'},{...base,direction:'人工智能',listed_role:'博士指导教师'}]);
+ assert.equal(people.length,1);assert.equal(people[0].listings.length,2);
+ assert.equal(people[0].listings.find(x=>x.direction==='软件工程').role,'硕士指导教师');
+ assert.equal(people[0].listings.find(x=>x.direction==='人工智能').role,'博士指导教师');
+});
+test('rejects unsafe links and avoids showing a manually curated duplicate',()=>{
+ const {groupSupervisors,mergeSupervisors}=moduleFor([{id:'manual',name:'测试老师',school:'北京大学',department:'计算机学院',fields:['软件工程'],source:'https://example.edu/profile',checked:'2026-11-07'}]);
+ const base={name:'测试老师',school:'北京大学',department:'计算机学院',major:'计算机',direction:'软件工程',listed_role:'硕士指导教师',profile_url:'https://cs.pku.edu.cn/info/1',source_url:'https://cs.pku.edu.cn/list',retrieved_at:'2026-11-07'};
+ const a=groupSupervisors([base,{...base,profile_url:'javascript:alert(1)'}]);assert.equal(a.length,1);assert.equal(mergeSupervisors(a).length,1);
+});
