@@ -23,3 +23,18 @@ class NankaiFacultyTests(unittest.TestCase):
   self.assertTrue(any(x['name']=='沈玮' and '大语言模型' in x['direction'] for x in data['entries']))
   self.assertNotIn('@',str(data['entries']))
 if __name__=='__main__':unittest.main()
+
+class NankaiAssociateTests(unittest.TestCase):
+ def test_associate_directory_and_safe_fallback(self):
+  from service.nankai_faculty import ASSOCIATE_INDEX
+  data=fixture().decode().replace(' 教授',' 副教授').replace('c13619a','c13620a')
+  data=data.replace('/2021/0323/c13620a10001/page.htm','http://cc-backend.nankai.edu.cn/teachers/introduce/example')
+  data=data.replace('机器学习、网络安全','党政管理',1)
+  rows=parse_index(data.encode(),ASSOCIATE_INDEX,True)
+  self.assertEqual(len(rows),39);self.assertEqual(rows[0]['profile_url'],ASSOCIATE_INDEX);self.assertTrue(all(x['profile_url'].startswith('https://') for x in rows))
+ def test_snapshot_scope_and_llm_security(self):
+  from service.nankai_faculty import ASSOCIATE_INDEX,ASSOCIATE_KEY
+  data=json.loads(Path('data/nankai-cs-associate.json').read_text());rows=data['entries']
+  self.assertEqual((data['source_key'],data['source_url']),(ASSOCIATE_KEY,ASSOCIATE_INDEX));self.assertEqual(len(rows),43)
+  self.assertEqual(sum(bool(x['direction']) for x in rows),42);self.assertEqual(sum(x['profile_url']==ASSOCIATE_INDEX for x in rows),3)
+  self.assertTrue(any(x['name']=='李想' and '大模型与智能体安全' in x['direction'] for x in rows));self.assertFalse(any(x['name']=='高琪' for x in rows));self.assertNotIn('@',str(rows))
