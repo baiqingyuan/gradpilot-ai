@@ -1,3 +1,23 @@
 export type ProgramDirection={code:string;name:string;study_mode:string};
-export type Program={id:string;school:string;name:string;region:string;direction:string;directions?:ProgramDirection[];degree:string;cost:string;requirement:string;isDemo?:boolean;sourceKind?:string;deadline?:string;deadlineUrl?:string;costUrl?:string;verifiedAt?:string;intake?:string};
+export type Program={id:string;school:string;name:string;region:string;direction:string;directions?:ProgramDirection[];degree:string;cost:string;requirement:string;isDemo?:boolean;sourceKind?:string;deadline?:string;deadlineNote?:string;deadlineUrl?:string;costUrl?:string;verifiedAt?:string;intake?:string};
 export function programText(p:Program){return [p.name,p.direction,...(p.directions||[]).map(x=>x.name)].join(' ')}
+/** Wait 48 hours past the date's UTC start before warning, to avoid assuming a time zone. */
+export function deadlineMayHavePassed(deadline:string|null|undefined,now=Date.now()):boolean{
+ if(!deadline||!/^\d{4}-\d{2}-\d{2}$/.test(deadline))return false;
+ const at=Date.parse(`${deadline}T00:00:00Z`);
+ return Number.isFinite(at)&&new Date(at).toISOString().slice(0,10)===deadline&&now>=at+48*60*60*1000;
+}
+const schoolChineseAliases:Record<string,string>={
+ 'University of Oxford':'牛津大学',
+ 'Carnegie Mellon University':'卡内基梅隆大学',
+ 'Stanford University':'斯坦福大学',
+ 'National University of Singapore':'新加坡国立大学',
+};
+export function schoolChineseName(school:string){return schoolChineseAliases[school]||''}
+export function programSearchText(p:Program){return [p.school,schoolChineseName(p.school),programText(p)].join(' ')}
+/** Verification age is a warning, not a claim that the source has changed. */
+export function verificationMayBeStale(verifiedAt:string|null|undefined,now=Date.now()):boolean{
+ if(!verifiedAt)return false;
+ const at=Date.parse(verifiedAt);
+ return Number.isFinite(at)&&now>=at+45*24*60*60*1000;
+}

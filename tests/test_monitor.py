@@ -64,3 +64,10 @@ class DiscoveryIntegrationTests(unittest.TestCase):
 class BinaryMonitorTests(unittest.TestCase):
  def test_pdf_hash_preserves_whitespace_changes(self):
   self.assertNotEqual(content_hash(b'%PDF-1.4\na  b'),content_hash(b'%PDF-1.4\na b'))
+
+class RobotsRateTests(unittest.TestCase):
+ def test_respects_crawl_delay_and_rejects_excessive_wait(self):
+  with patch('service.monitor.fetch',return_value=b'User-agent: *\nCrawl-delay: 30\n'), patch('service.monitor.time.sleep') as sleep:
+   self.assertTrue(allowed('https://example.org/path'));sleep.assert_called_once_with(30.0)
+  with patch('service.monitor.fetch',return_value=b'User-agent: *\nCrawl-delay: 90\n'), patch('service.monitor.time.sleep') as sleep:
+   self.assertFalse(allowed('https://example.org/path'));sleep.assert_not_called()

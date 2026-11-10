@@ -26,6 +26,9 @@ SOURCES = (
  ('hit-masters-2027-pdf', '哈工大2027统考硕士目录文件', 'https://yzb.hit.edu.cn/_upload/article/files/12/cb/333643d84636a30ab6b586266704/501748af-b6cb-4851-8931-49196a409f82.pdf'),
  ('pku-cs-graduate', '北京大学计算机学院研究生招生', 'https://cs.pku.edu.cn/zsxx/yjszs.htm'),
  ('nus-mcomp-fees', 'NUS MComp General Track 费用', 'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/'),
+ ('nus-mcomp-application', 'NUS MComp General Track 申请', 'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/'),
+ ('cmu-mscs-admissions', 'CMU 计算机科学硕士招生', 'https://csd.cs.cmu.edu/academics/masters/admissions'),
+ ('stanford-cs-deadlines', '斯坦福计算机研究生申请日期', 'https://www.cs.stanford.edu/admissions-graduate-application-deadlines'),
 )
 MAX_BYTES = 1024 * 1024
 TIMEOUT = 15
@@ -52,7 +55,12 @@ def allowed(url):
   return False
  except (OSError,ValueError): return False
  parser=robotparser.RobotFileParser();parser.set_url(robots);parser.parse(content.splitlines())
- return parser.can_fetch(USER_AGENT, url)
+ if not parser.can_fetch(USER_AGENT,url):return False
+ delay=float(parser.crawl_delay(USER_AGENT) or 0);rate=parser.request_rate(USER_AGENT)
+ if rate and rate.requests:delay=max(delay,rate.seconds/rate.requests)
+ if delay>60:return False
+ if delay:time.sleep(delay)
+ return True
 
 def content_hash(body):
  # Normalize whitespace only; dynamic page changes may still create false positives.
