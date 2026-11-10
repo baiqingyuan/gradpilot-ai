@@ -29,6 +29,7 @@ SOURCES = (
  ('nus-mcomp-application', 'NUS MComp General Track 申请', 'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/'),
  ('cmu-mscs-admissions', 'CMU 计算机科学硕士招生', 'https://csd.cs.cmu.edu/academics/masters/admissions'),
  ('stanford-cs-deadlines', '斯坦福计算机研究生申请日期', 'https://www.cs.stanford.edu/admissions-graduate-application-deadlines'),
+ ('sydney-mcs', '悉尼大学计算机科学硕士项目', 'https://www.sydney.edu.au/courses/courses/pc/master-of-computer-science.html'),
 )
 MAX_BYTES = 1024 * 1024
 TIMEOUT = 15

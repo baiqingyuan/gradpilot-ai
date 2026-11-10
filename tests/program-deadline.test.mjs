@@ -23,3 +23,10 @@ test('verification age warning does not infer a change',()=>{
  assert.equal(exports.verificationMayBeStale('2027-01-01',now),false);
  assert.equal(exports.verificationMayBeStale('',now),false);
 });
+test('program country filter maps verified institutions and leaves others unlabelled',()=>{
+ assert.equal(exports.programCountry({school:'University of Melbourne'}),'澳大利亚');
+ assert.equal(exports.programCountry({school:'University of Sydney'}),'澳大利亚');
+ assert.equal(exports.programCountry({school:'University of New South Wales'}),'澳大利亚');
+ assert.equal(exports.programCountry({school:'Unknown University'}),'未标注');
+ assert.ok(exports.programSearchText({school:'University of New South Wales',name:'MIT',direction:''}).includes('新南威尔士大学'));
+});

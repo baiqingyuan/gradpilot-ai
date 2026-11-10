@@ -13,3 +13,8 @@ test('deadline notes preserve official time zones and fee categories',()=>{
  assert.equal(cmu.deadline,'2026-12-09');assert.match(cmu.deadline_note,/EST.*15:00/);assert.match(cmu.intake,/未.*写明入学年份/);
  assert.equal(stanford.deadline,'2026-12-08');assert.match(stanford.deadline_note,/未列具体截止时间/);assert.match(stanford.intake,/未写明入学年份/);
 });
+test('Australian programs do not invent international deadlines or prices',()=>{
+ for(const id of ['unimelb-mcs-overview','sydney-mcs-overview','unsw-mit-overview']){
+  const p=programs.find(x=>x.id===id);assert.ok(p);assert.equal(p.deadline,null);assert.match(p.cost,/待核实/);assert.equal(new URL(p.deadline_url).protocol,'https:');
+ }
+});

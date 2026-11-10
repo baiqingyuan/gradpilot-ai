@@ -8,6 +8,9 @@ export function deadlineMayHavePassed(deadline:string|null|undefined,now=Date.no
  return Number.isFinite(at)&&new Date(at).toISOString().slice(0,10)===deadline&&now>=at+48*60*60*1000;
 }
 const schoolChineseAliases:Record<string,string>={
+ 'University of Melbourne':'墨尔本大学',
+ 'University of Sydney':'悉尼大学',
+ 'University of New South Wales':'新南威尔士大学 UNSW',
  'University of Oxford':'牛津大学',
  'Carnegie Mellon University':'卡内基梅隆大学',
  'Stanford University':'斯坦福大学',
@@ -21,3 +24,11 @@ export function verificationMayBeStale(verifiedAt:string|null|undefined,now=Date
  const at=Date.parse(verifiedAt);
  return Number.isFinite(at)&&now>=at+45*24*60*60*1000;
 }
+/** Only vetted school names are mapped; unlisted schools stay explicitly unlabelled. */
+const schoolCountries:Record<string,string>={
+ '南京大学':'中国内地','哈尔滨工业大学':'中国内地',
+ 'University of Oxford':'英国','Carnegie Mellon University':'美国','Stanford University':'美国',
+ 'National University of Singapore':'新加坡','University of Melbourne':'澳大利亚',
+ 'University of Sydney':'澳大利亚','University of New South Wales':'澳大利亚',
+};
+export function programCountry(p:Program){return schoolCountries[p.school]||'未标注'}
