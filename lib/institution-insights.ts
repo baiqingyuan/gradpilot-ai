@@ -5,6 +5,7 @@ const sources:Record<string,Entry[]>={
  '北京大学':[{title:'计算机学院研究生招生',url:'https://cs.pku.edu.cn/zsxx/yjszs.htm',checked},{title:'计算机学院师资目录（部分）',url:'https://cs.pku.edu.cn/szdw/jyxl/amz/ALL/6.htm',checked}],
  '东南大学':[{title:'2027年硕士考试招生专业目录',url:'https://gsas.seu.edu.cn/ssmlcx2027/pages/index.html',checked:'2026-11-10'},{title:'硕士招生通知栏目',url:'https://yzb.seu.edu.cn/6676/list.htm',checked:'2026-11-10'}],
  '电子科技大学':[{title:'2027年硕士招生专业目录',url:'https://yzbm.uestc.edu.cn/zsml/sszsml/index/2027',checked:'2026-11-10'},{title:'研招重要通知栏目',url:'https://yz.uestc.edu.cn/index/zytz.htm',checked:'2026-11-10'}],
+ '华东师范大学':[{title:'计算机科学与技术学院教师名录',url:'https://cs.ecnu.edu.cn/jzgml/list.htm',checked:'2026-11-10'}],
  '浙江大学':[{title:'计算机学院研究生导师信息表（2026 年 1 月）',url:'https://www.cs.zju.edu.cn/_upload/article/files/d4/45/e46a2ca6469693738d84d1fffc3f/642ea7c2-932e-4023-b1bb-ce1618ee6c27.pdf',checked:'2026-11-10'}],
  '上海大学':[{title:'计算机工程与科学学院教师名录',url:'https://cs.shu.edu.cn/szdw/jsml.htm',checked:'2026-11-10'}],
  '上海交通大学':[{title:'2027年校本部硕士推免专业目录',url:'https://yzb.sjtu.edu.cn/post/3773',checked:'2026-11-10'}],

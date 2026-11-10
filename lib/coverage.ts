@@ -11,6 +11,7 @@ export const sourceCoverage=[
  {key:'unsw-mit',title:'新南威尔士大学 · 信息技术硕士',scope:'项目概览；2027 年国际生截止日期与学费待核实',url:'https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International',date:'2026-11-10',method:'人工核验官网；自动访问尚不稳定'},
  {key:'nus-mcomp',title:'新加坡国立大学 · MComp General Track',scope:'2027 年 8 月入学的申请截止日期与学费；其他批次须另查',url:'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/',date:'2026-11-10',method:'人工核验项目官网；页面变化后需重新核验'},
  {key:'hit-faculty',title:'哈尔滨工业大学 · 计算学部教师目录',scope:'初始快照 246 条单位与姓名记录，保留官网名录分组；1 条无法确认姓名未收录，重复姓名可能为同一人',url:'https://cs.hit.edu.cn/jsml/list.htm',date:'2026-11-10',method:'配置每周更新；仅提供官网名录链接，实际运行状态以后台为准'},
+ {key:'ecnu-faculty',title:'华东师范大学 · 计算机学院教师',scope:'初始快照 76 条，含兼职；32 条仅提供学院名录链接',url:'https://cs.ecnu.edu.cn/jzgml/list.htm',date:'2026-11-10',method:'配置每周更新；实际运行状态以后台为准'},
  {key:'shu-faculty',title:'上海大学 · 计算机学院教师',scope:'初始快照 98 条，含实验系列；13 条仅提供学院名录链接',url:'https://cs.shu.edu.cn/szdw/jsml.htm',date:'2026-11-10',method:'配置每周更新；实际运行状态以后台为准'},
  {key:'pku-faculty',title:'北京大学 · 计算机学院导师',scope:'官网按方向和导师类别列出；不保证当前有招生名额',url:'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm',date:'',method:'配置每日更新；实际运行状态以后台为准'},
  {key:'nju-faculty',title:'南京大学 · 计算机学院教授',scope:'初始快照 67 条教师记录；不代表招生资格',url:'https://cs.nju.edu.cn/2639/listm.htm',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
