@@ -58,19 +58,19 @@ def parse_index(body):
  for title,key in KEYS.items():
   rows=p.rows[title]
   if not 1<=len(rows)<=80:raise ValueError('unexpected number of table rows')
-  names=[];seen=set();group=(title=='智能计算机与应用编辑部');invalid=[];duplicates=[];groups=0
+  names=[];seen=set();group='' if title=='智能计算机与应用编辑部' else None;invalid=[];duplicates=[];groups=0
   for row in rows:
    if len(row)==1 and row[0]['colspan'] in ('4','7'):
     label=''.join(row[0]['text']).strip()
     if not label or len(label)>50:raise ValueError('invalid research group')
-    group=True;groups+=1;continue
-   if len(row)!=4 or not group or any(c['colspan'] not in (('1','2') if title in ('实验中心','智能计算机与应用编辑部') else ('1',)) for c in row):raise ValueError('unexpected directory row')
+    group=label;groups+=1;continue
+   if len(row)!=4 or group is None or any(c['colspan'] not in (('1','2') if title in ('实验中心','智能计算机与应用编辑部') else ('1',)) for c in row):raise ValueError('unexpected directory row')
    for cell in row:
     name=' '.join(''.join(cell['text']).split())
     if not name:continue
     if not re.fullmatch(r'[\u4e00-\u9fff·]{2,12}(?:\s*[12])?|[A-Z]+(?:\s+[A-Z]+)+',name):invalid.append(name);continue
     if name in seen:duplicates.append(name);continue
-    seen.add(name);names.append({'name':name,'profile_url':INDEX,'direction':'','role':''})
+    seen.add(name);names.append({'name':name,'profile_url':INDEX,'direction':'','role':'','source_group':group})
   low,high=BOUNDS[key]
   if not low<=len(names)<=high or (invalid and (key!='hit-cs-faculty' or invalid!=['ALI LU**AN'])) or (duplicates and (key!='hit-cyber-faculty' or duplicates!=['姜伟'])):raise ValueError('unexpected faculty data')
   result[key]={'entries':names,'invalid':invalid,'duplicates':duplicates,'groups':groups}

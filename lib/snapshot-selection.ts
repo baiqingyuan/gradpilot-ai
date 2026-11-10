@@ -1,5 +1,5 @@
 /** Choose the freshest valid snapshot for each explicitly configured official source. */
-export type SnapshotEntry={name:string;profile_url:string;direction:string;role:string};
+export type SnapshotEntry={name:string;profile_url:string;direction:string;role:string;source_group?:string};
 export type SourceSnapshot={source_key:string;source_url:string;entries:SnapshotEntry[];retrieved_at:string};
 function validSnapshot(value:unknown,expected:Record<string,string>,now:number):value is SourceSnapshot{
  if(!value||typeof value!=='object')return false;
@@ -11,6 +11,8 @@ function validSnapshot(value:unknown,expected:Record<string,string>,now:number):
   if(!entry||typeof entry!=='object')return false;
   const e=entry as Record<string,unknown>;
   if(typeof e.name!=='string'||!e.name.trim()||typeof e.profile_url!=='string'||typeof e.direction!=='string'||typeof e.role!=='string')return false;
+  if(e.source_group!==undefined&&(typeof e.source_group!=='string'||e.source_group.length>50))return false;
+  if(typeof s.source_key==='string'&&s.source_key.startsWith('hit-')&&s.source_key.endsWith('-faculty')&&s.source_key!=='hit-editor-faculty'&&(typeof e.source_group!=='string'||!e.source_group.trim()))return false;
   try{const u=new URL(e.profile_url);return u.protocol==='https:'&&!u.username&&!u.password}catch{return false}
  });
 }

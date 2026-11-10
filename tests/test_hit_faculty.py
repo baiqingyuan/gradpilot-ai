@@ -29,5 +29,9 @@ class HITFacultyTests(unittest.TestCase):
    data=json.loads(Path('data/'+key+'.json').read_text());self.assertEqual(data['source_url'],INDEX);self.assertEqual(len(data['entries']),count);all_entries.extend(data['entries'])
   self.assertEqual(len(all_entries),246)
   ai=json.loads(Path('data/hit-ai-faculty.json').read_text())['entries']
-  self.assertTrue(any(x['name']=='车万翔' for x in ai))
+  self.assertTrue(any(x['name']=='车万翔' and x['source_group']=='社会计算与交互机器人研究中心' for x in ai))
+  cs=json.loads(Path('data/hit-cs-faculty.json').read_text())['entries']
+  self.assertTrue(any(x['name']=='蔡则苏' and x['source_group']=='智能机器人研究中心' for x in cs))
+  editor=json.loads(Path('data/hit-editor-faculty.json').read_text())['entries']
+  self.assertTrue(all(x['source_group']=='' for x in editor))
 if __name__=='__main__':unittest.main()

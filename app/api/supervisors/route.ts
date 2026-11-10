@@ -40,7 +40,7 @@ const seeds=[hit0Seed,hit1Seed,hit2Seed,hit3Seed,hit4Seed,hit5Seed,shuSeed,scuSe
 const expectedSources:Record<string,string>={...Object.fromEntries(seeds.map(s=>[s.source_key,s.source_url])),'pku-cs-supervisors':'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm'};
 function toRecords(snapshots:Snapshot[]){return snapshots.flatMap(snapshot=>{
  const spec=specs[snapshot.source_key];if(!spec||!Array.isArray(snapshot.entries))return [];
- return snapshot.entries.map(x=>({name:x.name,...spec,direction:x.direction,listed_role:x.role,profile_url:x.profile_url,source_url:snapshot.source_url,retrieved_at:snapshot.retrieved_at}));
+ return snapshot.entries.map(x=>({name:x.name,...spec,direction:x.direction,source_group:x.source_group||'',listed_role:x.role,profile_url:x.profile_url,source_url:snapshot.source_url,retrieved_at:snapshot.retrieved_at}));
 })}
 export async function GET(){
  const c=config();

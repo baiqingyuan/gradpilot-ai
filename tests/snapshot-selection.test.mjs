@@ -23,3 +23,12 @@ test('rejects invalid, future or wrong-source database snapshots without erasing
   {...seed,retrieved_at:'2026-11-09T00:00:00Z',entries:[{...entry,profile_url:'javascript:alert(1)'}]},
  ])assert.equal(exports.chooseNewestSnapshots([seed],[bad],expected,now)[0].retrieved_at,seed.retrieved_at);
 });
+
+test('HIT snapshots without source groups cannot replace the newer-format seed',()=>{
+ const key='hit-cs-faculty', url='https://cs.hit.edu.cn/jsml/list.htm';
+ const original={source_key:key,source_url:url,retrieved_at:'2026-11-07T00:00:00Z',entries:[{...entry,source_group:'智能机器人研究中心'}]};
+ const incomplete={...original,retrieved_at:'2026-11-09T00:00:00Z',entries:[entry]};
+ assert.equal(exports.chooseNewestSnapshots([original],[incomplete],{[key]:url},now)[0].retrieved_at,original.retrieved_at);
+ const complete={...original,retrieved_at:'2026-11-09T00:00:00Z'};
+ assert.equal(exports.chooseNewestSnapshots([original],[complete],{[key]:url},now)[0].retrieved_at,complete.retrieved_at);
+});

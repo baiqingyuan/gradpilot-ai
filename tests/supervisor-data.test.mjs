@@ -31,3 +31,9 @@ test('same-name directory-only records in different departments stay distinct',(
  const {groupSupervisors}=moduleFor();const base={name:'测试老师',school:'测试大学',major:'',kind:'faculty',direction:'',listed_role:'',profile_url:'https://example.edu/list',source_url:'https://example.edu/list',retrieved_at:'2026-11-10'};
  const people=groupSupervisors([{...base,department:'学院甲'},{...base,department:'学院乙'}]);assert.equal(people.length,2);assert.notEqual(people[0].id,people[1].id);
 });
+
+test('official directory groups remain separate from research fields',()=>{
+ const {groupSupervisors}=moduleFor();
+ const [p]=groupSupervisors([{name:'教师',school:'学校',department:'学院',major:'',kind:'faculty',direction:'',listed_role:'',source_group:'智能机器人研究中心',profile_url:'https://example.edu/list',source_url:'https://example.edu/list',retrieved_at:'2026-11-10'}]);
+ assert.equal(p.sourceGroups[0],'智能机器人研究中心');assert.equal(p.fields.length,0);
+});
