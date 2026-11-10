@@ -1,0 +1,517 @@
+{
+  "source_key": "shu-cs-faculty",
+  "source_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
+  "retrieved_at": "2026-11-10",
+  "entries": [
+    {
+      "name": "方昱春",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40381.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "高洪皓",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40391.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "韩越兴",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40401.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "冷拓",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40411.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "李卫民",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40421.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "李颖",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40431.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "李玉峰",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40441.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "刘悦",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40451.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "彭俊杰",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40461.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "王冰",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40501.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "王鹏",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40491.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "魏晓",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40511.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "武频",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40521.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "武星",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40531.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "谢江",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40541.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "辛立明",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40551.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "徐凌宇",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40561.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "余航",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40571.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "曾红卫",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40361.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "张新鹏",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40581.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "朱频频",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40591.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "朱文浩",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/50491.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "邹国兵",
+      "profile_url": "https://cs.shu.edu.cn/info/1461/40601.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "陈侨川",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40621.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "陈巍巍",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40631.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "陈雪",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40641.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "陈怡海",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40651.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "戴佳筑",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40661.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "费子翔",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40681.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "封卫兵",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40691.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "高珏",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40701.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "雷州",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40711.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "李江涛",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40721.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "李晓强",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40731.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "刘方方",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40741.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "刘通",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40811.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "刘炜",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40821.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "马丽艳",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40841.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "牛志华",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40851.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "沈俊",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40861.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "孙轲",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40871.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "孙妍",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40881.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "王昊",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40891.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "王欣芝",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40901.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "许东",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40911.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "许庆国",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40921.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "杨风雷",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40931.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "张惠然",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40951.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "张景峤",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40961.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "张瑞",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40971.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "支小莉",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/40991.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "朱能军",
+      "profile_url": "https://cs.shu.edu.cn/info/1471/41001.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "陈圣波",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41191.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "程彭洲",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/51591.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "崔阳光",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41201.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "戴东波",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41211.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "高剑奇",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/50851.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "何冰",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41241.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "孔浩",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41251.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "李培莹",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41261.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "连惠城",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41281.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "刘洋",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41291.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "刘月华",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41311.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "庞盛业",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41321.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "沈珺",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41341.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "盛斌",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41351.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "宋波",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41361.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "隋智美",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41371.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "陶媛",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41381.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "王含章",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41401.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "王锟",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41411.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "王路",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41431.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "王皙",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41451.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "杨军港",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41461.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "张军英",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41471.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "张远健",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41481.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "周健航",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41491.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "朱弘飞",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41501.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "邹启明",
+      "profile_url": "https://cs.shu.edu.cn/info/1481/41511.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "丁雪海",
+      "profile_url": "https://cs.shu.edu.cn/info/1491/41551.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "李成范",
+      "profile_url": "https://cs.shu.edu.cn/info/1491/41561.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "欧阳山",
+      "profile_url": "https://cs.shu.edu.cn/info/1491/41571.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "王洋",
+      "profile_url": "https://cs.shu.edu.cn/info/1491/41581.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "徐宝宇",
+      "profile_url": "https://cs.shu.edu.cn/info/1491/41591.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "赵俊娟",
+      "profile_url": "https://cs.shu.edu.cn/info/1491/41601.htm",
+      "direction": "",
+      "role": ""
+    }
+  ]
+}

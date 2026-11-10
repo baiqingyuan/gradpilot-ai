@@ -10,6 +10,7 @@ export const sourceCoverage=[
  {key:'sydney-mcs',title:'悉尼大学 · 计算机科学硕士',scope:'项目概览；国际生截止日期与学费待核实',url:'https://www.sydney.edu.au/courses/courses/pc/master-of-computer-science.html',date:'2026-11-10',method:'人工核验官网；已配置页面变动检测'},
  {key:'unsw-mit',title:'新南威尔士大学 · 信息技术硕士',scope:'项目概览；2027 年国际生截止日期与学费待核实',url:'https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International',date:'2026-11-10',method:'人工核验官网；自动访问尚不稳定'},
  {key:'nus-mcomp',title:'新加坡国立大学 · MComp General Track',scope:'2027 年 8 月入学的申请截止日期与学费；其他批次须另查',url:'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/',date:'2026-11-10',method:'人工核验项目官网；页面变化后需重新核验'},
+ {key:'shu-faculty',title:'上海大学 · 计算机学院教师',scope:'初始快照 85 条；13 条无符合规则的学院个人页面暂未收录，含实验系列',url:'https://cs.shu.edu.cn/szdw/jsml.htm',date:'2026-11-10',method:'配置每周更新；实际运行状态以后台为准'},
  {key:'pku-faculty',title:'北京大学 · 计算机学院导师',scope:'官网按方向和导师类别列出；不保证当前有招生名额',url:'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm',date:'',method:'配置每日更新；实际运行状态以后台为准'},
  {key:'nju-faculty',title:'南京大学 · 计算机学院教授',scope:'初始快照 67 条教师记录；不代表招生资格',url:'https://cs.nju.edu.cn/2639/listm.htm',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
  {key:'nju-associate',title:'南京大学 · 计算机学院副教授栏目',scope:'初始快照 16 条教师记录，栏目含高级讲师；1 条链接待核验',url:'https://cs.nju.edu.cn/2640/listm.htm',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
