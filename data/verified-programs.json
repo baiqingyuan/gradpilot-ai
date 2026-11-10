@@ -124,5 +124,290 @@
     "verified_at": "2026-11-10",
     "intake": "官网显示 2027 年入学批次开放，具体时间请复核",
     "source_kind": "official_checked"
+  },
+  {
+    "id": "bjtu-cs-recommend-2027-081200",
+    "school": "北京交通大学",
+    "name": "计算机科学与技术学院 · 计算机科学与技术（081200，推免）",
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "requirements": "2027年推免预报名通知；推免资格、后续批次和具体申请条件以官网为准。",
+    "cost": "待核实",
+    "is_demo": false,
+    "deadline": "2026-09-11",
+    "deadline_note": "2026年9月11日23:59为预报名截止，其他批次与最终截止请核实",
+    "deadline_url": "https://cs.bjtu.edu.cn/zsjy/yjszs3/yjszs_sszs/8ce8fda50ff4483fbac2176c12a33b2b.htm",
+    "cost_url": null,
+    "verified_at": "2026-11-10",
+    "intake": "2027年硕士推免，学院公布的当年资料",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "bjtu-cs-recommend-2027-0812J1",
+    "school": "北京交通大学",
+    "name": "计算机科学与技术学院 · 低空技术与工程（0812J1，推免）",
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "requirements": "2027年推免预报名通知；推免资格、后续批次和具体申请条件以官网为准。",
+    "cost": "待核实",
+    "is_demo": false,
+    "deadline": "2026-09-11",
+    "deadline_note": "2026年9月11日23:59为预报名截止，其他批次与最终截止请核实",
+    "deadline_url": "https://cs.bjtu.edu.cn/zsjy/yjszs3/yjszs_sszs/8ce8fda50ff4483fbac2176c12a33b2b.htm",
+    "cost_url": null,
+    "verified_at": "2026-11-10",
+    "intake": "2027年硕士推免，学院公布的当年资料",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "bjtu-cs-recommend-2027-085404",
+    "school": "北京交通大学",
+    "name": "计算机科学与技术学院 · 计算机技术（085404，推免）",
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "requirements": "2027年推免预报名通知；推免资格、后续批次和具体申请条件以官网为准。",
+    "cost": "待核实",
+    "is_demo": false,
+    "deadline": "2026-09-11",
+    "deadline_note": "2026年9月11日23:59为预报名截止，其他批次与最终截止请核实",
+    "deadline_url": "https://cs.bjtu.edu.cn/zsjy/yjszs3/yjszs_sszs/8ce8fda50ff4483fbac2176c12a33b2b.htm",
+    "cost_url": null,
+    "verified_at": "2026-11-10",
+    "intake": "2027年硕士推免，学院公布的当年资料",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "bjtu-cs-recommend-2027-085410",
+    "school": "北京交通大学",
+    "name": "计算机科学与技术学院 · 人工智能（085410，推免）",
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "requirements": "2027年推免预报名通知；推免资格、后续批次和具体申请条件以官网为准。",
+    "cost": "待核实",
+    "is_demo": false,
+    "deadline": "2026-09-11",
+    "deadline_note": "2026年9月11日23:59为预报名截止，其他批次与最终截止请核实",
+    "deadline_url": "https://cs.bjtu.edu.cn/zsjy/yjszs3/yjszs_sszs/8ce8fda50ff4483fbac2176c12a33b2b.htm",
+    "cost_url": null,
+    "verified_at": "2026-11-10",
+    "intake": "2027年硕士推免，学院公布的当年资料",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "dlut-cs-recommend-2027-081200",
+    "school": "大连理工大学",
+    "name": "计算机科学与技术学院 · 计算机科学与技术（081200，推免）",
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "requirements": "2027年全日制硕士推免目录；学制三年，学位类别和申请条件请核对官网。",
+    "cost": "待核实",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_note": null,
+    "deadline_url": "https://cs.dlut.edu.cn/info/1256/6480.htm",
+    "cost_url": null,
+    "verified_at": "2026-11-10",
+    "intake": "2027年硕士推免，学院公布的当年资料",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "dlut-cs-recommend-2027-0812J1",
+    "school": "大连理工大学",
+    "name": "计算机科学与技术学院 · 人工智能（0812J1，推免）",
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "requirements": "2027年全日制硕士推免目录；学制三年，学位类别和申请条件请核对官网。",
+    "cost": "待核实",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_note": null,
+    "deadline_url": "https://cs.dlut.edu.cn/info/1256/6480.htm",
+    "cost_url": null,
+    "verified_at": "2026-11-10",
+    "intake": "2027年硕士推免，学院公布的当年资料",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "dlut-cs-recommend-2027-085404",
+    "school": "大连理工大学",
+    "name": "计算机科学与技术学院 · 计算机技术（085404，推免）",
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "requirements": "2027年全日制硕士推免目录；学制三年，学位类别和申请条件请核对官网。",
+    "cost": "待核实",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_note": null,
+    "deadline_url": "https://cs.dlut.edu.cn/info/1256/6480.htm",
+    "cost_url": null,
+    "verified_at": "2026-11-10",
+    "intake": "2027年硕士推免，学院公布的当年资料",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "dlut-cs-recommend-2027-085410",
+    "school": "大连理工大学",
+    "name": "计算机科学与技术学院 · 人工智能（085410，推免）",
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "requirements": "2027年全日制硕士推免目录；学制三年，学位类别和申请条件请核对官网。",
+    "cost": "待核实",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_note": null,
+    "deadline_url": "https://cs.dlut.edu.cn/info/1256/6480.htm",
+    "cost_url": null,
+    "verified_at": "2026-11-10",
+    "intake": "2027年硕士推免，学院公布的当年资料",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "bnu-ai-masters-2027-081200",
+    "school": "北京师范大学",
+    "name": "人工智能学院 · 计算机科学与技术（081200）",
+    "region": "国内",
+    "direction": "",
+    "directions": [
+      {
+        "code": "01",
+        "name": "计算机体系结构与先进网络",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "02",
+        "name": "图形学与虚拟现实",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "03",
+        "name": "智能感知与视觉计算",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "04",
+        "name": "自然语言处理与信息检索",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "05",
+        "name": "数据科学与知识工程",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "06",
+        "name": "退役大学生士兵专项（仅招收统考生）",
+        "study_mode": "全日制"
+      }
+    ],
+    "degree": "硕士",
+    "requirements": "2027年硕士招生目录；统考、推免及专项适用范围以各方向备注和学校官网为准。",
+    "cost": "待核实",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://yz.bnu.edu.cn/content/zyml/2027/ssxx_yxsm-040.html",
+    "cost_url": null,
+    "verified_at": "2026-11-10",
+    "intake": "2027年硕士招生目录",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "bnu-ai-masters-2027-085404",
+    "school": "北京师范大学",
+    "name": "人工智能学院 · 计算机技术（085404）",
+    "region": "国内",
+    "direction": "",
+    "directions": [
+      {
+        "code": "01",
+        "name": "不设方向",
+        "study_mode": "全日制"
+      }
+    ],
+    "degree": "硕士",
+    "requirements": "2027年硕士招生目录；统考、推免及专项适用范围以各方向备注和学校官网为准。",
+    "cost": "待核实",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://yz.bnu.edu.cn/content/zyml/2027/ssxx_yxsm-040.html",
+    "cost_url": null,
+    "verified_at": "2026-11-10",
+    "intake": "2027年硕士招生目录",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "bnu-ai-masters-2027-085410",
+    "school": "北京师范大学",
+    "name": "人工智能学院 · 人工智能（085410）",
+    "region": "国内",
+    "direction": "",
+    "directions": [
+      {
+        "code": "01",
+        "name": "不设方向",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "02",
+        "name": "工程硕博士培养改革专项（仅招收推免生）",
+        "study_mode": "全日制"
+      }
+    ],
+    "degree": "硕士",
+    "requirements": "2027年硕士招生目录；统考、推免及专项适用范围以各方向备注和学校官网为准。",
+    "cost": "待核实",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://yz.bnu.edu.cn/content/zyml/2027/ssxx_yxsm-040.html",
+    "cost_url": null,
+    "verified_at": "2026-11-10",
+    "intake": "2027年硕士招生目录",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "bnu-ai-masters-2027-140500",
+    "school": "北京师范大学",
+    "name": "人工智能学院 · 智能科学与技术（140500）",
+    "region": "国内",
+    "direction": "",
+    "directions": [
+      {
+        "code": "01",
+        "name": "智能科学与技术基础理论",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "02",
+        "name": "教育智能",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "03",
+        "name": "媒体智能",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "04",
+        "name": "具身智能",
+        "study_mode": "全日制"
+      }
+    ],
+    "degree": "硕士",
+    "requirements": "2027年硕士招生目录；统考、推免及专项适用范围以各方向备注和学校官网为准。",
+    "cost": "待核实",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://yz.bnu.edu.cn/content/zyml/2027/ssxx_yxsm-040.html",
+    "cost_url": null,
+    "verified_at": "2026-11-10",
+    "intake": "2027年硕士招生目录",
+    "source_kind": "official_checked"
   }
 ]

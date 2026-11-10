@@ -26,7 +26,7 @@ export function verificationMayBeStale(verifiedAt:string|null|undefined,now=Date
 }
 /** Only vetted school names are mapped; unlisted schools stay explicitly unlabelled. */
 const schoolCountries:Record<string,string>={
- '南京大学':'中国内地','哈尔滨工业大学':'中国内地','上海交通大学':'中国内地',
+ '南京大学':'中国内地','哈尔滨工业大学':'中国内地','上海交通大学':'中国内地','北京交通大学':'中国内地','大连理工大学':'中国内地','北京师范大学':'中国内地',
  'University of Oxford':'英国','Carnegie Mellon University':'美国','Stanford University':'美国',
  'National University of Singapore':'新加坡','University of Melbourne':'澳大利亚',
  'University of Sydney':'澳大利亚','University of New South Wales':'澳大利亚',
