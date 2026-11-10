@@ -12,7 +12,7 @@ try:
 except ModuleNotFoundError:
  from monitor import fetch,database_call,database_url,USER_AGENT
 INDEX='https://scse.buaa.edu.cn/szdw/qtjs.htm'
-KEY='buaa-cs-faculty'
+KEY='buaa-cs-faculty-v2'
 DIRECTION=re.compile(r'研究方向(?:主要为|主要是|为|是|：|:)\s*([^。；;…\n]{2,120})。')
 
 def parse_index(body):
@@ -25,16 +25,18 @@ def parse_index(body):
   if not isinstance(item,dict) or item.get('treename')!='全体教师':raise ValueError('unexpected faculty record')
   name=item.get('title');href=item.get('url');summary=item.get('showAbstract','')
   if not isinstance(name,str) or not re.fullmatch(r'[\u4e00-\u9fff·]{2,12}',name) or not isinstance(href,str) or not isinstance(summary,str):raise ValueError('invalid faculty record')
-  if href=='javascript::':skipped+=1;continue
-  url=urljoin(INDEX,href);u=urlsplit(url)
-  if u.scheme!='https' or u.hostname!='scse.buaa.edu.cn' or not re.fullmatch(r'/info/(?:1131|1026)/\d+\.htm',u.path) or u.query or u.fragment:raise ValueError('unrecognized faculty profile')
-  if url in seen:raise ValueError('duplicate faculty profile')
-  seen.add(url);direction='';m=DIRECTION.search(summary)
+  if href=='javascript::':url=INDEX;skipped+=1
+  else:
+   url=urljoin(INDEX,href);u=urlsplit(url)
+   if u.scheme!='https' or u.hostname!='scse.buaa.edu.cn' or not re.fullmatch(r'/info/(?:1131|1026)/\d+\.htm',u.path) or u.query or u.fragment:raise ValueError('unrecognized faculty profile')
+  identity=(name,url)
+  if identity in seen or (url!=INDEX and any(x[1]==url for x in seen)):raise ValueError('duplicate faculty profile')
+  seen.add(identity);direction='';m=DIRECTION.search(summary)
   if m:
    candidate=' '.join(m[1].split())
    if not re.search(r'@|https?://|研究方向|联系方式|电子邮件|[<>]',candidate,re.I):direction=candidate
   records.append({'name':name,'profile_url':url,'direction':direction,'role':''})
- if len(records)+skipped!=len(items) or not 80<=len(records)<=200 or skipped>len(items)//2:raise ValueError('incomplete faculty index')
+ if len(records)!=len(items) or not 80<=len(records)-skipped<=200 or skipped>len(items)//2:raise ValueError('incomplete faculty index')
  return records
 
 def collect():

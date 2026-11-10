@@ -18,6 +18,6 @@ export const sourceCoverage=[
  {key:'ustc-prof',title:'中国科大 · 计算机学院教授',scope:'初始快照 32 条教师记录；不代表招生资格',url:'https://cs.ustc.edu.cn/js_23235/list.psp',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
  {key:'ustc-associate',title:'中国科大 · 计算机学院副教授',scope:'初始快照 36 条教师记录；不代表招生资格',url:'https://cs.ustc.edu.cn/fjs_23239/list.htm',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
  {key:'oxford-faculty',title:'牛津大学 · 计算机系教师',scope:'初始快照 81 条教师记录；不代表招生资格',url:'https://www.cs.ox.ac.uk/people/faculty.html',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
- {key:'buaa-faculty',title:'北京航空航天大学 · 计算机学院教师',scope:'初始快照 119 条；51 条无符合规则的学院页面链接暂未收录，方向可能不全',url:'https://scse.buaa.edu.cn/szdw/qtjs.htm',date:'2026-11-07',method:'配置每周更新；实际运行状态以后台为准'},
+ {key:'buaa-faculty',title:'北京航空航天大学 · 计算机学院教师',scope:'初始快照 170 条；51 条仅提供学院名录链接，方向可能不全',url:'https://scse.buaa.edu.cn/szdw/qtjs.htm',date:'2026-11-10',method:'配置每周更新；实际运行状态以后台为准'},
  {key:'cambridge-faculty',title:'剑桥大学 · 计算机系教师',scope:'初始快照 61 条教师记录，包含荣休人员；不代表招生资格',url:'https://www.cst.cam.ac.uk/people/directory/faculty',date:'2026-11-10',method:'配置每周更新；实际运行状态以后台为准'},
 ];
