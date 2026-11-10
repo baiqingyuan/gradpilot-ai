@@ -18,10 +18,12 @@ import njuAssociateSeed from '@/data/nju-cs-associate-list.json';
 import oxfordSeed from '@/data/oxford-cs-faculty.json';
 import buaaSeed from '@/data/buaa-cs-faculty.json';
 import cambridgeSeed from '@/data/cambridge-cs-faculty.json';
+import hustSeed from '@/data/hust-cs-highlights.json';
 export const dynamic='force-dynamic';
 type Snapshot=SourceSnapshot;
 const specs:Record<string,{school:string;department:string;major:string;kind:'supervisor'|'faculty'}>={
  'pku-cs-supervisors':{school:'北京大学',department:'计算机学院',major:'计算机科学与技术',kind:'supervisor'},
+ 'hust-cs-highlights':{school:'华中科技大学',department:'计算机科学与技术学院',major:'',kind:'faculty'},
  'hit-cs-faculty':{school:'哈尔滨工业大学',department:'计算机科学与技术学院',major:'',kind:'faculty'},
  'hit-software-faculty':{school:'哈尔滨工业大学',department:'国家示范性软件学院',major:'',kind:'faculty'},
  'hit-cyber-faculty':{school:'哈尔滨工业大学',department:'网络空间安全学院',major:'',kind:'faculty'},
@@ -40,7 +42,7 @@ const specs:Record<string,{school:string;department:string;major:string;kind:'su
  'buaa-cs-faculty-v2':{school:'北京航空航天大学',department:'计算机学院',major:'',kind:'faculty'},
  'cambridge-cs-faculty':{school:'University of Cambridge',department:'Department of Computer Science and Technology',major:'',kind:'faculty'},
 };
-const seeds=[nankaiAssociateSeed,nankaiSeed,ecnuSeed,hit0Seed,hit1Seed,hit2Seed,hit3Seed,hit4Seed,shuSeed,scuSeed,ustcSeed,ustcAssociateSeed,njuSeed,njuAssociateSeed,oxfordSeed,buaaSeed,cambridgeSeed];
+const seeds=[hustSeed,nankaiAssociateSeed,nankaiSeed,ecnuSeed,hit0Seed,hit1Seed,hit2Seed,hit3Seed,hit4Seed,shuSeed,scuSeed,ustcSeed,ustcAssociateSeed,njuSeed,njuAssociateSeed,oxfordSeed,buaaSeed,cambridgeSeed];
 const expectedSources:Record<string,string>={...Object.fromEntries(seeds.map(s=>[s.source_key,s.source_url])),'pku-cs-supervisors':'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm'};
 function toRecords(snapshots:Snapshot[]){return snapshots.flatMap(snapshot=>{
  const spec=specs[snapshot.source_key];if(!spec||!Array.isArray(snapshot.entries))return [];
@@ -50,7 +52,7 @@ export async function GET(){
  const c=config();
  if(!c)return NextResponse.json({status:'partial',records:toRecords(seeds)},{headers:{'Cache-Control':'no-store'}});
  try{
-  const r=await fetch(`${c.url}/rest/v1/official_supervisor_snapshots?select=source_key,source_url,entries,retrieved_at&source_key=in.(nankai-cs-associate,nankai-cs-professors,ecnu-cs-faculty,hit-cs-faculty,hit-software-faculty,hit-cyber-faculty,hit-ai-faculty,hit-lab-faculty,shu-cs-faculty-v2,pku-cs-supervisors,scu-ai-faculty,ustc-cs-professors,ustc-cs-associate-professors,nju-cs-professors,nju-cs-associate-list,oxford-cs-faculty,buaa-cs-faculty-v2,cambridge-cs-faculty)&limit=18`,{headers:{apikey:c.key},next:{revalidate:3600},signal:AbortSignal.timeout(8000)});
+  const r=await fetch(`${c.url}/rest/v1/official_supervisor_snapshots?select=source_key,source_url,entries,retrieved_at&source_key=in.(hust-cs-highlights,nankai-cs-associate,nankai-cs-professors,ecnu-cs-faculty,hit-cs-faculty,hit-software-faculty,hit-cyber-faculty,hit-ai-faculty,hit-lab-faculty,shu-cs-faculty-v2,pku-cs-supervisors,scu-ai-faculty,ustc-cs-professors,ustc-cs-associate-professors,nju-cs-professors,nju-cs-associate-list,oxford-cs-faculty,buaa-cs-faculty-v2,cambridge-cs-faculty)&limit=19`,{headers:{apikey:c.key},next:{revalidate:3600},signal:AbortSignal.timeout(8000)});
   if(!r.ok)throw Error();const snapshots=await r.json();if(!Array.isArray(snapshots))throw Error();
   const selected=inspectSnapshotSelection(seeds,snapshots,expectedSources);
   const warningSchools=[...new Set(selected.rejectedKeys.map(key=>specs[key]?.school).filter(Boolean))];

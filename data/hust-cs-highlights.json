@@ -1,0 +1,247 @@
+{
+  "source_key": "hust-cs-highlights",
+  "source_url": "https://cs.hust.edu.cn/",
+  "retrieved_at": "2026-11-10T12:39:43.534120+00:00",
+  "entries": [
+    {
+      "name": "王蔚",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/4563.htm",
+      "direction": "密码学、大数据安全、隐私计算等",
+      "role": ""
+    },
+    {
+      "name": "冯丹",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/2959.htm",
+      "direction": "计算机系统结构、大数据存储系统、非易失存储技术",
+      "role": ""
+    },
+    {
+      "name": "金海",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/2960.htm",
+      "direction": "计算机体系结构、并行与分布式处理、云计算与大数据等",
+      "role": ""
+    },
+    {
+      "name": "廖小飞",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/2961.htm",
+      "direction": "计算机系统结构、系统软件等",
+      "role": ""
+    },
+    {
+      "name": "吴松",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/2982.htm",
+      "direction": "云计算、操作系统、并行分布式处理等",
+      "role": ""
+    },
+    {
+      "name": "张瑞",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/5590.htm",
+      "direction": "人工智能（大模型、多模态生成、信息检索和推荐、知识图谱、对话系统等）和大数据（数据库、索引查询、数据挖掘、图数据挖掘与管理、时间空间数据挖掘与管理等）",
+      "role": ""
+    },
+    {
+      "name": "石宣化",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/2984.htm",
+      "direction": "智能计算系统、代码大模型、高性能计算机系统等领域",
+      "role": ""
+    },
+    {
+      "name": "刘海坤",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/2986.htm",
+      "direction": "新型内存和存储技术、高速互连、智能存储等领域",
+      "role": ""
+    },
+    {
+      "name": "陈汉华",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/2987.htm",
+      "direction": "大数据、分布式系统等领域",
+      "role": ""
+    },
+    {
+      "name": "何强",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3009.htm",
+      "direction": "边缘人工智能，相关成果在阿里巴巴等头部企业实现落地",
+      "role": ""
+    },
+    {
+      "name": "胡燏翀",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/2985.htm",
+      "direction": "可靠高效分布式/智能存储系统领域",
+      "role": ""
+    },
+    {
+      "name": "吕志鹏",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/2989.htm",
+      "direction": "EDA、多智能体规划、大模型技术、启发式优化、调度与规划、NP难问题求解等",
+      "role": ""
+    },
+    {
+      "name": "秦磊华",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/2983.htm",
+      "direction": "计算机系统结构",
+      "role": ""
+    },
+    {
+      "name": "张宇",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/2995.htm",
+      "direction": "高性能计算、体系结构和系统软件领域",
+      "role": ""
+    },
+    {
+      "name": "郑渤龙",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3008.htm",
+      "direction": "时空、时序和高维大数据管理与分析",
+      "role": ""
+    },
+    {
+      "name": "胡龙",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/2990.htm",
+      "direction": "情感计算、多模态学习等，长期深耕多模态感知与决策系统的研究",
+      "role": ""
+    },
+    {
+      "name": "李瑞轩",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/2988.htm",
+      "direction": "大数据处理与分析、机器学习与数据挖掘、数据安全与隐私计算等领域",
+      "role": ""
+    },
+    {
+      "name": "余辰",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/2994.htm",
+      "direction": "计算机系统结构、普适计算、边缘智能、具身智能、大数据分析及其可视化",
+      "role": ""
+    },
+    {
+      "name": "丁晓锋",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3010.htm",
+      "direction": "数据库、数据隐私和安全、数据治理等",
+      "role": ""
+    },
+    {
+      "name": "管涛",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3012.htm",
+      "direction": "计算机仿真、计算机视觉以及人工智能等领域",
+      "role": ""
+    },
+    {
+      "name": "韩建军",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3013.htm",
+      "direction": "嵌入式实时系统、并行与分布式计算、人工智能等领域",
+      "role": ""
+    },
+    {
+      "name": "何琨",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3014.htm",
+      "direction": "人工智能安全、智能优化与决策、图机器学习、深度学习及AI4Sci",
+      "role": ""
+    },
+    {
+      "name": "华强胜",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3015.htm",
+      "direction": "明文和密态大数据处理的并行分布式加速等领域",
+      "role": ""
+    },
+    {
+      "name": "胡迪青",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3016.htm",
+      "direction": "海量数据存储系统、新型存储技术与器件、光存储技术及系统、嵌入式系统与SoC设计等领域",
+      "role": ""
+    },
+    {
+      "name": "蒋文斌",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3017.htm",
+      "direction": "并行分布式计算、深度学习系统、图计算系统等领域",
+      "role": ""
+    },
+    {
+      "name": "金良海",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3018.htm",
+      "direction": "计算机视觉、图像处理、深度学习",
+      "role": ""
+    },
+    {
+      "name": "金人超",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3019.htm",
+      "direction": "医学图像处理与分析、人工智能等领域",
+      "role": ""
+    },
+    {
+      "name": "李剑军",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3020.htm",
+      "direction": "自然语言处理、大模型与智能体、信息检索与推荐等",
+      "role": ""
+    },
+    {
+      "name": "凌贺飞",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3021.htm",
+      "direction": "多模态智能、数字水印、大数据智能等",
+      "role": ""
+    },
+    {
+      "name": "李玉华",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3024.htm",
+      "direction": "数据挖掘、机器学习、多模态大模型等",
+      "role": ""
+    },
+    {
+      "name": "邵志远",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3025.htm",
+      "direction": "计算机系统结构、高性能计算等领域",
+      "role": ""
+    },
+    {
+      "name": "石柯",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3026.htm",
+      "direction": "物联网及其工业应用、工业大数据、智能优化与控制等领域",
+      "role": ""
+    },
+    {
+      "name": "宋恩民",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3027.htm",
+      "direction": "人工智能、医学图像等领域",
+      "role": ""
+    },
+    {
+      "name": "谭志虎",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3011.htm",
+      "direction": "主要研究方向为计算机系统结构、分布式存储",
+      "role": ""
+    },
+    {
+      "name": "万胜刚",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3029.htm",
+      "direction": "计算机系统、区块链、信息存储等领域",
+      "role": ""
+    },
+    {
+      "name": "魏巍",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3030.htm",
+      "direction": "人工智能、自然语言处理、信息检索与推荐、多模态计算等领域",
+      "role": ""
+    },
+    {
+      "name": "肖江",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3032.htm",
+      "direction": "区块链、分布式系统等",
+      "role": ""
+    },
+    {
+      "name": "袁凌",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3059.htm",
+      "direction": "大数据分析与处理、人工智能、软件架构、软件故障检测等",
+      "role": ""
+    },
+    {
+      "name": "袁平鹏",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3060.htm",
+      "direction": "数据库、数据挖掘、自然语言处理、并行与分布式计算等领域",
+      "role": ""
+    },
+    {
+      "name": "顾琳",
+      "profile_url": "https://cs.hust.edu.cn/info/1563/3076.htm",
+      "direction": "智能计算与边缘智能优化研究",
+      "role": ""
+    }
+  ]
+}
