@@ -12,7 +12,7 @@ export const facultyDirectories:FacultyDirectory[]=[
  {school:'南京大学',title:'计算机学院副教授栏目',url:'https://cs.nju.edu.cn/2640/listm.htm',checked:'2026-11-07',scope:'栏目含高级讲师，研究方向需查看个人官网'},
  {school:'中国科学技术大学',title:'计算机学院教授目录',url:'https://cs.ustc.edu.cn/js_23235/listm1.htm',checked:'2026-11-07',scope:'仅教授目录，非全部师资'},
  {school:'中国科学技术大学',title:'计算机学院副教授目录',url:'https://cs.ustc.edu.cn/fjs_23239/list.htm',checked:'2026-11-07',scope:'仅副教授目录，非全部师资'},
- {school:'哈尔滨工业大学',title:'计算学部教师名录',url:'https://www.cs.hit.edu.cn/jsml/list.htm',checked:'2026-11-07',scope:'计算学部教师目录'},
+ {school:'哈尔滨工业大学',title:'计算学部教师名录',url:'https://cs.hit.edu.cn/jsml/list.htm',checked:'2026-11-10',scope:'计算学部不同单位教师目录，包含实验中心与编辑部'},
  {school:'西安交通大学',title:'计算机学院硕士生导师',url:'https://www.cs.xjtu.edu.cn/szdw/sssds.htm',checked:'2026-11-07',scope:'硕士生导师栏目，具体周期须核实'},
  {school:'四川大学',title:'人工智能学院教授名录',url:'https://ai.scu.edu.cn/szdw1/js_j_.htm',checked:'2026-11-07',scope:'仅人工智能学院教授名录，非全部师资'},
  {school:'University of Oxford',title:'计算机系教师名录',url:'https://www.cs.ox.ac.uk/people/faculty.html',checked:'2026-11-07',scope:'计算机系教师目录'},

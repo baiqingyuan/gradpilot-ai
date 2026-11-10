@@ -8,7 +8,7 @@ const sources:Record<string,Entry[]>={
  '上海大学':[{title:'计算机工程与科学学院教师名录',url:'https://cs.shu.edu.cn/szdw/jsml.htm',checked:'2026-11-10'}],
  '上海交通大学':[{title:'2027年校本部硕士推免专业目录',url:'https://yzb.sjtu.edu.cn/post/3773',checked:'2026-11-10'}],
  '南京大学':[{title:'2027年硕士研究生招生目录（含专业）',url:'https://yzb.nju.edu.cn/e7/17/c47862a845591/page.htm',checked:'2026-11-07'},{title:'研究生招生简章目录',url:'https://yzb.nju.edu.cn/47862/list.htm',checked:'2026-11-07'}],
- '哈尔滨工业大学':[{title:'2027年统考硕士招生目录',url:'https://yzb.hit.edu.cn/2026/0924/c22272a401989/page.htm',checked:'2026-11-07'}],
+ '哈尔滨工业大学':[{title:'计算学部教师名录',url:'https://cs.hit.edu.cn/jsml/list.htm',checked:'2026-11-10'},{title:'2027年统考硕士招生目录',url:'https://yzb.hit.edu.cn/2026/0924/c22272a401989/page.htm',checked:'2026-11-07'}],
  '中国科学技术大学':[{title:'硕士招生简章目录',url:'https://yz.ustc.edu.cn/column/179',checked:'2026-11-07'}],
  '清华大学':[{title:'2027年硕士推免招生专业目录',url:'https://yzbm.tsinghua.edu.cn/publish/s01/s0103/detail/996743a2-3adb-4416-ac66-1e272055e0ae/1',checked:'2026-11-07'},{title:'研究生推免招生栏目',url:'https://yz.tsinghua.edu.cn/zsxx/sszs/tjms.htm',checked},{title:'计算机系师资目录（2020年）',url:'https://www.cs.tsinghua.edu.cn/szzk/jzgml.htm',checked}],
  'University of Oxford':[{title:'高级计算机科学硕士项目',url:'https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science',checked},{title:'计算机系教师目录',url:'https://www.cs.ox.ac.uk/people/faculty.html',checked}],

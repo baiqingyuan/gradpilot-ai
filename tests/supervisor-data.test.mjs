@@ -27,3 +27,7 @@ test('faculty profiles without research directions remain visible without invent
  const [p]=groupSupervisors([{name:'测试老师',school:'南京大学',department:'计算机学院',major:'',kind:'faculty',direction:'',listed_role:'',profile_url:'https://cs.nju.edu.cn/test',source_url:'https://cs.nju.edu.cn/list',retrieved_at:'2026-11-07T00:00:00Z'}]);
  assert.equal(p.kind,'faculty');assert.equal(p.fields.length,0);assert.equal(p.listings.length,0);
 });
+test('same-name directory-only records in different departments stay distinct',()=>{
+ const {groupSupervisors}=moduleFor();const base={name:'测试老师',school:'测试大学',major:'',kind:'faculty',direction:'',listed_role:'',profile_url:'https://example.edu/list',source_url:'https://example.edu/list',retrieved_at:'2026-11-10'};
+ const people=groupSupervisors([{...base,department:'学院甲'},{...base,department:'学院乙'}]);assert.equal(people.length,2);assert.notEqual(people[0].id,people[1].id);
+});

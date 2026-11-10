@@ -1,6 +1,12 @@
 import {NextResponse} from 'next/server';
 import {config} from '@/lib/admin';
 import {chooseNewestSnapshots,type SourceSnapshot} from '@/lib/snapshot-selection';
+import hit0Seed from '@/data/hit-cs-faculty.json';
+import hit1Seed from '@/data/hit-software-faculty.json';
+import hit2Seed from '@/data/hit-cyber-faculty.json';
+import hit3Seed from '@/data/hit-ai-faculty.json';
+import hit4Seed from '@/data/hit-lab-faculty.json';
+import hit5Seed from '@/data/hit-editor-faculty.json';
 import shuSeed from '@/data/shu-cs-faculty.json';
 import scuSeed from '@/data/scu-ai-faculty.json';
 import ustcSeed from '@/data/ustc-cs-professors.json';
@@ -14,6 +20,12 @@ export const dynamic='force-dynamic';
 type Snapshot=SourceSnapshot;
 const specs:Record<string,{school:string;department:string;major:string;kind:'supervisor'|'faculty'}>={
  'pku-cs-supervisors':{school:'北京大学',department:'计算机学院',major:'计算机科学与技术',kind:'supervisor'},
+ 'hit-cs-faculty':{school:'哈尔滨工业大学',department:'计算机科学与技术学院',major:'',kind:'faculty'},
+ 'hit-software-faculty':{school:'哈尔滨工业大学',department:'国家示范性软件学院',major:'',kind:'faculty'},
+ 'hit-cyber-faculty':{school:'哈尔滨工业大学',department:'网络空间安全学院',major:'',kind:'faculty'},
+ 'hit-ai-faculty':{school:'哈尔滨工业大学',department:'人工智能学院',major:'',kind:'faculty'},
+ 'hit-lab-faculty':{school:'哈尔滨工业大学',department:'实验中心',major:'',kind:'faculty'},
+ 'hit-editor-faculty':{school:'哈尔滨工业大学',department:'智能计算机与应用编辑部',major:'',kind:'faculty'},
  'shu-cs-faculty-v2':{school:'上海大学',department:'计算机工程与科学学院',major:'',kind:'faculty'},
  'scu-ai-faculty':{school:'四川大学',department:'人工智能学院',major:'',kind:'faculty'},
  'ustc-cs-professors':{school:'中国科学技术大学',department:'计算机科学与技术学院',major:'',kind:'faculty'},
@@ -24,7 +36,7 @@ const specs:Record<string,{school:string;department:string;major:string;kind:'su
  'buaa-cs-faculty-v2':{school:'北京航空航天大学',department:'计算机学院',major:'',kind:'faculty'},
  'cambridge-cs-faculty':{school:'University of Cambridge',department:'Department of Computer Science and Technology',major:'',kind:'faculty'},
 };
-const seeds=[shuSeed,scuSeed,ustcSeed,ustcAssociateSeed,njuSeed,njuAssociateSeed,oxfordSeed,buaaSeed,cambridgeSeed];
+const seeds=[hit0Seed,hit1Seed,hit2Seed,hit3Seed,hit4Seed,hit5Seed,shuSeed,scuSeed,ustcSeed,ustcAssociateSeed,njuSeed,njuAssociateSeed,oxfordSeed,buaaSeed,cambridgeSeed];
 const expectedSources:Record<string,string>={...Object.fromEntries(seeds.map(s=>[s.source_key,s.source_url])),'pku-cs-supervisors':'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm'};
 function toRecords(snapshots:Snapshot[]){return snapshots.flatMap(snapshot=>{
  const spec=specs[snapshot.source_key];if(!spec||!Array.isArray(snapshot.entries))return [];
@@ -34,7 +46,7 @@ export async function GET(){
  const c=config();
  if(!c)return NextResponse.json({status:'partial',records:toRecords(seeds)},{headers:{'Cache-Control':'no-store'}});
  try{
-  const r=await fetch(`${c.url}/rest/v1/official_supervisor_snapshots?select=source_key,source_url,entries,retrieved_at&source_key=in.(shu-cs-faculty-v2,pku-cs-supervisors,scu-ai-faculty,ustc-cs-professors,ustc-cs-associate-professors,nju-cs-professors,nju-cs-associate-list,oxford-cs-faculty,buaa-cs-faculty-v2,cambridge-cs-faculty)&limit=10`,{headers:{apikey:c.key},next:{revalidate:3600},signal:AbortSignal.timeout(8000)});
+  const r=await fetch(`${c.url}/rest/v1/official_supervisor_snapshots?select=source_key,source_url,entries,retrieved_at&source_key=in.(hit-cs-faculty,hit-software-faculty,hit-cyber-faculty,hit-ai-faculty,hit-lab-faculty,hit-editor-faculty,shu-cs-faculty-v2,pku-cs-supervisors,scu-ai-faculty,ustc-cs-professors,ustc-cs-associate-professors,nju-cs-professors,nju-cs-associate-list,oxford-cs-faculty,buaa-cs-faculty-v2,cambridge-cs-faculty)&limit=16`,{headers:{apikey:c.key},next:{revalidate:3600},signal:AbortSignal.timeout(8000)});
   if(!r.ok)throw Error();const snapshots=await r.json();if(!Array.isArray(snapshots))throw Error();
   const selected=chooseNewestSnapshots(seeds,snapshots,expectedSources);
   return NextResponse.json({status:'connected',records:toRecords(selected)},{headers:{'Cache-Control':'public, max-age=300, s-maxage=3600'}});
