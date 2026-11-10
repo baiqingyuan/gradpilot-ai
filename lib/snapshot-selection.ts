@@ -18,8 +18,12 @@ function validSnapshot(value:unknown,expected:Record<string,string>,now:number):
 }
 export function chooseNewestSnapshots(seed:SourceSnapshot[],incoming:unknown[],expected:Record<string,string>,now=Date.now()):SourceSnapshot[]{
  const chosen=new Map<string,SourceSnapshot>();
+ const baseline=new Map(seed.filter(item=>validSnapshot(item,expected,now)).map(item=>[item.source_key,item.entries.length]));
  for(const item of [...seed,...incoming]){
   if(!validSnapshot(item,expected,now))continue;
+  // A radical size change requires review; otherwise a partial scrape could erase the seed.
+  const size=baseline.get(item.source_key);
+  if(size!==undefined&&(item.entries.length<Math.ceil(size/2)||item.entries.length>Math.max(size*2,size+10)))continue;
   const old=chosen.get(item.source_key);
   if(!old||Date.parse(item.retrieved_at)>Date.parse(old.retrieved_at))chosen.set(item.source_key,item);
  }

@@ -32,3 +32,14 @@ test('HIT snapshots without source groups cannot replace the newer-format seed',
  const complete={...original,retrieved_at:'2026-11-09T00:00:00Z'};
  assert.equal(exports.chooseNewestSnapshots([original],[complete],{[key]:url},now)[0].retrieved_at,complete.retrieved_at);
 });
+
+test('a truncated or unexpectedly large update cannot replace an existing directory',()=>{
+ const records=Array.from({length:100},(_,i)=>({...entry,name:'Teacher '+i}));
+ const baseline={...seed,entries:records};
+ for(const count of [1,49,201]){
+  const replacement={...baseline,retrieved_at:'2026-11-09T00:00:00Z',entries:Array.from({length:count},(_,i)=>({...entry,name:'Teacher '+i}))};
+  assert.equal(exports.chooseNewestSnapshots([baseline],[replacement],expected,now)[0].entries.length,100);
+ }
+ const withinBounds={...baseline,retrieved_at:'2026-11-09T00:00:00Z',entries:records.slice(0,80)};
+ assert.equal(exports.chooseNewestSnapshots([baseline],[withinBounds],expected,now)[0].entries.length,80);
+});
