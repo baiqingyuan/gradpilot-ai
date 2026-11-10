@@ -9,6 +9,7 @@ import os
 import re
 import sys
 import time
+from datetime import datetime,timezone
 from urllib import error, parse, request, robotparser
 try:
  from service.discovery import extract_candidates
@@ -34,6 +35,13 @@ SOURCES = (
  ('seu-graduate-notices', '东南大学硕士招生栏目', 'https://yzb.seu.edu.cn/6676/list.htm'),
  ('uestc-graduate-notices', '电子科技大学研招重要通知栏目', 'https://yz.uestc.edu.cn/index/zytz.htm'),
 )
+# BNU index is checked daily; fixed department pages are spread across seven UTC days.
+BNU_CODES = tuple("001 002 003 004 005 006 009 010 011 012 015 019 022 023 026 029 030 034 035 036 037 038 039 040 042 043 045 046 047 048 050 051 052".split())
+BNU_INDEX = ('bnu-2027-index','北京师范大学2027硕士招生院系列表','https://yz.bnu.edu.cn/content/zyml/2027/ssyx.html')
+def bnu_sources(day):
+ bucket=day.toordinal()%7
+ return (BNU_INDEX,)+tuple((f'bnu-2027-dept-{code}',f'北京师范大学2027硕士目录院系{code}',f'https://yz.bnu.edu.cn/content/zyml/2027/ssxx_yxsm-{code}.html') for i,code in enumerate(BNU_CODES) if i%7==bucket)
+
 MAX_BYTES = 1024 * 1024
 TIMEOUT = 15
 
@@ -105,7 +113,7 @@ def run():
  key=os.environ.get('SUPABASE_SECRET_KEY','').strip()
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
- for source_key,name,url in SOURCES:
+ for source_key,name,url in SOURCES + bnu_sources(datetime.now(timezone.utc).date()):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None

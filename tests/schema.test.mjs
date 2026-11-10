@@ -7,3 +7,11 @@ test('public source status exposes only bounded metadata and preserves private m
  assert.doesNotMatch(s,/grant\s+select\s+on\s+(?:table\s+)?public\.monitor_checks\s+to\s+(?:anon|public)/i);
  assert.doesNotMatch(s,/select\s+\*|m\.digest|m\.detail/i);
 });
+test('BNU public metadata uses fixed source keys and does not expose raw monitoring data',()=>{
+ const s=readFileSync('supabase/migrations/202611100008_bnu_source_status.sql','utf8');
+ assert.match(s,/security definer set search_path = ''/i);assert.match(s,/public\.public_source_status\(\)/);
+ assert.match(s,/grant execute on function public\.public_source_status_v2\(\) to anon,authenticated/i);
+ assert.doesNotMatch(s,/select\s+\*|m\.digest|m\.detail/i);
+ const {entries}=JSON.parse(readFileSync('data/bnu-masters-2027.json','utf8'));
+ for(const code of new Set(entries.map(e=>e.department_code)))assert.ok(s.includes("'"+code+"'"));
+});

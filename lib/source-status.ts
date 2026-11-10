@@ -1,6 +1,7 @@
 export type SourceRow={source_key:string;last_checked:string|null;last_status:'baseline'|'unchanged'|'changed'|'blocked'|'error'|null;last_changed:string|null};
 export type SourceStatusData={status:'loading'|'ready'|'unavailable';sources:SourceRow[]};
-const keys=['nju-masters-catalog','nju-masters-2027-pdf','hit-masters-2027-page','hit-masters-2027-pdf','nus-mcomp-fees','nus-mcomp-application','cmu-mscs-admissions','stanford-cs-deadlines','sydney-mcs'];
+const bnuCodes='001 002 003 004 005 006 009 010 011 012 015 019 022 023 026 029 030 034 035 036 037 038 039 040 042 043 045 046 047 048 050 051 052'.split(' ');
+const keys=['bnu-2027-index',...bnuCodes.map(code=>'bnu-2027-dept-'+code),'nju-masters-catalog','nju-masters-2027-pdf','hit-masters-2027-page','hit-masters-2027-pdf','nus-mcomp-fees','nus-mcomp-application','cmu-mscs-admissions','stanford-cs-deadlines','sydney-mcs'];
 const validStatus=new Set(['baseline','unchanged','changed','blocked','error']);
 const cleanDate=(x:unknown)=>typeof x==='string'&&Number.isFinite(Date.parse(x))?x:null;
 export function sanitizeSourceRows(rows:unknown[]):SourceRow[]{
@@ -13,6 +14,9 @@ export function sanitizeSourceRows(rows:unknown[]):SourceRow[]{
  return result;
 }
 export function monitoredKeys(id:string):string[]{
+ const bnu=id.match(/^bnu-masters-2027-(\d{3})-/);
+ if(bnu&&bnuCodes.includes(bnu[1]))return ['bnu-2027-index','bnu-2027-dept-'+bnu[1]];
+ if(id.startsWith('bnu-ai-masters-2027-'))return ['bnu-2027-index','bnu-2027-dept-040'];
  if(id.startsWith('nju-2027-'))return ['nju-masters-catalog','nju-masters-2027-pdf'];
  if(id.startsWith('hit-2027-exam-'))return ['hit-masters-2027-page','hit-masters-2027-pdf'];
  const map:Record<string,string[]>={'nus-mcomp-general-aug2027':['nus-mcomp-fees','nus-mcomp-application'],'cmu-mscs-fall2027':['cmu-mscs-admissions'],'stanford-mscs-autumn2027':['stanford-cs-deadlines'],'sydney-mcs-overview':['sydney-mcs']};
@@ -42,6 +46,6 @@ export function describeSourceStatus(id:string,verifiedAt:string|undefined,data:
  if(!Number.isFinite(verified))return '未记录资料核验时间，请查阅官网。';
  if(checked.some(r=>r.last_status==='baseline'))return '部分来源刚建立检测基线，之前的变化尚不可知。';
  const oldest=Math.min(...checked.map(r=>Date.parse(r.last_checked!)));
- if(now-oldest>48*60*60*1000)return '部分来源超过 48 小时未检测，请查阅官网。';
+ if(checked.some(r=>now-Date.parse(r.last_checked!)>(r.source_key.startsWith('bnu-2027-dept-')?8*24:48)*60*60*1000))return id.startsWith('bnu-')?'部分来源超过计划检查周期，请查阅官网。':'部分来源超过 48 小时未检测，请查阅官网。';
  return `最近一次完整检测：${new Date(oldest).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})}；未发现新变化，仍请核对官网。`;
 }

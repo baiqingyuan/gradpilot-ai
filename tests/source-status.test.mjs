@@ -31,3 +31,14 @@ test('a changed known source is not hidden by a missing second source',()=>{
  const text=exports.describeSourceStatus('nus-mcomp-general-aug2027','2026-11-10',data,now);
  assert.match(text,/检测到变化/);assert.match(text,/检测未成功/);
 });
+test('BNU combines the daily index and its weekly department page',()=>{
+ const id='bnu-masters-2027-042-045101';const verified='2026-11-01';
+ const index={source_key:'bnu-2027-index',last_checked:'2026-11-10T06:00:00Z',last_status:'unchanged',last_changed:null};
+ const dept={source_key:'bnu-2027-dept-042',last_checked:'2026-11-04T08:00:00Z',last_status:'unchanged',last_changed:null};
+ assert.match(exports.describeSourceStatus(id,verified,{status:'ready',sources:[index,dept]},now),/未发现新变化/);
+ assert.match(exports.describeSourceStatus(id,verified,{status:'ready',sources:[index]},now),/尚无检测记录/);
+ assert.match(exports.describeSourceStatus(id,verified,{status:'ready',sources:[index,{...dept,last_checked:'2026-10-31T00:00:00Z'}]},now),/超过计划检查周期/);
+ assert.match(exports.describeSourceStatus(id,verified,{status:'ready',sources:[index,{...dept,last_changed:'2026-11-09T00:00:00Z'}]},now),/检测到变化/);
+ assert.equal(exports.monitoredKeys('bnu-ai-masters-2027-085410')[1],'bnu-2027-dept-040');
+ assert.equal(exports.monitoredKeys('bnu-masters-2027-999-000000').length,0);
+});

@@ -2,7 +2,7 @@
 export const sourceCoverage=[
  {key:'bjtu-recommend',title:'北京交通大学 · 计算机学院推免硕士',scope:'2027 年预报名通知；4 条硕士专业及当年预报名截止时间',url:'https://cs.bjtu.edu.cn/zsjy/yjszs3/yjszs_sszs/8ce8fda50ff4483fbac2176c12a33b2b.htm',date:'2026-11-10',method:'人工核验学院官网；未自动监测，后续批次须另查'},
  {key:'dlut-recommend',title:'大连理工大学 · 计算机学院推免硕士',scope:'2027 年推免章程；4 条全日制硕士专业，不含博士',url:'https://cs.dlut.edu.cn/info/1256/6480.htm',date:'2026-11-10',method:'人工核验学院官网；未自动监测，要求以原文为准'},
- {key:'bnu-masters',title:'北京师范大学 · 硕士专业目录',scope:'2027 年目录；33 个院系、180 条院系与专业组合及 480 条方向记录',url:'https://yz.bnu.edu.cn/content/zyml/2027/ssyx.html',date:'2026-11-10',method:'官网目录静态快照；未自动监测，须核对各方向备注'},
+ {key:'bnu-masters',title:'北京师范大学 · 硕士专业目录',scope:'2027 年目录；33 个院系、180 条院系与专业组合及 480 条方向记录',url:'https://yz.bnu.edu.cn/content/zyml/2027/ssyx.html',date:'2026-11-10',method:'官网目录静态快照；配置分批变化检测，须核对各方向备注'},
  {key:'sjtu-masters',title:'上海交通大学 · 校本部推免硕士专业',scope:'2027 年校本部推免目录；112 条院系与专业组合、262 条方向记录',url:'https://yzb.sjtu.edu.cn/post/3773',date:'2026-11-10',method:'随网站发布的目录快照；不代表统考资格，变化后需人工核验'},
  {key:'nju-masters',title:'南京大学 · 硕士专业',scope:'2027 年目录；171 条院系和专业组合',url:'https://yzb.nju.edu.cn/e7/17/c47862a845591/page.htm',date:'2026-11-07',method:'随网站发布的目录快照；检测变化后需人工核验'},
  {key:'hit-masters',title:'哈尔滨工业大学 · 统考硕士专业',scope:'2027 年统考目录；99 条院系和专业组合、312 条方向记录',url:'https://yzb.hit.edu.cn/2026/0924/c22272a401989/page.htm',date:'2026-11-07',method:'随网站发布的统考目录快照；不代表推免资格'},
