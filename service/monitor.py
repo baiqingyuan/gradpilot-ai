@@ -41,6 +41,15 @@ SOURCES = (
 # BNU index is checked daily; fixed department pages are spread across seven UTC days.
 BNU_CODES = tuple("001 002 003 004 005 006 009 010 011 012 015 019 022 023 026 029 030 034 035 036 037 038 039 040 042 043 045 046 047 048 050 051 052".split())
 BNU_INDEX = ('bnu-2027-index','北京师范大学2027硕士招生院系列表','https://yz.bnu.edu.cn/content/zyml/2027/ssyx.html')
+RECOMMEND_SOURCES = (
+ ('sdu-recommend-2027','山东大学计算机学院2027推免预报名','https://www.cs.sdu.edu.cn/info/1068/6891.htm'),
+ ('ustb-recommend-2027','北京科技大学计算机学院2027推免预报名','https://scce.ustb.edu.cn/info/1111/3831.htm'),
+ ('gzhu-recommend-2027','广州大学计算机学院2027推免细则','https://jsj.gzhu.edu.cn/info/1252/6643.htm'),
+ ('ncepu-recommend-2027','华北电力大学控制与计算机学院2027推免办法','https://cce.ncepu.edu.cn/yjspy/zsxx1/c56b69f16b674eae8dd18c86ffbef384.htm'),
+ ('swu-recommend-2027','西南大学计算机学院2027推免细则','https://cis.swu.edu.cn/info/1145/5999.htm'),
+)
+def recommendation_sources(day):
+ return tuple(source for i,source in enumerate(RECOMMEND_SOURCES) if i==day.toordinal()%7)
 def bnu_sources(day):
  bucket=day.toordinal()%7
  return (BNU_INDEX,)+tuple((f'bnu-2027-dept-{code}',f'北京师范大学2027硕士目录院系{code}',f'https://yz.bnu.edu.cn/content/zyml/2027/ssxx_yxsm-{code}.html') for i,code in enumerate(BNU_CODES) if i%7==bucket)
@@ -116,7 +125,8 @@ def run():
  key=os.environ.get('SUPABASE_SECRET_KEY','').strip()
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
- for source_key,name,url in SOURCES + bnu_sources(datetime.now(timezone.utc).date()):
+ today=datetime.now(timezone.utc).date()
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None

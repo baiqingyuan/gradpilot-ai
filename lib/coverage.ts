@@ -1,10 +1,10 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
- {key:'sdu-recommend',title:'山东大学 · 计算机学院推免硕士',scope:'2027 年预报名通知；2 条硕士专业，青岛培养',url:'https://www.cs.sdu.edu.cn/info/1068/6891.htm',date:'2026-11-10',method:'人工核验官网；未自动监测，后续批次须另查'},
- {key:'ustb-recommend',title:'北京科技大学 · 计算机与通信工程学院推免硕士',scope:'2027 年预报名通知；2 条计算机相关硕士专业',url:'https://scce.ustb.edu.cn/info/1111/3831.htm',date:'2026-11-10',method:'人工核验官网；未自动监测，通信类不在当前聚焦范围'},
- {key:'gzhu-recommend',title:'广州大学 · 计算机科学与网络工程学院推免硕士',scope:'2027 年接收细则；6 条计算机相关全日制硕士专业',url:'https://jsj.gzhu.edu.cn/info/1252/6643.htm',date:'2026-11-10',method:'人工核验官网；未自动监测，其他专业请查原文'},
- {key:'ncepu-recommend',title:'华北电力大学 · 控制与计算机工程学院推免硕士',scope:'2027 年接收办法；6 条计算机相关全日制硕士专业',url:'https://cce.ncepu.edu.cn/yjspy/zsxx1/c56b69f16b674eae8dd18c86ffbef384.htm',date:'2026-11-10',method:'人工核验官网；未自动监测，不含直博和控制工程'},
- {key:'swu-recommend',title:'西南大学 · 计算机与信息科学学院推免硕士',scope:'2027 年复试录取细则；3 条计算机相关硕士专业',url:'https://cis.swu.edu.cn/info/1145/5999.htm',date:'2026-11-10',method:'人工核验官网；未自动监测，实际接收情况须核实'},
+ {key:'sdu-recommend',title:'山东大学 · 计算机学院推免硕士',scope:'2027 年预报名通知；2 条硕士专业，青岛培养',url:'https://www.cs.sdu.edu.cn/info/1068/6891.htm',date:'2026-11-10',method:'人工核验官网；配置每周检测，状态展示需数据库迁移及实际任务运行，后续批次须另查'},
+ {key:'ustb-recommend',title:'北京科技大学 · 计算机与通信工程学院推免硕士',scope:'2027 年预报名通知；2 条计算机相关硕士专业',url:'https://scce.ustb.edu.cn/info/1111/3831.htm',date:'2026-11-10',method:'人工核验官网；配置每周检测，状态展示需数据库迁移及实际任务运行，通信类不在当前聚焦范围'},
+ {key:'gzhu-recommend',title:'广州大学 · 计算机科学与网络工程学院推免硕士',scope:'2027 年接收细则；6 条计算机相关全日制硕士专业',url:'https://jsj.gzhu.edu.cn/info/1252/6643.htm',date:'2026-11-10',method:'人工核验官网；配置每周检测，状态展示需数据库迁移及实际任务运行，其他专业请查原文'},
+ {key:'ncepu-recommend',title:'华北电力大学 · 控制与计算机工程学院推免硕士',scope:'2027 年接收办法；6 条计算机相关全日制硕士专业',url:'https://cce.ncepu.edu.cn/yjspy/zsxx1/c56b69f16b674eae8dd18c86ffbef384.htm',date:'2026-11-10',method:'人工核验官网；配置每周检测，状态展示需数据库迁移及实际任务运行，不含直博和控制工程'},
+ {key:'swu-recommend',title:'西南大学 · 计算机与信息科学学院推免硕士',scope:'2027 年复试录取细则；3 条计算机相关硕士专业',url:'https://cis.swu.edu.cn/info/1145/5999.htm',date:'2026-11-10',method:'人工核验官网；配置每周检测，状态展示需数据库迁移及实际任务运行，实际接收情况须核实'},
  ...([['js','教授',33],['fjs','副教授',12],['zljs','助理教授',10],['yjy','研究员',7],['fyjy','副研究员',9]] as const).map(([path,title,count])=>({key:`sdu-cs-${path}`,title:`山东大学 · 计算机学院${title}目录`,scope:`初始快照 ${count} 条，含官网所列研究方向；校外链接不作学校官网`,url:`https://www.cs.sdu.edu.cn/szdw1/${path}.htm`,date:'2026-11-10',method:'配置每周更新；实际运行状态以后台为准，招生资格须核实'})),
  {key:'hust-cs-highlights',title:'华中科技大学 · 计算机学院首页学者风采',scope:'初始快照 40 条，均有首页研究方向；仅覆盖首页展示的部分教授',url:'https://cs.hust.edu.cn/',date:'2026-11-10',method:'配置每周更新；实际运行状态以后台为准，招生资格须核实'},
  {key:'sysu-cs-recommend',title:'中山大学 · 计算机学院推免硕士',scope:'2027 年报名通知；3 条硕士专业，学费为 2026 级参考',url:'https://cse.sysu.edu.cn/node/3587',date:'2026-11-10',method:'人工核验官网；未自动监测，须核对最终目录'},

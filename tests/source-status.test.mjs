@@ -42,3 +42,13 @@ test('BNU combines the daily index and its weekly department page',()=>{
  assert.equal(exports.monitoredKeys('bnu-ai-masters-2027-085410')[1],'bnu-2027-dept-040');
  assert.equal(exports.monitoredKeys('bnu-masters-2027-999-000000').length,0);
 });
+test('weekly recommendation notices distinguish missing, changed and overdue checks',()=>{
+ const id='sdu-cs-recommend-2027-081200';const verified='2026-11-01';
+ const notice={source_key:'sdu-recommend-2027',last_checked:'2026-11-05T06:00:00Z',last_status:'unchanged',last_changed:null};
+ assert.match(exports.describeSourceStatus(id,verified,{status:'ready',sources:[]},now),/尚无检测记录/);
+ assert.match(exports.describeSourceStatus(id,verified,{status:'ready',sources:[notice]},now),/未发现新变化/);
+ assert.match(exports.describeSourceStatus(id,verified,{status:'ready',sources:[{...notice,last_checked:'2026-10-30T00:00:00Z'}]},now),/超过计划检查周期/);
+ assert.match(exports.describeSourceStatus(id,verified,{status:'ready',sources:[{...notice,last_changed:'2026-11-09T00:00:00Z'}]},now),/检测到变化/);
+ assert.equal(exports.monitoredKeys('sdu-cs-recommend-2027-081200')[0],'sdu-recommend-2027');
+ assert.equal(exports.sanitizeSourceRows([{...notice,digest:'private'}])[0].digest,undefined);
+});

@@ -15,3 +15,10 @@ test('BNU public metadata uses fixed source keys and does not expose raw monitor
  const {entries}=JSON.parse(readFileSync('data/bnu-masters-2027.json','utf8'));
  for(const code of new Set(entries.map(e=>e.department_code)))assert.ok(s.includes("'"+code+"'"));
 });
+test('v3 exposes only fixed public status for existing and recommendation sources',()=>{
+ const s=readFileSync('supabase/migrations/202611100009_recommend_source_status.sql','utf8');
+ assert.match(s,/security definer set search_path = ''/i);
+ assert.match(s,/grant execute on function public\.public_source_status_v3\(\) to anon,authenticated/i);
+ assert.doesNotMatch(s,/select\s+\*|m\.digest|m\.detail|grant\s+select\s+on\s+(?:table\s+)?public\.monitor_checks/i);
+ for(const key of ['bnu-2027-index','nju-masters-catalog','sdu-recommend-2027','ustb-recommend-2027','gzhu-recommend-2027','ncepu-recommend-2027','swu-recommend-2027'])assert.ok(s.includes(`'${key}'`));
+});
