@@ -1,7 +1,7 @@
 /** A conservative keyword-based focus view, not an admissions or subject classification. */
 type FocusDirection={name:string;[key:string]:unknown};
 type FocusProgram={name?:unknown;direction?:unknown;directions?:unknown;[key:string]:unknown};
-const topics=/计算机|软件|操作系统|数据结构|算法|数据库|分布式|云计算|边缘计算|高性能计算|人机交互|图像处理|知识图谱|神经网络|多模态|基础模型|人工智能|机器学习|深度学习|网络空间安全|网络安全|信息安全|信息保护|密码学|智能科学|智能技术|数据科学|数据工程|大数据|计算机视觉|自然语言处理|大模型|语言模型|机器人|模式识别|生物信息|计算语言|网络工程|网络技术|网络系统|数据挖掘|信息检索|虚拟现实|图形学|信息系统|信息技术|智能制造|comput|software|operating system|database|algorithm|distributed system|cloud computing|multimodal|neural network|machine learning|artificial intelligence|cyber.?security|information security|data science|data engineering|robotic|language model|computer vision|information technology/i;
+const topics=/计算机|计算数学|软件|操作系统|数据结构|算法|数据库|分布式|云计算|边缘计算|高性能计算|人机交互|图像处理|知识图谱|神经网络|多模态|基础模型|人工智能|机器学习|深度学习|网络空间安全|网络安全|信息安全|信息保护|密码|智能科学|智能技术|数据科学|数据工程|大数据|计算机视觉|自然语言处理|大模型|语言模型|机器人|模式识别|生物信息|计算语言|网络工程|网络技术|网络系统|数据挖掘|信息检索|虚拟现实|图形学|信息系统|信息技术|智能制造|comput|software|operating system|database|algorithm|distributed system|cloud computing|multimodal|neural network|machine learning|artificial intelligence|cyber.?security|information security|data science|data engineering|robotic|language model|computer vision|information technology/i;
 const relevant=(text:unknown):boolean=>typeof text==='string'&&topics.test(text);
 export function focusProgram<T extends FocusProgram>(p:T):T|null{
  if(!p||typeof p!=='object'||typeof p.name!=='string')return null;

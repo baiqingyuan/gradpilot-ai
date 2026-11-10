@@ -9,6 +9,8 @@ test('focuses on explicitly related programs without relying on school name',()=
  assert.equal(focus({name:'哲学学院 · 中国哲学',direction:''}),null);
  assert.equal(focus({name:'计算机学院 · 哲学',direction:''}),null);
  assert.ok(focus({name:'计算机学院 · 计算机科学与技术',direction:''}));
+ assert.ok(focus({name:'密码与网络空间安全学院 · 密码（145200）',direction:''}));
+ assert.ok(focus({name:'计算机学院 · 计算数学（070102）',direction:''}));
  assert.ok(focus({name:'Master of Science in Computer Science · 2027',direction:''}));
  assert.ok(focus({name:'计算机学院 · 电子信息',direction:''}));
  const system=focus({name:'计算机学院 · 电子信息',direction:'',directions:[{name:'操作系统'},{name:'人工智能'},{name:'其他未标注'}]});

@@ -173,3 +173,6 @@
 
 
 新增 [UCL 2027 机器学习硕士](https://www.ucl.ac.uk/study/prospective-students/graduate/courses/machine-learning-msc)、[UCL 2027 计算机科学转换硕士](https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc)和[多伦多大学 2027 年 MScAC 申请信息](https://mscac.utoronto.ca/apply/)。UCL 转换课程官网明确要求非计算机或信息技术专业背景；两个 UCL 页面的开放与关闭字样存在冲突，申请状态需直接向学校核实。UCL 日期按是否需要签证区分，费用按官网 2027–28 全日制英国／国际生分别列出；多伦多 2027 年费用尚未核实，未沿用 2026 年数字。三个页面已配置变动检查，实际运行状态需在后台核实；当前前台尚不公开这三个来源的检测状态。
+
+
+新增[中山大学计算机学院 2027 年推免报名通知](https://cse.sysu.edu.cn/node/3587)中的 3 条硕士专业、[南开大学计算机及密码与网安学院预报名通知](https://cc.nankai.edu.cn/2026/0709/c13297a600172/page.htm)中的 5 条硕士专业，以及[海南大学网络安全与密码学部推免介绍](https://scs.hainanu.edu.cn/info/1017/8392.htm)中的 4 条硕士专业和 12 条全日制方向。均仅针对该年度具体通知；直博不计入硕士。中山大学通知学费参照 2026 级，不当作 2027 级确定费用，报名材料日期不代表所有后续批次截止；南开日期为预报名截止，海南暂未核实明确截止。三个来源尚未配置自动监测。

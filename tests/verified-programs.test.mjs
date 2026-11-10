@@ -36,3 +36,13 @@ test('new UCL and Toronto programs preserve eligibility, conditional deadlines a
  assert.match(cs.requirements,/非计算机/);assert.match(cs.deadline_note,/10:00/);assert.match(ml.deadline_note,/17:00/);
  assert.equal(tor.deadline,'2026-12-01');assert.match(tor.deadline_note,/东部时间23:59/);assert.match(tor.cost,/待核实/);
 });
+test('SYSU, Nankai and Hainan 2027 entries distinguish masters, notices and fee year',()=>{
+ const sy=programs.filter(p=>p.id.startsWith('sysu-cs-recommend-2027-'));
+ const nk=programs.filter(p=>p.id.startsWith('nankai-recommend-2027-'));
+ const hn=programs.filter(p=>p.id.startsWith('hainanu-cyber-recommend-2027-'));
+ assert.equal(sy.length,3);assert.equal(nk.length,5);assert.equal(hn.length,4);
+ for(const p of [...sy,...nk,...hn]){assert.equal(p.degree,'硕士');assert.match(p.intake,/2027/);assert.equal(new URL(p.deadline_url).protocol,'https:')}
+ for(const p of sy){assert.match(p.cost,/2027级学费待确认/);assert.match(p.cost,/2026级/);assert.equal(p.deadline,'2026-08-12')}
+ for(const p of nk){assert.equal(p.deadline,'2026-09-12');assert.match(p.deadline_note,/预报名/)}
+ for(const p of hn){assert.equal(p.deadline,null);assert.equal(p.directions.length,3);assert.ok(p.directions.every(x=>x.study_mode==='全日制'))}
+});

@@ -331,5 +331,285 @@
     "deadline_url": "https://mscac.utoronto.ca/apply/",
     "cost_url": null,
     "intake": "2027年秋季入学；全日制，项目时长16个月"
+  },
+  {
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "cost_url": "https://cse.sysu.edu.cn/node/3587",
+    "id": "sysu-cs-recommend-2027-081200",
+    "school": "中山大学",
+    "name": "计算机学院 · 计算机科学与技术（081200，推免）",
+    "requirements": "学院2027年推免报名通知；实际招生专业及条件以学校最终目录为准。",
+    "cost": "2027级学费待确认；通知参考2026级 0.8 万元/年，最终以学校财务处公示为准。",
+    "deadline": "2026-08-12",
+    "deadline_note": "2027年推免报名材料提交于2026年8月12日23:59截止；后续安排须查官网",
+    "deadline_url": "https://cse.sysu.edu.cn/node/3587",
+    "intake": "2027年硕士推免；学院报名通知"
+  },
+  {
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "cost_url": "https://cse.sysu.edu.cn/node/3587",
+    "id": "sysu-cs-recommend-2027-070102",
+    "school": "中山大学",
+    "name": "计算机学院 · 计算数学（070102，推免）",
+    "requirements": "学院2027年推免报名通知；实际招生专业及条件以学校最终目录为准。",
+    "cost": "2027级学费待确认；通知参考2026级 0.8 万元/年，最终以学校财务处公示为准。",
+    "deadline": "2026-08-12",
+    "deadline_note": "2027年推免报名材料提交于2026年8月12日23:59截止；后续安排须查官网",
+    "deadline_url": "https://cse.sysu.edu.cn/node/3587",
+    "intake": "2027年硕士推免；学院报名通知"
+  },
+  {
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "cost_url": "https://cse.sysu.edu.cn/node/3587",
+    "id": "sysu-cs-recommend-2027-085404",
+    "school": "中山大学",
+    "name": "计算机学院 · 计算机技术（085404，推免）",
+    "requirements": "学院2027年推免报名通知；实际招生专业及条件以学校最终目录为准。",
+    "cost": "2027级学费待确认；通知参考2026级 1.6 万元/年，最终以学校财务处公示为准。",
+    "deadline": "2026-08-12",
+    "deadline_note": "2027年推免报名材料提交于2026年8月12日23:59截止；后续安排须查官网",
+    "deadline_url": "https://cse.sysu.edu.cn/node/3587",
+    "intake": "2027年硕士推免；学院报名通知"
+  },
+  {
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "cost_url": null,
+    "id": "nankai-recommend-2027-081200",
+    "school": "南开大学",
+    "name": "计算机学院 · 计算机科学与技术（081200，推免）",
+    "requirements": "2027年硕士推免预报名通知；资格、英语要求及后续通知请以学院官网为准。",
+    "cost": "待核实",
+    "deadline": "2026-09-12",
+    "deadline_note": "2026年9月12日为预报名截止，具体时刻及后续批次请核实",
+    "deadline_url": "https://cc.nankai.edu.cn/2026/0709/c13297a600172/page.htm",
+    "intake": "2027年硕士推免；学院预报名通知"
+  },
+  {
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "cost_url": null,
+    "id": "nankai-recommend-2027-085404",
+    "school": "南开大学",
+    "name": "计算机学院 · 计算机技术（085404，推免）",
+    "requirements": "2027年硕士推免预报名通知；资格、英语要求及后续通知请以学院官网为准。",
+    "cost": "待核实",
+    "deadline": "2026-09-12",
+    "deadline_note": "2026年9月12日为预报名截止，具体时刻及后续批次请核实",
+    "deadline_url": "https://cc.nankai.edu.cn/2026/0709/c13297a600172/page.htm",
+    "intake": "2027年硕士推免；学院预报名通知"
+  },
+  {
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "cost_url": null,
+    "id": "nankai-recommend-2027-083900",
+    "school": "南开大学",
+    "name": "密码与网络空间安全学院 · 网络空间安全（083900，推免）",
+    "requirements": "2027年硕士推免预报名通知；资格、英语要求及后续通知请以学院官网为准。",
+    "cost": "待核实",
+    "deadline": "2026-09-12",
+    "deadline_note": "2026年9月12日为预报名截止，具体时刻及后续批次请核实",
+    "deadline_url": "https://cc.nankai.edu.cn/2026/0709/c13297a600172/page.htm",
+    "intake": "2027年硕士推免；学院预报名通知"
+  },
+  {
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "cost_url": null,
+    "id": "nankai-recommend-2027-085412",
+    "school": "南开大学",
+    "name": "密码与网络空间安全学院 · 网络与信息安全（085412，推免）",
+    "requirements": "2027年硕士推免预报名通知；资格、英语要求及后续通知请以学院官网为准。",
+    "cost": "待核实",
+    "deadline": "2026-09-12",
+    "deadline_note": "2026年9月12日为预报名截止，具体时刻及后续批次请核实",
+    "deadline_url": "https://cc.nankai.edu.cn/2026/0709/c13297a600172/page.htm",
+    "intake": "2027年硕士推免；学院预报名通知"
+  },
+  {
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "cost_url": null,
+    "id": "nankai-recommend-2027-145200",
+    "school": "南开大学",
+    "name": "密码与网络空间安全学院 · 密码（145200，推免）",
+    "requirements": "2027年硕士推免预报名通知；资格、英语要求及后续通知请以学院官网为准。",
+    "cost": "待核实",
+    "deadline": "2026-09-12",
+    "deadline_note": "2026年9月12日为预报名截止，具体时刻及后续批次请核实",
+    "deadline_url": "https://cc.nankai.edu.cn/2026/0709/c13297a600172/page.htm",
+    "intake": "2027年硕士推免；学院预报名通知"
+  },
+  {
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "cost_url": null,
+    "id": "hainanu-cyber-recommend-2027-083900",
+    "school": "海南大学",
+    "name": "网络安全与密码学部 · 网络空间安全（083900，推免）",
+    "directions": [
+      {
+        "code": "01",
+        "name": "密码学及应用",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "02",
+        "name": "网络与系统安全",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "03",
+        "name": "应用与数据安全及新兴信息技术安全",
+        "study_mode": "全日制"
+      }
+    ],
+    "requirements": "2027年硕士推免介绍；正式报名与接收要求以学校及研招网后续公告为准。",
+    "cost": "待核实",
+    "deadline": null,
+    "deadline_url": "https://scs.hainanu.edu.cn/info/1017/8392.htm",
+    "intake": "2027年全日制硕士推免；学部官网介绍"
+  },
+  {
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "cost_url": null,
+    "id": "hainanu-cyber-recommend-2027-085411",
+    "school": "海南大学",
+    "name": "网络安全与密码学部 · 大数据技术与工程（085411，推免）",
+    "directions": [
+      {
+        "code": "01",
+        "name": "智能数据处理与应用",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "02",
+        "name": "大数据安全与保护",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "03",
+        "name": "自贸港数据治理",
+        "study_mode": "全日制"
+      }
+    ],
+    "requirements": "2027年硕士推免介绍；正式报名与接收要求以学校及研招网后续公告为准。",
+    "cost": "待核实",
+    "deadline": null,
+    "deadline_url": "https://scs.hainanu.edu.cn/info/1017/8392.htm",
+    "intake": "2027年全日制硕士推免；学部官网介绍"
+  },
+  {
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "cost_url": null,
+    "id": "hainanu-cyber-recommend-2027-085412",
+    "school": "海南大学",
+    "name": "网络安全与密码学部 · 网络与信息安全（085412，推免）",
+    "directions": [
+      {
+        "code": "01",
+        "name": "密码应用技术",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "02",
+        "name": "网络安全技术",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "03",
+        "name": "数据安全与隐私保护",
+        "study_mode": "全日制"
+      }
+    ],
+    "requirements": "2027年硕士推免介绍；正式报名与接收要求以学校及研招网后续公告为准。",
+    "cost": "待核实",
+    "deadline": null,
+    "deadline_url": "https://scs.hainanu.edu.cn/info/1017/8392.htm",
+    "intake": "2027年全日制硕士推免；学部官网介绍"
+  },
+  {
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "cost_url": null,
+    "id": "hainanu-cyber-recommend-2027-145200",
+    "school": "海南大学",
+    "name": "网络安全与密码学部 · 密码（145200，推免）",
+    "directions": [
+      {
+        "code": "01",
+        "name": "密码理论",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "02",
+        "name": "密码工程技术",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "03",
+        "name": "密码应用",
+        "study_mode": "全日制"
+      }
+    ],
+    "requirements": "2027年硕士推免介绍；正式报名与接收要求以学校及研招网后续公告为准。",
+    "cost": "待核实",
+    "deadline": null,
+    "deadline_url": "https://scs.hainanu.edu.cn/info/1017/8392.htm",
+    "intake": "2027年全日制硕士推免；学部官网介绍"
   }
 ]

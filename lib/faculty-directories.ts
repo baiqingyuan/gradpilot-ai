@@ -4,6 +4,7 @@ export const facultyDirectories:FacultyDirectory[]=[
  {school:'北京大学',title:'计算机学院导师信息',url:'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm',checked:'2026-11-07',scope:'计算机学院导师名单，具体周期须核实'},
  {school:'清华大学',title:'计算机系教师名录',url:'https://www.cs.tsinghua.edu.cn/szzk/jzgml.htm',checked:'2026-11-07',scope:'页面标注 2020 年更新，需核实时效'},
  {school:'北京航空航天大学',title:'计算机学院全体教师目录',url:'https://scse.buaa.edu.cn/szdw/qtjs.htm',checked:'2026-11-10',scope:'含不同职级，部分学院页面链接缺失'},
+ {school:'南开大学',title:'计算机学院教授与研究员',url:'https://cc.nankai.edu.cn/13250/list.htm',checked:'2026-11-10',scope:'官网教授与研究员目录；不等于当年招生名单'},
  {school:'华东师范大学',title:'计算机科学与技术学院教师名录',url:'https://cs.ecnu.edu.cn/jzgml/list.htm',checked:'2026-11-10',scope:'含官网标注兼职教师；招生资格需核实'},
  {school:'浙江大学',title:'计算机学院研究生导师信息表（2026 年 1 月）',url:'https://www.cs.zju.edu.cn/_upload/article/files/d4/45/e46a2ca6469693738d84d1fffc3f/642ea7c2-932e-4023-b1bb-ce1618ee6c27.pdf',checked:'2026-11-10',scope:'仅提供 2026 年 1 月官方名单入口；导师资格和当前招生情况须核实'},
  {school:'上海大学',title:'计算机工程与科学学院教师名录',url:'https://cs.shu.edu.cn/szdw/jsml.htm',checked:'2026-11-10',scope:'含教授、副教授、讲师及实验系列，不代表招生资格'},

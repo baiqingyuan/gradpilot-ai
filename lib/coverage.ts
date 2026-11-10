@@ -1,5 +1,8 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ {key:'sysu-cs-recommend',title:'中山大学 · 计算机学院推免硕士',scope:'2027 年报名通知；3 条硕士专业，学费为 2026 级参考',url:'https://cse.sysu.edu.cn/node/3587',date:'2026-11-10',method:'人工核验官网；未自动监测，须核对最终目录'},
+ {key:'nankai-recommend',title:'南开大学 · 计算机及网安学院推免硕士',scope:'2027 年预报名通知；5 条硕士专业',url:'https://cc.nankai.edu.cn/2026/0709/c13297a600172/page.htm',date:'2026-11-10',method:'人工核验官网；未自动监测，后续批次须另查'},
+ {key:'hainanu-cyber',title:'海南大学 · 网络安全与密码学部推免硕士',scope:'2027 年推免介绍；4 条全日制硕士专业及 12 个方向',url:'https://scs.hainanu.edu.cn/info/1017/8392.htm',date:'2026-11-10',method:'人工核验官网；未自动监测，具体资格须核对'},
  {key:'bjtu-recommend',title:'北京交通大学 · 计算机学院推免硕士',scope:'2027 年预报名通知；4 条硕士专业及当年预报名截止时间',url:'https://cs.bjtu.edu.cn/zsjy/yjszs3/yjszs_sszs/8ce8fda50ff4483fbac2176c12a33b2b.htm',date:'2026-11-10',method:'人工核验学院官网；未自动监测，后续批次须另查'},
  {key:'dlut-recommend',title:'大连理工大学 · 计算机学院推免硕士',scope:'2027 年推免章程；4 条全日制硕士专业，不含博士',url:'https://cs.dlut.edu.cn/info/1256/6480.htm',date:'2026-11-10',method:'人工核验学院官网；未自动监测，要求以原文为准'},
  {key:'bnu-masters',title:'北京师范大学 · 硕士专业目录',scope:'2027 年目录；33 个院系、180 条院系与专业组合及 480 条方向记录',url:'https://yz.bnu.edu.cn/content/zyml/2027/ssyx.html',date:'2026-11-10',method:'官网目录静态快照；配置分批变化检测，须核对各方向备注'},
