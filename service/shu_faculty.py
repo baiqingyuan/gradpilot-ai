@@ -14,7 +14,7 @@ except ModuleNotFoundError:
  from monitor import fetch, database_call, database_url, USER_AGENT
 
 INDEX='https://cs.shu.edu.cn/szdw/jsml.htm'
-KEY='shu-cs-faculty'
+KEY='shu-cs-faculty-v2'
 SECTIONS={'教授（研究员）','副教授（副研究员）','讲师','实验系列'}
 
 class DirectoryParser(HTMLParser):
@@ -55,14 +55,15 @@ def parse_index(body):
   name=''.join(''.join(item['text']).split()).rstrip('*＊')
   if item['section'] not in SECTIONS or item['anchors']!=1 or not re.fullmatch(r'[\u4e00-\u9fff·]{2,12}',name):raise ValueError('invalid faculty entry')
   href=item['href']
-  if not href:skipped+=1;continue
-  url=urljoin(INDEX,href);u=urlsplit(url)
-  # Some links are external; do not attribute those sites to the university.
-  if u.scheme in ('http','https') and u.hostname not in ('cs.shu.edu.cn',):skipped+=1;continue
-  if u.scheme!='https' or u.hostname!='cs.shu.edu.cn' or not re.fullmatch(r'/info/(1461|1471|1481|1491)/\d+\.htm',u.path) or u.query or u.fragment:raise ValueError('unrecognized profile URL')
-  if url in seen:raise ValueError('duplicate profile URL')
-  seen.add(url);records.append({'name':name,'profile_url':url,'direction':'','role':''})
- if len(records)+skipped!=len(p.items) or len(records)<70 or skipped>len(p.items)//2:raise ValueError('incomplete faculty directory')
+  url=urljoin(INDEX,href) if href else INDEX;u=urlsplit(url)
+  # A missing or external personal link is represented only by the official index.
+  if not href or (u.scheme in ('http','https') and u.hostname!='cs.shu.edu.cn'):
+   url=INDEX;skipped+=1
+  elif u.scheme!='https' or u.hostname!='cs.shu.edu.cn' or not re.fullmatch(r'/info/(1461|1471|1481|1491)/\d+\.htm',u.path) or u.query or u.fragment:raise ValueError('unrecognized profile URL')
+  identity=(name,url)
+  if identity in seen or (url!=INDEX and any(x[1]==url for x in seen)):raise ValueError('duplicate faculty record')
+  seen.add(identity);records.append({'name':name,'profile_url':url,'direction':'','role':''})
+ if len(records)!=len(p.items) or len(records)-skipped<70 or skipped>len(p.items)//2:raise ValueError('incomplete faculty directory')
  return records
 
 def collect():

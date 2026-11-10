@@ -4,6 +4,7 @@ export const facultyDirectories:FacultyDirectory[]=[
  {school:'北京大学',title:'计算机学院导师信息',url:'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm',checked:'2026-11-07',scope:'计算机学院导师名单，具体周期须核实'},
  {school:'清华大学',title:'计算机系教师名录',url:'https://www.cs.tsinghua.edu.cn/szzk/jzgml.htm',checked:'2026-11-07',scope:'页面标注 2020 年更新，需核实时效'},
  {school:'北京航空航天大学',title:'计算机学院全体教师目录',url:'https://scse.buaa.edu.cn/szdw/qtjs.htm',checked:'2026-11-07',scope:'含不同职级，部分学院页面链接缺失'},
+ {school:'上海大学',title:'计算机工程与科学学院教师名录',url:'https://cs.shu.edu.cn/szdw/jsml.htm',checked:'2026-11-10',scope:'含教授、副教授、讲师及实验系列，不代表招生资格'},
  {school:'上海交通大学',title:'计算机学院教师名录',url:'https://www.cs.sjtu.edu.cn/jiaoshiml',checked:'2026-11-07',scope:'计算机学院教师目录'},
  {school:'复旦大学',title:'教师名录（存档）',url:'https://cs.fudan.edu.cn/50021/list.htm',checked:'2026-11-07',scope:'官网标注为存档，需核实时效'},
  {school:'南京大学',title:'计算机学院师资队伍',url:'https://cs.nju.edu.cn/1651/listm.htm',checked:'2026-11-07',scope:'计算机学院师资目录'},

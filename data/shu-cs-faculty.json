@@ -1,5 +1,5 @@
 {
-  "source_key": "shu-cs-faculty",
+  "source_key": "shu-cs-faculty-v2",
   "source_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
   "retrieved_at": "2026-11-10",
   "entries": [
@@ -52,8 +52,20 @@
       "role": ""
     },
     {
+      "name": "骆祥峰",
+      "profile_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
       "name": "彭俊杰",
       "profile_url": "https://cs.shu.edu.cn/info/1461/40461.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "钱权",
+      "profile_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
       "direction": "",
       "role": ""
     },
@@ -94,8 +106,20 @@
       "role": ""
     },
     {
+      "name": "谢少荣",
+      "profile_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
       "name": "辛立明",
       "profile_url": "https://cs.shu.edu.cn/info/1461/40551.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "辛明军",
+      "profile_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
       "direction": "",
       "role": ""
     },
@@ -106,8 +130,20 @@
       "role": ""
     },
     {
+      "name": "许华虎",
+      "profile_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
       "name": "余航",
       "profile_url": "https://cs.shu.edu.cn/info/1461/40571.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "岳晓冬",
+      "profile_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
       "direction": "",
       "role": ""
     },
@@ -240,6 +276,12 @@
     {
       "name": "沈俊",
       "profile_url": "https://cs.shu.edu.cn/info/1471/40861.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "宋安平",
+      "profile_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
       "direction": "",
       "role": ""
     },
@@ -388,6 +430,12 @@
       "role": ""
     },
     {
+      "name": "佘俊",
+      "profile_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
       "name": "沈珺",
       "profile_url": "https://cs.shu.edu.cn/info/1481/41341.htm",
       "direction": "",
@@ -414,6 +462,12 @@
     {
       "name": "陶媛",
       "profile_url": "https://cs.shu.edu.cn/info/1481/41381.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "滕中梅",
+      "profile_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
       "direction": "",
       "role": ""
     },
@@ -460,6 +514,12 @@
       "role": ""
     },
     {
+      "name": "张云华",
+      "profile_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
       "name": "周健航",
       "profile_url": "https://cs.shu.edu.cn/info/1481/41491.htm",
       "direction": "",
@@ -484,8 +544,20 @@
       "role": ""
     },
     {
+      "name": "顾惠昌",
+      "profile_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
       "name": "李成范",
       "profile_url": "https://cs.shu.edu.cn/info/1491/41561.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "刘跃军",
+      "profile_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
       "direction": "",
       "role": ""
     },
@@ -504,6 +576,12 @@
     {
       "name": "徐宝宇",
       "profile_url": "https://cs.shu.edu.cn/info/1491/41591.htm",
+      "direction": "",
+      "role": ""
+    },
+    {
+      "name": "薛丹",
+      "profile_url": "https://cs.shu.edu.cn/szdw/jsml.htm",
       "direction": "",
       "role": ""
     },
