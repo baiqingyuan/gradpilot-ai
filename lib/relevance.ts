@@ -3,6 +3,8 @@ const clean=(s:string)=>s.toLocaleLowerCase().replace(/\s+/g,'');
 // Directional rules: a broad computer-science background can include AI, but
 // selecting AI should not match every record merely labelled computer science.
 const families:{major:string[];related:string[]}[]=[
+ {major:['网络安全','网络空间安全','信息安全','网络与信息安全','cybersecurity','informationsecurity'],related:['网络安全','网络空间安全','网络与信息安全','信息安全','密码学','密码技术','系统安全','cybersecurity','informationsecurity','cryptography']},
+ {major:['大模型','语言模型','自然语言处理','largelanguagemodel','languagemodel','naturallanguageprocessing'],related:['大模型','语言模型','自然语言处理','生成式人工智能','languagemodel','naturallanguageprocessing','generativeai']},
  {major:['人工智能','机器学习','artificialintelligence','machinelearning'],related:['人工智能','机器学习','深度学习','机器智能','计算智能','大语言模型','自然语言处理','artificialintelligence','machinelearning','deeplearning']},
  {major:['软件工程','softwareengineering'],related:['软件工程','系统软件','软件开发','程序设计','programming','softwareengineering','softwaresystems']},
  {major:['数据科学','数据工程','datascience'],related:['数据科学','数据工程','大数据','数据挖掘','知识发现','机器学习','datascience','dataengineering']},

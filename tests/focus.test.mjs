@@ -21,3 +21,11 @@ test('keeps only related directions of cross-disciplinary programs and marks the
  assert.equal(p.directions.length,1);assert.equal(p.directions[0].name,'人工智能伦理');assert.equal(p.scope_filtered,true);
  const full=focus({name:'人工智能学院 · 人工智能',direction:'',directions:[{name:'不设方向'}]});assert.equal(full.directions.length,1);assert.equal(full.scope_filtered,undefined);
 });
+test('does not classify broad information labels or management degrees as technical programmes',()=>{
+ assert.equal(focus({name:'地球科学学院 · 地球探测与信息技术'}),null);
+ assert.equal(focus({name:'地理学院 · 地图学与地理信息系统'}),null);
+ assert.equal(focus({name:'商学院 · 工商管理',directions:[{name:'机器人与智能制造'}]}),null);
+ assert.ok(focus({name:'Master of Information Technology'}));
+ const cross=focus({name:'地理学院 · 地图学与地理信息系统',directions:[{name:'地理智能（GeoAI）人工智能'},{name:'遥感应用'}]});
+ assert.equal(cross.directions.length,1);assert.equal(cross.scope_filtered,true);
+});
