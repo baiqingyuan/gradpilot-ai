@@ -1,5 +1,6 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ ...([['js','教授',33],['fjs','副教授',12],['zljs','助理教授',10],['yjy','研究员',7],['fyjy','副研究员',9]] as const).map(([path,title,count])=>({key:`sdu-cs-${path}`,title:`山东大学 · 计算机学院${title}目录`,scope:`初始快照 ${count} 条，含官网所列研究方向；校外链接不作学校官网`,url:`https://www.cs.sdu.edu.cn/szdw1/${path}.htm`,date:'2026-11-10',method:'配置每周更新；实际运行状态以后台为准，招生资格须核实'})),
  {key:'hust-cs-highlights',title:'华中科技大学 · 计算机学院首页学者风采',scope:'初始快照 40 条，均有首页研究方向；仅覆盖首页展示的部分教授',url:'https://cs.hust.edu.cn/',date:'2026-11-10',method:'配置每周更新；实际运行状态以后台为准，招生资格须核实'},
  {key:'sysu-cs-recommend',title:'中山大学 · 计算机学院推免硕士',scope:'2027 年报名通知；3 条硕士专业，学费为 2026 级参考',url:'https://cse.sysu.edu.cn/node/3587',date:'2026-11-10',method:'人工核验官网；未自动监测，须核对最终目录'},
  {key:'nankai-recommend',title:'南开大学 · 计算机及网安学院推免硕士',scope:'2027 年预报名通知；5 条硕士专业',url:'https://cc.nankai.edu.cn/2026/0709/c13297a600172/page.htm',date:'2026-11-10',method:'人工核验官网；未自动监测，后续批次须另查'},

@@ -1,0 +1,70 @@
+{
+  "source_key": "sdu-cs-fyjy",
+  "source_url": "https://www.cs.sdu.edu.cn/szdw1/fyjy.htm",
+  "retrieved_at": "2026-11-10T12:46:19.056483+00:00",
+  "entries": [
+    {
+      "name": "王姗",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/fyjy.htm",
+      "direction": "区块链与网络安全",
+      "role": "",
+      "source_group": "副研究员"
+    },
+    {
+      "name": "卢建波",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/fyjy.htm",
+      "direction": "联邦学习算法、控制系统等",
+      "role": "",
+      "source_group": "副研究员"
+    },
+    {
+      "name": "孙安康",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/fyjy.htm",
+      "direction": "算法博弈论、近似算法、机制设计",
+      "role": "",
+      "source_group": "副研究员"
+    },
+    {
+      "name": "刘健中",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/fyjy.htm",
+      "direction": "操作系统安全",
+      "role": "",
+      "source_group": "副研究员"
+    },
+    {
+      "name": "张巧",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/fyjy.htm",
+      "direction": "隐私计算",
+      "role": "",
+      "source_group": "副研究员"
+    },
+    {
+      "name": "张鑫",
+      "profile_url": "https://faculty.sdu.edu.cn/zhangxin00/zh_CN/index.htm",
+      "direction": "体系结构安全、处理器安全、侧信道攻击",
+      "role": "",
+      "source_group": "副研究员"
+    },
+    {
+      "name": "沈仕浩",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/fyjy.htm",
+      "direction": "边缘计算、分布式调度优化、容器化服务",
+      "role": "",
+      "source_group": "副研究员"
+    },
+    {
+      "name": "章宦乐",
+      "profile_url": "https://www.cs.sdu.edu.cn/info/1223/6871.htm",
+      "direction": "数据治理、物联网",
+      "role": "",
+      "source_group": "副研究员"
+    },
+    {
+      "name": "潘润宇",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/fyjy.htm",
+      "direction": "嵌入式操作系统、物联网技术",
+      "role": "",
+      "source_group": "副研究员"
+    }
+  ]
+}

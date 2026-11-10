@@ -1,0 +1,77 @@
+{
+  "source_key": "sdu-cs-zljs",
+  "source_url": "https://www.cs.sdu.edu.cn/szdw1/zljs.htm",
+  "retrieved_at": "2026-11-10T12:46:19.053215+00:00",
+  "entries": [
+    {
+      "name": "马博洋",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/zljs.htm",
+      "direction": "系统安全、大模型在安全上的应用、大模型安全",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "王君义",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/zljs.htm",
+      "direction": "虚拟现实、增强现实、计算机视觉",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "王芯蕊",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/zljs.htm",
+      "direction": "图数据分析、大数据",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "李琨",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/zljs.htm",
+      "direction": "区块链、博弈论、数据要素",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "张孟奇",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/zljs.htm",
+      "direction": "数据挖掘、复杂动态图表示学习",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "杨振",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/zljs.htm",
+      "direction": "软件工程、程序语言处理、程序分析",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "赵泓尧",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/zljs.htm",
+      "direction": "事务处理、基于新硬件的数据库系统",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "高英梓",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/zljs.htm",
+      "direction": "分布式系统安全、区块链",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "程晓童",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/zljs.htm",
+      "direction": "多智能体在线决策和博弈",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "滕德军",
+      "profile_url": "https://www.cs.sdu.edu.cn/szdw1/zljs.htm",
+      "direction": "大数据、空间数据管理、地理信息系统",
+      "role": "",
+      "source_group": "助理教授"
+    }
+  ]
+}

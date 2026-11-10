@@ -1,6 +1,7 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ ...[['js','教授'],['fjs','副教授'],['zljs','助理教授'],['yjy','研究员'],['fyjy','副研究员']].map(([path,title])=>({school:'山东大学',title:`计算机学院${title}名录`,url:`https://www.cs.sdu.edu.cn/szdw1/${path}.htm`,checked:'2026-11-10',scope:'官网按职称分类，招生资格和当年名额须核实'})),
  {school:'华中科技大学',title:'计算机学院首页学者风采',url:'https://cs.hust.edu.cn/',checked:'2026-11-10',scope:'首页展示的部分教授，不代表完整师资或当年招生名单'},
  {school:'北京大学',title:'计算机学院导师信息',url:'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm',checked:'2026-11-07',scope:'计算机学院导师名单，具体周期须核实'},
  {school:'清华大学',title:'计算机系教师名录',url:'https://www.cs.tsinghua.edu.cn/szzk/jzgml.htm',checked:'2026-11-07',scope:'页面标注 2020 年更新，需核实时效'},
