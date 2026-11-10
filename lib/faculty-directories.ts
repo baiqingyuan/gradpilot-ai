@@ -15,5 +15,6 @@ export const facultyDirectories:FacultyDirectory[]=[
  {school:'西安交通大学',title:'计算机学院硕士生导师',url:'https://www.cs.xjtu.edu.cn/szdw/sssds.htm',checked:'2026-11-07',scope:'硕士生导师栏目，具体周期须核实'},
  {school:'四川大学',title:'人工智能学院教授名录',url:'https://ai.scu.edu.cn/szdw1/js_j_.htm',checked:'2026-11-07',scope:'仅人工智能学院教授名录，非全部师资'},
  {school:'University of Oxford',title:'计算机系教师名录',url:'https://www.cs.ox.ac.uk/people/faculty.html',checked:'2026-11-07',scope:'计算机系教师目录'},
+ {school:'University of Cambridge',title:'计算机系教师名录',url:'https://www.cst.cam.ac.uk/people/directory/faculty',checked:'2026-11-10',scope:'计算机系教师目录，包含官网标注荣休人员'},
 ];
 export function directoriesFor(school:string){return facultyDirectories.filter(x=>x.school===school)}

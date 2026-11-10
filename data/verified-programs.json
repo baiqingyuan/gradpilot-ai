@@ -1,0 +1,19 @@
+[
+  {
+    "id": "nus-mcomp-general-aug2027",
+    "school": "National University of Singapore",
+    "name": "Master of Computing (General Track) · 2027年8月入学",
+    "region": "海外",
+    "direction": "计算机",
+    "degree": "硕士",
+    "requirements": "申请资格与材料请查阅项目官网；截止日期的具体时间及适用时区请向学校确认。",
+    "cost": "学费 S$76,409（含 9% GST，最多 52 学分）；申请费 S$109，另有学生杂费等，具体以官网为准。",
+    "is_demo": false,
+    "deadline": "2027-01-31",
+    "deadline_url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/",
+    "cost_url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/",
+    "verified_at": "2026-11-10",
+    "intake": "2027年8月入学（AY2027/2028 第一学期）",
+    "source_kind": "official_checked"
+  }
+]

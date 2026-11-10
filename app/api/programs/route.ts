@@ -2,8 +2,10 @@ import { NextResponse } from 'next/server';
 import { config } from '@/lib/admin';
 import njuCatalogue from '@/data/nju-masters-2027.json';
 import hitCatalogue from '@/data/hit-masters-2027-exam.json';
+import verifiedPrograms from '@/data/verified-programs.json';
 export const dynamic='force-dynamic';
 const cataloguePrograms=[
+ ...verifiedPrograms,
  ...njuCatalogue.entries.map(entry=>({
   id:entry.id,school:njuCatalogue.school,name:`${entry.department} · ${entry.name}（${entry.code}）`,
   region:'国内',direction:'',degree:'硕士',requirements:'招生方式、报考资格及材料要求请核对该年度招生章程与目录。',
