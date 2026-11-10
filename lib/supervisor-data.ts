@@ -20,11 +20,11 @@ export function mergeSupervisors(automatic:Person[]):Person[]{
  return [...automatic,...mentors.filter(m=>!added.has(m.school+'|'+m.name)).map(m=>({...m,major:'',listings:[],automatic:false,kind:'manual' as const}))];
 }
 // Shares one request between the school detail and mentor page within a browser session.
-let pending:Promise<{status:string;people:Person[]}>|null=null;
-let cached:{status:string;people:Person[]}|null=null;
+let pending:Promise<{status:string;people:Person[];warningSchools:string[]}>|null=null;
+let cached:{status:string;people:Person[];warningSchools:string[]}|null=null;
 let expiresAt=0;
-export function loadSupervisors():Promise<{status:string;people:Person[]}>{
+export function loadSupervisors():Promise<{status:string;people:Person[];warningSchools:string[]}>{
  if(cached&&Date.now()<expiresAt)return Promise.resolve(cached);
- if(!pending)pending=fetch('/api/supervisors').then(async r=>{if(!r.ok)throw Error();const data=await r.json();if(!Array.isArray(data.records))throw Error();const result={status:data.status,people:groupSupervisors(data.records)};cached=result;expiresAt=Date.now()+300000;return result}).finally(()=>{pending=null});
+ if(!pending)pending=fetch('/api/supervisors').then(async r=>{if(!r.ok)throw Error();const data=await r.json();if(!Array.isArray(data.records))throw Error();const warningSchools=Array.isArray(data.warningSchools)?data.warningSchools.filter((x:unknown):x is string=>typeof x==='string'&&x.length<=100).slice(0,30):[];const result={status:data.status,people:groupSupervisors(data.records),warningSchools};cached=result;expiresAt=Date.now()+300000;return result}).finally(()=>{pending=null});
  return pending;
 }

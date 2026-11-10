@@ -1,6 +1,6 @@
 import {NextResponse} from 'next/server';
 import {config} from '@/lib/admin';
-import {chooseNewestSnapshots,type SourceSnapshot} from '@/lib/snapshot-selection';
+import {inspectSnapshotSelection,type SourceSnapshot} from '@/lib/snapshot-selection';
 import hit0Seed from '@/data/hit-cs-faculty.json';
 import hit1Seed from '@/data/hit-software-faculty.json';
 import hit2Seed from '@/data/hit-cyber-faculty.json';
@@ -50,7 +50,8 @@ export async function GET(){
  try{
   const r=await fetch(`${c.url}/rest/v1/official_supervisor_snapshots?select=source_key,source_url,entries,retrieved_at&source_key=in.(ecnu-cs-faculty,hit-cs-faculty,hit-software-faculty,hit-cyber-faculty,hit-ai-faculty,hit-lab-faculty,hit-editor-faculty,shu-cs-faculty-v2,pku-cs-supervisors,scu-ai-faculty,ustc-cs-professors,ustc-cs-associate-professors,nju-cs-professors,nju-cs-associate-list,oxford-cs-faculty,buaa-cs-faculty-v2,cambridge-cs-faculty)&limit=17`,{headers:{apikey:c.key},next:{revalidate:3600},signal:AbortSignal.timeout(8000)});
   if(!r.ok)throw Error();const snapshots=await r.json();if(!Array.isArray(snapshots))throw Error();
-  const selected=chooseNewestSnapshots(seeds,snapshots,expectedSources);
-  return NextResponse.json({status:'connected',records:toRecords(selected)},{headers:{'Cache-Control':'public, max-age=300, s-maxage=3600'}});
+  const selected=inspectSnapshotSelection(seeds,snapshots,expectedSources);
+  const warningSchools=[...new Set(selected.rejectedKeys.map(key=>specs[key]?.school).filter(Boolean))];
+  return NextResponse.json({status:'connected',records:toRecords(selected.snapshots),warningSchools},{headers:{'Cache-Control':'public, max-age=300, s-maxage=3600'}});
  }catch{return NextResponse.json({status:'partial',records:toRecords(seeds)},{headers:{'Cache-Control':'no-store'}})}
 }

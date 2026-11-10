@@ -16,16 +16,30 @@ function validSnapshot(value:unknown,expected:Record<string,string>,now:number):
   try{const u=new URL(e.profile_url);return u.protocol==='https:'&&!u.username&&!u.password}catch{return false}
  });
 }
-export function chooseNewestSnapshots(seed:SourceSnapshot[],incoming:unknown[],expected:Record<string,string>,now=Date.now()):SourceSnapshot[]{
+export function inspectSnapshotSelection(seed:SourceSnapshot[],incoming:unknown[],expected:Record<string,string>,now=Date.now()):{snapshots:SourceSnapshot[];rejectedKeys:string[]}{
  const chosen=new Map<string,SourceSnapshot>();
  const baseline=new Map(seed.filter(item=>validSnapshot(item,expected,now)).map(item=>[item.source_key,item.entries.length]));
- for(const item of [...seed,...incoming]){
-  if(!validSnapshot(item,expected,now))continue;
-  // A radical size change requires review; otherwise a partial scrape could erase the seed.
+ const eligible=(item:SourceSnapshot)=>{
   const size=baseline.get(item.source_key);
-  if(size!==undefined&&(item.entries.length<Math.ceil(size/2)||item.entries.length>Math.max(size*2,size+10)))continue;
+  return size===undefined||(item.entries.length>=Math.ceil(size/2)&&item.entries.length<=Math.max(size*2,size+10));
+ };
+ for(const item of [...seed,...incoming]){
+  if(!validSnapshot(item,expected,now)||!eligible(item))continue;
   const old=chosen.get(item.source_key);
   if(!old||Date.parse(item.retrieved_at)>Date.parse(old.retrieved_at))chosen.set(item.source_key,item);
  }
- return [...chosen.values()];
+ const rejected=new Set<string>();
+ for(const value of incoming){
+  if(!value||typeof value!=='object')continue;
+  const candidate=value as Record<string,unknown>, key=candidate.source_key;
+  if(typeof key!=='string'||!Object.prototype.hasOwnProperty.call(expected,key))continue;
+  if(validSnapshot(value,expected,now)&&eligible(value))continue;
+  const selected=chosen.get(key), at=typeof candidate.retrieved_at==='string'?Date.parse(candidate.retrieved_at):NaN;
+  // An older rejected record cannot supersede the selected version; unknown or future dates need review.
+  if(!selected||!Number.isFinite(at)||at>Date.parse(selected.retrieved_at))rejected.add(key);
+ }
+ return {snapshots:[...chosen.values()],rejectedKeys:[...rejected]};
+}
+export function chooseNewestSnapshots(seed:SourceSnapshot[],incoming:unknown[],expected:Record<string,string>,now=Date.now()):SourceSnapshot[]{
+ return inspectSnapshotSelection(seed,incoming,expected,now).snapshots;
 }

@@ -43,3 +43,16 @@ test('a truncated or unexpectedly large update cannot replace an existing direct
  const withinBounds={...baseline,retrieved_at:'2026-11-09T00:00:00Z',entries:records.slice(0,80)};
  assert.equal(exports.chooseNewestSnapshots([baseline],[withinBounds],expected,now)[0].entries.length,80);
 });
+test('reports only relevant rejected updates while keeping valid data',()=>{
+ const records=Array.from({length:100},(_,i)=>({...entry,name:'Teacher '+i}));
+ const baseline={...seed,entries:records};
+ const bad={...baseline,retrieved_at:'2026-11-09T00:00:00Z',entries:records.slice(0,10)};
+ let result=exports.inspectSnapshotSelection([baseline],[bad],expected,now);
+ assert.equal(result.snapshots[0].entries.length,100);assert.equal(result.rejectedKeys.length,1);assert.equal(result.rejectedKeys[0],'school');
+ const older={...bad,retrieved_at:'2026-11-06T00:00:00Z'};
+ assert.equal(exports.inspectSnapshotSelection([baseline],[older],expected,now).rejectedKeys.length,0);
+ const malformed={...bad,retrieved_at:'invalid'};
+ assert.equal(exports.inspectSnapshotSelection([baseline],[malformed],expected,now).rejectedKeys[0],'school');
+ const unknown={...bad,source_key:'unlisted'};
+ assert.equal(exports.inspectSnapshotSelection([baseline],[unknown],expected,now).rejectedKeys.length,0);
+});
