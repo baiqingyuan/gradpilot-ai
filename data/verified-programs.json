@@ -980,5 +980,65 @@
     "deadline": null,
     "deadline_url": "https://cis.swu.edu.cn/info/1145/5999.htm",
     "intake": "2027年硕士推免；学院复试录取细则"
+  },
+  {
+    "id": "monash-ai-2027",
+    "school": "Monash University",
+    "name": "Master of Artificial Intelligence · C6007",
+    "region": "海外",
+    "direction": "人工智能",
+    "degree": "硕士",
+    "study_modes": [
+      "全日制"
+    ],
+    "requirements": "官网列两年与一年半全日制入学路径，具体取决于本科背景与课程要求；国际生英语及学历等要求以官网为准。",
+    "cost": "2027年国际学生：A$60,040／48 学分（通常为一年全日制课程量）；并非总学费，费用每年可能变化。",
+    "is_demo": false,
+    "source_kind": "official_checked",
+    "deadline": null,
+    "deadline_url": "https://www.monash.edu/study/courses/find-a-course/artificial-intelligence-c6007?international=true",
+    "cost_url": "https://www.monash.edu/study/courses/find-a-course/artificial-intelligence-c6007?international=true",
+    "verified_at": "2026-11-10",
+    "intake": "官网列有二月和七月入学；具体批次与国际生申请截止时间待核实"
+  },
+  {
+    "id": "monash-data-2027",
+    "school": "Monash University",
+    "name": "Master of Data Science · C6004",
+    "region": "海外",
+    "direction": "数据科学",
+    "degree": "硕士",
+    "study_modes": [
+      "全日制"
+    ],
+    "requirements": "官网列两年与一年半全日制入学路径，具体取决于本科背景与课程要求；国际生英语及学历等要求以官网为准。",
+    "cost": "2027年国际学生：A$57,540／48 学分（通常为一年全日制课程量）；并非总学费，费用每年可能变化。",
+    "is_demo": false,
+    "source_kind": "official_checked",
+    "deadline": null,
+    "deadline_url": "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true",
+    "cost_url": "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true",
+    "verified_at": "2026-11-10",
+    "intake": "官网列有二月和七月入学；具体批次与国际生申请截止时间待核实"
+  },
+  {
+    "id": "monash-cyber-overview",
+    "school": "Monash University",
+    "name": "Master of Cybersecurity · C6002",
+    "region": "海外",
+    "direction": "网络安全",
+    "degree": "硕士",
+    "study_modes": [
+      "全日制"
+    ],
+    "requirements": "官网列一年半或两年全日制课程，取决于既有学历；国际生入学、语言和校区条件须核对官网。",
+    "cost": "国际生2027年学费待核实；请切换官网国际生视图。",
+    "is_demo": false,
+    "source_kind": "official_checked",
+    "deadline": null,
+    "deadline_url": "https://www.monash.edu/study/courses/find-a-course/cybersecurity-c6002",
+    "cost_url": null,
+    "verified_at": "2026-11-10",
+    "intake": "官网列有二月和七月入学；具体批次与国际生申请截止时间待核实"
   }
 ]

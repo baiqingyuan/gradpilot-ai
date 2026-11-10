@@ -1,5 +1,8 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ {key:'monash-ai',title:'莫纳什大学 · 人工智能硕士',scope:'2027 年国际生每 48 学分费用；申请截止时间待核实',url:'https://www.monash.edu/study/courses/find-a-course/artificial-intelligence-c6007?international=true',date:'2026-11-10',method:'人工核验官网；未自动监测，费用非总费用'},
+ {key:'monash-data',title:'莫纳什大学 · 数据科学硕士',scope:'2027 年国际生每 48 学分费用；申请截止时间待核实',url:'https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true',date:'2026-11-10',method:'人工核验官网；未自动监测，费用非总费用'},
+ {key:'monash-cyber',title:'莫纳什大学 · 网络安全硕士',scope:'项目概览；2027 年国际生费用及申请截止时间待核实',url:'https://www.monash.edu/study/courses/find-a-course/cybersecurity-c6002',date:'2026-11-10',method:'人工核验官网；未自动监测，国际生页面访问暂不稳定'},
  {key:'sdu-recommend',title:'山东大学 · 计算机学院推免硕士',scope:'2027 年预报名通知；2 条硕士专业，青岛培养',url:'https://www.cs.sdu.edu.cn/info/1068/6891.htm',date:'2026-11-10',method:'人工核验官网；配置每周检测，状态展示需数据库迁移及实际任务运行，后续批次须另查'},
  {key:'ustb-recommend',title:'北京科技大学 · 计算机与通信工程学院推免硕士',scope:'2027 年预报名通知；2 条计算机相关硕士专业',url:'https://scce.ustb.edu.cn/info/1111/3831.htm',date:'2026-11-10',method:'人工核验官网；配置每周检测，状态展示需数据库迁移及实际任务运行，通信类不在当前聚焦范围'},
  {key:'gzhu-recommend',title:'广州大学 · 计算机科学与网络工程学院推免硕士',scope:'2027 年接收细则；6 条计算机相关全日制硕士专业',url:'https://jsj.gzhu.edu.cn/info/1252/6643.htm',date:'2026-11-10',method:'人工核验官网；配置每周检测，状态展示需数据库迁移及实际任务运行，其他专业请查原文'},

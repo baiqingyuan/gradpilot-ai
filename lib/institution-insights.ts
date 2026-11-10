@@ -1,6 +1,7 @@
 type Entry={title:string;url:string;checked:string};
 const checked='2026-11-06';
 const sources:Record<string,Entry[]>={
+ 'Monash University':[{title:'人工智能硕士（国际生）',url:'https://www.monash.edu/study/courses/find-a-course/artificial-intelligence-c6007?international=true',checked:'2026-11-10'},{title:'数据科学硕士（国际生）',url:'https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true',checked:'2026-11-10'},{title:'网络安全硕士',url:'https://www.monash.edu/study/courses/find-a-course/cybersecurity-c6002',checked:'2026-11-10'}],
  '山东大学':[{title:'计算机学院2027年推免预报名',url:'https://www.cs.sdu.edu.cn/info/1068/6891.htm',checked:'2026-11-10'}],
  '北京科技大学':[{title:'计算机与通信工程学院2027年推免预报名',url:'https://scce.ustb.edu.cn/info/1111/3831.htm',checked:'2026-11-10'}],
  '广州大学':[{title:'计算机科学与网络工程学院2027年推免实施细则',url:'https://jsj.gzhu.edu.cn/info/1252/6643.htm',checked:'2026-11-10'}],

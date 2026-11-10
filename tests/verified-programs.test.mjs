@@ -62,3 +62,9 @@ test('five new domestic sources preserve masters scope and conditional pre-regis
  assert.match(programs.find(p=>p.id==='ncepu-cs-recommend-2027-085410').requirements,/不接收跨一级学科/);
  assert.ok(!programs.some(p=>p.id==='ncepu-cs-recommend-2027-0811J1'));
 });
+test('Monash international fees are annual study-load estimates rather than totals',()=>{
+ const ai=programs.find(p=>p.id==='monash-ai-2027'),data=programs.find(p=>p.id==='monash-data-2027'),cyber=programs.find(p=>p.id==='monash-cyber-overview');
+ for(const p of [ai,data,cyber]){assert.equal(p.school,'Monash University');assert.equal(p.deadline,null);assert.match(p.intake,/截止时间待核实/);assert.equal(new URL(p.deadline_url).hostname,'www.monash.edu')}
+ assert.match(ai.cost,/2027年国际学生.*60,040.*48 学分/);assert.match(data.cost,/2027年国际学生.*57,540.*48 学分/);
+ assert.match(ai.cost,/并非总学费/);assert.match(data.cost,/并非总学费/);assert.match(cyber.cost,/待核实/);assert.equal(cyber.cost_url,null);
+});

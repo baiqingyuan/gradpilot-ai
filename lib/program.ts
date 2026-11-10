@@ -27,6 +27,7 @@ const schoolChineseAliases:Record<string,string>={
  'University of Melbourne':'墨尔本大学',
  'University of Sydney':'悉尼大学',
  'University of New South Wales':'新南威尔士大学 UNSW',
+ 'Monash University':'莫纳什大学',
  'University of Oxford':'牛津大学',
  'Carnegie Mellon University':'卡内基梅隆大学',
  'Stanford University':'斯坦福大学',
@@ -46,6 +47,6 @@ const schoolCountries:Record<string,string>={
  'University College London':'英国','University of Toronto':'加拿大',
  'University of Oxford':'英国','Carnegie Mellon University':'美国','Stanford University':'美国',
  'National University of Singapore':'新加坡','University of Melbourne':'澳大利亚',
- 'University of Sydney':'澳大利亚','University of New South Wales':'澳大利亚',
+ 'University of Sydney':'澳大利亚','University of New South Wales':'澳大利亚','Monash University':'澳大利亚',
 };
 export function programCountry(p:Program){return schoolCountries[p.school]||'未标注'}
