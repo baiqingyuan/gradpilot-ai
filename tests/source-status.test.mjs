@@ -15,7 +15,7 @@ test('missing, failed, old and unmonitored sources do not claim freshness',()=>{
  assert.match(exports.describeSourceStatus('cmu-mscs-fall2027','2026-11-10',{status:'unavailable',sources:[]},now),/不可用/);
  assert.match(exports.describeSourceStatus('cmu-mscs-fall2027','2026-11-10',{status:'ready',sources:[{...row,last_status:'error'}]},now),/未成功/);
  assert.match(exports.describeSourceStatus('cmu-mscs-fall2027','2026-11-10',{status:'ready',sources:[{...row,last_checked:'2026-11-01T00:00:00Z'}]},now),/超过 48 小时/);
- assert.match(exports.describeSourceStatus('oxford-msc-acs-2027','2026-11-10',{status:'ready',sources:[]},now),/未配置/);
+ assert.match(exports.describeSourceStatus('oxford-msc-acs-2027','2026-11-10',{status:'ready',sources:[]},now),/暂无可展示/);
 });
 test('public status removes unknown keys and extra fields',()=>{
  const rows=exports.sanitizeSourceRows([{...row,digest:'secret',detail:'private'},{...row,source_key:'unknown'}]);

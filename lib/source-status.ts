@@ -19,7 +19,7 @@ export function monitoredKeys(id:string):string[]{
  return map[id]||[];
 }
 export function describeSourceStatus(id:string,verifiedAt:string|undefined,data:SourceStatusData,now=Date.now()):string{
- const wanted=monitoredKeys(id);if(!wanted.length)return '此来源暂未配置自动检测，请查阅官网。';
+ const wanted=monitoredKeys(id);if(!wanted.length)return '此来源暂无可展示的自动检测状态，请查阅官网。';
  if(data.status==='loading')return '正在读取来源检测状态…';
  if(data.status!=='ready')return '来源检测状态暂不可用，请查阅官网。';
  const rows=wanted.map(key=>data.sources.find(r=>r.source_key===key));

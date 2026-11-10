@@ -1,5 +1,6 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ {key:'sjtu-masters',title:'上海交通大学 · 校本部推免硕士专业',scope:'2027 年校本部推免目录；112 条院系与专业组合、262 条方向记录',url:'https://yzb.sjtu.edu.cn/post/3773',date:'2026-11-10',method:'随网站发布的目录快照；不代表统考资格，变化后需人工核验'},
  {key:'nju-masters',title:'南京大学 · 硕士专业',scope:'2027 年目录；171 条院系和专业组合',url:'https://yzb.nju.edu.cn/e7/17/c47862a845591/page.htm',date:'2026-11-07',method:'随网站发布的目录快照；检测变化后需人工核验'},
  {key:'hit-masters',title:'哈尔滨工业大学 · 统考硕士专业',scope:'2027 年统考目录；99 条院系和专业组合、312 条方向记录',url:'https://yzb.hit.edu.cn/2026/0924/c22272a401989/page.htm',date:'2026-11-07',method:'随网站发布的统考目录快照；不代表推免资格'},
  {key:'oxford-acs',title:'牛津大学 · 高级计算机科学硕士',scope:'2027–28 学年费用与最终申请截止日期',url:'https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science',date:'2026-11-10',method:'人工核验官网；当前不支持自动监测'},

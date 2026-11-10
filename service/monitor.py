@@ -20,6 +20,7 @@ USER_AGENT = 'GradPilotMonitor/1.0 (+https://github.com/baiqingyuan/gradpilot-ai
 SOURCES = (
  ('scu-jwc', '四川大学教务处通知', 'https://jwc.scu.edu.cn/tzgg.htm'),
  ('thu-recommendation', '清华研究生推免栏目', 'https://yz.tsinghua.edu.cn/zsxx/sszs/tjms.htm'),
+ ('sjtu-recommend-2027', '上海交大2027校本部硕士推免目录', 'https://yzb.sjtu.edu.cn/post/3773'),
  ('nju-masters-catalog', '南京大学硕士招生目录栏目', 'https://yzb.nju.edu.cn/47862/list.htm'),
  ('nju-masters-2027-pdf', '南京大学2027硕士招生目录文件', 'https://yzb.nju.edu.cn/_upload/article/files/ca/9c/e07f9a8d44fdbde04eee166daf24/3459d4b1-0014-49b8-8ef6-f0ceef74b9d1.pdf'),
  ('hit-masters-2027-page', '哈工大2027统考硕士目录页面', 'https://yzb.hit.edu.cn/2026/0924/c22272a401989/page.htm'),
