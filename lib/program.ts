@@ -1,5 +1,5 @@
 export type ProgramDirection={code:string;name:string;study_mode:string;note?:string};
-export type Program={id:string;school:string;name:string;region:string;direction:string;directions?:ProgramDirection[];degree:string;cost:string;requirement:string;isDemo?:boolean;sourceKind?:string;deadline?:string;deadlineNote?:string;deadlineUrl?:string;costUrl?:string;verifiedAt?:string;intake?:string};
+export type Program={id:string;school:string;name:string;region:string;direction:string;directions?:ProgramDirection[];studyModes?:string[];degree:string;cost:string;requirement:string;scopeFiltered?:boolean;isDemo?:boolean;sourceKind?:string;deadline?:string;deadlineNote?:string;deadlineUrl?:string;costUrl?:string;verifiedAt?:string;intake?:string};
 export function programText(p:Program){return [p.name,p.direction,...(p.directions||[]).map(x=>[x.name,x.note||''].join(' '))].join(' ')}
 /** Match a direction and mode on the same row when both filters are selected. */
 export function matchesProgramFilters(p:Program,direction:string,mode:string):boolean{
@@ -9,7 +9,7 @@ export function matchesProgramFilters(p:Program,direction:string,mode:string):bo
  const rows=direction==='全部'||(matchesTop&&!namedRows.length)?allDirections:namedRows;
  if(direction!=='全部'&&!matchesTop&&!namedRows.length)return false;
  if(mode==='全部')return true;
- if(!rows.length)return mode==='未标注';
+ if(!rows.length){const modes=p.studyModes||[];return mode==='未标注'?modes.length===0:modes.includes(mode)}
  return rows.some(row=>mode==='未标注'?!row.study_mode:row.study_mode===mode);
 }
 export function programDirections(programs:Program[]):string[]{
@@ -22,6 +22,8 @@ export function deadlineMayHavePassed(deadline:string|null|undefined,now=Date.no
  return Number.isFinite(at)&&new Date(at).toISOString().slice(0,10)===deadline&&now>=at+48*60*60*1000;
 }
 const schoolChineseAliases:Record<string,string>={
+ 'University College London':'伦敦大学学院 UCL',
+ 'University of Toronto':'多伦多大学',
  'University of Melbourne':'墨尔本大学',
  'University of Sydney':'悉尼大学',
  'University of New South Wales':'新南威尔士大学 UNSW',
@@ -41,6 +43,7 @@ export function verificationMayBeStale(verifiedAt:string|null|undefined,now=Date
 /** Only vetted school names are mapped; unlisted schools stay explicitly unlabelled. */
 const schoolCountries:Record<string,string>={
  '南京大学':'中国内地','哈尔滨工业大学':'中国内地','上海交通大学':'中国内地','北京交通大学':'中国内地','大连理工大学':'中国内地','北京师范大学':'中国内地',
+ 'University College London':'英国','University of Toronto':'加拿大',
  'University of Oxford':'英国','Carnegie Mellon University':'美国','Stanford University':'美国',
  'National University of Singapore':'新加坡','University of Melbourne':'澳大利亚',
  'University of Sydney':'澳大利亚','University of New South Wales':'澳大利亚',

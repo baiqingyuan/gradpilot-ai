@@ -30,3 +30,9 @@ test('domestic 2027 entries preserve enrolment mode, intake and conditional dire
  assert.match(cs.directions.find(x=>x.code==='06').note,/仅招收统考生/);
  assert.match(ai.directions.find(x=>x.code==='02').note,/仅招收推免生/);
 });
+test('new UCL and Toronto programs preserve eligibility, conditional deadlines and fee year',()=>{
+ const ml=programs.find(x=>x.id==='ucl-ml-2027'),cs=programs.find(x=>x.id==='ucl-conversion-cs-2027'),tor=programs.find(x=>x.id==='utoronto-mscac-fall2027');
+ for(const p of [ml,cs]){assert.equal(p.deadline,'2027-03-22');assert.match(p.deadline_note,/需签证/);assert.match(p.cost,/2027–28/);assert.match(p.requirements,/开放与关闭状态/);assert.equal(p.study_modes[0],'全日制')}
+ assert.match(cs.requirements,/非计算机/);assert.match(cs.deadline_note,/10:00/);assert.match(ml.deadline_note,/17:00/);
+ assert.equal(tor.deadline,'2026-12-01');assert.match(tor.deadline_note,/东部时间23:59/);assert.match(tor.cost,/待核实/);
+});

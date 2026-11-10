@@ -46,3 +46,11 @@ test('filter options include official directions without treating remarks as dir
  const dirs=exports.programDirections([{direction:'人工智能',directions:[{name:'机器学习',study_mode:'全日制',note:'仅统考'}]},{direction:'人工智能',directions:[]}]);
  assert.equal(dirs.length,2);assert.ok(dirs.includes('人工智能'));assert.ok(dirs.includes('机器学习'));assert.ok(!dirs.includes('仅统考'));
 });
+test('program-level study modes are used without inventing direction rows',()=>{
+ const p={direction:'机器学习',studyModes:['全日制'],directions:[]};
+ assert.equal(exports.matchesProgramFilters(p,'机器学习','全日制'),true);
+ assert.equal(exports.matchesProgramFilters(p,'机器学习','非全日制'),false);
+ assert.equal(exports.matchesProgramFilters(p,'全部','未标注'),false);
+ assert.equal(exports.programCountry({school:'University College London'}),'英国');
+ assert.equal(exports.programCountry({school:'University of Toronto'}),'加拿大');
+});

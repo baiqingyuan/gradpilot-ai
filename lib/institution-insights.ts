@@ -16,6 +16,8 @@ const sources:Record<string,Entry[]>={
  '哈尔滨工业大学':[{title:'计算学部教师名录',url:'https://cs.hit.edu.cn/jsml/list.htm',checked:'2026-11-10'},{title:'2027年统考硕士招生目录',url:'https://yzb.hit.edu.cn/2026/0924/c22272a401989/page.htm',checked:'2026-11-07'}],
  '中国科学技术大学':[{title:'硕士招生简章目录',url:'https://yz.ustc.edu.cn/column/179',checked:'2026-11-07'}],
  '清华大学':[{title:'2027年硕士推免招生专业目录',url:'https://yzbm.tsinghua.edu.cn/publish/s01/s0103/detail/996743a2-3adb-4416-ac66-1e272055e0ae/1',checked:'2026-11-07'},{title:'研究生推免招生栏目',url:'https://yz.tsinghua.edu.cn/zsxx/sszs/tjms.htm',checked},{title:'计算机系师资目录（2020年）',url:'https://www.cs.tsinghua.edu.cn/szzk/jzgml.htm',checked}],
+ 'University College London':[{title:'机器学习 MSc 2027',url:'https://www.ucl.ac.uk/study/prospective-students/graduate/courses/machine-learning-msc',checked:'2026-11-10'},{title:'计算机科学 MSc（跨专业）2027',url:'https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc',checked:'2026-11-10'}],
+ 'University of Toronto':[{title:'MScAC 2027 申请',url:'https://mscac.utoronto.ca/apply/',checked:'2026-11-10'}],
  'University of Oxford':[{title:'高级计算机科学硕士项目',url:'https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science',checked},{title:'计算机系教师目录',url:'https://www.cs.ox.ac.uk/people/faculty.html',checked}],
  'Carnegie Mellon University':[{title:'计算机科学硕士申请',url:'https://csd.cs.cmu.edu/academics/masters/admissions',checked},{title:'计算机学院硕士项目目录',url:'https://www.cs.cmu.edu/education/masters/',checked}],
  'National University of Singapore':[{title:'计算硕士申请信息',url:'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/',checked},{title:'计算硕士费用',url:'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/',checked}],

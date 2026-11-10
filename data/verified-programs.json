@@ -268,5 +268,68 @@
     "verified_at": "2026-11-10",
     "intake": "2027年硕士推免，学院公布的当年资料",
     "source_kind": "official_checked"
+  },
+  {
+    "region": "海外",
+    "degree": "硕士",
+    "study_modes": [
+      "全日制"
+    ],
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "id": "ucl-ml-2027",
+    "school": "University College London",
+    "name": "Machine Learning MSc · 2027年入学",
+    "direction": "机器学习",
+    "requirements": "要求高定量背景及相应数学基础，官网列举计算机科学等相关专业；具体资格请核实。官网同页出现开放与关闭状态，当前申请状态请直接向学校核实。",
+    "cost": "2027–28全日制：国际生每年£44,400，英国学生每年£21,500；其他费用另计。",
+    "deadline": "2027-03-22",
+    "deadline_note": "需签证者：英国时间17:00；无需签证者为2027年8月27日17:00，申请状态须核实",
+    "deadline_url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/machine-learning-msc",
+    "cost_url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/machine-learning-msc",
+    "intake": "2027年9月入学"
+  },
+  {
+    "region": "海外",
+    "degree": "硕士",
+    "study_modes": [
+      "全日制"
+    ],
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "id": "ucl-conversion-cs-2027",
+    "school": "University College London",
+    "name": "Computer Science MSc · 跨专业项目（限非计算机背景）",
+    "direction": "计算机科学",
+    "requirements": "官网要求非计算机科学或信息技术专业背景，并列明人工智能、机器学习、软件工程等子领域；计算机相关本科生需核实是否符合资格。官网同页出现开放与关闭状态，当前申请状态请直接向学校核实。",
+    "cost": "2027–28全日制：国际生每年£44,400，英国学生每年£21,500；其他费用另计。",
+    "deadline": "2027-03-22",
+    "deadline_note": "需签证者：英国时间17:00；无需签证者为2027年8月27日10:00，申请状态须核实",
+    "deadline_url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc",
+    "cost_url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc",
+    "intake": "2027年9月入学"
+  },
+  {
+    "region": "海外",
+    "degree": "硕士",
+    "study_modes": [
+      "全日制"
+    ],
+    "is_demo": false,
+    "verified_at": "2026-11-10",
+    "source_kind": "official_checked",
+    "id": "utoronto-mscac-fall2027",
+    "school": "University of Toronto",
+    "name": "Master of Science in Applied Computing (MScAC) · 2027年秋季入学",
+    "direction": "应用计算",
+    "requirements": "项目设不同方向，计算机科学方向要求相关本科背景；申请条件、成绩与语言要求请核对官网。",
+    "cost": "2027年入学学费待核实；官网列出的2026年费用不适用于此处。",
+    "deadline": "2026-12-01",
+    "deadline_note": "北美东部时间23:59；适用2027年秋季入学",
+    "deadline_url": "https://mscac.utoronto.ca/apply/",
+    "cost_url": null,
+    "intake": "2027年秋季入学；全日制，项目时长16个月"
   }
 ]

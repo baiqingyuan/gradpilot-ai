@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { config } from '@/lib/admin';
+import {focusProgram} from '@/lib/focus';
 import bnuCatalogue from '@/data/bnu-masters-2027.json';
 import njuCatalogue from '@/data/nju-masters-2027.json';
 import hitCatalogue from '@/data/hit-masters-2027-exam.json';
@@ -34,13 +35,14 @@ const cataloguePrograms=[
   verified_at:hitCatalogue.retrieved_at,intake:'2027 年统考硕士招生目录',source_kind:'catalogue_snapshot',
  })),
 ];
+const focusedCatalogue=cataloguePrograms.map(p=>focusProgram(p)).filter(p=>p!==null);
 export async function GET(){
  const c=config();
- if(!c)return NextResponse.json({status:'partial',programs:cataloguePrograms},{headers:{'Cache-Control':'no-store'}});
+ if(!c)return NextResponse.json({status:'partial',programs:focusedCatalogue},{headers:{'Cache-Control':'no-store'}});
  try{
   const result=await fetch(`${c.url}/rest/v1/programs?select=id,school,name,region,direction,degree,requirements,cost,is_demo,deadline,deadline_url,cost_url,verified_at,intake&published=eq.true&order=school`,{headers:{apikey:c.key},cache:'no-store',signal:AbortSignal.timeout(8000)});
   if(!result.ok)throw new Error('database request failed');
   const programs=await result.json();if(!Array.isArray(programs))throw new Error('invalid response');
-  return NextResponse.json({status:'connected',programs:[...programs,...cataloguePrograms]},{headers:{'Cache-Control':'no-store'}});
- }catch{return NextResponse.json({status:'partial',programs:cataloguePrograms},{headers:{'Cache-Control':'no-store'}})}
+  return NextResponse.json({status:'connected',programs:[...programs.map(p=>focusProgram(p)).filter(p=>p!==null),...focusedCatalogue]},{headers:{'Cache-Control':'no-store'}});
+ }catch{return NextResponse.json({status:'partial',programs:focusedCatalogue},{headers:{'Cache-Control':'no-store'}})}
 }
