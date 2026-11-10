@@ -30,3 +30,19 @@ test('program country filter maps verified institutions and leaves others unlabe
  assert.equal(exports.programCountry({school:'Unknown University'}),'未标注');
  assert.ok(exports.programSearchText({school:'University of New South Wales',name:'MIT',direction:''}).includes('新南威尔士大学'));
 });
+test('direction and study mode filters match the same official direction',()=>{
+ const p={direction:'',directions:[{name:'教育管理',study_mode:'非全日制'},{name:'数学教育',study_mode:'全日制'}]};
+ assert.equal(exports.matchesProgramFilters(p,'教育管理','非全日制'),true);
+ assert.equal(exports.matchesProgramFilters(p,'教育管理','全日制'),false);
+ assert.equal(exports.matchesProgramFilters({...p,direction:'教育管理'},'教育管理','全日制'),false);
+ assert.equal(exports.matchesProgramFilters(p,'全部','全日制'),true);
+ assert.equal(exports.matchesProgramFilters(p,'全部','未标注'),false);
+ assert.equal(exports.matchesProgramFilters({direction:'计算机',directions:[]},'计算机','未标注'),true);
+ assert.equal(exports.matchesProgramFilters({direction:'计算机',directions:[]},'计算机','全日制'),false);
+ assert.equal(exports.matchesProgramFilters({direction:'',directions:[{name:'甲',study_mode:''}]},'甲','未标注'),true);
+ assert.equal(exports.matchesProgramFilters(p,'不存在','全部'),false);
+});
+test('filter options include official directions without treating remarks as directions',()=>{
+ const dirs=exports.programDirections([{direction:'人工智能',directions:[{name:'机器学习',study_mode:'全日制',note:'仅统考'}]},{direction:'人工智能',directions:[]}]);
+ assert.equal(dirs.length,2);assert.ok(dirs.includes('人工智能'));assert.ok(dirs.includes('机器学习'));assert.ok(!dirs.includes('仅统考'));
+});

@@ -1,6 +1,20 @@
 export type ProgramDirection={code:string;name:string;study_mode:string;note?:string};
 export type Program={id:string;school:string;name:string;region:string;direction:string;directions?:ProgramDirection[];degree:string;cost:string;requirement:string;isDemo?:boolean;sourceKind?:string;deadline?:string;deadlineNote?:string;deadlineUrl?:string;costUrl?:string;verifiedAt?:string;intake?:string};
 export function programText(p:Program){return [p.name,p.direction,...(p.directions||[]).map(x=>[x.name,x.note||''].join(' '))].join(' ')}
+/** Match a direction and mode on the same row when both filters are selected. */
+export function matchesProgramFilters(p:Program,direction:string,mode:string):boolean{
+ const allDirections=p.directions||[];
+ const namedRows=direction==='全部'?allDirections:allDirections.filter(d=>d.name===direction);
+ const matchesTop=direction!=='全部'&&p.direction===direction;
+ const rows=direction==='全部'||(matchesTop&&!namedRows.length)?allDirections:namedRows;
+ if(direction!=='全部'&&!matchesTop&&!namedRows.length)return false;
+ if(mode==='全部')return true;
+ if(!rows.length)return mode==='未标注';
+ return rows.some(row=>mode==='未标注'?!row.study_mode:row.study_mode===mode);
+}
+export function programDirections(programs:Program[]):string[]{
+ return Array.from(new Set(programs.flatMap(p=>[p.direction,...(p.directions||[]).map(d=>d.name)]).filter(Boolean))).sort((a,b)=>a.localeCompare(b,'zh-CN'));
+}
 /** Wait 48 hours past the date's UTC start before warning, to avoid assuming a time zone. */
 export function deadlineMayHavePassed(deadline:string|null|undefined,now=Date.now()):boolean{
  if(!deadline||!/^\d{4}-\d{2}-\d{2}$/.test(deadline))return false;
