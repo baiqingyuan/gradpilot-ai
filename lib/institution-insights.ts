@@ -1,6 +1,11 @@
 type Entry={title:string;url:string;checked:string};
 const checked='2026-11-06';
 const sources:Record<string,Entry[]>={
+ '山东大学':[{title:'计算机学院2027年推免预报名',url:'https://www.cs.sdu.edu.cn/info/1068/6891.htm',checked:'2026-11-10'}],
+ '北京科技大学':[{title:'计算机与通信工程学院2027年推免预报名',url:'https://scce.ustb.edu.cn/info/1111/3831.htm',checked:'2026-11-10'}],
+ '广州大学':[{title:'计算机科学与网络工程学院2027年推免实施细则',url:'https://jsj.gzhu.edu.cn/info/1252/6643.htm',checked:'2026-11-10'}],
+ '华北电力大学':[{title:'控制与计算机工程学院2027年推免办法',url:'https://cce.ncepu.edu.cn/yjspy/zsxx1/c56b69f16b674eae8dd18c86ffbef384.htm',checked:'2026-11-10'}],
+ '西南大学':[{title:'计算机与信息科学学院2027年推免复试细则',url:'https://cis.swu.edu.cn/info/1145/5999.htm',checked:'2026-11-10'}],
  '四川大学':[{title:'人工智能学院教授名录（部分）',url:'https://ai.scu.edu.cn/szdw1/js_j_.htm',checked:'2026-11-07'},{title:'研究生招生网',url:'https://yz.scu.edu.cn/home/index',checked},{title:'硕士专业目录',url:'https://yz.scu.edu.cn/sszyml',checked},{title:'教务处推免栏目',url:'https://jwc.scu.edu.cn/jxgl/tmyjs.htm',checked}],
  '北京大学':[{title:'计算机学院研究生招生',url:'https://cs.pku.edu.cn/zsxx/yjszs.htm',checked},{title:'计算机学院师资目录（部分）',url:'https://cs.pku.edu.cn/szdw/jyxl/amz/ALL/6.htm',checked}],
  '东南大学':[{title:'2027年硕士考试招生专业目录',url:'https://gsas.seu.edu.cn/ssmlcx2027/pages/index.html',checked:'2026-11-10'},{title:'硕士招生通知栏目',url:'https://yzb.seu.edu.cn/6676/list.htm',checked:'2026-11-10'}],

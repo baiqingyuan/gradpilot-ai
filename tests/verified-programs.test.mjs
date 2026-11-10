@@ -46,3 +46,19 @@ test('SYSU, Nankai and Hainan 2027 entries distinguish masters, notices and fee 
  for(const p of nk){assert.equal(p.deadline,'2026-09-12');assert.match(p.deadline_note,/预报名/)}
  for(const p of hn){assert.equal(p.deadline,null);assert.equal(p.directions.length,3);assert.ok(p.directions.every(x=>x.study_mode==='全日制'))}
 });
+test('five new domestic sources preserve masters scope and conditional pre-registration deadlines',()=>{
+ const expectations={
+  'sdu-cs':[2,'2026-09-11','www.cs.sdu.edu.cn'],
+  'ustb-cs':[2,'2026-08-30','scce.ustb.edu.cn'],
+  'gzhu-cs':[6,null,'jsj.gzhu.edu.cn'],
+  'ncepu-cs':[6,'2026-09-16','cce.ncepu.edu.cn'],
+  'swu-cs':[3,null,'cis.swu.edu.cn'],
+ };
+ for(const [prefix,[count,deadline,host]] of Object.entries(expectations)){
+  const found=programs.filter(p=>p.id.startsWith(`${prefix}-recommend-2027-`));assert.equal(found.length,count);
+  for(const p of found){assert.equal(p.degree,'硕士');assert.equal(p.deadline,deadline);assert.equal(new URL(p.deadline_url).hostname,host);assert.match(p.intake,/2027.*推免/);assert.equal(p.cost,'待核实');if(deadline)assert.match(p.deadline_note,/预/)}
+ }
+ for(const p of programs.filter(p=>/^(gzhu|ncepu)-cs-recommend-2027-/.test(p.id)))assert.deepEqual(p.study_modes,['全日制']);
+ assert.match(programs.find(p=>p.id==='ncepu-cs-recommend-2027-085410').requirements,/不接收跨一级学科/);
+ assert.ok(!programs.some(p=>p.id==='ncepu-cs-recommend-2027-0811J1'));
+});
