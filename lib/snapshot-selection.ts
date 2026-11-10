@@ -1,0 +1,25 @@
+/** Choose the freshest valid snapshot for each explicitly configured official source. */
+export type SnapshotEntry={name:string;profile_url:string;direction:string;role:string};
+export type SourceSnapshot={source_key:string;source_url:string;entries:SnapshotEntry[];retrieved_at:string};
+function validSnapshot(value:unknown,expected:Record<string,string>,now:number):value is SourceSnapshot{
+ if(!value||typeof value!=='object')return false;
+ const s=value as Record<string,unknown>;
+ if(typeof s.source_key!=='string'||typeof s.source_url!=='string'||expected[s.source_key]!==s.source_url||typeof s.retrieved_at!=='string'||!Array.isArray(s.entries)||!s.entries.length||s.entries.length>5000)return false;
+ const timestamp=Date.parse(s.retrieved_at);
+ if(!Number.isFinite(timestamp)||timestamp>now+5*60*1000)return false;
+ return s.entries.every((entry:unknown)=>{
+  if(!entry||typeof entry!=='object')return false;
+  const e=entry as Record<string,unknown>;
+  if(typeof e.name!=='string'||!e.name.trim()||typeof e.profile_url!=='string'||typeof e.direction!=='string'||typeof e.role!=='string')return false;
+  try{const u=new URL(e.profile_url);return u.protocol==='https:'&&!u.username&&!u.password}catch{return false}
+ });
+}
+export function chooseNewestSnapshots(seed:SourceSnapshot[],incoming:unknown[],expected:Record<string,string>,now=Date.now()):SourceSnapshot[]{
+ const chosen=new Map<string,SourceSnapshot>();
+ for(const item of [...seed,...incoming]){
+  if(!validSnapshot(item,expected,now))continue;
+  const old=chosen.get(item.source_key);
+  if(!old||Date.parse(item.retrieved_at)>Date.parse(old.retrieved_at))chosen.set(item.source_key,item);
+ }
+ return [...chosen.values()];
+}

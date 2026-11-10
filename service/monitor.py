@@ -30,6 +30,8 @@ SOURCES = (
  ('cmu-mscs-admissions', 'CMU 计算机科学硕士招生', 'https://csd.cs.cmu.edu/academics/masters/admissions'),
  ('stanford-cs-deadlines', '斯坦福计算机研究生申请日期', 'https://www.cs.stanford.edu/admissions-graduate-application-deadlines'),
  ('sydney-mcs', '悉尼大学计算机科学硕士项目', 'https://www.sydney.edu.au/courses/courses/pc/master-of-computer-science.html'),
+ ('seu-graduate-notices', '东南大学硕士招生栏目', 'https://yzb.seu.edu.cn/6676/list.htm'),
+ ('uestc-graduate-notices', '电子科技大学研招重要通知栏目', 'https://yz.uestc.edu.cn/index/zytz.htm'),
 )
 MAX_BYTES = 1024 * 1024
 TIMEOUT = 15
