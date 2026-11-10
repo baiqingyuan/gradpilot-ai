@@ -18,15 +18,15 @@ test('Australian programs do not invent international deadlines or prices',()=>{
   const p=programs.find(x=>x.id===id);assert.ok(p);assert.equal(p.deadline,null);assert.match(p.cost,/待核实/);assert.equal(new URL(p.deadline_url).protocol,'https:');
  }
 });
-test('domestic 2027 entries preserve enrolment mode, intake and conditional directions',()=>{
+test('domestic 2027 entries preserve enrolment mode, intake and conditional directions',async()=>{
  const bj=programs.filter(x=>x.id.startsWith('bjtu-cs-recommend-2027-'));
  const dl=programs.filter(x=>x.id.startsWith('dlut-cs-recommend-2027-'));
- const bn=programs.filter(x=>x.id.startsWith('bnu-ai-masters-2027-'));
+ const bn=JSON.parse(await readFile('data/bnu-masters-2027.json','utf8')).entries.filter(x=>x.id.startsWith('bnu-ai-masters-2027-'));
  assert.equal(bj.length,4);assert.equal(dl.length,4);assert.equal(bn.length,4);
  for(const p of [...bj,...dl]){assert.equal(p.degree,'硕士');assert.match(p.intake,/2027.*推免/);assert.match(p.cost,/待核实/);assert.equal(new URL(p.deadline_url).protocol,'https:')}
  for(const p of bj){assert.equal(p.deadline,'2026-09-11');assert.match(p.deadline_note,/预报名/)}
  for(const p of dl)assert.equal(p.deadline,null);
  const cs=bn.find(x=>x.id.endsWith('081200'));const ai=bn.find(x=>x.id.endsWith('085410'));
- assert.match(cs.directions.find(x=>x.code==='06').name,/仅招收统考生/);
- assert.match(ai.directions.find(x=>x.code==='02').name,/仅招收推免生/);
+ assert.match(cs.directions.find(x=>x.code==='06').note,/仅招收统考生/);
+ assert.match(ai.directions.find(x=>x.code==='02').note,/仅招收推免生/);
 });

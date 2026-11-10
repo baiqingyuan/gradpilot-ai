@@ -1,6 +1,6 @@
-export type ProgramDirection={code:string;name:string;study_mode:string};
+export type ProgramDirection={code:string;name:string;study_mode:string;note?:string};
 export type Program={id:string;school:string;name:string;region:string;direction:string;directions?:ProgramDirection[];degree:string;cost:string;requirement:string;isDemo?:boolean;sourceKind?:string;deadline?:string;deadlineNote?:string;deadlineUrl?:string;costUrl?:string;verifiedAt?:string;intake?:string};
-export function programText(p:Program){return [p.name,p.direction,...(p.directions||[]).map(x=>x.name)].join(' ')}
+export function programText(p:Program){return [p.name,p.direction,...(p.directions||[]).map(x=>[x.name,x.note||''].join(' '))].join(' ')}
 /** Wait 48 hours past the date's UTC start before warning, to avoid assuming a time zone. */
 export function deadlineMayHavePassed(deadline:string|null|undefined,now=Date.now()):boolean{
  if(!deadline||!/^\d{4}-\d{2}-\d{2}$/.test(deadline))return false;

@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { config } from '@/lib/admin';
+import bnuCatalogue from '@/data/bnu-masters-2027.json';
 import njuCatalogue from '@/data/nju-masters-2027.json';
 import hitCatalogue from '@/data/hit-masters-2027-exam.json';
 import sjtuCatalogue from '@/data/sjtu-masters-2027-recommend.json';
@@ -7,6 +8,13 @@ import verifiedPrograms from '@/data/verified-programs.json';
 export const dynamic='force-dynamic';
 const cataloguePrograms=[
  ...verifiedPrograms,
+ ...bnuCatalogue.entries.map(entry=>({
+  id:entry.id,school:bnuCatalogue.school,name:`${entry.department} · ${entry.name}（${entry.code}）`,
+  region:'国内',direction:'',directions:entry.directions,degree:'硕士',
+  requirements:['2027年硕士目录；推免、统考及专项适用范围请核对官网。',entry.department_note?`院系备注：${entry.department_note}`:'',entry.note?`专业备注：${entry.note}`:''].filter(Boolean).join(' '),
+  cost:'待核实',is_demo:false,deadline:null,deadline_url:entry.source_url,cost_url:null,
+  verified_at:bnuCatalogue.retrieved_at,intake:'2027 年硕士招生目录',source_kind:'catalogue_snapshot',
+ })),
  ...njuCatalogue.entries.map(entry=>({
   id:entry.id,school:njuCatalogue.school,name:`${entry.department} · ${entry.name}（${entry.code}）`,
   region:'国内',direction:'',degree:'硕士',requirements:'招生方式、报考资格及材料要求请核对该年度招生章程与目录。',
