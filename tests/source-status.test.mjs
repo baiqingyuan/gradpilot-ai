@@ -1,0 +1,33 @@
+import {readFile} from 'node:fs/promises';
+import {test} from 'node:test';
+import {strict as assert} from 'node:assert';
+import ts from 'typescript';
+import vm from 'node:vm';
+const code=ts.transpileModule(await readFile('lib/source-status.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
+const exports={};vm.runInNewContext(code,{exports,Date,Number,Set,Array});
+const now=Date.parse('2026-11-10T08:00:00Z');
+const row={source_key:'cmu-mscs-admissions',last_checked:'2026-11-10T06:00:00Z',last_status:'unchanged',last_changed:'2026-11-09T06:00:00Z'};
+test('a previous change remains visible after later unchanged checks',()=>{
+ const data={status:'ready',sources:[{...row,last_changed:'2026-11-10T01:00:00Z'}]};
+ assert.match(exports.describeSourceStatus('cmu-mscs-fall2027','2026-11-10',data,now),/检测到变化/);
+});
+test('missing, failed, old and unmonitored sources do not claim freshness',()=>{
+ assert.match(exports.describeSourceStatus('cmu-mscs-fall2027','2026-11-10',{status:'unavailable',sources:[]},now),/不可用/);
+ assert.match(exports.describeSourceStatus('cmu-mscs-fall2027','2026-11-10',{status:'ready',sources:[{...row,last_status:'error'}]},now),/未成功/);
+ assert.match(exports.describeSourceStatus('cmu-mscs-fall2027','2026-11-10',{status:'ready',sources:[{...row,last_checked:'2026-11-01T00:00:00Z'}]},now),/超过 48 小时/);
+ assert.match(exports.describeSourceStatus('oxford-msc-acs-2027','2026-11-10',{status:'ready',sources:[]},now),/未配置/);
+});
+test('public status removes unknown keys and extra fields',()=>{
+ const rows=exports.sanitizeSourceRows([{...row,digest:'secret',detail:'private'},{...row,source_key:'unknown'}]);
+ assert.equal(rows.length,1);assert.equal(rows[0].source_key,row.source_key);assert.equal(rows[0].digest,undefined);assert.equal(rows[0].detail,undefined);
+});
+test('a change on the Beijing verification date remains visible even if a source fails',()=>{
+ const data={status:'ready',sources:[{...row,last_changed:'2026-11-09T16:30:00Z',last_status:'error'}]};
+ const text=exports.describeSourceStatus('cmu-mscs-fall2027','2026-11-10',data,now);
+ assert.match(text,/检测到变化/);assert.match(text,/检测未成功/);
+});
+test('a changed known source is not hidden by a missing second source',()=>{
+ const data={status:'ready',sources:[{...row,source_key:'nus-mcomp-fees',last_changed:'2026-11-10T01:00:00Z'}]};
+ const text=exports.describeSourceStatus('nus-mcomp-general-aug2027','2026-11-10',data,now);
+ assert.match(text,/检测到变化/);assert.match(text,/检测未成功/);
+});
