@@ -6,16 +6,17 @@
     "region": "海外",
     "direction": "计算机",
     "degree": "硕士",
-    "requirements": "申请资格与材料请查阅项目官网；截止日期的具体时间及适用时区请向学校确认。",
+    "requirements": "官网说明 General Track 适合非计算机学位背景申请者；要求良好的荣誉学士学位或同等学历，并提交适用的 GRE/GMAT 与英语考试成绩，具体门槛及适用情况请查看入学要求官网。",
     "cost": "学费 S$76,409（含 9% GST，最多 52 学分）；申请费 S$109，另有学生杂费等，具体以官网为准。",
     "is_demo": false,
     "deadline": "2027-01-31",
     "deadline_url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/",
     "cost_url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/",
-    "verified_at": "2026-11-10",
+    "verified_at": "2026-11-13T09:33:58.881062+00:00",
     "intake": "2027年8月入学（AY2027/2028 第一学期）",
     "source_kind": "official_checked",
-    "deadline_note": "官网未列具体截止时间或时区，请向学校确认"
+    "deadline_note": "官网未列具体截止时间或时区，请向学校确认",
+    "requirements_url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/admissions/"
   },
   {
     "id": "oxford-msc-acs-2027",

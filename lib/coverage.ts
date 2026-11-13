@@ -28,7 +28,7 @@ export const sourceCoverage=[
  {key:'melbourne-mcs',title:'墨尔本大学 · 计算机科学硕士',scope:'项目概览；国际生截止日期与学费待核实',url:'https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/',date:'2026-11-10',method:'人工核验官网；自动访问规则暂不可验证'},
  {key:'sydney-mcs',title:'悉尼大学 · 计算机科学硕士',scope:'项目概览；国际生截止日期与学费待核实',url:'https://www.sydney.edu.au/courses/courses/pc/master-of-computer-science.html',date:'2026-11-10',method:'人工核验官网；已配置页面变动检测'},
  {key:'unsw-mit',title:'新南威尔士大学 · 信息技术硕士',scope:'项目概览；2027 年国际生截止日期与学费待核实',url:'https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International',date:'2026-11-10',method:'人工核验官网；自动访问尚不稳定'},
- {key:'nus-mcomp',title:'新加坡国立大学 · MComp General Track',scope:'2027 年 8 月入学的申请截止日期与学费；其他批次须另查',url:'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/',date:'2026-11-10',method:'人工核验项目官网；页面变化后需重新核验'},
+ {key:'nus-mcomp',title:'新加坡国立大学 · MComp General Track',scope:'2027 年 8 月入学的申请截止日期与学费；2026-11-13 已复核，并补充非计算机背景适用说明',url:'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/',date:'2026-11-10',method:'人工核验项目官网；页面变化后需重新核验'},
  {key:'hit-faculty',title:'哈尔滨工业大学 · 计算学部教师目录',scope:'官网快照 246 条单位与姓名记录；聚焦视图不展示编辑部 2 条，另有 1 条姓名不完整未收录，可能存在跨单位重复',url:'https://cs.hit.edu.cn/jsml/list.htm',date:'2026-11-10',method:'配置每周更新；仅提供官网名录链接，实际运行状态以后台为准'},
  {key:'nankai-cs-associate',title:'南开大学 · 计算机学院副教授与副研究员',scope:'官网 44 条，聚焦视图收录 43 条；42 条有方向，3 条仅提供名录链接',url:'https://cc.nankai.edu.cn/fjswfyjy/list.htm',date:'2026-11-10',method:'配置每周更新；实际运行状态以后台为准'},
  {key:'nankai-cs-professors',title:'南开大学 · 计算机学院教授与研究员',scope:'初始快照 47 条；46 条提取官网方向，其余待核实',url:'https://cc.nankai.edu.cn/13250/list.htm',date:'2026-11-10',method:'配置每周更新；实际运行状态以后台为准'},

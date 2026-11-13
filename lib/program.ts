@@ -1,5 +1,5 @@
 export type ProgramDirection={code:string;name:string;study_mode:string;note?:string};
-export type Program={id:string;school:string;name:string;region:string;direction:string;directions?:ProgramDirection[];studyModes?:string[];degree:string;cost:string;requirement:string;scopeFiltered?:boolean;isDemo?:boolean;sourceKind?:string;deadline?:string;deadlineNote?:string;deadlineUrl?:string;costUrl?:string;verifiedAt?:string;intake?:string};
+export type Program={id:string;school:string;name:string;region:string;direction:string;directions?:ProgramDirection[];studyModes?:string[];degree:string;cost:string;requirement:string;requirementUrl?:string;scopeFiltered?:boolean;isDemo?:boolean;sourceKind?:string;deadline?:string;deadlineNote?:string;deadlineUrl?:string;costUrl?:string;verifiedAt?:string;intake?:string};
 export function programText(p:Program){return [p.name,p.direction,...(p.directions||[]).map(x=>[x.name,x.note||''].join(' '))].join(' ')}
 /** Match a direction and mode on the same row when both filters are selected. */
 export function matchesProgramFilters(p:Program,direction:string,mode:string):boolean{
