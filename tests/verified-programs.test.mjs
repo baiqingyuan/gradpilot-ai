@@ -68,3 +68,15 @@ test('Monash international fees are annual study-load estimates rather than tota
  assert.match(ai.cost,/2027年国际学生.*60,040.*48 学分/);assert.match(data.cost,/2027年国际学生.*57,540.*48 学分/);
  assert.match(ai.cost,/并非总学费/);assert.match(data.cost,/并非总学费/);assert.match(cyber.cost,/待核实/);assert.equal(cyber.cost_url,null);
 });
+test('manual review evidence links to the programme sources and names its field scope',async()=>{
+ const reviews=JSON.parse(await readFile('data/source-reviews.json','utf8'));
+ assert.equal(new Set(reviews.map(r=>r.program_id+'|'+r.reviewed_at)).size,reviews.length);
+ for(const r of reviews){
+  const p=programs.find(p=>p.id===r.program_id);assert.ok(p);assert.ok(r.checked_fields.length&&r.summary&&r.source_urls.length);
+  assert.ok(Number.isFinite(Date.parse(r.reviewed_at)));assert.ok(Date.parse(r.reviewed_at)<=Date.parse(p.verified_at));
+  for(const url of r.source_urls){assert.equal(new URL(url).protocol,'https:');assert.ok([p.deadline_url,p.cost_url,p.requirements_url].includes(url));}
+ }
+ const cmu=programs.find(p=>p.id==='cmu-mscs-fall2027');
+ assert.match(cmu.requirements,/2026年11月18日15:00 EST/);assert.match(cmu.requirements,/GRE 为强烈建议/);
+ assert.match(cmu.cost,/US\$80.*11月18日之后 US\$100/);assert.match(cmu.cost,/学费待核实/);
+});

@@ -1,0 +1,43 @@
+[
+  {
+    "program_id": "nus-mcomp-general-aug2027",
+    "reviewed_at": "2026-11-13T09:33:58.881062+00:00",
+    "checked_fields": [
+      "申请截止日期",
+      "学费及适用入学批次",
+      "适用背景"
+    ],
+    "summary": "核对的截止日期和学费与已展示资料一致，补充适合非计算机背景的说明。",
+    "source_urls": [
+      "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/",
+      "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/",
+      "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/admissions/"
+    ]
+  },
+  {
+    "program_id": "cmu-mscs-fall2027",
+    "reviewed_at": "2026-11-13T09:38:27.748210+00:00",
+    "checked_fields": [
+      "最终申请截止日期与时区",
+      "提前申请日期",
+      "申请费",
+      "GRE说明"
+    ],
+    "summary": "最终截止日期与现有记录一致；补充提前申请日期、分阶段申请费及GRE说明，学费仍待核实。",
+    "source_urls": [
+      "https://csd.cs.cmu.edu/academics/masters/admissions"
+    ]
+  },
+  {
+    "program_id": "stanford-mscs-autumn2027",
+    "reviewed_at": "2026-11-13T09:38:27.748210+00:00",
+    "checked_fields": [
+      "普通硕士申请截止日期",
+      "适用申请类型"
+    ],
+    "summary": "普通硕士申请表的截止日期与现有记录一致；表格未注明具体截止时间及入学年份，继续保留待核实说明。",
+    "source_urls": [
+      "https://www.cs.stanford.edu/admissions-graduate-application-deadlines"
+    ]
+  }
+]
