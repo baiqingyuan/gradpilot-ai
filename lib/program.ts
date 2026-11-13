@@ -1,5 +1,19 @@
 export type ProgramDirection={code:string;name:string;study_mode:string;note?:string};
-export type Program={id:string;school:string;name:string;region:string;direction:string;directions?:ProgramDirection[];studyModes?:string[];degree:string;cost:string;requirement:string;requirementUrl?:string;scopeFiltered?:boolean;isDemo?:boolean;sourceKind?:string;deadline?:string;deadlineNote?:string;deadlineUrl?:string;costUrl?:string;verifiedAt?:string;intake?:string};
+export type ProgramKeyDate={label:string;date:string;note:string};
+/** Only explicit calendar dates are shown; unversioned month/day text stays in notes. */
+export function programKeyDates(value:unknown):ProgramKeyDate[]{
+ if(!Array.isArray(value))return [];
+ const rows:ProgramKeyDate[]=[];const seen=new Set<string>();
+ for(const row of value.slice(0,20)){
+  if(!row||typeof row!=='object'||typeof row.label!=='string'||!row.label.trim()||row.label.length>100||typeof row.date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(row.date))continue;
+  const at=Date.parse(row.date+'T00:00:00Z');
+  if(!Number.isFinite(at)||new Date(at).toISOString().slice(0,10)!==row.date||(row.note!==undefined&&(typeof row.note!=='string'||row.note.length>500)))continue;
+  const key=row.label+'|'+row.date;if(seen.has(key))continue;seen.add(key);
+  rows.push({label:row.label,date:row.date,note:row.note||''});
+ }
+ return rows.sort((a,b)=>a.date.localeCompare(b.date));
+}
+export type Program={id:string;school:string;name:string;region:string;direction:string;directions?:ProgramDirection[];studyModes?:string[];keyDates?:ProgramKeyDate[];degree:string;cost:string;requirement:string;requirementUrl?:string;scopeFiltered?:boolean;isDemo?:boolean;sourceKind?:string;deadline?:string;deadlineNote?:string;deadlineUrl?:string;costUrl?:string;verifiedAt?:string;intake?:string};
 export function programText(p:Program){return [p.name,p.direction,...(p.directions||[]).map(x=>[x.name,x.note||''].join(' '))].join(' ')}
 /** Match a direction and mode on the same row when both filters are selected. */
 export function matchesProgramFilters(p:Program,direction:string,mode:string):boolean{
@@ -22,6 +36,8 @@ export function deadlineMayHavePassed(deadline:string|null|undefined,now=Date.no
  return Number.isFinite(at)&&new Date(at).toISOString().slice(0,10)===deadline&&now>=at+48*60*60*1000;
 }
 const schoolChineseAliases:Record<string,string>={
+ 'University of Manchester':'曼彻斯特大学 曼大',
+ 'University of Bristol':'布里斯托大学',
  'Purdue University West Lafayette':'普渡大学西拉法叶校区',
  'University of Illinois Urbana-Champaign':'伊利诺伊大学厄巴纳香槟分校 UIUC',
  'Cornell University':'康奈尔大学',
@@ -49,6 +65,7 @@ export function verificationMayBeStale(verifiedAt:string|null|undefined,now=Date
 }
 /** Only vetted school names are mapped; unlisted schools stay explicitly unlabelled. */
 const schoolCountries:Record<string,string>={
+ 'University of Manchester':'英国','University of Bristol':'英国',
  'Purdue University West Lafayette':'美国',
  'University of Illinois Urbana-Champaign':'美国',
  'Cornell University':'美国',

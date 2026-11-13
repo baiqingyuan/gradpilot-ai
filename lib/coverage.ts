@@ -1,5 +1,7 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ {key:'manchester-acs',title:'曼彻斯特大学 · 高级计算机科学硕士',scope:'2027年四轮申请节点与国际生/本地生费用；之后仅视余位考虑',url:'https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/',date:'2026-11-13',method:'人工核验官网；未自动监测，课程可能提前满位'},
+ {key:'bristol-human-ai',title:'布里斯托大学 · Human-Centred AI转换硕士',scope:'2027年海外/本地申请日期与费用，面向非计算机背景',url:'https://www.bristol.ac.uk/study/postgraduate/taught/msc-human-centred-artificial-intelligence-conversion/',date:'2026-11-13',method:'人工核验官网；未自动监测，名额及适用资格须核实'},
  {key:'purdue-cs-program',title:'普渡大学西拉法叶 · CS MS',scope:'2027年秋季申请截止日期；学费待核实',url:'https://www.cs.purdue.edu/graduate/admission/steps.html',date:'2026-11-13',method:'人工核验官网；未配置自动监测，具体条件须核对原文'},
  {key:'illinois-cs-programs',title:'伊利诺伊大学厄巴纳香槟 · MS 与 MCS',scope:'两个不同硕士项目；截止月日未注明适用年份',url:'https://siebelschool.illinois.edu/admissions/graduate/application-deadlines',date:'2026-11-13',method:'人工核验官网；未配置自动监测，具体条件须核对原文'},
  {key:'cornell-meng-program',title:'康奈尔大学 Ithaca · CS MEng',scope:'概览显示2027年秋季开放；申请页截止月日未注明年份',url:'https://www.cs.cornell.edu/master-engineering-computer-science/apply',date:'2026-11-13',method:'人工核验官网；未配置自动监测，具体条件须核对原文'},

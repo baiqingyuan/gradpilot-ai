@@ -52,7 +52,19 @@
     "cost_url": null,
     "verified_at": "2026-11-13T09:38:27.748210+00:00",
     "intake": "秋季入学（官网未在该页面写明入学年份）",
-    "source_kind": "official_checked"
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "提前申请",
+        "date": "2026-11-18",
+        "note": "美国东部标准时间 EST 15:00。"
+      },
+      {
+        "label": "最终申请",
+        "date": "2026-12-09",
+        "note": "美国东部标准时间 EST 15:00。"
+      }
+    ]
   },
   {
     "id": "stanford-mscs-autumn2027",
@@ -1155,5 +1167,83 @@
     "verified_at": "2026-11-13T10:15:40.750945+00:00",
     "intake": "具体适用入学年份待确认",
     "source_kind": "official_checked"
+  },
+  {
+    "id": "manchester-acs-2027",
+    "school": "University of Manchester",
+    "name": "MSc Advanced Computer Science · 2027年入学",
+    "direction": "计算机科学",
+    "deadline": "2027-05-21",
+    "deadline_note": "第四轮申请节点；课程可能提前满位，之后申请仅视余位考虑；各轮日期见下方。",
+    "intake": "2027年入学；12个月全日制",
+    "requirements": "要求计算机学位及较强计算机基础，国际学历等效性与语言要求须对照官网；同系列课程只提交一个首选申请。",
+    "cost": "2027年全日制每年学费：国际生 £41,400；英国本地生 £17,600。费用身份与其他支出请核对官网。",
+    "deadline_url": "https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/",
+    "cost_url": "https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/",
+    "requirements_url": "https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/",
+    "key_dates": [
+      {
+        "label": "第一轮申请",
+        "date": "2026-11-06",
+        "note": "官网计划于2027-01-08前给出结果；可能转入后续轮次。"
+      },
+      {
+        "label": "第二轮申请",
+        "date": "2027-01-01",
+        "note": "官网计划于2027-03-05前给出结果；可能转入后续轮次。"
+      },
+      {
+        "label": "第三轮申请",
+        "date": "2027-02-26",
+        "note": "官网计划于2027-04-30前给出结果；可能转入后续轮次。"
+      },
+      {
+        "label": "第四轮申请",
+        "date": "2027-05-21",
+        "note": "官网计划于2027-06-18前给出结果；之后仅视余位考虑申请。"
+      }
+    ],
+    "region": "海外",
+    "degree": "硕士",
+    "study_modes": [
+      "全日制"
+    ],
+    "is_demo": false,
+    "source_kind": "official_checked",
+    "verified_at": "2026-11-13T10:21:25.316407+00:00"
+  },
+  {
+    "id": "bristol-human-ai-conversion-2027",
+    "school": "University of Bristol",
+    "name": "MSc Human-Centred Artificial Intelligence (Conversion) · 2027年入学",
+    "direction": "人工智能、人机交互",
+    "deadline": "2027-08-12",
+    "deadline_note": "海外申请者日期；名额可能提前满位，未列具体时刻或时区。",
+    "intake": "2027年9月；一年全日制",
+    "requirements": "面向非计算机背景的人工智能转换课程；官网接受任意学科背景的合格学位，国际学历等效性与英语要求请核对原文。",
+    "cost": "官网2027年全日制每年学费：Overseas £35,300；Home £19,100。具体费用身份与其他支出请核对官网。",
+    "deadline_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-human-centred-artificial-intelligence-conversion/",
+    "cost_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-human-centred-artificial-intelligence-conversion/",
+    "requirements_url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-human-centred-artificial-intelligence-conversion/",
+    "key_dates": [
+      {
+        "label": "海外申请者",
+        "date": "2027-08-12",
+        "note": "可能提前满位；具体时刻和时区请向学校确认。"
+      },
+      {
+        "label": "英国本地申请者",
+        "date": "2027-09-09",
+        "note": "仅适用于 Home 申请者，可能提前满位。"
+      }
+    ],
+    "region": "海外",
+    "degree": "硕士",
+    "study_modes": [
+      "全日制"
+    ],
+    "is_demo": false,
+    "source_kind": "official_checked",
+    "verified_at": "2026-11-13T10:21:25.316407+00:00"
   }
 ]

@@ -87,3 +87,10 @@ test('new US records distinguish dated intakes and unversioned recurring deadlin
  assert.match(programs.find(p=>p.id==='illinois-mcs-urbana-overview').requirements,/不包括 Chicago、Online/);
  assert.match(programs.find(p=>p.id==='ucla-mscs-overview').requirements,/已持计算机或相近专业硕士/);
 });
+test('UK 2027 records preserve stages, fee categories and conversion background',()=>{
+ const man=programs.find(p=>p.id==='manchester-acs-2027'),bri=programs.find(p=>p.id==='bristol-human-ai-conversion-2027');
+ assert.deepEqual(man.key_dates.map(d=>d.date),['2026-11-06','2027-01-01','2027-02-26','2027-05-21']);assert.match(man.deadline_note,/第四轮.*余位/);
+ assert.match(man.cost,/2027.*国际生 £41,400.*英国本地生 £17,600/);
+ assert.equal(bri.deadline,'2027-08-12');assert.match(bri.deadline_note,/海外申请者/);assert.match(bri.requirements,/非计算机背景/);
+ assert.match(bri.cost,/Overseas £35,300.*Home £19,100/);assert.equal(bri.key_dates[1].date,'2027-09-09');
+});

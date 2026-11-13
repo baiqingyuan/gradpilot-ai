@@ -1,6 +1,8 @@
 type Entry={title:string;url:string;checked:string};
 const checked='2026-11-06';
 const sources:Record<string,Entry[]>={
+ 'University of Manchester':[{title:'高级计算机科学硕士2027申请与费用',url:'https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/',checked:'2026-11-13'}],
+ 'University of Bristol':[{title:'Human-Centred AI转换硕士2027',url:'https://www.bristol.ac.uk/study/postgraduate/taught/msc-human-centred-artificial-intelligence-conversion/',checked:'2026-11-13'}],
  'Purdue University West Lafayette':[{title:'普渡大学计算机研究生申请步骤',url:'https://www.cs.purdue.edu/graduate/admission/steps.html',checked:'2026-11-13'}],
  'University of Illinois Urbana-Champaign':[{title:'计算机研究生项目分类及申请日期',url:'https://siebelschool.illinois.edu/admissions/graduate/application-deadlines',checked:'2026-11-13'}],
  'Cornell University':[{title:'Ithaca 计算机 MEng 申请要求',url:'https://www.cs.cornell.edu/master-engineering-computer-science/apply',checked:'2026-11-13'}],
