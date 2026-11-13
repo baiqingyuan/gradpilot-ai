@@ -80,3 +80,10 @@ test('manual review evidence links to the programme sources and names its field 
  assert.match(cmu.requirements,/2026年11月18日15:00 EST/);assert.match(cmu.requirements,/GRE 为强烈建议/);
  assert.match(cmu.cost,/US\$80.*11月18日之后 US\$100/);assert.match(cmu.cost,/学费待核实/);
 });
+test('new US records distinguish dated intakes and unversioned recurring deadlines',()=>{
+ const purdue=programs.find(p=>p.id==='purdue-mscs-fall2027');assert.equal(purdue.deadline,'2026-12-01');assert.match(purdue.intake,/2027年秋季.*West Lafayette/);
+ const ids=['illinois-mscs-overview','illinois-mcs-urbana-overview','cornell-meng-ithaca-fall2027','ucla-mscs-overview','utaustin-mscs-overview'];
+ for(const id of ids){const p=programs.find(p=>p.id===id);assert.ok(p);assert.equal(p.deadline,null);assert.match(p.deadline_note,/未.*年份/);assert.match(p.cost,/待核实/);assert.equal(new URL(p.deadline_url).protocol,'https:')}
+ assert.match(programs.find(p=>p.id==='illinois-mcs-urbana-overview').requirements,/不包括 Chicago、Online/);
+ assert.match(programs.find(p=>p.id==='ucla-mscs-overview').requirements,/已持计算机或相近专业硕士/);
+});

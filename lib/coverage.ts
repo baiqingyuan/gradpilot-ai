@@ -1,5 +1,11 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ {key:'purdue-cs-program',title:'普渡大学西拉法叶 · CS MS',scope:'2027年秋季申请截止日期；学费待核实',url:'https://www.cs.purdue.edu/graduate/admission/steps.html',date:'2026-11-13',method:'人工核验官网；未配置自动监测，具体条件须核对原文'},
+ {key:'illinois-cs-programs',title:'伊利诺伊大学厄巴纳香槟 · MS 与 MCS',scope:'两个不同硕士项目；截止月日未注明适用年份',url:'https://siebelschool.illinois.edu/admissions/graduate/application-deadlines',date:'2026-11-13',method:'人工核验官网；未配置自动监测，具体条件须核对原文'},
+ {key:'cornell-meng-program',title:'康奈尔大学 Ithaca · CS MEng',scope:'概览显示2027年秋季开放；申请页截止月日未注明年份',url:'https://www.cs.cornell.edu/master-engineering-computer-science/apply',date:'2026-11-13',method:'人工核验官网；未配置自动监测，具体条件须核对原文'},
+ {key:'ucla-mscs-program',title:'加利福尼亚大学洛杉矶 · CS MS',scope:'项目及截止月日说明；适用年份待确认',url:'https://www.cs.ucla.edu/graduate-requirements/',date:'2026-11-13',method:'人工核验官网；未配置自动监测，具体条件须核对原文'},
+ {key:'utaustin-mscs-program',title:'得克萨斯大学奥斯汀 · CS MS',scope:'申请与推荐信分别列截止月日；适用年份待确认',url:'https://www.cs.utexas.edu/graduate/apply',date:'2026-11-13',method:'人工核验官网；未配置自动监测，具体条件须核对原文'},
+
  {key:'dlut-cs-roster',title:'大连理工大学 · 计算机学院教师名录',scope:'初始快照 47 条，按官网三个研究所分组；仅提供学院目录链接，研究方向待核实',url:'https://cs.dlut.edu.cn/szdw/jsml.htm',date:'2026-11-13',method:'配置每周更新；采用已核对的空白分隔和固定人数，变化时须人工适配；实际运行待核实'},
  {key:'xidian-supervisors-entry',title:'西安电子科技大学 · 计算机学院导师目录入口',scope:'仅核验官网入口，尚未采集导师名单',url:'https://cs.xidian.edu.cn/szdw/dsjs.htm',date:'2026-11-13',method:'当前采集环境无法验证访问规则，未自动采集'},
  {key:'seu-faculty-by-research',title:'东南大学 · 教师按研究方向目录',scope:'初始快照 143 条，保留六个官网研究方向分组；3 条个人链接回退目录，同名不同主页分别保留',url:'https://cse.seu.edu.cn/49356/list.htm',date:'2026-11-13',method:'配置每周更新；分组、数量、链接异常则中止，实际任务运行待核实'},

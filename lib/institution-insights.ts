@@ -1,6 +1,12 @@
 type Entry={title:string;url:string;checked:string};
 const checked='2026-11-06';
 const sources:Record<string,Entry[]>={
+ 'Purdue University West Lafayette':[{title:'普渡大学计算机研究生申请步骤',url:'https://www.cs.purdue.edu/graduate/admission/steps.html',checked:'2026-11-13'}],
+ 'University of Illinois Urbana-Champaign':[{title:'计算机研究生项目分类及申请日期',url:'https://siebelschool.illinois.edu/admissions/graduate/application-deadlines',checked:'2026-11-13'}],
+ 'Cornell University':[{title:'Ithaca 计算机 MEng 申请要求',url:'https://www.cs.cornell.edu/master-engineering-computer-science/apply',checked:'2026-11-13'}],
+ 'University of California, Los Angeles':[{title:'计算机 MS/PhD 申请要求',url:'https://www.cs.ucla.edu/graduate-requirements/',checked:'2026-11-13'}],
+ 'The University of Texas at Austin':[{title:'计算机研究生申请说明',url:'https://www.cs.utexas.edu/graduate/apply',checked:'2026-11-13'}],
+
  'Monash University':[{title:'人工智能硕士（国际生）',url:'https://www.monash.edu/study/courses/find-a-course/artificial-intelligence-c6007?international=true',checked:'2026-11-10'},{title:'数据科学硕士（国际生）',url:'https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true',checked:'2026-11-10'},{title:'网络安全硕士',url:'https://www.monash.edu/study/courses/find-a-course/cybersecurity-c6002',checked:'2026-11-10'}],
  '山东大学':[{title:'计算机学院2027年推免预报名',url:'https://www.cs.sdu.edu.cn/info/1068/6891.htm',checked:'2026-11-10'}],
  '北京科技大学':[{title:'计算机与通信工程学院2027年推免预报名',url:'https://scce.ustb.edu.cn/info/1111/3831.htm',checked:'2026-11-10'}],
