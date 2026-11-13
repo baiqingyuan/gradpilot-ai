@@ -1,5 +1,7 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ ...([['js','教授',21,19],['fjs','副教授',22,21],['zljs','助理教授',9,5]] as const).map(([path,title,count,fields])=>({key:`xmu-cs-${path}`,title:`厦门大学 · 计算机系${title}目录`,scope:`初始快照 ${count} 条，其中 ${fields} 条含明确标注研究方向；其他方向待核实`,url:`https://cs.xmu.edu.cn/szll/${path}.htm`,date:'2026-11-13',method:'配置每周更新；任务实际运行待核实，非当年招生名单'})),
+ {key:'cmu-faculty-entry',title:'卡内基梅隆 · 计算机系研究型教师目录入口',scope:'仅核验官网目录入口，未采集教师列表；不覆盖计算机学院全部院系',url:'https://csd.cs.cmu.edu/people/research-tenure-faculty',date:'2026-11-13',method:'采集环境无法完成访问规则检查，暂未自动更新'},
  {key:'monash-ai',title:'莫纳什大学 · 人工智能硕士',scope:'2027 年国际生每 48 学分费用；申请截止时间待核实',url:'https://www.monash.edu/study/courses/find-a-course/artificial-intelligence-c6007?international=true',date:'2026-11-10',method:'人工核验官网；未自动监测，费用非总费用'},
  {key:'monash-data',title:'莫纳什大学 · 数据科学硕士',scope:'2027 年国际生每 48 学分费用；申请截止时间待核实',url:'https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true',date:'2026-11-10',method:'人工核验官网；未自动监测，费用非总费用'},
  {key:'monash-cyber',title:'莫纳什大学 · 网络安全硕士',scope:'项目概览；2027 年国际生费用及申请截止时间待核实',url:'https://www.monash.edu/study/courses/find-a-course/cybersecurity-c6002',date:'2026-11-10',method:'人工核验官网；未自动监测，国际生页面访问暂不稳定'},

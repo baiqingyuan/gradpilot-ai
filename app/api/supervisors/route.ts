@@ -1,3 +1,6 @@
+import xmuJs from '@/data/xmu-cs-js.json';
+import xmuFjs from '@/data/xmu-cs-fjs.json';
+import xmuZljs from '@/data/xmu-cs-zljs.json';
 import {NextResponse} from 'next/server';
 import {config} from '@/lib/admin';
 import {inspectSnapshotSelection,type SourceSnapshot} from '@/lib/snapshot-selection';
@@ -27,6 +30,7 @@ import sduFyjy from '@/data/sdu-cs-fyjy.json';
 export const dynamic='force-dynamic';
 type Snapshot=SourceSnapshot;
 const specs:Record<string,{school:string;department:string;major:string;kind:'supervisor'|'faculty'}>={
+ ...Object.fromEntries(['js','fjs','zljs'].map(c=>['xmu-cs-'+c,{school:'厦门大学',department:'计算机科学与技术系',major:'',kind:'faculty' as const}])),
  'pku-cs-supervisors':{school:'北京大学',department:'计算机学院',major:'计算机科学与技术',kind:'supervisor'},
  'hust-cs-highlights':{school:'华中科技大学',department:'计算机科学与技术学院',major:'',kind:'faculty'},
  ...Object.fromEntries(['js','fjs','zljs','yjy','fyjy'].map(c=>['sdu-cs-'+c,{school:'山东大学',department:'计算机科学与技术学院',major:'',kind:'faculty' as const}])),
@@ -48,7 +52,7 @@ const specs:Record<string,{school:string;department:string;major:string;kind:'su
  'buaa-cs-faculty-v2':{school:'北京航空航天大学',department:'计算机学院',major:'',kind:'faculty'},
  'cambridge-cs-faculty':{school:'University of Cambridge',department:'Department of Computer Science and Technology',major:'',kind:'faculty'},
 };
-const seeds=[sduJs,sduFjs,sduZljs,sduYjy,sduFyjy,hustSeed,nankaiAssociateSeed,nankaiSeed,ecnuSeed,hit0Seed,hit1Seed,hit2Seed,hit3Seed,hit4Seed,shuSeed,scuSeed,ustcSeed,ustcAssociateSeed,njuSeed,njuAssociateSeed,oxfordSeed,buaaSeed,cambridgeSeed];
+const seeds=[xmuJs,xmuFjs,xmuZljs,sduJs,sduFjs,sduZljs,sduYjy,sduFyjy,hustSeed,nankaiAssociateSeed,nankaiSeed,ecnuSeed,hit0Seed,hit1Seed,hit2Seed,hit3Seed,hit4Seed,shuSeed,scuSeed,ustcSeed,ustcAssociateSeed,njuSeed,njuAssociateSeed,oxfordSeed,buaaSeed,cambridgeSeed];
 const expectedSources:Record<string,string>={...Object.fromEntries(seeds.map(s=>[s.source_key,s.source_url])),'pku-cs-supervisors':'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm'};
 function toRecords(snapshots:Snapshot[]){return snapshots.flatMap(snapshot=>{
  const spec=specs[snapshot.source_key];if(!spec||!Array.isArray(snapshot.entries))return [];

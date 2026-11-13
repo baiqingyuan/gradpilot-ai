@@ -1,0 +1,70 @@
+{
+  "source_key": "xmu-cs-zljs",
+  "source_url": "https://cs.xmu.edu.cn/szll/zljs.htm",
+  "retrieved_at": "2026-11-13T09:44:59.023856+00:00",
+  "entries": [
+    {
+      "name": "高俊龙",
+      "profile_url": "https://informatics.xmu.edu.cn/info/1435/44380.htm",
+      "direction": "多模态大模型、图像视频编码、图像视频生成、计算机视觉等机器学习前沿领域",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "黄华勋",
+      "profile_url": "https://informatics.xmu.edu.cn/info/1435/38619.htm",
+      "direction": "软件安全，程序分析，软件工程",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "黄晓阳",
+      "profile_url": "https://informatics.xmu.edu.cn/info/1435/25469.htm",
+      "direction": "医学图像处理、生物信息建模、虚拟手术、移动医疗应用",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "李晓东",
+      "profile_url": "https://faculty.xmu.edu.cn/xdli",
+      "direction": "数据科学和大模型",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "吕熠娜",
+      "profile_url": "https://informatics.xmu.edu.cn/info/1435/42919.htm",
+      "direction": "",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "苏强",
+      "profile_url": "https://faculty.xmu.edu.cn/suqiang/zh_CN/index.htm",
+      "direction": "",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "姚岚天",
+      "profile_url": "https://cs.xmu.edu.cn/info/1011/2940.htm",
+      "direction": "",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "张亚超",
+      "profile_url": "https://faculty.xmu.edu.cn/yachaozhang/zh_CN/index.htm",
+      "direction": "",
+      "role": "",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "赵冲",
+      "profile_url": "https://informatics.xmu.edu.cn/info/1435/25519.htm",
+      "direction": "计算机图形学、计算机视觉、调和分析",
+      "role": "",
+      "source_group": "助理教授"
+    }
+  ]
+}

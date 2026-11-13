@@ -1,6 +1,8 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ ...[['js','教授'],['fjs','副教授'],['zljs','助理教授']].map(([path,title])=>({school:'厦门大学',title:`计算机系${title}目录`,url:`https://cs.xmu.edu.cn/szll/${path}.htm`,checked:'2026-11-13',scope:'职称分类名录，不等于当年招生名单'})),
+ {school:'Carnegie Mellon University',title:'计算机系 Research & Tenure Faculty',url:'https://csd.cs.cmu.edu/people/research-tenure-faculty',checked:'2026-11-13',scope:'仅提供官网入口；采集环境无法核对访问规则，未接入自动目录'},
  ...[['js','教授'],['fjs','副教授'],['zljs','助理教授'],['yjy','研究员'],['fyjy','副研究员']].map(([path,title])=>({school:'山东大学',title:`计算机学院${title}名录`,url:`https://www.cs.sdu.edu.cn/szdw1/${path}.htm`,checked:'2026-11-10',scope:'官网按职称分类，招生资格和当年名额须核实'})),
  {school:'华中科技大学',title:'计算机学院首页学者风采',url:'https://cs.hust.edu.cn/',checked:'2026-11-10',scope:'首页展示的部分教授，不代表完整师资或当年招生名单'},
  {school:'北京大学',title:'计算机学院导师信息',url:'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm',checked:'2026-11-07',scope:'计算机学院导师名单，具体周期须核实'},
