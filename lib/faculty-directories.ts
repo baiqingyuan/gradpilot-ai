@@ -1,6 +1,7 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ {school:'吉林大学',title:'计算机学院准聘长聘教师',url:'https://ccst.jlu.edu.cn/szdw/zpzpjs.htm',checked:'2026-11-13',scope:'仅该职称栏目，两页；不等于学院完整师资或当前招生名单'},
  ...[['js','教授'],['fjs','副教授'],['zljs','助理教授']].map(([path,title])=>({school:'厦门大学',title:`计算机系${title}目录`,url:`https://cs.xmu.edu.cn/szll/${path}.htm`,checked:'2026-11-13',scope:'职称分类名录，不等于当年招生名单'})),
  {school:'Carnegie Mellon University',title:'计算机系 Research & Tenure Faculty',url:'https://csd.cs.cmu.edu/people/research-tenure-faculty',checked:'2026-11-13',scope:'仅提供官网入口；采集环境无法核对访问规则，未接入自动目录'},
  ...[['js','教授'],['fjs','副教授'],['zljs','助理教授'],['yjy','研究员'],['fyjy','副研究员']].map(([path,title])=>({school:'山东大学',title:`计算机学院${title}名录`,url:`https://www.cs.sdu.edu.cn/szdw1/${path}.htm`,checked:'2026-11-10',scope:'官网按职称分类，招生资格和当年名额须核实'})),
