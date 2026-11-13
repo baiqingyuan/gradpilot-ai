@@ -1,3 +1,4 @@
+import type {FacultyCoverage} from './faculty-coverage';
 import {mentors} from './people';
 export type RawSupervisor={name:string;school:string;department:string;major:string;direction:string;listed_role:string;source_group?:string;profile_url:string;source_url:string;retrieved_at:string;kind?:'supervisor'|'faculty'};
 export type Person={id:string;name:string;school:string;department:string;major:string;fields:string[];sourceGroups?:string[];listings:{direction:string;role:string}[];source:string;listUrl?:string;checked:string;automatic:boolean;kind:'supervisor'|'faculty'|'manual'};
@@ -20,11 +21,11 @@ export function mergeSupervisors(automatic:Person[]):Person[]{
  return [...automatic,...mentors.filter(m=>!added.has(m.school+'|'+m.name)).map(m=>({...m,major:'',listings:[],automatic:false,kind:'manual' as const}))];
 }
 // Shares one request between the school detail and mentor page within a browser session.
-let pending:Promise<{status:string;people:Person[];warningSchools:string[]}>|null=null;
-let cached:{status:string;people:Person[];warningSchools:string[]}|null=null;
+let pending:Promise<{status:string;people:Person[];warningSchools:string[];coverage:FacultyCoverage[]}>|null=null;
+let cached:{status:string;people:Person[];warningSchools:string[];coverage:FacultyCoverage[]}|null=null;
 let expiresAt=0;
-export function loadSupervisors():Promise<{status:string;people:Person[];warningSchools:string[]}>{
+export function loadSupervisors():Promise<{status:string;people:Person[];warningSchools:string[];coverage:FacultyCoverage[]}>{
  if(cached&&Date.now()<expiresAt)return Promise.resolve(cached);
- if(!pending)pending=fetch('/api/supervisors').then(async r=>{if(!r.ok)throw Error();const data=await r.json();if(!Array.isArray(data.records))throw Error();const warningSchools=Array.isArray(data.warningSchools)?data.warningSchools.filter((x:unknown):x is string=>typeof x==='string'&&x.length<=100).slice(0,30):[];const result={status:data.status,people:groupSupervisors(data.records),warningSchools};cached=result;expiresAt=Date.now()+300000;return result}).finally(()=>{pending=null});
+ if(!pending)pending=fetch('/api/supervisors').then(async r=>{if(!r.ok)throw Error();const data=await r.json();if(!Array.isArray(data.records))throw Error();const warningSchools=Array.isArray(data.warningSchools)?data.warningSchools.filter((x:unknown):x is string=>typeof x==='string'&&x.length<=100).slice(0,30):[];const result={status:data.status,people:groupSupervisors(data.records),warningSchools,coverage:Array.isArray(data.coverage)?data.coverage as FacultyCoverage[]:[]};cached=result;expiresAt=Date.now()+300000;return result}).finally(()=>{pending=null});
  return pending;
 }

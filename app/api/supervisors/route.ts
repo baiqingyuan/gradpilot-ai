@@ -1,3 +1,4 @@
+import {facultyCoverage} from '@/lib/faculty-coverage';
 import xmuJs from '@/data/xmu-cs-js.json';
 import xmuFjs from '@/data/xmu-cs-fjs.json';
 import xmuZljs from '@/data/xmu-cs-zljs.json';
@@ -60,13 +61,13 @@ function toRecords(snapshots:Snapshot[]){return snapshots.flatMap(snapshot=>{
 })}
 export async function GET(){
  const c=config();
- if(!c)return NextResponse.json({status:'partial',records:toRecords(seeds)},{headers:{'Cache-Control':'no-store'}});
+ if(!c)return NextResponse.json({status:'partial',records:toRecords(seeds),coverage:facultyCoverage(seeds,seeds,specs)},{headers:{'Cache-Control':'no-store'}});
  try{
   const sourceKeys=Object.keys(expectedSources);
   const r=await fetch(`${c.url}/rest/v1/official_supervisor_snapshots?select=source_key,source_url,entries,retrieved_at&source_key=in.(${sourceKeys.join(',')})&limit=${sourceKeys.length}`,{headers:{apikey:c.key},next:{revalidate:3600},signal:AbortSignal.timeout(8000)});
   if(!r.ok)throw Error();const snapshots=await r.json();if(!Array.isArray(snapshots))throw Error();
   const selected=inspectSnapshotSelection(seeds,snapshots,expectedSources);
   const warningSchools=[...new Set(selected.rejectedKeys.map(key=>specs[key]?.school).filter(Boolean))];
-  return NextResponse.json({status:'connected',records:toRecords(selected.snapshots),warningSchools},{headers:{'Cache-Control':'public, max-age=300, s-maxage=3600'}});
- }catch{return NextResponse.json({status:'partial',records:toRecords(seeds)},{headers:{'Cache-Control':'no-store'}})}
+  return NextResponse.json({status:'connected',records:toRecords(selected.snapshots),coverage:facultyCoverage(selected.snapshots,seeds,specs,selected.rejectedKeys),warningSchools},{headers:{'Cache-Control':'public, max-age=300, s-maxage=3600'}});
+ }catch{return NextResponse.json({status:'partial',records:toRecords(seeds),coverage:facultyCoverage(seeds,seeds,specs)},{headers:{'Cache-Control':'no-store'}})}
 }

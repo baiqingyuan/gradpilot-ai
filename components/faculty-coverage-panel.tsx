@@ -1,0 +1,6 @@
+import type {FacultyCoverage} from '@/lib/faculty-coverage';
+import {facultyFreshnessWarning} from '@/lib/faculty-freshness';
+export default function FacultyCoveragePanel({sources,school,status}:{sources:FacultyCoverage[];school:string;status:string}){
+ const rows=sources.filter(s=>school==='全部'||s.school===school);
+ return <details className="card mb-5"><summary className="font-bold">已加载师资来源与时效（{rows.length} 个目录）</summary><p className="muted text-sm mt-3">统计当前实际加载的自动资料，条目可能跨目录重复；不包含人工整理记录。载入数据库快照不代表最近一次调度成功，采集时间也不代表当年有招生名额。</p>{status==='loading'?<p role="status">正在读取来源…</p>:!rows.length?<p className="muted">暂无可展示的来源状态，请查看官方师资目录。</p>:rows.map(s=><div className="detail-row" key={s.key}><b>{s.school} · {s.department}{s.groups.length?` · ${s.groups.join('、')}`:''}</b><span>{s.entries} 条目录记录，其中 {s.withDirections} 条含研究方向</span><span>{s.origin==='bundled'?'随网站发布的快照':'数据库快照'} · 采集于 {new Date(s.retrievedAt).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})}</span>{facultyFreshnessWarning(s.retrievedAt,true)&&<span role="status">{facultyFreshnessWarning(s.retrievedAt,true)}</span>}{s.rejectedUpdate&&<span role="status">部分较新更新未通过检查，当前保留其他可用资料。</span>}<a className="text-link" href={s.url} target="_blank" rel="noopener noreferrer">核对官网目录 ↗</a></div>)}</details>;
+}
