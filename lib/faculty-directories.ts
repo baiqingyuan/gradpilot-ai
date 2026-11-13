@@ -1,6 +1,8 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ {school:'大连理工大学',title:'计算机学院教师名录',url:'https://cs.dlut.edu.cn/szdw/jsml.htm',checked:'2026-11-13',scope:'按研究所列出姓名；个人主页、研究方向及招生情况待核实'},
+ {school:'西安电子科技大学',title:'计算机学院导师介绍',url:'https://cs.xidian.edu.cn/szdw/dsjs.htm',checked:'2026-11-13',scope:'仅提供官网入口；当前采集环境无法验证访问规则，未接入自动名单'},
  {school:'东南大学',title:'计算机相关学院教师按研究方向目录',url:'https://cse.seu.edu.cn/49356/list.htm',checked:'2026-11-13',scope:'官网六个研究方向分组；联合名录不代表个人详细研究领域或当年招生情况'},
  {school:'吉林大学',title:'计算机学院准聘长聘教师',url:'https://ccst.jlu.edu.cn/szdw/zpzpjs.htm',checked:'2026-11-13',scope:'仅该职称栏目，两页；不等于学院完整师资或当前招生名单'},
  ...[['js','教授'],['fjs','副教授'],['zljs','助理教授']].map(([path,title])=>({school:'厦门大学',title:`计算机系${title}目录`,url:`https://cs.xmu.edu.cn/szll/${path}.htm`,checked:'2026-11-13',scope:'职称分类名录，不等于当年招生名单'})),

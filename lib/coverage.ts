@@ -1,5 +1,7 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ {key:'dlut-cs-roster',title:'大连理工大学 · 计算机学院教师名录',scope:'初始快照 47 条，按官网三个研究所分组；仅提供学院目录链接，研究方向待核实',url:'https://cs.dlut.edu.cn/szdw/jsml.htm',date:'2026-11-13',method:'配置每周更新；采用已核对的空白分隔和固定人数，变化时须人工适配；实际运行待核实'},
+ {key:'xidian-supervisors-entry',title:'西安电子科技大学 · 计算机学院导师目录入口',scope:'仅核验官网入口，尚未采集导师名单',url:'https://cs.xidian.edu.cn/szdw/dsjs.htm',date:'2026-11-13',method:'当前采集环境无法验证访问规则，未自动采集'},
  {key:'seu-faculty-by-research',title:'东南大学 · 教师按研究方向目录',scope:'初始快照 143 条，保留六个官网研究方向分组；3 条个人链接回退目录，同名不同主页分别保留',url:'https://cse.seu.edu.cn/49356/list.htm',date:'2026-11-13',method:'配置每周更新；分组、数量、链接异常则中止，实际任务运行待核实'},
  {key:'jlu-cs-tenure-track',title:'吉林大学 · 计算机学院准聘长聘教师',scope:'官网两页共 15 条，含目录研究方向摘要；仅该栏目，非全部师资',url:'https://ccst.jlu.edu.cn/szdw/zpzpjs.htm',date:'2026-11-13',method:'配置每周更新；分页总数、链接或重复异常则中止，实际运行待核实'},
  ...([['js','教授',21,19],['fjs','副教授',22,21],['zljs','助理教授',9,5]] as const).map(([path,title,count,fields])=>({key:`xmu-cs-${path}`,title:`厦门大学 · 计算机系${title}目录`,scope:`初始快照 ${count} 条，其中 ${fields} 条含明确标注研究方向；其他方向待核实`,url:`https://cs.xmu.edu.cn/szll/${path}.htm`,date:'2026-11-13',method:'配置每周更新；任务实际运行待核实，非当年招生名单'})),
