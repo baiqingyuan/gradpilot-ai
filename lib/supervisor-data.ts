@@ -1,7 +1,7 @@
 import type {FacultyCoverage} from './faculty-coverage';
 import {mentors} from './people';
 export type RawSupervisor={name:string;school:string;department:string;major:string;direction:string;listed_role:string;source_group?:string;profile_url:string;source_url:string;retrieved_at:string;kind?:'supervisor'|'faculty'};
-export type Person={id:string;name:string;school:string;department:string;major:string;fields:string[];sourceGroups?:string[];listings:{direction:string;role:string}[];source:string;listUrl?:string;checked:string;automatic:boolean;kind:'supervisor'|'faculty'|'manual'};
+export type Person={id:string;name:string;school:string;department:string;major:string;fields:string[];sourceGroups?:string[];listedRoles?:string[];listings:{direction:string;role:string}[];source:string;listUrl?:string;checked:string;automatic:boolean;kind:'supervisor'|'faculty'|'manual'};
 function isHttps(value:string){try{return new URL(value).protocol==='https:'}catch{return false}}
 export function groupSupervisors(records:RawSupervisor[]):Person[]{
  const byUrl=new Map<string,Person>();
@@ -9,8 +9,9 @@ export function groupSupervisors(records:RawSupervisor[]):Person[]{
   if(!r.name||!r.school||(r.kind!=='faculty'&&(!r.direction||!r.listed_role))||!isHttps(r.profile_url)||!isHttps(r.source_url))continue;
   const key=r.school+'|'+r.department+'|'+r.name+'|'+r.profile_url;
   let p=byUrl.get(key);
-  if(!p){p={id:key,name:r.name,school:r.school,department:r.department,major:r.major,fields:[],sourceGroups:[],listings:[],source:r.profile_url,listUrl:r.source_url,checked:r.retrieved_at,automatic:true,kind:r.kind==='faculty'?'faculty':'supervisor'};byUrl.set(key,p)}
+  if(!p){p={id:key,name:r.name,school:r.school,department:r.department,major:r.major,fields:[],sourceGroups:[],listedRoles:[],listings:[],source:r.profile_url,listUrl:r.source_url,checked:r.retrieved_at,automatic:true,kind:r.kind==='faculty'?'faculty':'supervisor'};byUrl.set(key,p)}
   if(typeof r.source_group==='string'&&r.source_group.trim()&&r.source_group.length<=50&&!p.sourceGroups?.includes(r.source_group))p.sourceGroups?.push(r.source_group);
+  if(r.kind==='faculty'&&typeof r.listed_role==='string'&&r.listed_role.trim()&&r.listed_role.length<=100&&!p.listedRoles?.includes(r.listed_role))p.listedRoles?.push(r.listed_role);
   if(r.direction&&!p.fields.includes(r.direction))p.fields.push(r.direction);
   if(r.kind!=='faculty'&&!p.listings.some(l=>l.direction===r.direction&&l.role===r.listed_role))p.listings.push({direction:r.direction,role:r.listed_role});
  }

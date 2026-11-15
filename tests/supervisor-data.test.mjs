@@ -37,3 +37,10 @@ test('official directory groups remain separate from research fields',()=>{
  const [p]=groupSupervisors([{name:'教师',school:'学校',department:'学院',major:'',kind:'faculty',direction:'',listed_role:'',source_group:'智能机器人研究中心',profile_url:'https://example.edu/list',source_url:'https://example.edu/list',retrieved_at:'2026-11-10'}]);
  assert.equal(p.sourceGroups[0],'智能机器人研究中心');assert.equal(p.fields.length,0);
 });
+
+
+test('faculty titles and portal supervisor labels stay distinct from verified research directions',()=>{
+ const {groupSupervisors}=moduleFor();const base={name:'教师',school:'学校',department:'计算机学院',major:'',kind:'faculty',direction:'',listed_role:'教授 / 博士生导师',profile_url:'https://example.edu/person',source_url:'https://example.edu/list',retrieved_at:'2026-11-15'};
+ const [p]=groupSupervisors([base,base,{...base,listed_role:'教授'}]);
+ assert.equal(p.fields.length,0);assert.equal(p.listings.length,0);assert.equal(p.listedRoles.length,2);assert.equal(p.listedRoles[0],'教授 / 博士生导师');assert.equal(p.kind,'faculty');
+});

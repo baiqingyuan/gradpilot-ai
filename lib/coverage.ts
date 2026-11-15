@@ -1,5 +1,7 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ {key:'uestc-cs-entry',title:'电子科技大学 · 计算机科学与工程学院官网入口',scope:'仅学院官网入口，未收录教师名单或研究方向',url:'https://www.scse.uestc.edu.cn/',date:'2026-11-15',method:'当前采集环境返回验证页面；未绕过验证，未配置自动名单更新'},
+ {key:'xjtu-cs-homepages',title:'西安交通大学 · 计算机学院教师主页门户',scope:'初始快照 77 条，核对全部 13 页；1 条空链接回退目录，职称身份按原文，研究方向待核实',url:'https://faculty.xjtu.edu.cn/units_teacher.jsp?id=1025&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1021',date:'2026-11-15',method:'配置每周更新；分页总数变化、重复主页或格式异常时中止，实际任务运行待核实；不代表当年招生名单'},
  {key:'whu-cs-faculty',title:'武汉大学 · 计算机学院专任教师',scope:'初始快照 157 条，均含目录研究方向；四组含公共课教学中心，43 条个人链接回退官网目录',url:'https://cs.whu.edu.cn/szdw/zrjs.htm',date:'2026-11-15',method:'配置每周更新；分组、字段或链接异常时中止，实际任务运行待核实；不代表招生名单'},
  {key:'manchester-acs',title:'曼彻斯特大学 · 高级计算机科学硕士',scope:'2027年四轮申请节点与国际生/本地生费用；之后仅视余位考虑',url:'https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/',date:'2026-11-13',method:'人工核验官网；未自动监测，课程可能提前满位'},
  {key:'bristol-human-ai',title:'布里斯托大学 · Human-Centred AI转换硕士',scope:'2027年海外/本地申请日期与费用，面向非计算机背景',url:'https://www.bristol.ac.uk/study/postgraduate/taught/msc-human-centred-artificial-intelligence-conversion/',date:'2026-11-13',method:'人工核验官网；未自动监测，名额及适用资格须核实'},

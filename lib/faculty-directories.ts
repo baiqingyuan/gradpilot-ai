@@ -1,6 +1,7 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ {school:'电子科技大学',title:'计算机科学与工程学院官网（师资入口待核实）',url:'https://www.scse.uestc.edu.cn/',checked:'2026-11-15',scope:'当前采集环境返回验证页面；仅保留学院官网入口，尚未接入自动教师名单'},
  {school:'武汉大学',title:'计算机学院专任教师目录',url:'https://cs.whu.edu.cn/szdw/zrjs.htm',checked:'2026-11-15',scope:'四个单位分组，含公共课教学中心与官网标注跨院人员；职称名录不等于导师资格或招生名单'},
  {school:'大连理工大学',title:'计算机学院教师名录',url:'https://cs.dlut.edu.cn/szdw/jsml.htm',checked:'2026-11-13',scope:'按研究所列出姓名；个人主页、研究方向及招生情况待核实'},
  {school:'西安电子科技大学',title:'计算机学院导师介绍',url:'https://cs.xidian.edu.cn/szdw/dsjs.htm',checked:'2026-11-13',scope:'仅提供官网入口；当前采集环境无法验证访问规则，未接入自动名单'},
@@ -26,7 +27,7 @@ export const facultyDirectories:FacultyDirectory[]=[
  {school:'中国科学技术大学',title:'计算机学院教授目录',url:'https://cs.ustc.edu.cn/js_23235/listm1.htm',checked:'2026-11-07',scope:'仅教授目录，非全部师资'},
  {school:'中国科学技术大学',title:'计算机学院副教授目录',url:'https://cs.ustc.edu.cn/fjs_23239/list.htm',checked:'2026-11-07',scope:'仅副教授目录，非全部师资'},
  {school:'哈尔滨工业大学',title:'计算学部教师名录',url:'https://cs.hit.edu.cn/jsml/list.htm',checked:'2026-11-10',scope:'计算学部不同单位教师目录，包含实验中心与编辑部'},
- {school:'西安交通大学',title:'计算机学院硕士生导师',url:'https://www.cs.xjtu.edu.cn/szdw/sssds.htm',checked:'2026-11-07',scope:'硕士生导师栏目，具体周期须核实'},
+ {school:'西安交通大学',title:'学校教师主页门户 · 计算机学院',url:'https://faculty.xjtu.edu.cn/units_teacher.jsp?id=1025&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1021',checked:'2026-11-15',scope:'仅学校门户已发布的计算机学院记录；1 条空链接回退目录，截断简介不作研究方向，招生情况须另查'},
  {school:'四川大学',title:'人工智能学院教授名录',url:'https://ai.scu.edu.cn/szdw1/js_j_.htm',checked:'2026-11-07',scope:'仅人工智能学院教授名录，非全部师资'},
  {school:'University of Oxford',title:'计算机系教师名录',url:'https://www.cs.ox.ac.uk/people/faculty.html',checked:'2026-11-07',scope:'计算机系教师目录'},
  {school:'University of Cambridge',title:'计算机系教师名录',url:'https://www.cst.cam.ac.uk/people/directory/faculty',checked:'2026-11-10',scope:'计算机系教师目录，包含官网标注荣休人员'},
