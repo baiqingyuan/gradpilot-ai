@@ -94,3 +94,10 @@ test('UK 2027 records preserve stages, fee categories and conversion background'
  assert.equal(bri.deadline,'2027-08-12');assert.match(bri.deadline_note,/海外申请者/);assert.match(bri.requirements,/非计算机背景/);
  assert.match(bri.cost,/Overseas £35,300.*Home £19,100/);assert.equal(bri.key_dates[1].date,'2027-09-09');
 });
+
+
+test('TJU masters entries keep historical intake and do not reuse doctoral or assessment dates',()=>{
+ const rows=programs.filter(p=>p.id.startsWith('tju-cs-recommend-2027-'));assert.equal(rows.length,2);
+ for(const p of rows){assert.equal(p.degree,'硕士');assert.equal(p.deadline,null);assert.equal(p.cost,'待核实');assert.match(p.name,/历史通知/);assert.match(p.intake,/2027.*历史批次/);assert.match(p.deadline_note,/9月15日为直博/);assert.match(p.requirements,/2026-10-20.*历史批次/);assert.equal(new URL(p.deadline_url).hostname,'cs.tju.edu.cn')}
+ assert.ok(rows.some(p=>p.name.includes('085400')));assert.ok(rows.some(p=>p.name.includes('081200')));
+});

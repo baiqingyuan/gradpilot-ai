@@ -1245,5 +1245,43 @@
     "is_demo": false,
     "source_kind": "official_checked",
     "verified_at": "2026-11-13T10:21:25.316407+00:00"
+  },
+  {
+    "id": "tju-cs-recommend-2027-081200",
+    "school": "天津大学",
+    "name": "计算机科学与技术学院 · 计算机科学与技术（081200，2027推免硕士，历史通知）",
+    "region": "国内",
+    "direction": "计算机科学与技术",
+    "degree": "硕士",
+    "requirements": "需取得所在本科高校的推免资格；须先在天大系统预报名，并按要求补填国家推免系统。材料含成绩及排名、外语证明等；学院采用线下机试与现场面试。通知所列考核应在2026-10-20前完成，为历史批次，不证明当前仍可申请。",
+    "requirements_url": "https://cs.tju.edu.cn/info/1171/6261.htm",
+    "cost": "待核实",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_note": "本通知未明确该硕士批次独立报名截止日期；9月15日为直博报名日期，10月20日为考核完成节点，均不填作硕士申请截止。",
+    "deadline_url": "https://cs.tju.edu.cn/info/1171/6261.htm",
+    "cost_url": null,
+    "verified_at": "2026-11-15T12:09:10.534604+00:00",
+    "intake": "2027级推免硕士；2026年9月发布的历史批次",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "tju-cs-recommend-2027-085400",
+    "school": "天津大学",
+    "name": "计算机科学与技术学院 · 电子信息（085400，2027推免硕士，历史通知）",
+    "region": "国内",
+    "direction": "",
+    "degree": "硕士",
+    "requirements": "需取得所在本科高校的推免资格；须先在天大系统预报名，并按要求补填国家推免系统。材料含成绩及排名、外语证明等；学院采用线下机试与现场面试。通知所列考核应在2026-10-20前完成，为历史批次，不证明当前仍可申请。",
+    "requirements_url": "https://cs.tju.edu.cn/info/1171/6261.htm",
+    "cost": "待核实",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_note": "本通知未明确该硕士批次独立报名截止日期；9月15日为直博报名日期，10月20日为考核完成节点，均不填作硕士申请截止。",
+    "deadline_url": "https://cs.tju.edu.cn/info/1171/6261.htm",
+    "cost_url": null,
+    "verified_at": "2026-11-15T12:09:10.534604+00:00",
+    "intake": "2027级推免硕士；2026年9月发布的历史批次",
+    "source_kind": "official_checked"
   }
 ]

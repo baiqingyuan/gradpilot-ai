@@ -1,3 +1,9 @@
+import npu1515Seed from '@/data/npu-1515-faculty.json';
+import npu1519Seed from '@/data/npu-1519-faculty.json';
+import npu1523Seed from '@/data/npu-1523-faculty.json';
+import npu1527Seed from '@/data/npu-1527-faculty.json';
+import npu1685Seed from '@/data/npu-1685-faculty.json';
+import npu1533Seed from '@/data/npu-1533-faculty.json';
 import bitDoctorSeed from '@/data/bit-cs-doctors.json';
 import bitMasterSeed from '@/data/bit-cs-masters.json';
 import csuSeed from '@/data/csu-computing-directory.json';
@@ -39,6 +45,12 @@ import sduFyjy from '@/data/sdu-cs-fyjy.json';
 export const dynamic='force-dynamic';
 type Snapshot=SourceSnapshot;
 const specs:Record<string,{school:string;department:string;major:string;kind:'supervisor'|'faculty'}>={
+ 'npu-1515-faculty':{school:'西北工业大学',department:'计算机学院 · 智能计算系统系',major:'',kind:'faculty'},
+ 'npu-1519-faculty':{school:'西北工业大学',department:'计算机学院 · 计算机科学与软件系',major:'',kind:'faculty'},
+ 'npu-1523-faculty':{school:'西北工业大学',department:'计算机学院 · 计算机信息工程系',major:'',kind:'faculty'},
+ 'npu-1527-faculty':{school:'西北工业大学',department:'计算机学院 · 网络与机器人系统系',major:'',kind:'faculty'},
+ 'npu-1685-faculty':{school:'西北工业大学',department:'计算机学院 · 计算机基础教学与实验中心',major:'',kind:'faculty'},
+ 'npu-1533-faculty':{school:'西北工业大学',department:'计算机学院 · 高性能中心',major:'',kind:'faculty'},
  'bit-cs-doctors':{school:'北京理工大学',department:'计算机学院',major:'',kind:'faculty'},
  'bit-cs-masters':{school:'北京理工大学',department:'计算机学院',major:'',kind:'faculty'},
  'csu-computing-directory':{school:'中南大学',department:'计算机学院',major:'',kind:'faculty'},
@@ -69,7 +81,7 @@ const specs:Record<string,{school:string;department:string;major:string;kind:'su
  'buaa-cs-faculty-v2':{school:'北京航空航天大学',department:'计算机学院',major:'',kind:'faculty'},
  'cambridge-cs-faculty':{school:'University of Cambridge',department:'Department of Computer Science and Technology',major:'',kind:'faculty'},
 };
-const seeds=[bitDoctorSeed,bitMasterSeed,csuSeed,xjtuSeed,whuSeed,dlutSeed,seuSeed,jluSeed,xmuJs,xmuFjs,xmuZljs,sduJs,sduFjs,sduZljs,sduYjy,sduFyjy,hustSeed,nankaiAssociateSeed,nankaiSeed,ecnuSeed,hit0Seed,hit1Seed,hit2Seed,hit3Seed,hit4Seed,shuSeed,scuSeed,ustcSeed,ustcAssociateSeed,njuSeed,njuAssociateSeed,oxfordSeed,buaaSeed,cambridgeSeed];
+const seeds=[npu1515Seed,npu1519Seed,npu1523Seed,npu1527Seed,npu1685Seed,npu1533Seed,bitDoctorSeed,bitMasterSeed,csuSeed,xjtuSeed,whuSeed,dlutSeed,seuSeed,jluSeed,xmuJs,xmuFjs,xmuZljs,sduJs,sduFjs,sduZljs,sduYjy,sduFyjy,hustSeed,nankaiAssociateSeed,nankaiSeed,ecnuSeed,hit0Seed,hit1Seed,hit2Seed,hit3Seed,hit4Seed,shuSeed,scuSeed,ustcSeed,ustcAssociateSeed,njuSeed,njuAssociateSeed,oxfordSeed,buaaSeed,cambridgeSeed];
 const expectedSources:Record<string,string>={...Object.fromEntries(seeds.map(s=>[s.source_key,s.source_url])),'pku-cs-supervisors':'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm'};
 function toRecords(snapshots:Snapshot[]){return snapshots.flatMap(snapshot=>{
  const spec=specs[snapshot.source_key];if(!spec||!Array.isArray(snapshot.entries))return [];

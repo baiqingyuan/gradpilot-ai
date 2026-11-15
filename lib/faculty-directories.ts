@@ -1,6 +1,12 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ {school:'西北工业大学',title:'计算机学院 · 智能计算系统系',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515',checked:'2026-11-15',scope:'按官网院系分页收录；空白研究方向不推断，部分个人链接回退目录；可包含跨单位重复，招生情况须另查'},
+ {school:'西北工业大学',title:'计算机学院 · 计算机科学与软件系',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519',checked:'2026-11-15',scope:'按官网院系分页收录；空白研究方向不推断，部分个人链接回退目录；可包含跨单位重复，招生情况须另查'},
+ {school:'西北工业大学',title:'计算机学院 · 计算机信息工程系',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1523',checked:'2026-11-15',scope:'按官网院系分页收录；空白研究方向不推断，部分个人链接回退目录；可包含跨单位重复，招生情况须另查'},
+ {school:'西北工业大学',title:'计算机学院 · 网络与机器人系统系',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527',checked:'2026-11-15',scope:'按官网院系分页收录；空白研究方向不推断，部分个人链接回退目录；可包含跨单位重复，招生情况须另查'},
+ {school:'西北工业大学',title:'计算机学院 · 计算机基础教学与实验中心',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1685',checked:'2026-11-15',scope:'按官网院系分页收录；空白研究方向不推断，部分个人链接回退目录；可包含跨单位重复，招生情况须另查'},
+ {school:'西北工业大学',title:'计算机学院 · 高性能中心',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1533',checked:'2026-11-15',scope:'按官网院系分页收录；空白研究方向不推断，部分个人链接回退目录；可包含跨单位重复，招生情况须另查'},
  {school:'北京理工大学',title:'计算机学院博士生导师栏目',url:'https://cs.bit.edu.cn/szdw/jsml/bssds/index.htm',checked:'2026-11-15',scope:'身份按官网栏目分类；科研方向提取个人页明确标注的科学段落，不包含联系与链接段落；不代表当年招生名单'},
  {school:'北京理工大学',title:'计算机学院硕士生导师栏目',url:'https://cs.bit.edu.cn/szdw/jsml/sssds/index.htm',checked:'2026-11-15',scope:'身份按官网栏目分类；科研方向提取个人页明确标注的科学段落，不包含联系与链接段落；不代表当年招生名单'},
  {school:'北京邮电大学',title:'计算机学院官网（当前采集受限）',url:'https://scs.bupt.edu.cn/',checked:'2026-11-15',scope:'当前采集环境返回 HTTP 412；仅提供官网入口，未接入自动教师名单'},

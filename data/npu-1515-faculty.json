@@ -1,0 +1,329 @@
+{
+  "source_key": "npu-1515-faculty",
+  "source_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+  "retrieved_at": "2026-11-15T12:15:36.766581+00:00",
+  "entries": [
+    {
+      "name": "边思振",
+      "profile_url": "https://teacher.nwpu.edu.cn/2026010012",
+      "direction": "主要从事普适计算、类脑智能、机器学习等领域的研究工作。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "陈旭阳",
+      "profile_url": "https://teacher.nwpu.edu.cn/2026010112",
+      "direction": "",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "崔禾磊",
+      "profile_url": "https://teacher.nwpu.edu.cn/helei.html",
+      "direction": "主要从事群智计算、大数据隐私保护、工业互联网等领域的研究工作。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "樊晓桠",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "主要从事先进微处理器体系结构、SoC、可重构计算、电子设计自动化技术、嵌入式计算等方面的研究。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "高武",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "主要研究方向为智能计算架构与系统芯片、专用集成电路设计、集成电路可靠性等。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "谷建华",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "网络与分布资源管理技术、云计算技术、高性能计算、计算机操作系统、网络化软件技术等技术的研究与教学工作。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "郭斌",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "主要从事普适计算，移动群智感知，大数据智能等领域的研究。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "黄兴",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "长期从事微流控生物芯片及超大规模集成电路电子设计自动化（EDA）软件与算法研究工作。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "李士宁",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "物联网，移动计算，工业无线网。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "刘思聪",
+      "profile_url": "https://teacher.nwpu.edu.cn/scliu.html",
+      "direction": "泛在嵌入式智能计算、普适计算、智能物联网系统。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "孙卓",
+      "profile_url": "https://teacher.nwpu.edu.cn/2021010071",
+      "direction": "群智网络，感通一体化，无线感知，智能物联网",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "王亮",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "主要研究方向为物联网、城市计算、群智计算等。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "王柱",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "物联网、智能感知、普适计算等。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "杨博",
+      "profile_url": "https://teacher.nwpu.edu.cn/yangbo",
+      "direction": "",
+      "role": "",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "杨刚",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "嵌入式分布计算系统建模技术、cps系统协同设计技术以及服务计算及其中间件技术。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "於志文",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "主要从事普适计算、移动互联网、个性化服务、人机交互等领域的研究工作。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "张盈",
+      "profile_url": "https://teacher.nwpu.edu.cn/izhangying",
+      "direction": "群智感知、多媒体、深度学习。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "张羽",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "无人集群异构感通资源实时自适应管理、特殊环境移动穿戴健康智能感知与传输。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "周欢",
+      "profile_url": "https://teacher.nwpu.edu.cn/hzhou",
+      "direction": "",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "周兴社",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "嵌入式计算与分布计算，涉及网络化嵌入式软件设计与验证、传感器网络与普适计算、服务计算与网格计算。",
+      "role": "教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "安建峰",
+      "profile_url": "https://teacher.nwpu.edu.cn/anjianfeng.html",
+      "direction": "高性能计算机体系结构、嵌入式系统软硬件协同设计、FPGA可重构电路等。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "陈亚兴",
+      "profile_url": "https://teacher.nwpu.edu.cn/yxchen.html",
+      "direction": "主要开展可信计算，数据安全与隐私保护等领域的研究工作。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "高翔",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "高可信网络、大数据技术、网络与信息安全、分布式计算。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "韩兵",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "从事嵌入式系统、FPGA技术、硬件描述语言、SOC/IC设计、信号处理等方面教学、科研工作。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "韩茹",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "目前的主要研究方向为量子计算和纳米电子。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "黄小平",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "高性能计算机体系结构、ASIC专用集成电路设计，嵌入式系统软硬件协同设计、FPGA验证和评测等。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "李志刚",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "主要研究方向传感网/物联网、嵌入式系统设计。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "梁韵基",
+      "profile_url": "https://teacher.nwpu.edu.cn/2018010192.html",
+      "direction": "普适计算、自然语言处理、人工智能、信息系统。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "刘佳琪",
+      "profile_url": "https://teacher.nwpu.edu.cn/2019010147.html",
+      "direction": "社交网络分析，人机计算、多智能体系统等。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "刘琰",
+      "profile_url": "https://teacher.nwpu.edu.cn/2024010051",
+      "direction": "主要研究方向为普适计算、群智感知计算、群智知识迁移、泛在无线感知等。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "倪红波",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "普适计算、智能系统技术。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "沈博",
+      "profile_url": "https://teacher.nwpu.edu.cn/shenbo.html",
+      "direction": "长期从事信息物理融合系统、物联网领域及群体智能系统的研究工作。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "王继禾",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "高性能人工智能系统设计、无人系统平台多源智能信息融合、新型存储器设计与优化、异构多核高能效绿色计算、分布式深度学习设计与优化等",
+      "role": "",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "陶焕杰",
+      "profile_url": "https://teacher.nwpu.edu.cn/huanjietao.html",
+      "direction": "深度学习、智能计算、模式识别、图像和视频处理等。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "王党辉",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "高性能处理器体系结构、高可靠计算机系统、多核/众核系统的资源调度、新型存储系统、嵌入式系统设计等",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "魏晓敏",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "CMOS辐射探测器电路与系统及其辐射加固技术。",
+      "role": "副研究员",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "姚远",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "车联网协议设计与优化、车联网信息安全、驾驶行为分析与安全驾驶辅助、智能无人系统协同策略。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "张璐",
+      "profile_url": "https://teacher.nwpu.edu.cn/2023010044",
+      "direction": "",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "张萌",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "先进微处理器体系结构、智能计算系统结构、处理器性能评价以及领域专用集成电路及系统等",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "张尧",
+      "profile_url": "https://teacher.nwpu.edu.cn/2024010038",
+      "direction": "群智网络、边缘智能、车联网",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "赵晨",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "",
+      "role": "助理教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "赵瑞光",
+      "profile_url": "https://teacher.nwpu.edu.cn/rgzhao",
+      "direction": "主要从事数模混合信号集成电路设计、智能化CMOS像素探测器设计、低噪声电路设计、集成电路辐射加固技术等领域的研究。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "郑然",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "模拟混合信号集成电路设计、低噪声电路设计、集成电路辐射效应、集成电路辐射加固技术、微型核磁共振系统、装备智能制造等研究工作。",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "朱艺宁",
+      "profile_url": "https://teacher.nwpu.edu.cn/yiningzhu",
+      "direction": "智能博弈，具身智能，群智网络，智能定价",
+      "role": "副教授",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "陈超",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "",
+      "role": "工程师",
+      "source_group": "智能计算系统系"
+    },
+    {
+      "name": "陆寅",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515",
+      "direction": "",
+      "role": "讲师",
+      "source_group": "智能计算系统系"
+    }
+  ]
+}

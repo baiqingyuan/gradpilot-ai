@@ -1,5 +1,12 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ {key:'npu-1515-faculty',title:'西北工业大学 · 智能计算系统系',scope:'初始快照 46 条，39 条含明确研究方向，27 条个人链接回退目录；可能跨单位重复',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515',date:'2026-11-15',method:'配置每周更新，实际运行待核实；分页总数、重复或格式异常时中止，空白方向不推断，不代表招生名单'},
+ {key:'npu-1519-faculty',title:'西北工业大学 · 计算机科学与软件系',scope:'初始快照 38 条，26 条含明确研究方向，23 条个人链接回退目录；可能跨单位重复',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519',date:'2026-11-15',method:'配置每周更新，实际运行待核实；分页总数、重复或格式异常时中止，空白方向不推断，不代表招生名单'},
+ {key:'npu-1523-faculty',title:'西北工业大学 · 计算机信息工程系',scope:'初始快照 50 条，38 条含明确研究方向，25 条个人链接回退目录；可能跨单位重复',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1523',date:'2026-11-15',method:'配置每周更新，实际运行待核实；分页总数、重复或格式异常时中止，空白方向不推断，不代表招生名单'},
+ {key:'npu-1527-faculty',title:'西北工业大学 · 网络与机器人系统系',scope:'初始快照 20 条，15 条含明确研究方向，13 条个人链接回退目录；可能跨单位重复',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527',date:'2026-11-15',method:'配置每周更新，实际运行待核实；分页总数、重复或格式异常时中止，空白方向不推断，不代表招生名单'},
+ {key:'npu-1685-faculty',title:'西北工业大学 · 计算机基础教学与实验中心',scope:'初始快照 21 条，9 条含明确研究方向，21 条个人链接回退目录；可能跨单位重复',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1685',date:'2026-11-15',method:'配置每周更新，实际运行待核实；分页总数、重复或格式异常时中止，空白方向不推断，不代表招生名单'},
+ {key:'npu-1533-faculty',title:'西北工业大学 · 高性能中心',scope:'初始快照 4 条，4 条含明确研究方向，4 条个人链接回退目录；可能跨单位重复',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1533',date:'2026-11-15',method:'配置每周更新，实际运行待核实；分页总数、重复或格式异常时中止，空白方向不推断，不代表招生名单'},
+ {key:'tju-cs-recommend-2027',title:'天津大学 · 计算机学院2027级推免硕士',scope:'2 条硕士专业；历史通知，硕士独立截止日及学费待核实',url:'https://cs.tju.edu.cn/info/1171/6261.htm',date:'2026-11-15',method:'人工核验，未配置自动监测；直博报名日期与考核完成节点不作为硕士申请截止'},
  {key:'bit-cs-doctors',title:'北京理工大学 · 计算机学院博士生导师栏目',scope:'初始快照 80 条，逐一核对个人页；80 条提取到明确科研方向，其余待核实',url:'https://cs.bit.edu.cn/szdw/jsml/bssds/index.htm',date:'2026-11-15',method:'配置每周限速更新，实际任务运行待核实；仅提取科研方向科学段落，身份按栏目标注，不代表当年招生'},
  {key:'bit-cs-masters',title:'北京理工大学 · 计算机学院硕士生导师栏目',scope:'初始快照 72 条，逐一核对个人页；56 条提取到明确科研方向，其余待核实',url:'https://cs.bit.edu.cn/szdw/jsml/sssds/index.htm',date:'2026-11-15',method:'配置每周限速更新，实际任务运行待核实；仅提取科研方向科学段落，身份按栏目标注，不代表当年招生'},
  {key:'bupt-cs-entry',title:'北京邮电大学 · 师资官网入口',scope:'仅提供入口；尚未采集自动名单',url:'https://scs.bupt.edu.cn/',date:'2026-11-15',method:'当前采集环境返回 HTTP 412；仅提供官网入口，未接入自动教师名单'},

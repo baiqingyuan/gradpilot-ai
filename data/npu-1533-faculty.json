@@ -1,0 +1,35 @@
+{
+  "source_key": "npu-1533-faculty",
+  "source_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1533",
+  "retrieved_at": "2026-11-15T12:16:34.175758+00:00",
+  "entries": [
+    {
+      "name": "李秀春",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1533",
+      "direction": "高性能计算及应用，非线性动力学的应用及计算。",
+      "role": "副教授",
+      "source_group": "高性能中心"
+    },
+    {
+      "name": "王云岚",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1533",
+      "direction": "高性能计算、云计算、大数据分析、数据挖掘等。",
+      "role": "副教授",
+      "source_group": "高性能中心"
+    },
+    {
+      "name": "侯正雄",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1533",
+      "direction": "高性能计算和云计算，分布式资源管理与作业调度，并行应用性能和能效优化等。",
+      "role": "副教授",
+      "source_group": "高性能中心"
+    },
+    {
+      "name": "赵天海",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1533",
+      "direction": "高性能计算、并行计算、云计算。",
+      "role": "讲师",
+      "source_group": "高性能中心"
+    }
+  ]
+}

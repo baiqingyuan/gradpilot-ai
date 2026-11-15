@@ -39,5 +39,33 @@
     "source_urls": [
       "https://www.cs.stanford.edu/admissions-graduate-application-deadlines"
     ]
+  },
+  {
+    "program_id": "tju-cs-recommend-2027-081200",
+    "reviewed_at": "2026-11-15T12:09:10.534604+00:00",
+    "checked_fields": [
+      "专业代码与硕士层次",
+      "推免资格与考核方式",
+      "硕士与直博日期区分",
+      "历史申请周期"
+    ],
+    "summary": "从同时列出博士、硕士的表格中仅收录硕士。硕士独立截止日及学费仍待核实；直博日期和考核完成节点不作为硕士截止。",
+    "source_urls": [
+      "https://cs.tju.edu.cn/info/1171/6261.htm"
+    ]
+  },
+  {
+    "program_id": "tju-cs-recommend-2027-085400",
+    "reviewed_at": "2026-11-15T12:09:10.534604+00:00",
+    "checked_fields": [
+      "专业代码与硕士层次",
+      "推免资格与考核方式",
+      "硕士与直博日期区分",
+      "历史申请周期"
+    ],
+    "summary": "从同时列出博士、硕士的表格中仅收录硕士。硕士独立截止日及学费仍待核实；直博日期和考核完成节点不作为硕士截止。",
+    "source_urls": [
+      "https://cs.tju.edu.cn/info/1171/6261.htm"
+    ]
   }
 ]

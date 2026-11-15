@@ -1,6 +1,7 @@
 type Entry={title:string;url:string;checked:string};
 const checked='2026-11-06';
 const sources:Record<string,Entry[]>={
+ '天津大学':[{title:'计算机学院2027年推免接收办法（历史批次）',url:'https://cs.tju.edu.cn/info/1171/6261.htm',checked:'2026-11-15'}],
  'University of Manchester':[{title:'高级计算机科学硕士2027申请与费用',url:'https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/',checked:'2026-11-13'}],
  'University of Bristol':[{title:'Human-Centred AI转换硕士2027',url:'https://www.bristol.ac.uk/study/postgraduate/taught/msc-human-centred-artificial-intelligence-conversion/',checked:'2026-11-13'}],
  'Purdue University West Lafayette':[{title:'普渡大学计算机研究生申请步骤',url:'https://www.cs.purdue.edu/graduate/admission/steps.html',checked:'2026-11-13'}],

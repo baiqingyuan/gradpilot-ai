@@ -1,0 +1,273 @@
+{
+  "source_key": "npu-1519-faculty",
+  "source_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+  "retrieved_at": "2026-11-15T12:15:53.208632+00:00",
+  "entries": [
+    {
+      "name": "陈群",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "研究领域为渐进机器学习、人工智能风险分析以及DB&AI的融合。",
+      "role": "教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "黄裕安",
+      "profile_url": "https://teacher.nwpu.edu.cn/yuanhuang.html",
+      "direction": "主要从事生物医学大数据、计算生物学、人工智能与数据挖掘等方向研究。",
+      "role": "教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "李战怀",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "大数据管理技术、海量信息存储系统等。",
+      "role": "教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "刘曌雯",
+      "profile_url": "https://teacher.nwpu.edu.cn/zhaowenliu",
+      "direction": "生物信息学、计算神经影像学/基因影像学、 大数据精准医疗。",
+      "role": "教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "彭佳杰",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "主要从事人工智能、数据挖掘、生物信息学以及海量知识工程等方向的研究。",
+      "role": "教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "尚学群",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "主要研究领域为数据挖掘，机器学习，大数据，生物信息学等。",
+      "role": "教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "尤著宏",
+      "profile_url": "https://teacher.nwpu.edu.cn/zhuhongyou.html",
+      "direction": "主要从事模式识别、生物医学大数据分析及智能无人系统等研究工作。",
+      "role": "教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "张晓",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "存储系统、计算机网络及分布式文件系统等。",
+      "role": "教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "张逸飞",
+      "profile_url": "https://teacher.nwpu.edu.cn/yfzhang",
+      "direction": "",
+      "role": "教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "曾雷杰",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "陈伯林",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "研究方向包括数据挖掘、机器学习、生物信息学、领域大数据分析等。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "杜洪涛",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "大数据存储与管理、分布式数据库",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "韩淑捷",
+      "profile_url": "https://teacher.nwpu.edu.cn/shujiehan",
+      "direction": "",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "韩笑琳",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "图神经网络和时空数据挖掘等。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "呼加璐",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "数据挖掘基础与应用、生物数据分析及在疾病中的应用、图论及其算法的应用。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "黄志杰",
+      "profile_url": "https://teacher.nwpu.edu.cn/2020010183.html",
+      "direction": "",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "简讯",
+      "profile_url": "https://teacher.nwpu.edu.cn/jianxun",
+      "direction": "",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "李宁",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "软件故障分析、软件库挖掘、软件测试等。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "李幸一",
+      "profile_url": "https://teacher.nwpu.edu.cn/xingyi",
+      "direction": "生物信息学、人工智能。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "廖兴宇",
+      "profile_url": "https://teacher.nwpu.edu.cn/2023010072",
+      "direction": "",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "林奕",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "实时网络、实时系统，嵌入/实时存储技术、海量存储技术、时间触发体系结构，软件建模等。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "刘海龙",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "大数据管理与分析技术、数据库理论与技术、物联网数据管理技术、WEB数据管理技术",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "刘文洁",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "云计算、大数据处理、海量分布式数据库。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "潘巍",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "数据库理论与技术、分布式并行计算技术、数据密集型计算技术、内存计算、图数据处理、rfid数据管理技术等。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "宋凌云",
+      "profile_url": "https://teacher.nwpu.edu.cn/songlingyun.html",
+      "direction": "包括计算机视觉，多模态数据分析和机器学习；具体研究任务涉及自然场景下的图像多标签分类、目标检测、图像文本注释的自动生成等。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "汤小春",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "高性能计算、网络软件系统、数据管理系统以及软件工程。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "王立斌",
+      "profile_url": "https://teacher.nwpu.edu.cn/lbwang",
+      "direction": "主要研究时空大数据管理、智慧交通、强化学习、AI4DB等方向。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "王小奇",
+      "profile_url": "https://teacher.nwpu.edu.cn/2023010097",
+      "direction": "",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "王永天",
+      "profile_url": "https://teacher.nwpu.edu.cn/wangyt",
+      "direction": "",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "吴佳伦",
+      "profile_url": "https://teacher.nwpu.edu.cn/jialunwu",
+      "direction": "主要研究方向包括医疗人工智能、健康数据科学、电子病历深度学习建模与大语言模型驱动的临床信息处理等。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "易海成",
+      "profile_url": "https://teacher.nwpu.edu.cn/haicheng",
+      "direction": "面向复杂生命系统的人工智能框架、算法和应用。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "张利军",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "数据库、数据挖掘、分布式数据存储与管理、半结构化数据等。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "张小芳",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "工作流建模技术、分布式计算技术、数据容灾、软件工程理论等。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "张育培",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "大规模数据科学分析、科研及工程工具构建、理论计算基础。",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "赵楠楠",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "赵晓南",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "",
+      "role": "副教授",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "陈建全",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "",
+      "role": "讲师",
+      "source_group": "计算机科学与软件系"
+    },
+    {
+      "name": "孙夕凌",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519",
+      "direction": "",
+      "role": "讲师",
+      "source_group": "计算机科学与软件系"
+    }
+  ]
+}

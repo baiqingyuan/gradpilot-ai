@@ -65,6 +65,7 @@ export function verificationMayBeStale(verifiedAt:string|null|undefined,now=Date
 }
 /** Only vetted school names are mapped; unlisted schools stay explicitly unlabelled. */
 const schoolCountries:Record<string,string>={
+ '天津大学':'中国内地',
  'University of Manchester':'英国','University of Bristol':'英国',
  'Purdue University West Lafayette':'美国',
  'University of Illinois Urbana-Champaign':'美国',

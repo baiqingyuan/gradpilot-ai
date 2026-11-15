@@ -1,0 +1,147 @@
+{
+  "source_key": "npu-1527-faculty",
+  "source_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527",
+  "retrieved_at": "2026-11-15T12:16:22.977883+00:00",
+  "entries": [
+    {
+      "name": "李宏宗",
+      "profile_url": "https://teacher.nwpu.edu.cn/lihongzong.html",
+      "direction": "研究方向：智能优化、类脑计算、机器感知、机器人学和自主系统。",
+      "role": "教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "潘炜",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527",
+      "direction": "主要从事网络空间安全监测与防护、多智能体决策、网络化系统建模等方向研究。",
+      "role": "教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "史豪斌",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527",
+      "direction": "分布式人工智能、智能机器人、群机器人协同决策、智能控制与决策、机器人路径规划与导航、机器学习、商务智能等。",
+      "role": "教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "王丽芳",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527",
+      "direction": "人工智能、机器学习、公众数据分析、云计算&云安全、网络与信息安全、电子商务&移动电子商务&电子服务技术、企业应用集成。",
+      "role": "教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "杨北亚",
+      "profile_url": "https://teacher.nwpu.edu.cn/2023010084.html",
+      "direction": "目前主要从事多智能体决策、机器人智能控制、GPS拒止环境无人机高精度定位以及融合定位技术等领域的研究工作。",
+      "role": "教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "朱怡安",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527",
+      "direction": "嵌入式系统、云计算与大数据系统、人工智能、分布式系统与并行计算、边缘计算、数字孪生、网络及安全等。",
+      "role": "教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "褚伟波",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527",
+      "direction": "计算机网络测量、建模与分析，复杂网络控制以及信息安全等。",
+      "role": "副教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "李慧贤",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527",
+      "direction": "信息安全、密码学、生物认证、安全协议设计和分析等方面的研究。",
+      "role": "副教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "李静晨",
+      "profile_url": "https://teacher.nwpu.edu.cn/2026010056",
+      "direction": "",
+      "role": "副教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "李勇军",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527",
+      "direction": "社交网络、互联网安全和网络科学。",
+      "role": "副教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "刘尊",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527",
+      "direction": "",
+      "role": "副教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "马飞",
+      "profile_url": "https://teacher.nwpu.edu.cn/feima",
+      "direction": "",
+      "role": "副教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "王海鹏",
+      "profile_url": "https://teacher.nwpu.edu.cn/2006000138.html",
+      "direction": "机器学习、人机交互技术、面向智能交通和健康医疗的应用等",
+      "role": "副教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "姚烨",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527",
+      "direction": "网络信息系统安全性测评技术,网络软件安全性测试技术，工业互联网及安全技术。",
+      "role": "副教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "于会",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527",
+      "direction": "数据挖掘、生物信息、复杂网络、三支决策及粒计算。",
+      "role": "副教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "张伟伟",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527",
+      "direction": "长期从事量子计算研究。",
+      "role": "副教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "郑异",
+      "profile_url": "https://teacher.nwpu.edu.cn/2020010088",
+      "direction": "研究领域：主要从事量子密码、量子计算等量子信息科学相关研究。",
+      "role": "副教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "钟冬",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527",
+      "direction": "主要研究方向物联网、数字孪生及人工智能。",
+      "role": "副教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "周颖",
+      "profile_url": "https://teacher.nwpu.edu.cn/72588F99E0544981B7E811031EBB9758.html",
+      "direction": "",
+      "role": "副教授",
+      "source_group": "网络与机器人系统系"
+    },
+    {
+      "name": "王歧",
+      "profile_url": "https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1527",
+      "direction": "",
+      "role": "讲师",
+      "source_group": "网络与机器人系统系"
+    }
+  ]
+}
