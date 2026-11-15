@@ -1,6 +1,12 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ {school:'北京理工大学',title:'计算机学院博士生导师栏目',url:'https://cs.bit.edu.cn/szdw/jsml/bssds/index.htm',checked:'2026-11-15',scope:'身份按官网栏目分类；科研方向提取个人页明确标注的科学段落，不包含联系与链接段落；不代表当年招生名单'},
+ {school:'北京理工大学',title:'计算机学院硕士生导师栏目',url:'https://cs.bit.edu.cn/szdw/jsml/sssds/index.htm',checked:'2026-11-15',scope:'身份按官网栏目分类；科研方向提取个人页明确标注的科学段落，不包含联系与链接段落；不代表当年招生名单'},
+ {school:'北京邮电大学',title:'计算机学院官网（当前采集受限）',url:'https://scs.bupt.edu.cn/',checked:'2026-11-15',scope:'当前采集环境返回 HTTP 412；仅提供官网入口，未接入自动教师名单'},
+ {school:'重庆大学',title:'计算机学院博导硕导栏目（当前采集受限）',url:'https://cs.cqu.edu.cn/szdw/bdsd.htm',checked:'2026-11-15',scope:'当前采集环境返回 HTTP 412；仅提供目录入口，未接入自动名单'},
+ {school:'中山大学',title:'计算机学院师资目录（自动采集待接入）',url:'https://cse.sysu.edu.cn/faculty',checked:'2026-11-15',scope:'访问规则检查返回 HTTP 403，未自动采集；不影响已有招生项目资料'},
+ {school:'中南大学',title:'计算机学院教师目录（教学科研相关单位）',url:'https://cse.csu.edu.cn/szdw/jsml.htm',checked:'2026-11-15',scope:'排除行政办公室和单位未标注记录；研究方向待核实，身份按官网筛选属性标注，职称与系名有已注明的源数据异常'},
  {school:'电子科技大学',title:'计算机科学与工程学院官网（师资入口待核实）',url:'https://www.scse.uestc.edu.cn/',checked:'2026-11-15',scope:'当前采集环境返回验证页面；仅保留学院官网入口，尚未接入自动教师名单'},
  {school:'武汉大学',title:'计算机学院专任教师目录',url:'https://cs.whu.edu.cn/szdw/zrjs.htm',checked:'2026-11-15',scope:'四个单位分组，含公共课教学中心与官网标注跨院人员；职称名录不等于导师资格或招生名单'},
  {school:'大连理工大学',title:'计算机学院教师名录',url:'https://cs.dlut.edu.cn/szdw/jsml.htm',checked:'2026-11-13',scope:'按研究所列出姓名；个人主页、研究方向及招生情况待核实'},

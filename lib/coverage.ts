@@ -1,5 +1,11 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ {key:'bit-cs-doctors',title:'北京理工大学 · 计算机学院博士生导师栏目',scope:'初始快照 80 条，逐一核对个人页；80 条提取到明确科研方向，其余待核实',url:'https://cs.bit.edu.cn/szdw/jsml/bssds/index.htm',date:'2026-11-15',method:'配置每周限速更新，实际任务运行待核实；仅提取科研方向科学段落，身份按栏目标注，不代表当年招生'},
+ {key:'bit-cs-masters',title:'北京理工大学 · 计算机学院硕士生导师栏目',scope:'初始快照 72 条，逐一核对个人页；56 条提取到明确科研方向，其余待核实',url:'https://cs.bit.edu.cn/szdw/jsml/sssds/index.htm',date:'2026-11-15',method:'配置每周限速更新，实际任务运行待核实；仅提取科研方向科学段落，身份按栏目标注，不代表当年招生'},
+ {key:'bupt-cs-entry',title:'北京邮电大学 · 师资官网入口',scope:'仅提供入口；尚未采集自动名单',url:'https://scs.bupt.edu.cn/',date:'2026-11-15',method:'当前采集环境返回 HTTP 412；仅提供官网入口，未接入自动教师名单'},
+ {key:'cqu-cs-supervisor-entry',title:'重庆大学 · 师资官网入口',scope:'仅提供入口；尚未采集自动名单',url:'https://cs.cqu.edu.cn/szdw/bdsd.htm',date:'2026-11-15',method:'当前采集环境返回 HTTP 412；仅提供目录入口，未接入自动名单'},
+ {key:'sysu-faculty-entry',title:'中山大学 · 师资官网入口',scope:'仅提供入口；尚未采集自动名单',url:'https://cse.sysu.edu.cn/faculty',date:'2026-11-15',method:'访问规则检查返回 HTTP 403，未自动采集；不影响已有招生项目资料'},
+ {key:'csu-computing-directory',title:'中南大学 · 计算机学院教学科研相关教师目录',scope:'初始快照 145 条，118 条个人链接回退目录；排除行政及单位未标注记录，研究方向待核实',url:'https://cse.csu.edu.cn/szdw/jsml.htm',date:'2026-11-15',method:'配置每周更新，实际运行待核实；一处系名保留原文，一处职称误填标为待核实；导师筛选标注不代表当年招生'},
  {key:'uestc-cs-entry',title:'电子科技大学 · 计算机科学与工程学院官网入口',scope:'仅学院官网入口，未收录教师名单或研究方向',url:'https://www.scse.uestc.edu.cn/',date:'2026-11-15',method:'当前采集环境返回验证页面；未绕过验证，未配置自动名单更新'},
  {key:'xjtu-cs-homepages',title:'西安交通大学 · 计算机学院教师主页门户',scope:'初始快照 77 条，核对全部 13 页；1 条空链接回退目录，职称身份按原文，研究方向待核实',url:'https://faculty.xjtu.edu.cn/units_teacher.jsp?id=1025&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1021',date:'2026-11-15',method:'配置每周更新；分页总数变化、重复主页或格式异常时中止，实际任务运行待核实；不代表当年招生名单'},
  {key:'whu-cs-faculty',title:'武汉大学 · 计算机学院专任教师',scope:'初始快照 157 条，均含目录研究方向；四组含公共课教学中心，43 条个人链接回退官网目录',url:'https://cs.whu.edu.cn/szdw/zrjs.htm',date:'2026-11-15',method:'配置每周更新；分组、字段或链接异常时中止，实际任务运行待核实；不代表招生名单'},

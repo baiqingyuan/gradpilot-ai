@@ -1,0 +1,567 @@
+{
+  "source_key": "bit-cs-doctors",
+  "source_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/index.htm",
+  "retrieved_at": "2026-11-15T11:47:03.488900+00:00",
+  "entries": [
+    {
+      "name": "柴成亮",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/110325d289024176b20e6ec7953dd80b.htm",
+      "direction": "Data Centric AI & Data Agent, MLLM, Frontier Model Evaluation & Data Curation",
+      "role": "预聘副教授（特别研究员）、博士生导师；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "程义华",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/816a6c0e8a9d44a78f3d2d6c7e312400.htm",
+      "direction": "计算机视觉，医工交叉，具身智能",
+      "role": "准聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "成雨蓉",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/abf106a8310047b9b8f8fe07b8495b94.htm",
+      "direction": "时空数据分析、众包数据管理与分析、联邦学习、数据共享、图数据管理、知识图谱查询与分析等。",
+      "role": "预聘副教授（特别研究员）、博士生导师；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "代强强",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/7dceec30e4b046229f2859f412cd9468.htm",
+      "direction": "图数据挖掘与管理、并行与分布式图算法、知识图谱、Graph for AI",
+      "role": "预聘副教授（特别研究员）、博士生导师；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "戴林",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/5df945a281774c19bd8294920d916c31.htm",
+      "direction": "数据安全、人工智能，尤其是人工智能和数据安全的交叉领域",
+      "role": "副教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "丁刚毅",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/09970f0989644912b3310cfde0ba92e1.htm",
+      "direction": "软件工程、仿真技术、数字表演等",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "丁立中",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/c2ba533cd0ef4594be4427788f4d5e01.htm",
+      "direction": "深度统计学习理论和方法，大模型涌现机理与推理机制，多智能体环境建模与协同推理，统计假设检验与深度生成模型，核方法与深度核方法，图推理增强（大模型、多智能体）与可信图学习，因果学习与可解释人工智能，神经符号学习理论和方法",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "董培炎",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/f379fa62bdd54f9ba7045310f3877537.htm",
+      "direction": "AI 芯片与高性能计算、大模型高效算法、智能医疗设备与生物发现",
+      "role": "准聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "段春晖",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/5ab2fb8997f546aeb93abc0d903ecfa9.htm",
+      "direction": "智能物联网、移动计算、隐私与安全等",
+      "role": "副教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "方兰婷",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/29921f8fd28b4325a89c20af9b7b4833.htm",
+      "direction": "社交网络分析、时空数据挖掘、图神经网络、鲁棒性机器学习、异常检测",
+      "role": "副教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "冯冲",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/d19aacaa824841fa8ea60a9a665d9625.htm",
+      "direction": "大语言模型预训练、垂直领域知识图谱、智慧医疗、机器翻译和多语处理、深度报告生成等人工智能相关领域。",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "冯恺宇",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/1d2a0354986e4247a776ff1afba75333.htm",
+      "direction": "图数据挖掘、社交网络分析、空间数据管理与挖掘",
+      "role": "准聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "付莹",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/87eb773c2862437bae7f45a329cfcdcb.htm",
+      "direction": "计算机视觉、人工智能",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "高广宇",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/609571a0ed5d4c1ebb0808a0bd7c46b8.htm",
+      "direction": "计算机视觉、深度学习、多模态推理、具身感知等。",
+      "role": "长聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "高扬",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/78c31a2505434740a51076b614742941.htm",
+      "direction": "大模型训练与原理、自主进化与推理思考模型、文本生成及其技术应用转化",
+      "role": "副教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "高志",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/6745ff453226406ba1424e53c2dc2c6f.htm",
+      "direction": "计算机视觉、机器学习、多模态学习、AI智能体、黎曼几何",
+      "role": "预聘副教授、特别研究员；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "韩锐",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/f4c51efcbf2c426a8515cc7684af5525.htm",
+      "direction": "端侧大模型训练技术 1. 单设备多模态大模型： 1.1. 背景动机：服务器模型预训练无法应对模型部署后的未知场景，亟需研究端侧模型实时演化/重训技术。 1.2. 关键技术：大小模型协同训练、神经元粒度模型缩放，实现高精度、低开销端侧训练。 1.3. 应用场景：边缘侧智能制造、车联网。 2. 分布式多设备协同训练： 2.1. 背景动机：传统AI巨头集中式高成本模型训练，正向数据分布式处理、小算力充分利用的去中心化模型训练演化。 2.2. 关键技术：去中心联邦学习、强化学习驱动的交互式协同训练（环境交互、机机交互），实现异构设备知识正迁移。 2.3. 应用场景：具身智能体（人形机器人、无人机/车/艇、巡飞弹）。 3. 开放环境安全防护： 3.1. 背景动机：在万物互联时代，模型安全范式正由服务器端预定义场景防护，转变为输入分布持续变化的开放场景防护。 3.2. 关键技术：端侧性能、精度、安全多目标优化，实现轻量化安全和隐私保护。 3.3. 应用场景：具身智能、数据中台。",
+      "role": "准聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "侯云钟",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/db3378b81f2e47568dc4fbeb37ab3e54.htm",
+      "direction": "1. 空间智能 三维感知、大模型推理、智能体分析等。 2. 具身智能 世界模型、具身导航及问答等。 3. 自主感知 感知集群调度、无人机摄影摄像等。",
+      "role": "准聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "胡斌",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/0eca350e83764a64a61332aaaae3b619.htm",
+      "direction": "可穿戴计算、情感计算、心理生理计算",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "胡晶晶",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/3f685acdc0af4fb4a2e7a6e4cb282685.htm",
+      "direction": "智能安全、可信服务组合、智能规划",
+      "role": "副教授、博士生导师；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "胡琳梅",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/0928c34735d74dcda26efd332bc6a6a2.htm",
+      "direction": "大语言模型推理、多模态大模型、知识增强大模型、虚假信息检测、AI交叉（生信、社会、教育）",
+      "role": "副教授/特别研究员；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "黄河燕",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/172f42bb4b8742ce8d91e88e2680b0b0.htm",
+      "direction": "语言信息处理、大模型垂域应用、信息内容安全",
+      "role": "特聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "黄华",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/147e9d51b04043e5a116870d0e9278ee.htm",
+      "direction": "图像与视频处理",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "黄天羽",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/6d789a98247d42f68b8db406cff5df8b.htm",
+      "direction": "计算机仿真、虚拟现实、数字表演、智慧教育",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "贾云得",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/cf032ae4027040938653c343ba88d2a7.htm",
+      "direction": "计算机视觉、人工智能、认知计算、智能系统",
+      "role": "教授、博士生导师；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "金福生",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/5a88df68391e4f8c9f54a0c01e5d99be.htm",
+      "direction": "软件架构、机器学习、深度学习、区块链、大数据、人工智能",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "礼欣",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/e0a7ea1ec73740e2ac05891eede79a10.htm",
+      "direction": "机器学习、深度(强化)学习、表示学习理论及应用，包括： 复杂网络数据挖掘、城市计算、医疗及公共卫生领域的应用，如：疾病诊断/预测； 以及深度学习/深度强化学习技术在工业大数据、机器人及特定领域的应用。",
+      "role": "副教授 博士生导师；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "李长升",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/29786fd2fa80455b9a5922066ed96a4a.htm",
+      "direction": "多模态大模型、自动驾驶、具身智能等",
+      "role": "长聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "李冬妮",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/2273fa485fe441b3a966e9cf5123a46d.htm",
+      "direction": "垂类大模型（Domain-Specific Large Models）、工业互联网、智能优化与仿真计算、快速响应（Responsiveness）机理 垂类大模型是AI技术的重要演进方向，是AI赋能千行百业的重要手段。目前主持研发产业链供应链韧性大模型，通过政产学研创新联合体的机制，以智能网联汽车和大型运输无人机的全球供应链为切入点，围绕供应链韧性机理模型、高质量行业数据集与基座大模型的深度融合开展关键技术攻关。欢迎联系报考博士生、硕士生，开展科创竞赛及产学研合作。",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "李凡",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/1594ad64b47f4b969df01bf82d6a4bb6.htm",
+      "direction": "智能感知、物联网、隐私保护、可穿戴计算、人机交互、移动计算、边缘计算、无线传感网、和车联网等",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "李侃",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/ccd1cee89da749eaaf31fde0c96b2163.htm",
+      "direction": "机器学习、大语言模型、模式识别",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "李秋池",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/52869c058f9a4d05b459f4472b2d6736.htm",
+      "direction": "自然语言处理、信息检索、人工智能，大语言模型，量子认知与交互",
+      "role": "准聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "李荣华",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/709792023cb446dcb0da2b58b566f60f.htm",
+      "direction": "图数据管理与挖掘，复杂网络分析、图论算法的设计与分析、谱图理论、向量检索、知识图谱、图学习与大模型、大模型Agent、大模型RAG、AI4Science、图计算及其在金融、制造、生命科学等交叉领域的应用。",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "李雪松",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/cd86c91f836d4eb8b2ca82c8e3ca5f68.htm",
+      "direction": "1）机器人智能操作研究（视觉推理、模仿学习、强化学习、仿真学习到现实场景迁移等）。 2）基于三维空间场景的智能感知，机器在环境中的进化学习。 3）基于视觉语言模型和人类操作数据引导的机器人推理学习研究。 4）脑启发智能算法研究。 5）智能脑成像处理。",
+      "role": "副教授、特别研究员；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "李子遇",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/c228ea3dc66a43558175bffd2e14eb96.htm",
+      "direction": "主要研究领域为：脑功能数据智能解码与类脑智能，旨在通过理解脑、模拟脑、连接脑，最终实现对人类自身的赋能与对智能技术的革新。",
+      "role": "预聘副教授/研究员；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "梁玮",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/8b9943e7a8984a65a3ba3c3e6b3b161b.htm",
+      "direction": "计算机视觉、具身智能、人机交互",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "刘滨",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/d2d14d4b951947658e978f683975861b.htm",
+      "direction": "主要从事大数据、人工智能、自然语言处理、及其在生命健康大数据分析的应用研究。",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "刘驰",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/e99eddb6f93f4c1f9388bea0b4f9979e.htm",
+      "direction": "物联网大数据处理技术",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "刘辉",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/87fc87ef51774b0297ed6837c2536896.htm",
+      "direction": "智能软件工程、数据挖掘、深度学习",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "刘金艳",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/680a2f55144449cfba0b807317c3cea3.htm",
+      "direction": "人工智能、具身智能、隐私安全、博弈论等",
+      "role": "准聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "刘利雄",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/75110280e9954d4e8d3cc4e230e1de6b.htm",
+      "direction": "视觉感知、图像与视频处理",
+      "role": "博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "刘峡壁",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/c19f2c9ee077431aa17a961da75b63c2.htm",
+      "direction": "机器学习、计算机视觉、模式识别、医学人工智能、智慧教育",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "刘正阳",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/911c46a950e641619082ff62b785e7f0.htm",
+      "direction": "理论计算机科学，主要为算法博弈论、计算复杂性和在线学习。",
+      "role": "长聘副教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "陆慧梅",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/9b47c4cf4a724c749c5a0ba6af13669b.htm",
+      "direction": "1. 计算机网络体系、算法和协议，包括：车载自组织网络、容迟容断网络、内容为中心网络； 2. 分布式系统与应用，如智能交通，涉及路况信息的收集、挖掘分析和分布等； 3. 操作系统内核设计和实现。",
+      "role": "副教授，博士生导师；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "罗迪新",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/755a407f292f4e79ada32d06f9c279c0.htm",
+      "direction": "机器学习、人工智能",
+      "role": "长聘副教授、研究员、博士生导师；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "罗兆经",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/67abc9e94582444fa1f9354b484b9458.htm",
+      "direction": "大数据分析、结构化数据分析、人工智能、知识驱动机器/深度学习、模型正则化、大数据分析系统等",
+      "role": "准聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "马波",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/eff9c8dba43d4fca9ac38e0628f76c75.htm",
+      "direction": "计算机视觉、机器学习、图像分析与理解",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "毛先领",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/6e14806577d145b886e02f7eb14157ba.htm",
+      "direction": "主要研究深度学习与科技大数据挖掘，具体研究Information Extraction、 Question Answering and Dialogue和Learn to Hashing等方向。",
+      "role": "准聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "牛振东",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/22092bcf20214631a66541a276d19b5d.htm",
+      "direction": "海量数字资源管理、数据挖掘、智能信息检索、智能教育技术、神经信息挖掘、数字图书馆技术、软件体系结构",
+      "role": "博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "潘利源",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/c0152a10ce284790bfaecc07a8f7863f.htm",
+      "direction": "计算机视觉相关 Event camera; DP sensor; 3D vision; Low-level vision.",
+      "role": "特别研究员；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "裴明涛",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/54be428869294bd69fc573bc5a85180b.htm",
+      "direction": "计算机视觉，模式识别，人工智能",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "施重阳",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/3c137ad5c6484e8d931719b1612dd35c.htm",
+      "direction": "人工智能、大模型、自然语言处理、深度学习、数据挖掘、个性化推荐等。 具体包括： 大模型生成与控制（例如：可控AIGC生成，幻觉检测与干预，生成信息评价与控制等） 智能信息检索与知识获取（找到事实的“真相”和“关联”） 个性化预测与推荐（例如：预测你想看的新闻，推荐你想买的衣服等） 社交网络情感与意见挖掘（例如：豆瓣评价、谣言和虚假新闻检测等） 等等",
+      "role": "副教授，博导；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "石戈",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/75230555abde4774bdea6d3934421aff.htm",
+      "direction": "大模型预训练、知识图谱、AI for Health等。",
+      "role": "副教授、特别研究员；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "宋丹丹",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/f7187ad3fb514dfeb9431c4439c4e0a8.htm",
+      "direction": "人工智能、知识图谱、自然语言处理、知识增强的大语言模型等",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "宋大为",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/0fc03ac63f2e4a1a9f0f9fb63c83e633.htm",
+      "direction": "信息检索、自然语言处理、知识获取、人工智能、量子交互与认知",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "宋红",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/9edbe5fd2b694627b9caa9bf3885432c.htm",
+      "direction": "图像智能分析处理、增强现实手术导航、医学大数据分析与人工智能辅助诊断。",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "王国仁",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/1f3b4eb54a2545caa3b2cee7962737a2.htm",
+      "direction": "不确定数据管理、数据密集型计算、可视媒体数据管理与分析、非结构化数据管理、分布式查询处理与优化技术（主要包括传感器网络和P2P对等计算）、生物信息学等。",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "王树良",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/e33ed58303834b8bacb757f38538e00d.htm",
+      "direction": "大数据智能，具体包括聚类分析、智能推荐、因果推理、空间数据挖掘、社会智治技术等。",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "王铁军",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/3e81239bb824461fbf45085eb41a93e6.htm",
+      "direction": "工业物联网、人工智能、大数据，无线通信",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "王瑀屏",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/7f8989497f514804ac21238f29dfdf87.htm",
+      "direction": "分布式数据库系统、机器人操作系统",
+      "role": "长聘副教授、博士生导师；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "邬霞",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/512fe47c8301487dba9d9d3e75898b73.htm",
+      "direction": "主要研究方向为人工智能与脑科学 ，致力于运用人工智能技术理论和方法，挖掘人脑特征探索认知功能的脑机制，同时受益于脑科学探究中获得的启发与灵感，开发新的人工智能理论方法。",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "吴昊",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/e78c31cc190a4cc88ec24402e9d4f7a8.htm",
+      "direction": "自然语言处理、生物信息学、认知科学、认知神经科学。AI基础研究内容包括：大模型多任务/持续学习、思维链推理优化、检索增强生成、提示学习；AI应用研究内容包括：生物序列分析、行人/遥感/红外多模态检索、视觉/医学问答、知识图谱等。",
+      "role": "长聘副教授、特别研究员；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "吴心筱",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/3c32a52d18be4c0298de97aae64d4df9.htm",
+      "direction": "机器学习、计算机视觉、人工智能、图像视频内容理解",
+      "role": "教授，博士生导师；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "武玉伟",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/aa26a08f8def431e92ab1454a7477ad8.htm",
+      "direction": "计算机视觉：语言驱动的视觉感知、机器人智能交互计算 机器学习：非欧空间表示学习",
+      "role": "长聘副教授（特别研究员）；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "辛欣",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/07de66c391fb4e0482cf0067e3a4fea2.htm",
+      "direction": "理论方向：概率图模型、深度神经网络、强化学习 应用方向：知识图谱、知识百科等知识工程领域、语言教育领域 技术方向：多模态大语言模型的检索、推理 主讲课程：《知识工程》、《人工智能与计算科学》",
+      "role": "副教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "薛静锋",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/e719cd6bfa8e47f885e14c491015235a.htm",
+      "direction": "网络安全，数据安全，软件安全，软件测试",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "杨松",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/97fb52f5957b44e3921282bbefed44f6.htm",
+      "direction": "云计算、边缘计算：系统层面搭建小型的边缘云系统模型，在此基础上实现边缘设备检测与识别、任务分发与卸载，视频流优化传输与智能分析，无服务器计算等各种应用，并对其进行性能层面（例如时延、负载、能耗等）的优化和系统框架平台开发。理论层面应用组合优化理论、深度强化学习等算法等进行资源优化调度与分配。 网络功能虚拟化、软件定义网络、卫星网络、量子网络等新型网络架构：研究如何实现基于软件定义网络的网络功能虚拟化的资源分发与应用请求系统与平台，研究并且实现优化路由算法、资源自动控制策略以及故障恢复与检测机制等，并且研究在下一代网络框架下如何实现多协议与通信技术的融合。 人工智能算法及物联网开发与应用：研究包括深度强化学习、图神经网络等算法的优化与改进，并且开发基于人工智能算法的物联网相关的应用系统，例如智能交通、智慧农业等。",
+      "role": "长聘副教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "杨旭",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/cae8f6c19a0244868e56e957d722b3b2.htm",
+      "direction": "1、人工智能：脑科学与类脑智能研究，涉及脉冲神经网络建模、脉冲神经网络学习算法设计、类脑认知决策方法研究等 2、数据科学：医学数据分析，涉及因果学习、知识图谱、预测预警模型构建、人群队列仿真等 3、体系架构：高性能计算，涉及硬件加速、区块链、并行计算、工具链设计等",
+      "role": "副教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "余皓然",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/1b7641ea785d4c77a113e13047487dad.htm",
+      "direction": "研究方向为人工智能与博弈论的交叉融合，旨在利用深度学习、强化学习、贝叶斯学习及大语言模型等方法或工具，针对各类博弈场景，从数据中学习个体的行为偏好、建立博弈行为模型，并设计适用于动态不确定环境的算法或机制。（详见个人主页：yu-haoran.github.io）",
+      "role": "副教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "袁野",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/872015590c7547eaa9ea4d7bed5f53fb.htm",
+      "direction": "主要研究方向： （1） 大数据管理与分析：包括数据共享与定价、图数据管理、时空数据管理、众包数据管理、不确定数据管理、数据质量、数据隐私保护等； （2） 基于大数据的人工智能包括：知识图谱、机器学习的可解释性、机器学习的公平性等； （3） 分布式大数据计算：包括联邦学习、大数据计算平台、分布式机器学习、区块链、云计算、边缘计算等。",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "翟岩龙",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/f9f0bcf1ebc24293af5b02334a8567a7.htm",
+      "direction": "智能仿真计算、边缘计算、边缘智能",
+      "role": "副教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "张华平",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/0d60585168644bdd9fd96219a137823d.htm",
+      "direction": "多语种智能信息处理、情报智能分析、大数据搜索与挖掘、自然语言处理",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "张磊",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/96b3a6fad2904578b1256006fd8d781d.htm",
+      "direction": "计算机图形学、图像与视频处理、虚拟现实、智能多媒体技术",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "张美慧",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/0d3004e1cde044c0a22cc66bd9ef14e2.htm",
+      "direction": "大数据管理与分析、海量数据集成、新型数据库系统、区块链系统、人工智能等",
+      "role": "教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "张宇霞",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/9945eaec458948239ce2caf9d3ae2cae.htm",
+      "direction": "智能化软件开发，可持续开源软件生态。主要内容为采用数据挖掘、机器学习、自然语言处理、大语言模型等方法分析并改进大规模复杂软件系统的开发效率和质量,构建新型软件开发范式；对海量开源软件开发及其社区生态持续发展有重点研究。",
+      "role": "长聘副教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "张志威",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/11ecdda7276a4202ac64fb245bdab419.htm",
+      "direction": "大模型训推数据平台、高性能大数据分析系统、区块链、金融科技",
+      "role": "长聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "赵康菲",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/912c4f0bc680402fbc1089c5c4f0fc90.htm",
+      "direction": "ML/DL for Graphs and Database System, In-Databases ML Graph Analytics, Graph Data Management, Graph Algorithms",
+      "role": "准聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "赵清杰",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/ec228f57dda2475889d6fe8e7327c7a0.htm",
+      "direction": "机器视觉、机器学习与人工智能、智能体系统",
+      "role": "教授/博导；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "钟晓时",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/55803d9395c64091afb7a51596bea987.htm",
+      "direction": "数据分析、网络科学、社交网络、自然语言处理、大模型应用",
+      "role": "预聘副教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    },
+    {
+      "name": "周天飞",
+      "profile_url": "https://cs.bit.edu.cn/szdw/jsml/bssds/90232d1a89cb4a06af180f111c6a8531.htm",
+      "direction": "计算机视觉、人工智能、多模态学习、大模型、医疗影像分析",
+      "role": "准聘教授；博士生导师（官网栏目）",
+      "source_group": "博士生导师栏目"
+    }
+  ]
+}
