@@ -1283,5 +1283,105 @@
     "verified_at": "2026-11-15T12:09:10.534604+00:00",
     "intake": "2027级推免硕士；2026年9月发布的历史批次",
     "source_kind": "official_checked"
+  },
+  {
+    "id": "imperial-computing-aiml-2027",
+    "school": "Imperial College London",
+    "name": "MSc Computing (Artificial Intelligence and Machine Learning) · 2027年入学",
+    "region": "海外",
+    "direction": "人工智能、机器学习",
+    "degree": "硕士",
+    "requirements": "需要包含较多计算机内容的一等荣誉学位，或相应国际同等学历；英语采用学校较高档要求，具体等效条件请核对官网。注意与转换类 Artificial Intelligence MSc 的背景要求区分。",
+    "requirements_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing-artificial-intelligence-msc/",
+    "cost": "2027年入学课程页列学费：Overseas £48,300；Home £25,850。另有申请费 £90（每份申请，不按课程数），不含生活费；费用身份由学校认定。",
+    "is_demo": false,
+    "deadline": "2027-04-28",
+    "deadline_note": "官网现列第4轮截止，英国当地时间23:59；不保证后续轮次仍有名额。第2、3轮见下方；第1轮仅限商学院。",
+    "deadline_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing-artificial-intelligence-msc/",
+    "cost_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing-artificial-intelligence-msc/",
+    "verified_at": "2026-11-15T12:35:56.450107+00:00",
+    "intake": "2027年10月；一年全日制",
+    "study_modes": [
+      "全日制"
+    ],
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "第2轮申请截止",
+        "date": "2027-01-06",
+        "note": "英国当地时间23:59；官网预计3月3日前答复，须确认课程仍开放。"
+      },
+      {
+        "label": "第3轮申请截止",
+        "date": "2027-03-10",
+        "note": "英国当地时间23:59；官网预计5月5日前答复，可能提前满位。"
+      },
+      {
+        "label": "第4轮申请截止",
+        "date": "2027-04-28",
+        "note": "英国当地时间23:59；官网预计7月1日前答复，可能提前满位。"
+      }
+    ]
+  },
+  {
+    "id": "imperial-ai-conversion-2027",
+    "school": "Imperial College London",
+    "name": "MSc Artificial Intelligence（转换课程） · 2027年入学",
+    "region": "海外",
+    "direction": "人工智能、机器学习",
+    "degree": "硕士",
+    "requirements": "课程面向计算机教育背景较少或没有此类背景的申请人，需有扎实数学基础；有较多计算机背景者应核对 Computing (AI and ML) 项目。英国一等荣誉学位或国际同等学历、数学与英语细项以官网为准。",
+    "requirements_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/artificial-intelligence/",
+    "cost": "2027年入学课程页列学费：Overseas £48,300；Home £25,850。另有申请费 £90（每份申请，不按课程数），不含生活费；费用身份由学校认定。",
+    "is_demo": false,
+    "deadline": "2027-04-28",
+    "deadline_note": "官网现列第4轮截止，英国当地时间23:59；不保证后续轮次仍有名额。第2、3轮见下方；第1轮仅限商学院。",
+    "deadline_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/artificial-intelligence/",
+    "cost_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/artificial-intelligence/",
+    "verified_at": "2026-11-15T12:35:56.450107+00:00",
+    "intake": "2027年10月；一年全日制",
+    "study_modes": [
+      "全日制"
+    ],
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "第2轮申请截止",
+        "date": "2027-01-06",
+        "note": "英国当地时间23:59；官网预计3月3日前答复，须确认课程仍开放。"
+      },
+      {
+        "label": "第3轮申请截止",
+        "date": "2027-03-10",
+        "note": "英国当地时间23:59；官网预计5月5日前答复，可能提前满位。"
+      },
+      {
+        "label": "第4轮申请截止",
+        "date": "2027-04-28",
+        "note": "英国当地时间23:59；官网预计7月1日前答复，可能提前满位。"
+      }
+    ]
+  },
+  {
+    "id": "edinburgh-ai-fulltime-2027",
+    "school": "University of Edinburgh",
+    "name": "MSc Artificial Intelligence（一年全日制） · 2027年入学",
+    "region": "海外",
+    "direction": "人工智能",
+    "degree": "硕士",
+    "requirements": "需英国2:1学位或国际同等学历，并满足编程、数学与英语要求；编程课程及数学学分细项请核对官网。材料须同时满足申请后28天内和总申请截止日的要求，不能将补件时限当成延长截止。",
+    "requirements_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+    "cost": "2027年一年全日制学费金额待核实，见官网动态费用页；申请费为零。获得录取后需 £1,500 押金抵扣学费，缴付及退费规则请核对官网。",
+    "is_demo": false,
+    "deadline": "2027-03-30",
+    "deadline_note": "官网为2027年9月13日开学批次列此截止日，未列具体时刻或时区；材料也不能晚于截止日，且须在提交申请后28天内补齐。若延长以官网为准。",
+    "deadline_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+    "cost_url": "https://study.ed.ac.uk/programmes/postgraduate-taught-campus-fees?programme_code=PTMSCAINTL1F&year=2027",
+    "verified_at": "2026-11-15T12:35:56.450107+00:00",
+    "intake": "2027年9月13日；一年全日制",
+    "study_modes": [
+      "全日制"
+    ],
+    "source_kind": "official_checked"
   }
 ]

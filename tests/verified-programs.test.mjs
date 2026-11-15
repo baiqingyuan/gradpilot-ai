@@ -101,3 +101,14 @@ test('TJU masters entries keep historical intake and do not reuse doctoral or as
  for(const p of rows){assert.equal(p.degree,'硕士');assert.equal(p.deadline,null);assert.equal(p.cost,'待核实');assert.match(p.name,/历史通知/);assert.match(p.intake,/2027.*历史批次/);assert.match(p.deadline_note,/9月15日为直博/);assert.match(p.requirements,/2026-10-20.*历史批次/);assert.equal(new URL(p.deadline_url).hostname,'cs.tju.edu.cn')}
  assert.ok(rows.some(p=>p.name.includes('085400')));assert.ok(rows.some(p=>p.name.includes('081200')));
 });
+
+
+test('Imperial 2027 entries keep course backgrounds, fee status and non-business application rounds distinct',()=>{
+ for(const id of ['imperial-computing-aiml-2027','imperial-ai-conversion-2027']){
+  const p=programs.find(p=>p.id===id);assert.equal(p.school,'Imperial College London');assert.equal(p.deadline,'2027-04-28');assert.match(p.cost,/2027.*Overseas £48,300.*Home £25,850/);assert.match(p.cost,/每份申请，不按课程数/);assert.deepEqual(p.key_dates.map(d=>d.date),['2027-01-06','2027-03-10','2027-04-28']);assert.match(p.deadline_note,/英国当地时间23:59/);assert.match(p.deadline_note,/第1轮仅限商学院/);
+ }
+ assert.match(programs.find(p=>p.id==='imperial-ai-conversion-2027').requirements,/计算机教育背景较少或没有/);assert.match(programs.find(p=>p.id==='imperial-computing-aiml-2027').requirements,/较多计算机内容/);
+});
+test('Edinburgh keeps tuition unresolved and distinguishes application deadline from document window and deposit',()=>{
+ const p=programs.find(p=>p.id==='edinburgh-ai-fulltime-2027');assert.equal(p.school,'University of Edinburgh');assert.equal(p.deadline,'2027-03-30');assert.match(p.intake,/2027年9月13日.*一年全日制/);assert.match(p.deadline_note,/28天/);assert.match(p.requirements,/不能将补件时限当成延长截止/);assert.match(p.cost,/学费金额待核实/);assert.match(p.cost,/申请费为零/);assert.match(p.cost,/£1,500.*抵扣学费/);assert.match(p.cost_url,/year=2027/);
+});

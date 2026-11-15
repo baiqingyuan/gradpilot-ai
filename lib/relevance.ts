@@ -1,3 +1,4 @@
+import {sameSchoolName} from './program';
 import type {Profile} from './profile';
 const clean=(s:string)=>s.toLocaleLowerCase().replace(/\s+/g,'');
 // Directional rules: a broad computer-science background can include AI, but
@@ -22,7 +23,7 @@ export function textRelated(major:string,text:string):boolean {
 }
 export function relevance(profile:Profile,record:{school:string;text:string;region?:string}):{score:number;reasons:string[]} {
  const reasons:string[]=[];let score=0;
- if(profile.school&&clean(profile.school)===clean(record.school)){score+=4;reasons.push('与你填写的学校相同')}
+ if(profile.school&&sameSchoolName(profile.school,record.school)){score+=4;reasons.push('与你填写的学校相同')}
  if(textRelated(profile.major,record.text)){score+=2;reasons.push('与所学专业关键词相关')}
  if((profile.goal==='国内推免'&&record.region==='国内')||(profile.goal==='海外申请'&&record.region==='海外')){score++;reasons.push('符合所选路径')}
  return {score,reasons};

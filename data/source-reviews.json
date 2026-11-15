@@ -67,5 +67,48 @@
     "source_urls": [
       "https://cs.tju.edu.cn/info/1171/6261.htm"
     ]
+  },
+  {
+    "program_id": "imperial-computing-aiml-2027",
+    "reviewed_at": "2026-11-15T12:35:56.450107+00:00",
+    "checked_fields": [
+      "2027年入学与学习方式",
+      "第2至4轮申请节点及英国当地时间",
+      "Home/Overseas学费与申请费",
+      "计算机与数学背景要求"
+    ],
+    "summary": "核对当年课程页；第1轮为商学院专用，不录作本项目节点。学费与申请费分别列出，两种AI项目的背景要求不同；院系旧页面的较早申请年份不沿用。",
+    "source_urls": [
+      "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing-artificial-intelligence-msc/"
+    ]
+  },
+  {
+    "program_id": "imperial-ai-conversion-2027",
+    "reviewed_at": "2026-11-15T12:35:56.450107+00:00",
+    "checked_fields": [
+      "2027年入学与学习方式",
+      "第2至4轮申请节点及英国当地时间",
+      "Home/Overseas学费与申请费",
+      "计算机与数学背景要求"
+    ],
+    "summary": "核对当年课程页；第1轮为商学院专用，不录作本项目节点。学费与申请费分别列出，两种AI项目的背景要求不同；院系旧页面的较早申请年份不沿用。",
+    "source_urls": [
+      "https://www.imperial.ac.uk/study/courses/postgraduate-taught/artificial-intelligence/"
+    ]
+  },
+  {
+    "program_id": "edinburgh-ai-fulltime-2027",
+    "reviewed_at": "2026-11-15T12:35:56.450107+00:00",
+    "checked_fields": [
+      "2027年一年全日制入学批次",
+      "申请截止日及材料时限",
+      "学位与编程数学背景要求",
+      "零申请费与抵扣学费的押金"
+    ],
+    "summary": "核对课程页并定位2027年一年全日制费用入口；动态费用页未提取到金额，学费保持待核实。28天补件期不延长总截止日。",
+    "source_urls": [
+      "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+      "https://study.ed.ac.uk/programmes/postgraduate-taught-campus-fees?programme_code=PTMSCAINTL1F&year=2027"
+    ]
   }
 ]

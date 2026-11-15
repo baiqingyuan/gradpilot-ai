@@ -1,5 +1,9 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ {key:'sustech-cse-full-time',title:'南方科技大学 · 计算机科学与工程系全职教师',scope:'初始快照 39 条，核对三页；研究方向待核实，17 条个人链接回退目录',url:'https://cse.sustech.edu.cn/faculty/full-time-faculty/',date:'2026-11-15',method:'配置每周更新，实际运行待核实；分页与重复异常时中止，不合并中英文名录，不代表当年招生名单'},
+ {key:'imperial-aiml-2027',title:'帝国理工 · Computing AI/ML MSc',scope:'2027年第2至4轮申请节点，Home/Overseas学费及申请费',url:'https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing-artificial-intelligence-msc/',date:'2026-11-15',method:'人工核验，未配置自动监测；后续轮次可能提前满位，须核对计算机背景要求'},
+ {key:'imperial-ai-2027',title:'帝国理工 · AI转换硕士',scope:'2027年轮次及费用；面向较少或无计算机教育背景的申请人',url:'https://www.imperial.ac.uk/study/courses/postgraduate-taught/artificial-intelligence/',date:'2026-11-15',method:'人工核验，未配置自动监测；与Computing AI/ML项目分开核对资格'},
+ {key:'edinburgh-ai-2027',title:'爱丁堡大学 · 人工智能硕士',scope:'2027年一年全日制批次，申请与补件时限、申请费和押金；学费待核实',url:'https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence',date:'2026-11-15',method:'人工核验，未配置自动监测；28天补件期不延长总截止，动态学费金额未提取'},
  {key:'npu-1515-faculty',title:'西北工业大学 · 智能计算系统系',scope:'初始快照 46 条，39 条含明确研究方向，27 条个人链接回退目录；可能跨单位重复',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515',date:'2026-11-15',method:'配置每周更新，实际运行待核实；分页总数、重复或格式异常时中止，空白方向不推断，不代表招生名单'},
  {key:'npu-1519-faculty',title:'西北工业大学 · 计算机科学与软件系',scope:'初始快照 38 条，26 条含明确研究方向，23 条个人链接回退目录；可能跨单位重复',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519',date:'2026-11-15',method:'配置每周更新，实际运行待核实；分页总数、重复或格式异常时中止，空白方向不推断，不代表招生名单'},
  {key:'npu-1523-faculty',title:'西北工业大学 · 计算机信息工程系',scope:'初始快照 50 条，38 条含明确研究方向，25 条个人链接回退目录；可能跨单位重复',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1523',date:'2026-11-15',method:'配置每周更新，实际运行待核实；分页总数、重复或格式异常时中止，空白方向不推断，不代表招生名单'},

@@ -1,6 +1,8 @@
 type Entry={title:string;url:string;checked:string};
 const checked='2026-11-06';
 const sources:Record<string,Entry[]>={
+ 'Imperial College London':[{title:'Computing AI/ML MSc · 2027',url:'https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing-artificial-intelligence-msc/',checked:'2026-11-15'},{title:'Artificial Intelligence MSc · 2027',url:'https://www.imperial.ac.uk/study/courses/postgraduate-taught/artificial-intelligence/',checked:'2026-11-15'}],
+ 'University of Edinburgh':[{title:'人工智能 MSc · 2027年入学',url:'https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence',checked:'2026-11-15'}],
  '天津大学':[{title:'计算机学院2027年推免接收办法（历史批次）',url:'https://cs.tju.edu.cn/info/1171/6261.htm',checked:'2026-11-15'}],
  'University of Manchester':[{title:'高级计算机科学硕士2027申请与费用',url:'https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/',checked:'2026-11-13'}],
  'University of Bristol':[{title:'Human-Centred AI转换硕士2027',url:'https://www.bristol.ac.uk/study/postgraduate/taught/msc-human-centred-artificial-intelligence-conversion/',checked:'2026-11-13'}],

@@ -36,6 +36,8 @@ export function deadlineMayHavePassed(deadline:string|null|undefined,now=Date.no
  return Number.isFinite(at)&&new Date(at).toISOString().slice(0,10)===deadline&&now>=at+48*60*60*1000;
 }
 const schoolChineseAliases:Record<string,string>={
+ 'Imperial College London':'帝国理工学院 帝国理工 IC',
+ 'University of Edinburgh':'爱丁堡大学 爱丁堡',
  'University of Manchester':'曼彻斯特大学 曼大',
  'University of Bristol':'布里斯托大学',
  'Purdue University West Lafayette':'普渡大学西拉法叶校区',
@@ -55,6 +57,18 @@ const schoolChineseAliases:Record<string,string>={
  'Stanford University':'斯坦福大学',
  'National University of Singapore':'新加坡国立大学',
 };
+const normalizedSchoolName=(name:string)=>name.toLocaleLowerCase().replace(/\s+/g,'');
+const schoolNameKeys=new Map<string,string>();
+for(const [name,aliases] of Object.entries(schoolChineseAliases)){
+ const key=normalizedSchoolName(name);schoolNameKeys.set(key,key);
+ for(const alias of aliases.match(/[\u4e00-\u9fff·]+/g)||[])schoolNameKeys.set(normalizedSchoolName(alias),key);
+}
+/** Exact vetted Chinese aliases may identify a school; substring matches never establish affiliation. */
+export function sameSchoolName(a:string,b:string){
+ const left=normalizedSchoolName(a),right=normalizedSchoolName(b);
+ return !!left&&!!right&&(schoolNameKeys.get(left)||left)===(schoolNameKeys.get(right)||right);
+}
+export function schoolSearchTerms(name:string,aliases:string[]=[]){return [name,...aliases,schoolChineseAliases[name]||''].filter(Boolean)}
 export function schoolChineseName(school:string){return schoolChineseAliases[school]||''}
 export function programSearchText(p:Program){return [p.school,schoolChineseName(p.school),programText(p)].join(' ')}
 /** Verification age is a warning, not a claim that the source has changed. */
@@ -65,6 +79,7 @@ export function verificationMayBeStale(verifiedAt:string|null|undefined,now=Date
 }
 /** Only vetted school names are mapped; unlisted schools stay explicitly unlabelled. */
 const schoolCountries:Record<string,string>={
+ 'Imperial College London':'英国','University of Edinburgh':'英国',
  '天津大学':'中国内地',
  'University of Manchester':'英国','University of Bristol':'英国',
  'Purdue University West Lafayette':'美国',

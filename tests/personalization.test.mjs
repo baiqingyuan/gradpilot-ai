@@ -2,7 +2,7 @@ import {readFile} from 'node:fs/promises';
 import {strict as assert} from 'node:assert';
 import {test} from 'node:test';
 import ts from 'typescript';
-async function load(path){const code=ts.transpileModule(await readFile(path,'utf8'),{compilerOptions:{module:ts.ModuleKind.ESNext}}).outputText;return import(`data:text/javascript;base64,${Buffer.from(code).toString('base64')}`)}
+async function load(path){let code=ts.transpileModule(await readFile(path,'utf8'),{compilerOptions:{module:ts.ModuleKind.ESNext}}).outputText;if(path==='lib/relevance.ts'){const dependency=ts.transpileModule(await readFile('lib/program.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.ESNext}}).outputText;const url=`data:text/javascript;base64,${Buffer.from(dependency).toString('base64')}`;code=code.replace(/from (['"])\.\/program\1/,()=>`from '${url}'`)}return import(`data:text/javascript;base64,${Buffer.from(code).toString('base64')}`)}
 test('advice uses the selected background and route without defaulting to one university',async()=>{const {blankProfile,profileTips}=await load('lib/profile.ts');assert.ok(profileTips(blankProfile).every(t=>!t.includes('四川大学')));const advice=profileTips({school:'测试大学',major:'化学',year:'大二',goal:'海外申请'});assert.match(advice[0],/测试大学/);assert.match(advice[1],/化学/);assert.match(advice[2],/语言/)});
 test('mentor records have distinct verified official profile links',async()=>{const {mentors}=await load('lib/people.ts');assert.equal(new Set(mentors.map(m=>m.id)).size,mentors.length);for(const m of mentors){assert.equal(new URL(m.source).protocol,'https:');assert.ok(m.name&&m.school&&m.fields.length);assert.match(m.checked,/^\d{4}-\d{2}-\d{2}$/)}});
 test('profile ordering is explainable and does not infer admission chances',async()=>{
@@ -41,4 +41,16 @@ test('faculty directory sources are distinct official HTTPS links with explicit 
  assert.ok(facultyDirectories.length>=10);assert.equal(new Set(facultyDirectories.map(x=>x.url)).size,facultyDirectories.length);
  for(const d of facultyDirectories){assert.equal(new URL(d.url).protocol,'https:');assert.ok(d.school&&d.title&&d.scope);assert.match(d.checked,/^\d{4}-\d{2}-\d{2}$/)}
  assert.equal(directoriesFor('不存在的大学').length,0);
+});
+
+
+test('Chinese school names work for discovery and profile ordering without merging distinct institutions',async()=>{
+ const {schoolSearchTerms,sameSchoolName}=await load('lib/program.ts');
+ assert.ok(schoolSearchTerms('University of Edinburgh',[]).some(s=>s.includes('爱丁堡')));
+ assert.equal(sameSchoolName('爱丁堡大学','University of Edinburgh'),true);
+ assert.equal(sameSchoolName('帝国理工','Imperial College London'),true);
+ assert.equal(sameSchoolName('爱丁堡大学','Edinburgh Napier University'),false);
+ assert.equal(sameSchoolName('Imperial College London','Imperial Valley College'),false);
+ assert.equal(sameSchoolName('',''),false);
+ const {relevance}=await load('lib/relevance.ts');const score=relevance({school:'爱丁堡大学',major:'',year:'大一',goal:'探索中'},{school:'University of Edinburgh',text:''});assert.equal(score.score,4);assert.deepEqual(score.reasons,['与你填写的学校相同']);
 });
