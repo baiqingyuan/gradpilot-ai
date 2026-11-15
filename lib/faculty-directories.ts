@@ -1,6 +1,7 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ {school:'武汉大学',title:'计算机学院专任教师目录',url:'https://cs.whu.edu.cn/szdw/zrjs.htm',checked:'2026-11-15',scope:'四个单位分组，含公共课教学中心与官网标注跨院人员；职称名录不等于导师资格或招生名单'},
  {school:'大连理工大学',title:'计算机学院教师名录',url:'https://cs.dlut.edu.cn/szdw/jsml.htm',checked:'2026-11-13',scope:'按研究所列出姓名；个人主页、研究方向及招生情况待核实'},
  {school:'西安电子科技大学',title:'计算机学院导师介绍',url:'https://cs.xidian.edu.cn/szdw/dsjs.htm',checked:'2026-11-13',scope:'仅提供官网入口；当前采集环境无法验证访问规则，未接入自动名单'},
  {school:'东南大学',title:'计算机相关学院教师按研究方向目录',url:'https://cse.seu.edu.cn/49356/list.htm',checked:'2026-11-13',scope:'官网六个研究方向分组；联合名录不代表个人详细研究领域或当年招生情况'},

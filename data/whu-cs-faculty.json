@@ -1,0 +1,1106 @@
+{
+  "source_key": "whu-cs-faculty",
+  "source_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+  "retrieved_at": "2026-11-15T03:40:16.028035+00:00",
+  "entries": [
+    {
+      "name": "蔡朝晖",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2473.htm",
+      "direction": "主要从事数字媒体技术，数字图像处理等方面的教学与科研工作。",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "曹越",
+      "profile_url": "https://jszy.whu.edu.cn/caoyue2/zh_CN/index.htm",
+      "direction": "智能网联汽车/低空经济/智能制造网络安全，智能交通决策优化，AI安全与智能计算",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "陈军",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/35521.htm",
+      "direction": "安防应急,多媒体网络通信,音视频处理",
+      "role": "研究员",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "程大钊",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "并行分布计算,高性能计算,人工智能,云计算与大数据处理,智能计算",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "冯山山",
+      "profile_url": "https://jszy.whu.edu.cn/fengshanshan12/zh_CN/index.htm",
+      "direction": "时空大数据管理分析、时序大模型与智能体、金融智能与风险管理、脑机接口",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "何德彪",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "密码学、人工智能安全、区块链技术",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "何炎祥",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2505.htm",
+      "direction": "分布式计算,可信计算,软件工程,自然语言处理",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "黄传河",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2508.htm",
+      "direction": "高性能计算,计算机网络,网络安全,无线网络,物联网,信息安全,云计算与大数据处理",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "黄浩",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "大数据挖掘管理与分析,机器学习与智能交互,模式识别,人工智能,数据管理,数据库,数据挖掘与分析,信息检索,云计算与大数据处理,知识工程",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "李文海",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2443.htm",
+      "direction": "知识发现理论，数据库理论，异构数据集成 目前主要研究领域：时序轨道分析，分布式时序数据处理，粗集理论应用，复杂事件处理，数据库优化技术，异构数据表达，数据分布式存储与访问技术",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "牛晓光",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2507.htm",
+      "direction": "大数据挖掘管理与分析,机器学习与智能交互,计算机网络,模式识别,网络安全,无线网络,物联网,智能计算",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "彭智勇",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2494.htm",
+      "direction": "大数据安全,数据管理,数据库,数据挖掘与分析,",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "宋伟",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "大数据安全,可信软件与容错软件,数据库,网络安全,信息安全,信息存储,云存储技术",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "王皓",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "数据管理，人工智能",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "王胜",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2445.htm",
+      "direction": "数据管理,数据库",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "王巍",
+      "profile_url": "https://jszy.whu.edu.cn/wangwei1234567/zh_CN/index.htm",
+      "direction": "物理AI、硬件/端侧AI、具身智能、智能感知",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "王中元",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2495.htm",
+      "direction": "多媒体技术与大数据分析,计算机视觉,空间信息处理",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "魏子恒",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "数据库 大数据 数据分析 数据治理",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "武宇",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "生成式人工智能AIGC、多模态学习",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "肖春霞",
+      "profile_url": "https://jszy.whu.edu.cn/xiaochunxia/zh_CN/index.htm",
+      "direction": "机器学习与智能交互,计算机视觉,计算机图形学,人工智能,虚拟现实与人机交互",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "徐爱萍",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2493.htm",
+      "direction": "计算机应用,空间信息处理,数据管理,云存储技术",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "许永超",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2496.htm",
+      "direction": "计算机视觉,模式识别,人工智能",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "应时",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "复杂系统建模，面向服务的软件工程，人工智能，软件工程，数据挖掘与分析，云计算与大数据处理，智能计算",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "袁梦霆",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2500.htm",
+      "direction": "程序设计语言、编译优化、系统软件",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "张健",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2509.htm",
+      "direction": "物联网、机器学习与智能交互、计算机网络、云计算与大数据处理、大数据挖掘管理与分析等",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "朱荣",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2479.htm",
+      "direction": "多媒体网络通信,多媒体信号处理,计算机视觉,网络安全,无线网络,物联网",
+      "role": "教授",
+      "source_group": "计算机科学系 · 正高级教师"
+    },
+    {
+      "name": "龚奕利",
+      "profile_url": "https://jszy.whu.edu.cn/gongyili/zh_CN/index.htm",
+      "direction": "并行分布计算,高性能计算,云存储技术,云计算与大数据处理",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "刘华俊",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "多媒体技术与大数据分析,机器学习与智能交互,计算机动画,计算机视觉,人工智能,虚拟现实与人机交互",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "罗飞",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "大数据挖掘管理与分析,计算机视觉",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "王晓晨",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2483.htm",
+      "direction": "计算机科学与技术",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "郑鹏",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2446.htm",
+      "direction": "计算机视觉，操作系统",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "安杨",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2449.htm",
+      "direction": "计算机应用,数据库",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "蔡贤涛",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2468.htm",
+      "direction": "计算机图形学,人工智能,虚拟现实与人机交互",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "杜卓敏",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2455.htm",
+      "direction": "分布并行处理",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "韩镇",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2460.htm",
+      "direction": "安防应急,多媒体技术与大数据分析,多媒体网络通信,多媒体信号处理,计算机视觉,模式识别,人工智能,音视频处理",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "贺莲",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2474.htm",
+      "direction": "并行分布计算",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "蒋晶珏",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2452.htm",
+      "direction": "激光雷达数据处理、点云数据的三维重建以及计算机视觉与智能视觉监控等",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "孔若杉",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2477.htm",
+      "direction": "Web搜索与挖掘,计算机网络,软件工程",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "李飞",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2462.htm",
+      "direction": "移动网络；自然语言理解",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "林馥",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2466.htm",
+      "direction": "计算机网络,计算机应用,人工智能,无线网络,物联网,",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "彭煜玮",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2457.htm",
+      "direction": "大数据挖掘管理与分析,空间信息处理,数据管理,数据库",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "田纲",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2464.htm",
+      "direction": "多媒体技术与大数据分析,计算机视觉,知识工程,自然语言处理",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "伍春香",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2451.htm",
+      "direction": "软件工程,知识工程",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "武小平",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2476.htm",
+      "direction": "安防应急,大数据挖掘管理与分析,机器学习与智能交互,计算机应用,数据库,物联网",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "徐武平",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2453.htm",
+      "direction": "计算机网络,计算机应用,数据管理,数据库,无线网络,信息安全,云存储技术",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "徐佑军",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2454.htm",
+      "direction": "大数据挖掘管理与分析,计算机应用,物联网",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "姚昱",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2458.htm",
+      "direction": "大数据挖掘管理与分析,知识工程",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "喻丹丹",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2448.htm",
+      "direction": "分布并行处理、智能分布计算、云计算、网格计算等",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "张锡宁",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2461.htm",
+      "direction": "计算机应用,空间信息处理,数据挖掘与分析,智能计算",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "赵俭辉",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2465.htm",
+      "direction": "多媒体技术与大数据分析,机器学习与智能交互,计算机动画,计算机仿真,计算机视觉,计算机图形学,计算机应用,模式识别,人工智能,虚拟现实与人机交互",
+      "role": "副教授",
+      "source_group": "计算机科学系 · 副高级教师"
+    },
+    {
+      "name": "吕慧",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2491.htm",
+      "direction": "计算机科学与技术",
+      "role": "讲师",
+      "source_group": "计算机科学系 · 中级教师"
+    },
+    {
+      "name": "熊小兵",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2482.htm",
+      "direction": "计算机科学与技术",
+      "role": "讲师",
+      "source_group": "计算机科学系 · 中级教师"
+    },
+    {
+      "name": "傅佑铭",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2486.htm",
+      "direction": "多媒体技术与大数据分析,多媒体网络通信,多媒体信号处理,计算机网络",
+      "role": "讲师",
+      "source_group": "计算机科学系 · 中级教师"
+    },
+    {
+      "name": "刘敏忠",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2488.htm",
+      "direction": "演化计算（多目标优化），并行计算。",
+      "role": "讲师",
+      "source_group": "计算机科学系 · 中级教师"
+    },
+    {
+      "name": "谭小琼",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2512.htm",
+      "direction": "通信与信息系统",
+      "role": "助理研究员",
+      "source_group": "计算机科学系 · 中级教师"
+    },
+    {
+      "name": "周浩",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2490.htm",
+      "direction": "计算机网络、无线网络",
+      "role": "讲师",
+      "source_group": "计算机科学系 · 中级教师"
+    },
+    {
+      "name": "陈曦",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "机器学习与智能交互,人工智能",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "邓娟",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2761.htm",
+      "direction": "人工智能，软件工程",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "董性平",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "人工智能、计算机视觉、机器学习",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "韩波",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2945.htm",
+      "direction": "大数据挖掘管理与分析,人工智能,数据挖掘与分析,自然语言处理",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "金芝",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "软件工程",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "李兵",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2946.htm",
+      "direction": "大数据安全,复杂系统建模,面向服务的软件工程,人工智能,软件工程,云计算与大数据处理",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "李清安",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "编译优化、内存优化和系统层软件优化",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "李昱科",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "计算机视觉、机器学习理论",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "梁鹏",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "软件工程",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "刘峰",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "软件工程,生物信息,数据挖掘与分析",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "刘进",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2952.htm",
+      "direction": "基于大模型的智能软件开发方法，多模态智能软件应用，工业软件",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "彭蓉",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2951.htm",
+      "direction": "可信计算,面向服务的软件工程,软件工程,需求工程,知识工程",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "钱铁云",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "Web搜索与挖掘,大数据挖掘管理与分析,自然语言处理",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "孙世磊",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2914.htm",
+      "direction": "计算机视觉,人工智能,物联网",
+      "role": "研究员",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "汪鼎文",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2939.htm",
+      "direction": "机器学习与智能交互,计算机视觉,人工智能",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "王峰",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2940.htm",
+      "direction": "大数据挖掘管理与分析,机器学习与智能交互,模式识别,人工智能,智能计算",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "王健",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "面向服务的软件工程,人工智能,软件工程,云计算与大数据处理",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "吴志健",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2949.htm",
+      "direction": "智能计算",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "谢晓园",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "软件工程",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "玄跻峰",
+      "profile_url": "https://jszy.whu.edu.cn/xuanjifeng/",
+      "direction": "软件分析与测试,软件工程",
+      "role": "教授",
+      "source_group": "软件工程系 · 正高级教师"
+    },
+    {
+      "name": "甘庭",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2934.htm",
+      "direction": "形式化方法，约束求解，统计推理",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "桂浩",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2762.htm",
+      "direction": "云计算，软件工程，人工智能",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "瞿涛",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "嵌入式实时图像处理，目标检测，目标跟踪",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "刘浩文",
+      "profile_url": "https://jszy.whu.edu.cn/liuhaowen/zh_CN/index.htm",
+      "direction": "云计算、大数据分析与处理、人工智能与大模型应用",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "童旅杨",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/43621.htm",
+      "direction": "软件工程",
+      "role": "特聘副研究员",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "王翀",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2935.htm",
+      "direction": "面向服务的软件工程,软件工程,需求工程",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "辛奇",
+      "profile_url": "https://jszy.whu.edu.cn/xinqi/zh_CN/index.htm",
+      "direction": "软件分析与测试,软件工程",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "詹忆冰",
+      "profile_url": "https://jszy.whu.edu.cn/zhanyibing/zh_CN/index.htm",
+      "direction": "医疗人工智能与多模态学习",
+      "role": "副研究员",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "张昀",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2919.htm",
+      "direction": "软件工程，智能网联汽车，网络与通信",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "朱卫平",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "智能物联网，普适计算，人工智能，并行分布计算，云计算，计算机网络",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "陈金富",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/3521.htm",
+      "direction": "软件工程，软件性能，软件仓库挖掘，代码克隆检测",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "李小红",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2916.htm",
+      "direction": "数据挖掘与分析,信息安全",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "李晓剑",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2927.htm",
+      "direction": "计算机应用,软件工程",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "刘婧",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2922.htm",
+      "direction": "软件工程,数据挖掘与分析",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "王黎维",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2763.htm",
+      "direction": "Web搜索与挖掘,大数据挖掘管理与分析,复杂系统建模,数据管理,数据库,数据挖掘与分析,信息存储,信息检索",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "吴小莹",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2915.htm",
+      "direction": "Web搜索与挖掘,大数据挖掘管理与分析,数据管理,数据库,数据挖掘与分析,云计算与大数据处理,",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "赵小刚",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2932.htm",
+      "direction": "并行分布计算,复杂系统建模,信息存储,云存储技术,云计算与大数据处理",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "钟鸣",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2764.htm",
+      "direction": "大数据挖掘管理与分析,分布式计算,计算机应用,面向服务的软件工程,人工智能,数据管理,数据库,数据挖掘与分析,信息检索,云计算与大数据处理,知识工程",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "周国富",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2923.htm",
+      "direction": "Petri网，软件测试，程序建模，并行计算，程序语义",
+      "role": "副教授",
+      "source_group": "软件工程系 · 副高级教师"
+    },
+    {
+      "name": "常军",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2933.htm",
+      "direction": "智能驾驶，多模态智能感知，计算机视觉",
+      "role": "讲师",
+      "source_group": "软件工程系 · 中级教师"
+    },
+    {
+      "name": "胡志雄",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2928.htm",
+      "direction": "软件工程",
+      "role": "讲师",
+      "source_group": "软件工程系 · 中级教师"
+    },
+    {
+      "name": "贾向阳",
+      "profile_url": "https://jszy.whu.edu.cn/jiaxiangyang/zh_CN/index.htm",
+      "direction": "人工智能,软件分析与测试,软件工程,云计算与大数据处理,",
+      "role": "讲师",
+      "source_group": "软件工程系 · 中级教师"
+    },
+    {
+      "name": "李瑞引",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/43661.htm",
+      "direction": "软件工程",
+      "role": "博士后",
+      "source_group": "软件工程系 · 中级教师"
+    },
+    {
+      "name": "王玲玲",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2849.htm",
+      "direction": "模式识别,人工智能,智能计算",
+      "role": "讲师",
+      "source_group": "软件工程系 · 中级教师"
+    },
+    {
+      "name": "何璐璐",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2936.htm",
+      "direction": "实证软件工程，软件度量，软件演化与维护",
+      "role": "讲师",
+      "source_group": "软件工程系 · 中级教师"
+    },
+    {
+      "name": "陈丹",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2891.htm",
+      "direction": "大数据挖掘管理与分析,人工智能,智能计算",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "陈旭",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2843.htm",
+      "direction": "Web搜索与挖掘,空间信息处理,面向服务的软件工程,人工智能,软件工程,信息检索,云计算与大数据处理,自然语言处理",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "戴行",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "人工智能",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "丁立新",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2885.htm",
+      "direction": "机器学习与智能交互,人工智能,智能计算",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "董文永",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2881.htm",
+      "direction": "并行分布计算,大数据挖掘管理与分析,分布式计算,复杂系统建模,高性能计算,机器学习与智能交互,人工智能,物联网,智能计算",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "杜博",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2892.htm",
+      "direction": "大数据挖掘管理与分析,多媒体技术与大数据分析,多媒体信号处理,机器学习与智能交互,计算机视觉,计算机应用,模式识别,人工智能,数据挖掘与分析,音视频处理,智能计算",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "宫秀文",
+      "profile_url": "https://jszy.whu.edu.cn/gongxiuwen/zh_CN/index.htm",
+      "direction": "机器学习、可信推荐系统、多模态大模型、具身智能",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "胡文斌",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2886.htm",
+      "direction": "安防应急,大数据挖掘管理与分析,复杂系统建模,计算机仿真,计算机应用,人工智能,数据挖掘与分析,云计算与大数据处理,智能计算",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "静永程",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "多媒体技术与大数据分析，多模态大模型，智能体，医学人工智能，计算机视觉，模式识别，计算机应用",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "李晶",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "多媒体技术与大数据分析,多媒体信号处理,计算机仿真,人工智能",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "李雪飞",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "大数据挖掘管理与分析,机器学习与智能交互,计算机视觉,物联网,虚拟现实与人机交互",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "梁超",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2832.htm",
+      "direction": "多媒体技术与大数据分析,机器学习与智能交互,计算机视觉,模式识别,人工智能",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "刘菊华",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "计算机视觉，自然语言处理，大模型",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "罗勇",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "模式识别,人工智能,数据挖掘与分析",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "亓鲁",
+      "profile_url": "https://jszy.whu.edu.cn/qilu",
+      "direction": "计算机视觉与机器人学",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "苏科华",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "计算机视觉,计算机图形学,人工智能,虚拟现实",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "涂卫平",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "多媒体信号处理,机器学习与智能交互,人工智能,音视频处理",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "王泽宇",
+      "profile_url": "https://jszy.whu.edu.cn/wangzeyu/zh_CN/index.htm",
+      "direction": "人工智能，计算机视觉，多模态，空间理解，具身智能，AI for Science",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "王正",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2854.htm",
+      "direction": "多媒体技术与大数据分析,计算机视觉",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "徐宇飞",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "人工智能、具身智能、大模型",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "叶茫",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "多媒体技术与大数据分析,计算机视觉,模式识别,人工智能",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "张敬",
+      "profile_url": "https://jszy.whu.edu.cn/zhangjing123456/zh_CN/index.htm",
+      "direction": "计算机视觉、图像处理、机器人、人工智能",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "张乐飞",
+      "profile_url": "https://jszy.whu.edu.cn/zhanglefei/zh_CN/index.htm",
+      "direction": "计算机视觉,模式识别,人工智能",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "周阳",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "多模态大模型，医学人工智能，机器学习",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "祝园园",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "Web搜索与挖掘,大数据挖掘管理与分析,数据管理,数据库,数据挖掘与分析,云计算与大数据处理",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "邹华",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "多媒体技术与大数据分析,计算机仿真,计算机视觉",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "邹勤",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "机器视觉，机器人，具身智能",
+      "role": "教授",
+      "source_group": "智能科学系 · 正高级教师"
+    },
+    {
+      "name": "何政",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "安防应急,多媒体技术与大数据分析,多媒体网络通信,计算机视觉,软件分析与测试",
+      "role": "副教授",
+      "source_group": "智能科学系 · 副高级教师"
+    },
+    {
+      "name": "林雨恬",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "计算机视觉,人工智能",
+      "role": "副教授",
+      "source_group": "智能科学系 · 副高级教师"
+    },
+    {
+      "name": "刘斌",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2850.htm",
+      "direction": "大数据挖掘管理与分析,数据库,数据挖掘与分析,网络安全",
+      "role": "副教授",
+      "source_group": "智能科学系 · 副高级教师"
+    },
+    {
+      "name": "刘岱宗（数智院计算机学科）",
+      "profile_url": "https://jszy.whu.edu.cn/liudaizong/zh_CN/index.htm",
+      "direction": "人工智能安全，多模态理解与推理，三维具身感知",
+      "role": "助理教授",
+      "source_group": "智能科学系 · 副高级教师"
+    },
+    {
+      "name": "刘友发",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "迁移学习、图神经网络",
+      "role": "特聘副研究员",
+      "source_group": "智能科学系 · 副高级教师"
+    },
+    {
+      "name": "万国佳",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2824.htm",
+      "direction": "人工智能",
+      "role": "特聘副研究员",
+      "source_group": "智能科学系 · 副高级教师"
+    },
+    {
+      "name": "王增茂",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "计算机视觉，机器学习，多模态学习，医学图像处理",
+      "role": "副教授",
+      "source_group": "智能科学系 · 副高级教师"
+    },
+    {
+      "name": "赵煌旋",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "医学人工智能、多模态大模型、智能体",
+      "role": "副教授",
+      "source_group": "智能科学系 · 副高级教师"
+    },
+    {
+      "name": "杨玉红",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2830.htm",
+      "direction": "多媒体技术与大数据分析,多媒体信号处理,音视频处理",
+      "role": "副教授",
+      "source_group": "智能科学系 · 副高级教师"
+    },
+    {
+      "name": "余纯武",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2839.htm",
+      "direction": "主要专业方向：图象处理、信息隐藏、算法设计与分析和生物计算机模拟。",
+      "role": "副教授",
+      "source_group": "智能科学系 · 副高级教师"
+    },
+    {
+      "name": "车越之",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/44631.htm",
+      "direction": "人工智能",
+      "role": "博士后",
+      "source_group": "智能科学系 · 中级教师"
+    },
+    {
+      "name": "韩梦雅",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/43651.htm",
+      "direction": "人工智能",
+      "role": "博士后",
+      "source_group": "智能科学系 · 中级教师"
+    },
+    {
+      "name": "孙超",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/43671.htm",
+      "direction": "人工智能",
+      "role": "博士后",
+      "source_group": "智能科学系 · 中级教师"
+    },
+    {
+      "name": "叶刚",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2897.htm",
+      "direction": "分布式计算，多模态数据处理，具身智能",
+      "role": "助理研究员",
+      "source_group": "智能科学系 · 中级教师"
+    },
+    {
+      "name": "康卓",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2877.htm",
+      "direction": "智能计算 • 计算机密码学",
+      "role": "教授",
+      "source_group": "公共课教学中心 · 正高级教师"
+    },
+    {
+      "name": "何扬帆",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2866.htm",
+      "direction": "面向服务的软件工程,软件工程,知识工程",
+      "role": "副教授",
+      "source_group": "公共课教学中心 · 副高级教师"
+    },
+    {
+      "name": "高建华",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2865.htm",
+      "direction": "计算机应用,人工智能,智能计算",
+      "role": "副教授",
+      "source_group": "公共课教学中心 · 副高级教师"
+    },
+    {
+      "name": "关焕梅",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "计算机应用,数据挖掘与分析",
+      "role": "副教授",
+      "source_group": "公共课教学中心 · 副高级教师"
+    },
+    {
+      "name": "杨先娣",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2863.htm",
+      "direction": "大数据挖掘管理与分析,数据管理,数据库,数据挖掘与分析",
+      "role": "副教授",
+      "source_group": "公共课教学中心 · 副高级教师"
+    },
+    {
+      "name": "李艳",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2858.htm",
+      "direction": "计算机",
+      "role": "副教授",
+      "source_group": "公共课教学中心 · 副高级教师"
+    },
+    {
+      "name": "陈萍",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2868.htm",
+      "direction": "计算机",
+      "role": "讲师",
+      "source_group": "公共课教学中心 · 中级教师"
+    },
+    {
+      "name": "郭玮",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2874.htm",
+      "direction": "计算机应用",
+      "role": "讲师",
+      "source_group": "公共课教学中心 · 中级教师"
+    },
+    {
+      "name": "蒋华",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2872.htm",
+      "direction": "人工智能,智能计算",
+      "role": "讲师",
+      "source_group": "公共课教学中心 · 中级教师"
+    },
+    {
+      "name": "李蓉蓉",
+      "profile_url": "https://cs.whu.edu.cn/szdw/zrjs.htm",
+      "direction": "数据库技术研究、分布式数据管理、数据抽取与知识图谱构建",
+      "role": "讲师",
+      "source_group": "公共课教学中心 · 中级教师"
+    },
+    {
+      "name": "刘珺",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2871.htm",
+      "direction": "计算机",
+      "role": "讲师",
+      "source_group": "公共课教学中心 · 中级教师"
+    },
+    {
+      "name": "宋麟",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2869.htm",
+      "direction": "计算机",
+      "role": "讲师",
+      "source_group": "公共课教学中心 · 中级教师"
+    },
+    {
+      "name": "熊素萍",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2870.htm",
+      "direction": "计算机",
+      "role": "讲师",
+      "source_group": "公共课教学中心 · 中级教师"
+    },
+    {
+      "name": "张华",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2876.htm",
+      "direction": "大数据挖掘管理与分析,机器学习与智能交互,计算机应用",
+      "role": "讲师",
+      "source_group": "公共课教学中心 · 中级教师"
+    },
+    {
+      "name": "周雅洁",
+      "profile_url": "https://cs.whu.edu.cn/info/1019/2873.htm",
+      "direction": "计算机",
+      "role": "讲师",
+      "source_group": "公共课教学中心 · 中级教师"
+    }
+  ]
+}
