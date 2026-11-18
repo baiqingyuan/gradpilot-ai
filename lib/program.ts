@@ -69,10 +69,13 @@ for(const [name,aliases] of Object.entries(schoolChineseAliases)){
  const key=normalizedSchoolName(name);schoolNameKeys.set(key,key);
  for(const alias of aliases.match(/[\u4e00-\u9fff·]+/g)||[])schoolNameKeys.set(normalizedSchoolName(alias),key);
 }
+export function schoolNameKey(name:string){
+ const key=normalizedSchoolName(name);return schoolNameKeys.get(key)||key;
+}
 /** Exact vetted Chinese aliases may identify a school; substring matches never establish affiliation. */
 export function sameSchoolName(a:string,b:string){
- const left=normalizedSchoolName(a),right=normalizedSchoolName(b);
- return !!left&&!!right&&(schoolNameKeys.get(left)||left)===(schoolNameKeys.get(right)||right);
+ const left=schoolNameKey(a),right=schoolNameKey(b);
+ return !!left&&left===right;
 }
 export function schoolSearchTerms(name:string,aliases:string[]=[]){return [name,...aliases,schoolChineseAliases[name]||''].filter(Boolean)}
 export function schoolChineseName(school:string){return schoolChineseAliases[school]||''}

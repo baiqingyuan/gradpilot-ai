@@ -101,15 +101,26 @@ function toRecords(snapshots:Snapshot[]){return snapshots.flatMap(snapshot=>{
  const spec=specs[snapshot.source_key];if(!spec||!Array.isArray(snapshot.entries))return [];
  return snapshot.entries.map(x=>({name:x.name,...spec,direction:x.direction,source_group:x.source_group||'',listed_role:x.role,profile_url:x.profile_url,source_url:snapshot.source_url,retrieved_at:snapshot.retrieved_at}));
 })}
-export async function GET(){
+function supervisorResponse(status:'connected'|'partial',snapshots:Snapshot[],rejected:string[],coverageOnly:boolean){
+ const data={
+  status,
+  coverage:facultyCoverage(snapshots,seeds,specs,rejected),
+  warningSchools:[...new Set(rejected.map(key=>specs[key]?.school).filter(Boolean))],
+ };
+ const headers={'Cache-Control':status==='connected'?'public, max-age=300, s-maxage=3600':'no-store'};
+ return NextResponse.json(coverageOnly?data:{...data,records:toRecords(snapshots)},{headers});
+}
+export async function GET(request:Request){
+ const coverageOnly=new URL(request.url).searchParams.get('view')==='coverage';
  const c=config();
- if(!c)return NextResponse.json({status:'partial',records:toRecords(seeds),coverage:facultyCoverage(seeds,seeds,specs)},{headers:{'Cache-Control':'no-store'}});
+ if(!c)return supervisorResponse('partial',seeds,[],coverageOnly);
  try{
   const sourceKeys=Object.keys(expectedSources);
   const r=await fetch(`${c.url}/rest/v1/official_supervisor_snapshots?select=source_key,source_url,entries,retrieved_at&source_key=in.(${sourceKeys.join(',')})&limit=${sourceKeys.length}`,{headers:{apikey:c.key},next:{revalidate:3600},signal:AbortSignal.timeout(8000)});
-  if(!r.ok)throw Error();const snapshots=await r.json();if(!Array.isArray(snapshots))throw Error();
+  if(!r.ok)throw Error();
+  const snapshots=await r.json();
+  if(!Array.isArray(snapshots))throw Error();
   const selected=inspectSnapshotSelection(seeds,snapshots,expectedSources);
-  const warningSchools=[...new Set(selected.rejectedKeys.map(key=>specs[key]?.school).filter(Boolean))];
-  return NextResponse.json({status:'connected',records:toRecords(selected.snapshots),coverage:facultyCoverage(selected.snapshots,seeds,specs,selected.rejectedKeys),warningSchools},{headers:{'Cache-Control':'public, max-age=300, s-maxage=3600'}});
- }catch{return NextResponse.json({status:'partial',records:toRecords(seeds),coverage:facultyCoverage(seeds,seeds,specs)},{headers:{'Cache-Control':'no-store'}})}
+  return supervisorResponse('connected',selected.snapshots,selected.rejectedKeys,coverageOnly);
+ }catch{return supervisorResponse('partial',seeds,[],coverageOnly)}
 }

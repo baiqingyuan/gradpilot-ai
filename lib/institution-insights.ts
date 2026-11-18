@@ -47,4 +47,5 @@ const sources:Record<string,Entry[]>={
  'Carnegie Mellon University':[{title:'计算机科学硕士申请',url:'https://csd.cs.cmu.edu/academics/masters/admissions',checked},{title:'计算机学院硕士项目目录',url:'https://www.cs.cmu.edu/education/masters/',checked}],
  'National University of Singapore':[{title:'计算硕士申请信息',url:'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/',checked},{title:'计算硕士费用',url:'https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/',checked}],
 };
+export const institutionSourceSchools=Object.keys(sources);
 export function institutionSources(name:string):Entry[]{return sources[name]||[]}

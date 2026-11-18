@@ -30,3 +30,25 @@ export function loadSupervisors():Promise<{status:string;people:Person[];warning
  if(!pending)pending=fetch('/api/supervisors').then(async r=>{if(!r.ok)throw Error();const data=await r.json();if(!Array.isArray(data.records))throw Error();const warningSchools=Array.isArray(data.warningSchools)?data.warningSchools.filter((x:unknown):x is string=>typeof x==='string'&&x.length<=100).slice(0,30):[];const result={status:data.status,people:groupSupervisors(data.records),warningSchools,coverage:Array.isArray(data.coverage)?data.coverage as FacultyCoverage[]:[]};cached=result;expiresAt=Date.now()+300000;return result}).finally(()=>{pending=null});
  return pending;
 }
+
+type CoverageResult={status:'connected'|'partial';coverage:FacultyCoverage[]};
+let pendingCoverage:Promise<CoverageResult>|null=null;
+
+/** The institution list loads directory totals without downloading individual records. */
+export function loadSupervisorCoverage():Promise<CoverageResult>{
+ if(cached&&Date.now()<expiresAt&&(cached.status==='connected'||cached.status==='partial')){
+  return Promise.resolve({status:cached.status,coverage:cached.coverage});
+ }
+ if(!pendingCoverage){
+  pendingCoverage=fetch('/api/supervisors?view=coverage').then(async response=>{
+   if(!response.ok)throw Error('could not read faculty directory coverage');
+   const data=await response.json();
+   const status=data.status;
+   if((status!=='connected'&&status!=='partial')||!Array.isArray(data.coverage)){
+    throw Error('invalid faculty directory coverage');
+   }
+   return {status,coverage:data.coverage};
+  }).finally(()=>{pendingCoverage=null});
+ }
+ return pendingCoverage;
+}
