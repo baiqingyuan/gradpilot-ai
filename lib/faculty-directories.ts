@@ -1,6 +1,7 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ {school:'Chinese University of Hong Kong',title:'香港中文大学 · 计算机科学与工程学系',url:'https://www.cse.cuhk.edu.hk/people/faculty/',checked:'2026-11-18',scope:'按姓名排列的官网教师目录。保留官网职称与公开研究领域，单独核对招生状态。'},
  {school:'University of Hong Kong',title:'香港大学 · 计算机科学学部',url:'https://www.cds.hku.hk/about/academic-staff/?_sft_division=computer-science',checked:'2026-11-18',scope:'收录官网学部筛选结果的姓名与职称。名录未集中提供个人研究方向，招生情况请向院系核实。'},
  {school:'University of Hong Kong',title:'香港大学 · 人工智能与数据科学学部',url:'https://www.cds.hku.hk/about/academic-staff/?_sft_division=ai-data-science',checked:'2026-11-18',scope:'收录官网学部筛选结果的姓名与职称。名录未集中提供个人研究方向，招生情况请向院系核实。'},
  {school:'Hong Kong University of Science and Technology',title:'香港科技大学计算机科学与工程学系 · Regular',url:'https://cse.hkust.edu.hk/admin/people/faculty/?c=regular&d=textview',checked:'2026-11-18',scope:'本次收录 Regular 栏目。保留官网姓名、职称和研究领域，领域附中文译名。招生情况待向院系核实。'},

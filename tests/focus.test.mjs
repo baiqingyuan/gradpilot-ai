@@ -35,3 +35,9 @@ test('all five verified HKU computing-related programmes pass the public listing
  assert.equal(published.length,5);
  for(const programme of published)assert.ok(focus(programme),programme.id);
 });
+
+test('CUHK taught and research computing programmes reach the public listing',async()=>{
+ const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>p.school==='Chinese University of Hong Kong');
+ assert.equal(rows.length,7);
+ for(const programme of rows)assert.ok(focus(programme),programme.id);
+});

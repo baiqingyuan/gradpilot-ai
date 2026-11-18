@@ -180,5 +180,112 @@
       "https://mscftda.cds.hku.hk/",
       "https://mscftda.cds.hku.hk/Admission/FAQ"
     ]
+  },
+  {
+    "program_id": "cuhk-msc-cs-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "申请轮次",
+      "学费与计费单位",
+      "项目背景要求"
+    ],
+    "summary": "核对 2027/28 项目及研究生院资料，保留学费条件及适用申请范围。",
+    "source_urls": [
+      "https://msc.cse.cuhk.edu.hk/?page_id=90&lang=en",
+      "https://msc.cse.cuhk.edu.hk/?page_id=124&lang=en",
+      "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-computer-science"
+    ]
+  },
+  {
+    "program_id": "cuhk-msc-ai-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "申请轮次",
+      "学费与计费单位",
+      "项目背景要求"
+    ],
+    "summary": "核对 2027/28 项目及研究生院资料，保留学费条件及适用申请范围。",
+    "source_urls": [
+      "https://mscai.erg.cuhk.edu.hk/node/133",
+      "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-artificial-intelligence"
+    ]
+  },
+  {
+    "program_id": "cuhk-msc-ai-science-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "申请轮次",
+      "学费与计费单位",
+      "项目背景要求"
+    ],
+    "summary": "核对 2027/28 项目及研究生院资料，保留学费条件及适用申请范围。",
+    "source_urls": [
+      "https://www.gs.cuhk.edu.hk/admissions/application-deadline",
+      "https://www.sci.cuhk.edu.hk/academic/postgraduate-studies/programme-offered/aisci/",
+      "https://www.gs.cuhk.edu.hk/programmes/science/msc-artificial-intelligence-science"
+    ]
+  },
+  {
+    "program_id": "cuhk-msc-ie-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "申请轮次",
+      "学费与计费单位",
+      "项目背景要求"
+    ],
+    "summary": "核对 2027/28 项目及研究生院资料，保留学费条件及适用申请范围。",
+    "source_urls": [
+      "https://msc.ie.cuhk.edu.hk/admission/"
+    ]
+  },
+  {
+    "program_id": "cuhk-msc-asds-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "申请轮次",
+      "学费与计费单位",
+      "项目背景要求"
+    ],
+    "summary": "核对 2027/28 项目及研究生院资料，保留学费条件及适用申请范围。",
+    "source_urls": [
+      "https://asds.cuhk.edu.hk/programme-details/"
+    ]
+  },
+  {
+    "program_id": "cuhk-cse-mphil-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "申请轮次",
+      "学费与计费单位",
+      "项目背景要求"
+    ],
+    "summary": "核对 2027/28 项目及研究生院资料，保留学费条件及适用申请范围。",
+    "source_urls": [
+      "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-computer-science-and-engineering",
+      "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees",
+      "https://www.cse.cuhk.edu.hk/admission/mphil-phd/regular-admission/"
+    ]
+  },
+  {
+    "program_id": "cuhk-cse-phd-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "申请轮次",
+      "学费与计费单位",
+      "项目背景要求"
+    ],
+    "summary": "核对 2027/28 项目及研究生院资料，保留学费条件及适用申请范围。",
+    "source_urls": [
+      "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-computer-science-and-engineering",
+      "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees",
+      "https://www.cse.cuhk.edu.hk/admission/mphil-phd/regular-admission/"
+    ]
   }
 ]

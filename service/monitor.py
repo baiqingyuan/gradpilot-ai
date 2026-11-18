@@ -60,6 +60,23 @@ HKU_ADMISSION_SOURCES = (
 )
 def hku_sources(day):
  return (HKU_ADMISSION_SOURCES[day.toordinal()%len(HKU_ADMISSION_SOURCES)],)
+CUHK_ADMISSION_SOURCES = (
+ ('cuhk-cs-admissions', '香港中文大学 计算机科学理学硕士（MSc Computer Science） 申请', 'https://msc.cse.cuhk.edu.hk/?page_id=90&lang=en'),
+ ('cuhk-cs-fees', '香港中文大学 计算机科学理学硕士（MSc Computer Science） 学费', 'https://msc.cse.cuhk.edu.hk/?page_id=124&lang=en'),
+ ('cuhk-cs-requirements', '香港中文大学 计算机科学理学硕士（MSc Computer Science） 申请要求', 'https://www.gs.cuhk.edu.hk/programmes/engineering/msc-computer-science'),
+ ('cuhk-ai-admissions', '香港中文大学 人工智能理学硕士（MSc AI） 申请', 'https://mscai.erg.cuhk.edu.hk/node/133'),
+ ('cuhk-ai-fees', '香港中文大学 人工智能理学硕士（MSc AI） 学费', 'https://www.gs.cuhk.edu.hk/programmes/engineering/msc-artificial-intelligence'),
+ ('cuhk-gs-deadlines', '香港中文大学 科学人工智能理学硕士（MSc AI for Science） 申请', 'https://www.gs.cuhk.edu.hk/admissions/application-deadline'),
+ ('cuhk-ai-science-fees', '香港中文大学 科学人工智能理学硕士（MSc AI for Science） 学费', 'https://www.sci.cuhk.edu.hk/academic/postgraduate-studies/programme-offered/aisci/'),
+ ('cuhk-ai-science-requirements', '香港中文大学 科学人工智能理学硕士（MSc AI for Science） 申请要求', 'https://www.gs.cuhk.edu.hk/programmes/science/msc-artificial-intelligence-science'),
+ ('cuhk-ie-admissions', '香港中文大学 信息工程理学硕士（MSc Information Engineering） 申请', 'https://msc.ie.cuhk.edu.hk/admission/'),
+ ('cuhk-asds-admissions', '香港中文大学 统计与数据科学高级研究理学硕士（MSc ASDS） 申请', 'https://asds.cuhk.edu.hk/programme-details/'),
+ ('cuhk-cse-research-admissions', '香港中文大学 计算机科学与工程研究型硕士（MPhil） 申请', 'https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-computer-science-and-engineering'),
+ ('cuhk-research-fees', '香港中文大学 计算机科学与工程研究型硕士（MPhil） 学费', 'https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees'),
+ ('cuhk-cse-interview-rounds', '香港中文大学 计算机科学与工程研究型硕士（MPhil） 申请要求', 'https://www.cse.cuhk.edu.hk/admission/mphil-phd/regular-admission/'),
+)
+def cuhk_sources(day):
+ return (CUHK_ADMISSION_SOURCES[day.toordinal()%len(CUHK_ADMISSION_SOURCES)],)
 def recommendation_sources(day):
  return tuple(source for i,source in enumerate(RECOMMEND_SOURCES) if i==day.toordinal()%7)
 def bnu_sources(day):
@@ -138,7 +155,7 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None

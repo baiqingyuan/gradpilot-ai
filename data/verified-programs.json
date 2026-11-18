@@ -1733,5 +1733,255 @@
         "note": "香港时间中午 12:00"
       }
     ]
+  },
+  {
+    "id": "cuhk-msc-cs-2027",
+    "school": "Chinese University of Hong Kong",
+    "name": "计算机科学理学硕士（MSc Computer Science）",
+    "region": "港澳台",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "计算机科学、计算机工程或相关领域的本科背景。另须符合研究生院一般及英语要求。",
+    "requirements_url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-computer-science",
+    "cost": "全程学费：全日制 HK$300,000，非全日制 HK$260,000，待校方批准。录取留位费计入学费。",
+    "is_demo": false,
+    "deadline": "2027-01-31",
+    "deadline_note": "具体截止时间请向项目方核实",
+    "deadline_url": "https://msc.cse.cuhk.edu.hk/?page_id=90&lang=en",
+    "cost_url": "https://msc.cse.cuhk.edu.hk/?page_id=124&lang=en",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 学年入学",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "申请截止",
+        "date": "2027-01-31",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "cuhk-msc-ai-2027",
+    "school": "Chinese University of Hong Kong",
+    "name": "人工智能理学硕士（MSc AI）",
+    "region": "港澳台",
+    "direction": "人工智能",
+    "degree": "硕士",
+    "requirements": "优先考虑工程或理学学士及同等专业资格。全日制正常修读期 1.5 年，非全日制 3 年。",
+    "requirements_url": "https://mscai.erg.cuhk.edu.hk/node/133",
+    "cost": "全程学费 HK$395,000；全日制分 3 期，非全日制分 6 期。",
+    "is_demo": false,
+    "deadline": "2027-02-28",
+    "deadline_note": "具体截止时间请向项目方核实",
+    "deadline_url": "https://mscai.erg.cuhk.edu.hk/node/133",
+    "cost_url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-artificial-intelligence",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 学年入学",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "第 1 轮截止",
+        "date": "2026-10-02",
+        "note": ""
+      },
+      {
+        "label": "第 2 轮截止",
+        "date": "2026-11-06",
+        "note": ""
+      },
+      {
+        "label": "第 3 轮截止",
+        "date": "2026-12-31",
+        "note": ""
+      },
+      {
+        "label": "第 4 轮截止",
+        "date": "2027-02-28",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "cuhk-msc-ai-science-2027",
+    "school": "Chinese University of Hong Kong",
+    "name": "科学人工智能理学硕士（MSc AI for Science）",
+    "region": "港澳台",
+    "direction": "人工智能与科学计算",
+    "degree": "硕士",
+    "requirements": "工程或理学本科学位，或其他学科本科毕业后有两年相关工作经验。另须满足研究生院一般及英语要求。",
+    "requirements_url": "https://www.gs.cuhk.edu.hk/programmes/science/msc-artificial-intelligence-science",
+    "cost": "2027 批次全程学费 HK$360,000。",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_note": "具体截止时间请向项目方核实",
+    "deadline_url": "https://www.gs.cuhk.edu.hk/admissions/application-deadline",
+    "cost_url": "https://www.sci.cuhk.edu.hk/academic/postgraduate-studies/programme-offered/aisci/",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 学年入学",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "申请截止",
+        "date": "2027-04-30",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "cuhk-msc-ie-2027",
+    "school": "Chinese University of Hong Kong",
+    "name": "信息工程理学硕士（MSc Information Engineering）",
+    "region": "港澳台",
+    "direction": "计算机网络与信息工程",
+    "degree": "硕士",
+    "requirements": "一般接受工程、理学等相关学士或同等专业资格；其他专业须有信息工程相关课程或行业经历。",
+    "requirements_url": "https://msc.ie.cuhk.edu.hk/admission/",
+    "cost": "全日制 HK$284,000，非全日制 HK$242,500。超出正常修读期修课可能另收费。",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_note": "滚动审理，满额可能提前结束",
+    "deadline_url": "https://msc.ie.cuhk.edu.hk/admission/",
+    "cost_url": "https://msc.ie.cuhk.edu.hk/admission/",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 学年入学",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "第 1 轮截止",
+        "date": "2026-09-30",
+        "note": ""
+      },
+      {
+        "label": "第 2 轮截止",
+        "date": "2026-11-30",
+        "note": ""
+      },
+      {
+        "label": "第 3 轮截止",
+        "date": "2027-03-31",
+        "note": "滚动审理，名额可能提前用完。"
+      }
+    ]
+  },
+  {
+    "id": "cuhk-msc-asds-2027",
+    "school": "Chinese University of Hong Kong",
+    "name": "统计与数据科学高级研究理学硕士（MSc ASDS）",
+    "region": "港澳台",
+    "direction": "数据科学",
+    "degree": "硕士",
+    "requirements": "统计学或相关学科学士，通常须达到二等荣誉或平均成绩 B；其他同等资格按项目规定审核。",
+    "requirements_url": "https://asds.cuhk.edu.hk/programme-details/",
+    "cost": "2027/28 批次学费：全日制 HK$231,000／年，非全日制两年，每年 HK$115,500。",
+    "is_demo": false,
+    "deadline": "2027-02-28",
+    "deadline_note": "具体截止时间请向项目方核实",
+    "deadline_url": "https://asds.cuhk.edu.hk/programme-details/",
+    "cost_url": "https://asds.cuhk.edu.hk/programme-details/",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 学年入学",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "优先轮截止",
+        "date": "2026-12-31",
+        "note": ""
+      },
+      {
+        "label": "最终截止",
+        "date": "2027-02-28",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "cuhk-cse-mphil-2027",
+    "school": "Chinese University of Hong Kong",
+    "name": "计算机科学与工程研究型硕士（MPhil）",
+    "region": "港澳台",
+    "direction": "计算机科学与工程",
+    "degree": "硕士",
+    "requirements": "计算机系综合考察学术表现、研究能力和英语。需提交成绩单、学历证明及适用材料，面试安排以计算机系通知为准。",
+    "requirements_url": "https://www.cse.cuhk.edu.hk/admission/mphil-phd/regular-admission/",
+    "cost": "2027/28 学年研究型项目标准学费 HK$49,500／年。符合条件的本地全日制研究生可按官方计划减免。",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_note": "补录轮视名额开放；计算机系另行公布面试轮次，奖学金截止另行核对",
+    "deadline_url": "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-computer-science-and-engineering",
+    "cost_url": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 研究型入学",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "研究生院主轮截止",
+        "date": "2026-12-01",
+        "note": "计算机系另有面试轮次安排。"
+      },
+      {
+        "label": "研究生院补录轮截止",
+        "date": "2027-03-31",
+        "note": "仅在有剩余名额时考虑。"
+      }
+    ]
+  },
+  {
+    "id": "cuhk-cse-phd-2027",
+    "school": "Chinese University of Hong Kong",
+    "name": "计算机科学与工程博士（PhD）",
+    "region": "港澳台",
+    "direction": "计算机科学与工程",
+    "degree": "博士",
+    "requirements": "计算机系综合考察学术表现、研究能力和英语。按申请通道提交材料，香港博士奖学金计划（HKPFS）另有申请流程。",
+    "requirements_url": "https://www.cse.cuhk.edu.hk/admission/mphil-phd/regular-admission/",
+    "cost": "2027/28 学年研究型项目标准学费 HK$49,500／年。符合条件的本地全日制研究生可按官方计划减免。",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_note": "补录轮视名额开放；计算机系另行公布面试轮次，奖学金截止另行核对",
+    "deadline_url": "https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-computer-science-and-engineering",
+    "cost_url": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 研究型入学",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "研究生院主轮截止",
+        "date": "2026-12-01",
+        "note": "计算机系另有面试轮次安排。"
+      },
+      {
+        "label": "研究生院补录轮截止",
+        "date": "2027-03-31",
+        "note": "仅在有剩余名额时考虑。"
+      }
+    ]
   }
 ]

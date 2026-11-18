@@ -150,3 +150,23 @@ test('HKU 2027 materials preserve different deadlines, fee approval and stream m
  const data=entries.find(p=>p.id==='hku-mdasc-fall2027');
  assert.match(data.cost,/本地生 HK\$339,000、非本地生 HK\$369,000/);
 });
+
+test('CUHK 2027 entries keep taught deadlines and research schedules distinct',()=>{
+ const selected=programs.filter(p=>p.school==='Chinese University of Hong Kong');
+ assert.equal(selected.length,7);
+ assert.equal(selected.filter(p=>p.id.startsWith('cuhk-msc-')).length,5);
+ for(const p of selected)assert.equal(p.deadline,p.key_dates.at(-1).date);
+ const cs=selected.find(p=>p.id==='cuhk-msc-cs-2027');
+ assert.equal(cs.deadline,'2027-01-31');
+ assert.match(cs.cost,/全日制 HK\$300,000，非全日制 HK\$260,000，待校方批准/);
+ const ai=selected.find(p=>p.id==='cuhk-msc-ai-2027');
+ assert.deepEqual(ai.key_dates.map(d=>d.date),['2026-10-02','2026-11-06','2026-12-31','2027-02-28']);
+ const research=selected.filter(p=>p.id.startsWith('cuhk-cse-'));
+ assert.deepEqual(research.map(p=>p.degree),['硕士','博士']);
+ for(const p of research){
+  assert.deepEqual(p.key_dates.map(d=>d.date),['2026-12-01','2027-03-31']);
+  assert.match(p.deadline_note,/补录轮视名额开放/);
+  assert.match(p.cost,/HK\$49,500／年/);
+  assert.match(p.requirements_url,/regular-admission/);
+ }
+});

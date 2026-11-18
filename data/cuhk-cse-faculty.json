@@ -1,0 +1,546 @@
+{
+  "source_key": "cuhk-cse-faculty",
+  "source_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+  "retrieved_at": "2026-11-18T09:09:00.303788+00:00",
+  "entries": [
+    {
+      "name": "Leizhen Cai",
+      "profile_url": "https://www.cse.cuhk.edu.hk/~lcai/",
+      "direction": "计算机理论（Computer Theory）",
+      "role": "Emeritus Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Lai Wan Chan",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/lai-wan-chan/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；数据与软件工程（Data and Software Engineering）",
+      "role": "Emeritus Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Chuck-jee Chau",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/chuck-jee-chau",
+      "direction": "数据与软件工程（Data and Software Engineering）；富媒体（Rich Media）",
+      "role": "Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Hong Cheng",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/hong-cheng/",
+      "direction": "人工智能（Artificial Intelligence）；数据与软件工程（Data and Software Engineering）",
+      "role": "Professor (by courtesy)",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "James Cheng",
+      "profile_url": "https://www.cse.cuhk.edu.hk/~jcheng/",
+      "direction": "人工智能（Artificial Intelligence）；数据与软件工程（Data and Software Engineering）；网络与系统（Networks and Systems）",
+      "role": "Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Yu Cheng",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "人工智能（Artificial Intelligence）",
+      "role": "Adjunct Associate Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Chi Hong Cheong",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/chi-hong-cheong/",
+      "direction": "",
+      "role": "Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Jackey Cheung",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/jackey-cheung/",
+      "direction": "人工智能（Artificial Intelligence）；数据与软件工程（Data and Software Engineering）；网络与系统（Networks and Systems）；富媒体（Rich Media）",
+      "role": "Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Yim Pan Chui",
+      "profile_url": "https://www.cse.cuhk.edu.hk/~ypchui/",
+      "direction": "富媒体（Rich Media）",
+      "role": "Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Qi Dou",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/qi-dou/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；富媒体（Rich Media）",
+      "role": "Associate Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Farzan Farnia",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/farzan-farnia/",
+      "direction": "人工智能（Artificial Intelligence）；计算机理论（Computer Theory）",
+      "role": "Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Chi Wing Fu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/fu-chi-wing/",
+      "direction": "人工智能（Artificial Intelligence）；富媒体（Rich Media）",
+      "role": "Vice-Chairman (Undergraduate) and Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Ada Wai Chee Fu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "",
+      "role": "Adjunct Associate Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Michael Ping Fu Fung",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "富媒体（Rich Media）",
+      "role": "Senior Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Jinwei Gu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/jinwei-gu/",
+      "direction": "人工智能（Artificial Intelligence）；富媒体（Rich Media）",
+      "role": "Adjunct Associate Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Pheng Ann Heng",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/pheng-ann-heng/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；富媒体（Rich Media）",
+      "role": "Choh-Ming Li Professor of Computer Science and Engineering",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Tsung-Yi Ho",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/tsung-yi-ho/",
+      "direction": "人工智能（Artificial Intelligence）；计算机工程（Computer Engineering）；计算机理论（Computer Theory）",
+      "role": "Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Jiaya Jia",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/jiaya-jia/",
+      "direction": "人工智能（Artificial Intelligence）；富媒体（Rich Media）",
+      "role": "Adjunct Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Yuli Jiang",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/yuli-jiang/",
+      "direction": "数据与软件工程（Data and Software Engineering）",
+      "role": "Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Ho Chuen Kam",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/ho-chuen-kam/",
+      "direction": "人工智能（Artificial Intelligence）；富媒体（Rich Media）",
+      "role": "Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Wai-Yiu Keung",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/wai-yiu-keung/",
+      "direction": "人工智能（Artificial Intelligence）；计算机理论（Computer Theory）",
+      "role": "Assistant Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Irwin King",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/irwin-king/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；数据与软件工程（Data and Software Engineering）；富媒体（Rich Media）",
+      "role": "Wei Lun Professor of Computer Science and Engineering",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Yao Lai",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/lai-yao/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；计算机工程（Computer Engineering）",
+      "role": "Research Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "King Tin Lam",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/king-tin-lam/",
+      "direction": "",
+      "role": "Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Lap Chi Lau",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "",
+      "role": "Adjunct Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Yat Chiu Law",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/yat-chiu-law/",
+      "direction": "人工智能（Artificial Intelligence）；计算机理论（Computer Theory）",
+      "role": "Senior Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Jimmy Ho Man Lee",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/jimmy-ho-man-lee/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；计算机理论（Computer Theory）；数据与软件工程（Data and Software Engineering）",
+      "role": "Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Patrick P.C. Lee",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/patrick-pc-lee/",
+      "direction": "网络与系统（Networks and Systems）",
+      "role": "Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Billy Ka Kit Lee",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/kklee/",
+      "direction": "人工智能（Artificial Intelligence）",
+      "role": "Assistant Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Ho Fung Leung",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/ho-fung-leung/",
+      "direction": "人工智能（Artificial Intelligence）；数据与软件工程（Data and Software Engineering）",
+      "role": "Emeritus Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Kwong Sak Leung",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/kwong-sak-leung/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；数据与软件工程（Data and Software Engineering）",
+      "role": "Emeritus Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Boyi Li",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）",
+      "role": "Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Hongsheng Li",
+      "profile_url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-hongsheng-li",
+      "direction": "",
+      "role": "Associate Professor (by courtesy)",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Shaohua Li",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "人工智能（Artificial Intelligence）；数据与软件工程（Data and Software Engineering）；网络与系统（Networks and Systems）",
+      "role": "Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Yu Li",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/yu-li/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）",
+      "role": "Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Xiao Liang",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/xiao-liang/",
+      "direction": "计算机理论（Computer Theory）；网络与系统（Networks and Systems）",
+      "role": "Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Zhiding Liang",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/Zhiding-Liang/",
+      "direction": "计算机工程（Computer Engineering）；计算机体系结构（Computer Architecture）；计算机理论（Computer Theory）；量子计算（Quantum Computing）",
+      "role": "Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Dahua Lin",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "",
+      "role": "Associate Professor (by courtesy)",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Shengchao Liu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/shengchao-liu/",
+      "direction": "人工智能（Artificial Intelligence）；生物信息学（Bioinformatics）；深度学习（Deep Learning）；机器学习（Machine Learning）",
+      "role": "Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Weiyang Liu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/Weiyang-Liu/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；数据与软件工程（Data and Software Engineering）；富媒体（Rich Media）",
+      "role": "Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Yunhui Liu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/yunhui-liu/",
+      "direction": "机器人（Robotics）；计算机视觉（Computer Vision）",
+      "role": "Choh-Ming Li Professor of Mechanical and Automation Engineering (by courtesy)",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Eric Chi Lik Lo",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/eric-chi-lik-lo/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；数据与软件工程（Data and Software Engineering）；网络与系统（Networks and Systems）",
+      "role": "Associate Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Songtao Lu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/songtao-lu/",
+      "direction": "人工智能（Artificial Intelligence）；计算机理论（Computer Theory）；数据与软件工程（Data and Software Engineering）",
+      "role": "Assistant professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "John Chi Shing Lui",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/john-chi-shing-lui/",
+      "direction": "机器学习（Machine Learning）；计算机理论（Computer Theory）；数据工程（Data Engineering）；计算机网络（Networks）；量子通信（Quantum Communication）；互联网工程（Internet Engineering）",
+      "role": "Choh-Ming Li Professor of Computer Science and Engineering",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Michael Rung Tsong Lyu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/michael-rung-tsong-lyu/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；数据与软件工程（Data and Software Engineering）；网络与系统（Networks and Systems）",
+      "role": "Choh-Ming Li Professor of Computer Science and Engineering",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Wallace W. H. Mak",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/wallace-w-h-mak/",
+      "direction": "",
+      "role": "Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Wei Meng",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/wei-meng/",
+      "direction": "应用（Applications）；数据与软件工程（Data and Software Engineering）；网络与系统（Networks and Systems）",
+      "role": "Associate Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Sinno Jialin Pan",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/sinno-jialin-pan/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）",
+      "role": "Vice-Chairman (Postgraduate) and Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Lauren Pick",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/Lauren-PICK/",
+      "direction": "人工智能（Artificial Intelligence）；计算机理论（Computer Theory）；数据与软件工程（Data and Software Engineering）；网络与系统（Networks and Systems）",
+      "role": "Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Shi Qiu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/shi-qiu/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；富媒体（Rich Media）",
+      "role": "Research Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Zili Shao",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/zili-shao/",
+      "direction": "计算机工程（Computer Engineering）；数据与软件工程（Data and Software Engineering）；网络与系统（Networks and Systems）",
+      "role": "Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Peter James Stuckey",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "",
+      "role": "Adjunct Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Anthony K. W. Sum",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/anthony-k-w-sum/",
+      "direction": "人工智能（Artificial Intelligence）；计算机工程（Computer Engineering）",
+      "role": "Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Yufei Tao",
+      "profile_url": "https://www.cse.cuhk.edu.hk/~taoyf/",
+      "direction": "人工智能（Artificial Intelligence）；计算机理论（Computer Theory）；数据与软件工程（Data and Software Engineering）",
+      "role": "Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Yusheng Tian",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/tian-yusheng/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；深度学习（Deep Learning）；机器学习（Machine Learning）",
+      "role": "Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Colin S. C. Tsang",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/colin-s-c-tsang/",
+      "direction": "人工智能（Artificial Intelligence）；计算机理论（Computer Theory）",
+      "role": "Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Benjamin Wan Sang Wah, BBS, JP",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；数据与软件工程（Data and Software Engineering）",
+      "role": "Emeritus Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Liwei Wang",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/liwei-wang/",
+      "direction": "人工智能（Artificial Intelligence）；富媒体（Rich Media）",
+      "role": "Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Zhengrong Wang",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/zhengrong-wang/",
+      "direction": "人工智能（Artificial Intelligence）；计算机工程（Computer Engineering）；网络与系统（Networks and Systems）",
+      "role": "Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Sibo Wang",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "",
+      "role": "Associate Professor (by courtesy)",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Chak Kuen Wong",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "",
+      "role": "Emeritus Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Martin Ding Fat Wong",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "计算机工程（Computer Engineering）",
+      "role": "Adjunct Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Man Hon Wong",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/man-hon-wong/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；数据与软件工程（Data and Software Engineering）；网络与系统（Networks and Systems）",
+      "role": "Adjunct Associate Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "WONG Tien Tsin",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/tien-tsin-wong/",
+      "direction": "",
+      "role": "Adjunct Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Guoliang Xing",
+      "profile_url": "https://staff.ie.cuhk.edu.hk/~glxing/",
+      "direction": "系统与嵌入式人工智能（Intersection of systems and Embedded AI）",
+      "role": "Professor (by courtesy)",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Henry Hong Xu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/henry-hong-xu/",
+      "direction": "数据与软件工程（Data and Software Engineering）；网络与系统（Networks and Systems）",
+      "role": "Associate Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Lei Xu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "",
+      "role": "Emeritus Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Mengya Xu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/xu-mengya/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；深度学习（Deep Learning）；人机交互（Human Computer Interaction）；医学影像（Medical Image）；机器人（Robotics）；计算机工程（Computer Engineering）；数据与软件工程（Data and Software Engineering）；富媒体（Rich Media）；计算机视觉（Computer Vision）",
+      "role": "Research Assistant Professor, MedAIR@CUHK Lab",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Qiang Xu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/qiang-xu/",
+      "direction": "人工智能（Artificial Intelligence）；计算机工程（Computer Engineering）；网络与系统（Networks and Systems）",
+      "role": "Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Ming-Chang Yang",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/ming-chang-yang/",
+      "direction": "计算机工程（Computer Engineering）；数据与软件工程（Data and Software Engineering）；网络与系统（Networks and Systems）",
+      "role": "Associate Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Yuzhi XU",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/yuzhi-xu/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；生物信息学（Bioinformatics）；深度学习（Deep Learning）",
+      "role": "Research Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Andrew Chi Chih Yao",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/andrew-chi-chih-yao/",
+      "direction": "计算机理论（Computer Theory）",
+      "role": "Distinguished Professor-at-Large",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Evangeline F.Y. Young",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "人工智能（Artificial Intelligence）；计算机工程（Computer Engineering）；计算机理论（Computer Theory）",
+      "role": "Chairman and Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Kevin Yip",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/",
+      "direction": "",
+      "role": "Adjunct Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Bei Yu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/bei-yu/",
+      "direction": "应用（Applications）；人工智能（Artificial Intelligence）；计算机工程（Computer Engineering）；富媒体（Rich Media）",
+      "role": "Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Michael Ruisi Yu",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/michael-ruisi-yu/",
+      "direction": "",
+      "role": "Lecturer",
+      "source_group": "按姓名排列的官网教师目录"
+    },
+    {
+      "name": "Hanrui Zhang",
+      "profile_url": "https://www.cse.cuhk.edu.hk/people/faculty/hanrui/",
+      "direction": "人工智能（Artificial Intelligence）；计算机理论（Computer Theory）",
+      "role": "Assistant Professor",
+      "source_group": "按姓名排列的官网教师目录"
+    }
+  ]
+}

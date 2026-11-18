@@ -30,7 +30,7 @@ class MonitorRunTests(unittest.TestCase):
    if url.endswith('/broken'): raise OSError('offline')
    return b'new page'
   sources=(('ok','A','https://x.example/ok'),('blocked','B','https://x.example/blocked'),('broken','C','https://x.example/broken'))
-  with patch.object(monitor,'SOURCES',sources), patch.object(monitor,'bnu_sources',return_value=()), patch.object(monitor,'recommendation_sources',return_value=()), patch.object(monitor,'hku_sources',return_value=()), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'allowed',side_effect=lambda u:not u.endswith('/blocked')), patch.object(monitor,'fetch',side_effect=fetch_page), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key'}):
+  with patch.object(monitor,'SOURCES',sources), patch.object(monitor,'bnu_sources',return_value=()), patch.object(monitor,'recommendation_sources',return_value=()), patch.object(monitor,'hku_sources',return_value=()), patch.object(monitor,'cuhk_sources',return_value=()), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'allowed',side_effect=lambda u:not u.endswith('/blocked')), patch.object(monitor,'fetch',side_effect=fetch_page), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key'}):
    self.assertEqual(monitor.run(),1)
   self.assertEqual([r['status'] for r in records],['changed','blocked','error'])
   self.assertIsNone(records[1]['digest']); self.assertIsNone(records[2]['digest'])
@@ -55,7 +55,7 @@ class DiscoveryIntegrationTests(unittest.TestCase):
    if method=='GET': return [{'digest':monitor.content_hash(body)}]
    writes.append((path,data,ignore_duplicates))
   sources=(('one','University','https://uni.example/list'),)
-  with patch.object(monitor,'SOURCES',sources), patch.object(monitor,'bnu_sources',return_value=()), patch.object(monitor,'recommendation_sources',return_value=()), patch.object(monitor,'hku_sources',return_value=()), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'allowed',return_value=True), patch.object(monitor,'fetch',return_value=body), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key','ENABLE_SOURCE_DISCOVERY':'true'}):
+  with patch.object(monitor,'SOURCES',sources), patch.object(monitor,'bnu_sources',return_value=()), patch.object(monitor,'recommendation_sources',return_value=()), patch.object(monitor,'hku_sources',return_value=()), patch.object(monitor,'cuhk_sources',return_value=()), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'allowed',return_value=True), patch.object(monitor,'fetch',return_value=body), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key','ENABLE_SOURCE_DISCOVERY':'true'}):
    self.assertEqual(monitor.run(),0)
   self.assertEqual(writes[0][0],'source_candidates?on_conflict=source_key,url')
   self.assertTrue(writes[0][2]);self.assertEqual(writes[0][1][0]['url'],'https://uni.example/admission')
