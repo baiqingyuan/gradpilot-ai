@@ -1511,5 +1511,227 @@
       "非全日制"
     ],
     "source_kind": "official_checked"
+  },
+  {
+    "id": "hku-msc-cs-fall2027",
+    "school": "University of Hong Kong",
+    "name": "计算机科学理学硕士（MSc CompSc） · 2027年秋季入学",
+    "region": "港澳台",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "按申请路径选择分流，提交成绩单、简历及适用的英语成绩。AI 与去中心化技术方向仅全日制，含第一学期上海学习安排；其他四个方向另设含与不含 Delta X Fellowship 的申请路径。",
+    "requirements_url": "https://master.cds.hku.hk/msccs/about/msc-in-computer-science-application-procedure-2027-28/",
+    "cost": "全程学费：本地生 HK$275,000、非本地生 HK$375,000，待校方批准。申请费另计 HK$780。",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_note": "补录轮截止，香港时间中午 12:00",
+    "deadline_url": "https://master.cds.hku.hk/msccs/about/msc-in-computer-science-application-procedure-2027-28/",
+    "cost_url": "https://master.cds.hku.hk/msccs/about/msc-in-computer-science-application-procedure-2027-28/",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "主轮截止",
+        "date": "2026-12-01",
+        "note": "香港时间中午 12:00"
+      },
+      {
+        "label": "补录轮截止",
+        "date": "2027-04-30",
+        "note": "香港时间中午 12:00"
+      }
+    ],
+    "directions": [
+      {
+        "code": "",
+        "name": "计算机科学（通用）",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "",
+        "name": "计算机科学（通用）",
+        "study_mode": "非全日制"
+      },
+      {
+        "code": "",
+        "name": "网络安全",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "",
+        "name": "网络安全",
+        "study_mode": "非全日制"
+      },
+      {
+        "code": "",
+        "name": "金融计算",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "",
+        "name": "金融计算",
+        "study_mode": "非全日制"
+      },
+      {
+        "code": "",
+        "name": "多媒体计算",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "",
+        "name": "多媒体计算",
+        "study_mode": "非全日制"
+      },
+      {
+        "code": "",
+        "name": "人工智能与去中心化技术",
+        "study_mode": "全日制",
+        "note": "包含 Delta X Fellowship，第一学期在上海教学与研究基地学习。"
+      }
+    ]
+  },
+  {
+    "id": "hku-msc-ai-fall2027",
+    "school": "University of Hong Kong",
+    "name": "人工智能理学硕士（MSc AI） · 2027年秋季入学",
+    "region": "港澳台",
+    "direction": "人工智能",
+    "degree": "硕士",
+    "requirements": "须持有学士学位或同等资格，并具备线性代数、微积分、概率、初等统计及编程基础。全日制 1.5 年，主轮申请者获优先考虑。",
+    "requirements_url": "https://www.mscai.hku.hk/admissions/",
+    "cost": "全程学费 HK$420,000，待校方批准，通常分三期缴纳。",
+    "is_demo": false,
+    "deadline": "2027-02-01",
+    "deadline_note": "补录轮截止，香港时间中午 12:00",
+    "deadline_url": "https://www.mscai.hku.hk/admissions/",
+    "cost_url": "https://www.mscai.hku.hk/programme/",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "主轮截止",
+        "date": "2026-11-16",
+        "note": "香港时间中午 12:00"
+      },
+      {
+        "label": "补录轮截止",
+        "date": "2027-02-01",
+        "note": "香港时间中午 12:00"
+      }
+    ]
+  },
+  {
+    "id": "hku-mdasc-fall2027",
+    "school": "University of Hong Kong",
+    "name": "数据科学硕士（MDASC） · 2027年秋季入学",
+    "region": "港澳台",
+    "direction": "数据科学",
+    "degree": "硕士",
+    "requirements": "须持有学士学位或同等资格，并在微积分与代数、计算机编程、初等统计三个领域各修过至少一门大学或专上课程。全日制 1.5 年，非全日制 2.5 年，共 72 学分。",
+    "requirements_url": "https://mdasc.cds.hku.hk/admissions-2027-28/",
+    "cost": "全程学费：本地生 HK$339,000、非本地生 HK$369,000，适用于该批次的全日制与非全日制。",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_note": "补录轮截止，香港时间中午 12:00",
+    "deadline_url": "https://mdasc.cds.hku.hk/admissions-2027-28/",
+    "cost_url": "https://mdasc.cds.hku.hk/programme-2027-28/",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "主轮截止",
+        "date": "2026-12-01",
+        "note": "香港时间中午 12:00"
+      },
+      {
+        "label": "补录轮截止",
+        "date": "2027-04-30",
+        "note": "香港时间中午 12:00"
+      }
+    ]
+  },
+  {
+    "id": "hku-msc-ecom-icomp-fall2027",
+    "school": "University of Hong Kong",
+    "name": "电子商贸与互联网计算理学硕士（MSc ECom & IComp） · 2027年秋季入学",
+    "region": "港澳台",
+    "direction": "互联网计算",
+    "degree": "硕士",
+    "requirements": "须持有学士学位或同等资格，并满足香港大学的一般入学与适用的英语要求。全日制正常修读期 1 年，非全日制 2 年。",
+    "requirements_url": "https://www.ecom-icom.hku.hk/Admission/entrance_requirements",
+    "cost": "全程学费：本地生 HK$275,000、非本地生 HK$375,000，待校方批准。申请费另计 HK$780。",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_note": "补录轮截止，香港时间中午 12:00",
+    "deadline_url": "https://www.ecom-icom.hku.hk/Admission/application",
+    "cost_url": "https://www.ecom-icom.hku.hk/Admission/application",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "主轮截止",
+        "date": "2026-12-01",
+        "note": "香港时间中午 12:00"
+      },
+      {
+        "label": "补录轮截止",
+        "date": "2027-04-30",
+        "note": "香港时间中午 12:00"
+      }
+    ]
+  },
+  {
+    "id": "hku-msc-ftda-fall2027",
+    "school": "University of Hong Kong",
+    "name": "金融科技与数据分析理学硕士（MSc FTDA） · 2027年秋季入学",
+    "region": "港澳台",
+    "direction": "金融科技与数据科学",
+    "degree": "硕士",
+    "requirements": "接受不同学科背景。官网说明优先考虑计算机科学、工程、理学或技术相关背景。申请页面列出该批次两轮日期，实际开放状态请从申请系统确认。",
+    "requirements_url": "https://mscftda.cds.hku.hk/Admission/FAQ",
+    "cost": "全程学费：本地生 HK$275,000、非本地生 HK$375,000，待校方批准。申请费另计 HK$780。",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_note": "补录轮截止，香港时间中午 12:00",
+    "deadline_url": "https://mscftda.cds.hku.hk/Admission/Application",
+    "cost_url": "https://mscftda.cds.hku.hk/",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "主轮截止",
+        "date": "2026-12-01",
+        "note": "香港时间中午 12:00"
+      },
+      {
+        "label": "补录轮截止",
+        "date": "2027-04-30",
+        "note": "香港时间中午 12:00"
+      }
+    ]
   }
 ]

@@ -1,0 +1,231 @@
+{
+  "source_key": "hku-cds-ai",
+  "source_url": "https://www.cds.hku.hk/about/academic-staff/?_sft_division=ai-data-science",
+  "retrieved_at": "2026-11-18T08:47:00.884953+00:00",
+  "entries": [
+    {
+      "name": "Prof. CAO, Yuan",
+      "profile_url": "https://ai.hku.hk/people/academic-staff/yuancao",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. CHENG, Reynold C.K.",
+      "profile_url": "https://ai.hku.hk/people/academic-staff/ckcheng",
+      "direction": "",
+      "role": "Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. Dai, Bo",
+      "profile_url": "https://ai.hku.hk/people/academic-staff/bdai",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. GAO, Shenghua",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/gaosh",
+      "direction": "",
+      "role": "Associate Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. GASEVIC, Dragan",
+      "profile_url": "https://ai.hku.hk/index.php/people/academic-staff/dgasevic",
+      "direction": "",
+      "role": "Chair Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. HAN, Kai",
+      "profile_url": "https://ai.hku.hk/people/academic-staff/kaihan",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. HUANG, Chao",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/chuang",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. KAO, Benjamin C.M.",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/kao",
+      "direction": "",
+      "role": "Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. Kirkley, Alec William",
+      "profile_url": "https://ai.hku.hk/people/academic-staff/akirkley",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. KOMURA, Taku",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/taku",
+      "direction": "",
+      "role": "Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. KONG, Lingkai",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/lkkong",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. KONG, Lingpeng",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/lpk",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. LI, Hongyang",
+      "profile_url": "https://ai.hku.hk/index.php/people/academic-staff/hongyang",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. LIANG, Yingyu (IDS)",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/yingyul",
+      "direction": "",
+      "role": "Associate Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. Luo, Andrew",
+      "profile_url": "https://www.cds.hku.hk/about/academic-staff/?_sft_division=ai-data-science",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. LUO, Ping",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/pluo",
+      "direction": "",
+      "role": "Associate Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. LUO, Ruibang",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/rbluo",
+      "direction": "",
+      "role": "Associate Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. MA, Yi",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/mayi",
+      "direction": "",
+      "role": "Chair Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. PAN, Jia",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/jpan",
+      "direction": "",
+      "role": "Associate Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. QIAN, Jian",
+      "profile_url": "https://ai.hku.hk/index.php/people/academic-staff/jianqian",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. QU, Liangqiong",
+      "profile_url": "https://ai.hku.hk/people/academic-staff/liangqqu",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. WIPF, David Paul (HKU X-Lab)",
+      "profile_url": "https://ai.hku.hk/index.php/people/academic-staff/dwipf",
+      "direction": "",
+      "role": "Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. WONG, Kenneth K.Y.",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/kykwong",
+      "direction": "",
+      "role": "Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. XU, Dong",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/dongxu",
+      "direction": "",
+      "role": "Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. WU, Zhenqin",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/zqwu",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. YANG, Yanchao",
+      "profile_url": "https://ai.hku.hk/people/academic-staff/yanchaoy",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. YU, Lequan",
+      "profile_url": "https://ai.hku.hk/people/academic-staff/yulequan",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. YU, Tao",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/tyu",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. YU, Yizhou",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/yzyu",
+      "direction": "",
+      "role": "Chair Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. ZHANG, Zheng (HKU X-Lab)",
+      "profile_url": "https://ai.hku.hk/index.php/people/academic-staff/zhaz",
+      "direction": "",
+      "role": "Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. ZHAO, Hengshuang",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/hszhao",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. ZOU, Difan",
+      "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/dzou",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    }
+  ]
+}

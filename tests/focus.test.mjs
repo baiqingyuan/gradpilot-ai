@@ -29,3 +29,9 @@ test('does not classify broad information labels or management degrees as techni
  const cross=focus({name:'地理学院 · 地图学与地理信息系统',directions:[{name:'地理智能（GeoAI）人工智能'},{name:'遥感应用'}]});
  assert.equal(cross.directions.length,1);assert.equal(cross.scope_filtered,true);
 });
+
+test('all five verified HKU computing-related programmes pass the public listing filter',async()=>{
+ const published=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>p.school==='University of Hong Kong');
+ assert.equal(published.length,5);
+ for(const programme of published)assert.ok(focus(programme),programme.id);
+});

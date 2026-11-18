@@ -1,5 +1,12 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ {"key": "hku-cds-cs", "title": "香港大学 · 计算机科学学部", "scope": "初始快照 31 条学部目录记录，保留官网职称。个人研究方向待核实。", "url": "https://www.cds.hku.hk/about/academic-staff/?_sft_division=computer-science", "date": "2026-11-18", "method": "配置每周更新，实际运行待核实。"},
+ {"key": "hku-cds-ai", "title": "香港大学 · 人工智能与数据科学学部", "scope": "初始快照 32 条学部目录记录，保留官网职称。个人研究方向待核实。", "url": "https://www.cds.hku.hk/about/academic-staff/?_sft_division=ai-data-science", "date": "2026-11-18", "method": "配置每周更新，实际运行待核实。"},
+ {"key": "hku-msc-cs-fall2027", "title": "香港大学 · 计算机科学理学硕士（MSc CompSc）", "scope": "2027/28 授课型硕士，两轮截止、学习方式、申请背景及学费", "url": "https://master.cds.hku.hk/msccs/about/msc-in-computer-science-application-procedure-2027-28/", "date": "2026-11-18", "method": "人工核验。官网变化检查仅提示复核，项目字段由人工确认。"},
+ {"key": "hku-msc-ai-fall2027", "title": "香港大学 · 人工智能理学硕士（MSc AI）", "scope": "2027/28 授课型硕士，两轮截止、学习方式、申请背景及学费", "url": "https://www.mscai.hku.hk/admissions/", "date": "2026-11-18", "method": "人工核验。官网变化检查仅提示复核，项目字段由人工确认。"},
+ {"key": "hku-mdasc-fall2027", "title": "香港大学 · 数据科学硕士（MDASC）", "scope": "2027/28 授课型硕士，两轮截止、学习方式、申请背景及学费", "url": "https://mdasc.cds.hku.hk/admissions-2027-28/", "date": "2026-11-18", "method": "人工核验。官网变化检查仅提示复核，项目字段由人工确认。"},
+ {"key": "hku-msc-ecom-icomp-fall2027", "title": "香港大学 · 电子商贸与互联网计算理学硕士（MSc ECom & IComp）", "scope": "2027/28 授课型硕士，两轮截止、学习方式、申请背景及学费", "url": "https://www.ecom-icom.hku.hk/Admission/application", "date": "2026-11-18", "method": "人工核验。官网变化检查仅提示复核，项目字段由人工确认。"},
+ {"key": "hku-msc-ftda-fall2027", "title": "香港大学 · 金融科技与数据分析理学硕士（MSc FTDA）", "scope": "2027/28 授课型硕士，两轮截止、学习方式、申请背景及学费", "url": "https://mscftda.cds.hku.hk/Admission/Application", "date": "2026-11-18", "method": "人工核验。官网变化检查仅提示复核，项目字段由人工确认。"},
  {key:'hkust-cse-regular',title:'香港科技大学 · 计算机科学与工程学系教师',scope:'初始快照 53 条 Regular 栏目记录，均含官网研究领域。',url:'https://cse.hkust.edu.hk/admin/people/faculty/?c=regular&d=textview',date:'2026-11-18',method:'配置每周更新，实际运行待核实。'},
  {"key": "hkust-msc-ai-fall2027", "title": "香港科技大学 · 人工智能理学硕士", "scope": "2027/28 秋季项目费用与两轮申请日期，覆盖全日制及非全日制", "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ai", "date": "2026-11-18", "method": "人工核验，日期及费用请查当年项目官网。"},
  {"key": "hkust-msc-bdt-fall2027", "title": "香港科技大学 · 大数据科技理学硕士", "scope": "2027/28 秋季项目费用与两轮申请日期，覆盖全日制及非全日制", "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt", "date": "2026-11-18", "method": "人工核验，日期及费用请查当年项目官网。"},

@@ -129,3 +129,24 @@ test('HKUST fees and rounds match their study modes and NTU leaves the intake de
  assert.match(ntu.cost,/S\$65,748\.80.*GST/);
  assert.match(ntu.cost,/押金，金额抵扣首期账单/);
 });
+
+test('HKU 2027 materials preserve different deadlines, fee approval and stream modes',()=>{
+ const entries=programs.filter(p=>p.school==='University of Hong Kong');
+ assert.equal(entries.length,5);
+ for(const p of entries){
+  assert.equal(p.region,'港澳台');
+  assert.equal(p.is_demo,false);
+  assert.equal(p.deadline,p.key_dates[1].date);
+  assert.ok(p.key_dates.every(d=>d.note==='香港时间中午 12:00'));
+ }
+ const ai=entries.find(p=>p.id==='hku-msc-ai-fall2027');
+ assert.deepEqual(ai.key_dates.map(d=>d.date),['2026-11-16','2027-02-01']);
+ assert.deepEqual(ai.study_modes,['全日制']);
+ assert.match(ai.cost,/HK\$420,000，待校方批准/);
+ const cs=entries.find(p=>p.id==='hku-msc-cs-fall2027');
+ assert.deepEqual(cs.key_dates.map(d=>d.date),['2026-12-01','2027-04-30']);
+ assert.equal(cs.directions.length,9);
+ assert.deepEqual(cs.directions.filter(d=>d.name==='人工智能与去中心化技术').map(d=>d.study_mode),['全日制']);
+ const data=entries.find(p=>p.id==='hku-mdasc-fall2027');
+ assert.match(data.cost,/本地生 HK\$339,000、非本地生 HK\$369,000/);
+});

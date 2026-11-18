@@ -48,6 +48,18 @@ RECOMMEND_SOURCES = (
  ('ncepu-recommend-2027','华北电力大学控制与计算机学院2027推免办法','https://cce.ncepu.edu.cn/yjspy/zsxx1/c56b69f16b674eae8dd18c86ffbef384.htm'),
  ('swu-recommend-2027','西南大学计算机学院2027推免细则','https://cis.swu.edu.cn/info/1145/5999.htm'),
 )
+HKU_ADMISSION_SOURCES = (
+ ('hku-msc-cs-fall2027', '香港大学计算机科学理学硕士申请', 'https://master.cds.hku.hk/msccs/about/msc-in-computer-science-application-procedure-2027-28/'),
+ ('hku-msc-ai-fall2027', '香港大学人工智能理学硕士申请', 'https://www.mscai.hku.hk/admissions/'),
+ ('hku-msc-ai-fall2027-fees', '香港大学人工智能理学硕士学费', 'https://www.mscai.hku.hk/programme/'),
+ ('hku-mdasc-fall2027', '香港大学数据科学硕士申请', 'https://mdasc.cds.hku.hk/admissions-2027-28/'),
+ ('hku-mdasc-fall2027-fees', '香港大学数据科学硕士学费', 'https://mdasc.cds.hku.hk/programme-2027-28/'),
+ ('hku-msc-ecom-icomp-fall2027', '香港大学电子商贸与互联网计算理学硕士申请', 'https://www.ecom-icom.hku.hk/Admission/application'),
+ ('hku-msc-ftda-fall2027', '香港大学金融科技与数据分析理学硕士申请', 'https://mscftda.cds.hku.hk/Admission/Application'),
+ ('hku-msc-ftda-fall2027-fees', '香港大学金融科技与数据分析理学硕士学费', 'https://mscftda.cds.hku.hk/'),
+)
+def hku_sources(day):
+ return (HKU_ADMISSION_SOURCES[day.toordinal()%len(HKU_ADMISSION_SOURCES)],)
 def recommendation_sources(day):
  return tuple(source for i,source in enumerate(RECOMMEND_SOURCES) if i==day.toordinal()%7)
 def bnu_sources(day):
@@ -126,7 +138,7 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None

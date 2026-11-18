@@ -110,5 +110,75 @@
       "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
       "https://study.ed.ac.uk/programmes/postgraduate-taught-campus-fees?programme_code=PTMSCAINTL1F&year=2027"
     ]
+  },
+  {
+    "program_id": "hku-msc-cs-fall2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用入学批次与学习方式",
+      "两轮申请日期与时区",
+      "申请背景与全程学费"
+    ],
+    "summary": "核对 2027/28 项目官网说明，按项目记录费用身份和待批准状态。",
+    "source_urls": [
+      "https://master.cds.hku.hk/msccs/about/msc-in-computer-science-application-procedure-2027-28/"
+    ]
+  },
+  {
+    "program_id": "hku-msc-ai-fall2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用入学批次与学习方式",
+      "两轮申请日期与时区",
+      "申请背景与全程学费"
+    ],
+    "summary": "核对 2027/28 项目官网说明，按项目记录费用身份和待批准状态。",
+    "source_urls": [
+      "https://www.mscai.hku.hk/admissions/",
+      "https://www.mscai.hku.hk/programme/"
+    ]
+  },
+  {
+    "program_id": "hku-mdasc-fall2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用入学批次与学习方式",
+      "两轮申请日期与时区",
+      "申请背景与全程学费"
+    ],
+    "summary": "核对 2027/28 项目官网说明，按项目记录费用身份和待批准状态。",
+    "source_urls": [
+      "https://mdasc.cds.hku.hk/admissions-2027-28/",
+      "https://mdasc.cds.hku.hk/programme-2027-28/"
+    ]
+  },
+  {
+    "program_id": "hku-msc-ecom-icomp-fall2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用入学批次与学习方式",
+      "两轮申请日期与时区",
+      "申请背景与全程学费"
+    ],
+    "summary": "核对 2027/28 项目官网说明，按项目记录费用身份和待批准状态。",
+    "source_urls": [
+      "https://www.ecom-icom.hku.hk/Admission/application",
+      "https://www.ecom-icom.hku.hk/Admission/entrance_requirements"
+    ]
+  },
+  {
+    "program_id": "hku-msc-ftda-fall2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用入学批次与学习方式",
+      "两轮申请日期与时区",
+      "申请背景与全程学费"
+    ],
+    "summary": "核对 2027/28 项目官网说明，按项目记录费用身份和待批准状态。",
+    "source_urls": [
+      "https://mscftda.cds.hku.hk/Admission/Application",
+      "https://mscftda.cds.hku.hk/",
+      "https://mscftda.cds.hku.hk/Admission/FAQ"
+    ]
   }
 ]

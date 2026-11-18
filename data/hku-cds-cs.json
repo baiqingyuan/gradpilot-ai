@@ -1,0 +1,224 @@
+{
+  "source_key": "hku-cds-cs",
+  "source_url": "https://www.cds.hku.hk/about/academic-staff/?_sft_division=computer-science",
+  "retrieved_at": "2026-11-18T08:46:47.622081+00:00",
+  "entries": [
+    {
+      "name": "Prof. CHAN, Hubert T.H.",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/hubert",
+      "direction": "",
+      "role": "Associate Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. CHEN, Ho (IDS)",
+      "profile_url": "https://www.cs.hku.hk/people/academic-staff/chenho",
+      "direction": "",
+      "role": "Chair Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. WANG, Xiao-Jing",
+      "profile_url": "https://cs.hku.hk/index.php/people/academic-staff/xjwang26",
+      "direction": "",
+      "role": "Chair Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. CHEN, Yi",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/chenyi",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Dr. CHIM, Tat Wing",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/twchim",
+      "direction": "",
+      "role": "Senior Lecturer",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. CHIN, Francis Y.L",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/chin",
+      "direction": "",
+      "role": "Emeritus & Honorary Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. CHIRIBELLA, Giulio",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/giulio",
+      "direction": "",
+      "role": "Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Dr. CHOI, Yi King",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/ykchoi",
+      "direction": "",
+      "role": "Senior Lecturer",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. CHOW, Ka Ho",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/kachow",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. CUI, Heming",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/heming",
+      "direction": "",
+      "role": "Associate Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Dr. Dougherty, Alan William",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/ougherty",
+      "direction": "",
+      "role": "Lecturer",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Dr. FANG, Juanru",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/jrfang",
+      "direction": "",
+      "role": "Lecturer",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. FENG, Weiming",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/wfeng",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. HUANG, Zhiyi",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/zhiyi",
+      "direction": "",
+      "role": "Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. JIANG, Zuming",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/jzuming",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. LAM, Tak-Wah",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/twlam",
+      "direction": "",
+      "role": "Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. Li, Shuai",
+      "profile_url": "https://www.cs.hku.hk/people/academic-staff/shuaili/",
+      "direction": "",
+      "role": "Associate Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Dr. LIU, Chi Man",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/cmliu",
+      "direction": "",
+      "role": "Lecturer",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. LIU, Qi",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/liuqi",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. OLIVEIRA, Bruno",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/bruno",
+      "direction": "",
+      "role": "Associate Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. QIAN, Chenxiong",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/cqian",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Dr. QIN Shengzhi",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/szqin",
+      "direction": "",
+      "role": "Lecturer",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. QIU Yiming",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/yimingq",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. RAMANATHAN, Ravishankar",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/ravi",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Dr. SCHNIEDERS, Dirk",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/sdirk",
+      "direction": "",
+      "role": "Senior Lecturer",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. WANG, Wenping",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/wenping",
+      "direction": "",
+      "role": "Emeritus Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. WU, Chenshu",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/chenshu",
+      "direction": "",
+      "role": "Associate Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. WU, Chuan",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/cwu",
+      "direction": "",
+      "role": "Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. YANG, Yuxiang",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/yuxiang",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. YIU, Siu Ming",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/smyiu",
+      "direction": "",
+      "role": "Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. ZHAO, Qi",
+      "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/zhaoqi",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "计算机科学学部"
+    }
+  ]
+}
