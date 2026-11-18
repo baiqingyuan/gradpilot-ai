@@ -11,7 +11,7 @@ export function groupSupervisors(records:RawSupervisor[]):Person[]{
   let p=byUrl.get(key);
   if(!p){p={id:key,name:r.name,school:r.school,department:r.department,major:r.major,fields:[],sourceGroups:[],listedRoles:[],listings:[],source:r.profile_url,listUrl:r.source_url,checked:r.retrieved_at,automatic:true,kind:r.kind==='faculty'?'faculty':'supervisor'};byUrl.set(key,p)}
   if(typeof r.source_group==='string'&&r.source_group.trim()&&r.source_group.length<=50&&!p.sourceGroups?.includes(r.source_group))p.sourceGroups?.push(r.source_group);
-  if(r.kind==='faculty'&&typeof r.listed_role==='string'&&r.listed_role.trim()&&r.listed_role.length<=100&&!p.listedRoles?.includes(r.listed_role))p.listedRoles?.push(r.listed_role);
+  if(r.kind==='faculty'&&typeof r.listed_role==='string'&&r.listed_role.trim()&&r.listed_role.length<=160&&!p.listedRoles?.includes(r.listed_role))p.listedRoles?.push(r.listed_role);
   if(r.direction&&!p.fields.includes(r.direction))p.fields.push(r.direction);
   if(r.kind!=='faculty'&&!p.listings.some(l=>l.direction===r.direction&&l.role===r.listed_role))p.listings.push({direction:r.direction,role:r.listed_role});
  }

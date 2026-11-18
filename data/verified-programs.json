@@ -1983,5 +1983,263 @@
         "note": "仅在有剩余名额时考虑。"
       }
     ]
+  },
+  {
+    "id": "cityu-p53-2027",
+    "school": "City University of Hong Kong",
+    "name": "计算机科学理学硕士（P53）",
+    "region": "港澳台",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements_url": "https://www.cs.cityu.edu.hk/academic-programmes/msc-computer-science/admissions",
+    "requirements": "计算机相关本科，或具备实质信息技术知识的同等学术背景。硕士须修 30 学分。可按要求修读人工智能、数据科学或信息安全方向。 官网列为 Combined；非本地生须按获批学习方式修读。",
+    "cost": "2027/28 学费待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": "2027-05-31",
+    "deadline_url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53",
+    "deadline_note": "香港时间 23:59，本地与非本地同日；滚动审理，满额可能提前结束",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 学年入学",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "申请截止",
+        "date": "2027-05-31",
+        "note": "香港时间 23:59，本地与非本地同日"
+      }
+    ]
+  },
+  {
+    "id": "cityu-p75-2027",
+    "school": "City University of Hong Kong",
+    "name": "人工智能理学硕士（P75）",
+    "region": "港澳台",
+    "direction": "人工智能",
+    "degree": "硕士",
+    "requirements_url": "https://www.cs.cityu.edu.hk/en/academic-programmes/msc-artificial-intelligence/admissions",
+    "requirements": "计算机相关本科，或具备实质信息技术知识的其他本科学位。部分选修课归入自动驾驶、生成式人工智能及可信人工智能方向。 官网列为 Combined；非本地生须按获批学习方式修读。",
+    "cost": "2027/28 入学学费：本地生 HK$11,400／学分，非本地生 HK$12,900／学分。",
+    "cost_url": "https://www.cityu.edu.hk/sgs/tuitionfee/sf_p75.htm",
+    "is_demo": false,
+    "deadline": "2027-05-31",
+    "deadline_url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p75",
+    "deadline_note": "香港时间 23:59，本地与非本地同日",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 学年入学",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "申请截止",
+        "date": "2027-05-31",
+        "note": "香港时间 23:59，本地与非本地同日"
+      }
+    ]
+  },
+  {
+    "id": "cityu-p91-2027",
+    "school": "City University of Hong Kong",
+    "name": "网络安全理学硕士（P91）",
+    "region": "港澳台",
+    "direction": "网络安全",
+    "degree": "硕士",
+    "requirements_url": "https://www.cs.cityu.edu.hk/en/academic-programmes/msc-cybersecurity/admissions",
+    "requirements": "计算机或相关本科，或具备实质信息技术知识的其他本科学位；按项目要求提交适用英语证明。 官网列为 Combined；非本地生须按获批学习方式修读。",
+    "cost": "2027/28 入学学费：本地生 HK$11,300／学分，非本地生 HK$12,800／学分。",
+    "cost_url": "https://www.cityu.edu.hk/sgs/files/fees/tpg/P91/index.htm",
+    "is_demo": false,
+    "deadline": "2027-05-31",
+    "deadline_url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p91",
+    "deadline_note": "香港时间 23:59，本地与非本地同日",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 学年入学",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "申请截止",
+        "date": "2027-05-31",
+        "note": "香港时间 23:59，本地与非本地同日"
+      }
+    ]
+  },
+  {
+    "id": "cityu-p70-2027",
+    "school": "City University of Hong Kong",
+    "name": "数据科学理学硕士（P70）",
+    "region": "港澳台",
+    "direction": "数据科学",
+    "degree": "硕士",
+    "requirements_url": "https://www.ds.cityu.edu.hk/en/programmes/postgraduate-programmes/msds",
+    "requirements": "须持工程、理学、其他相关学科学位或同等资格。全日制正常修读期 1 年，非全日制 2 年，共 30 学分。 官网列为 Combined；非本地生须按获批学习方式修读。",
+    "cost": "2027/28 学费待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-data-science/p70",
+    "deadline_note": "香港时间 23:59，本地与非本地同日",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 学年入学",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "申请截止",
+        "date": "2027-03-31",
+        "note": "香港时间 23:59，本地与非本地同日"
+      }
+    ]
+  },
+  {
+    "id": "cityu-p79-2027",
+    "school": "City University of Hong Kong",
+    "name": "人工智能与科学理学硕士（P79）",
+    "region": "港澳台",
+    "direction": "人工智能与科学计算",
+    "degree": "硕士",
+    "requirements_url": "https://www.ds.cityu.edu.hk/en/programmes/postgraduate-programmes/msaifs",
+    "requirements": "接受不同学科的学位持有人。院系项目页列有科学发现、数字医学、可持续发展和应用人工智能方向。 官网列为 Combined；非本地生须按获批学习方式修读。",
+    "cost": "2027/28 入学学费：本地生 HK$11,700／学分，非本地生 HK$13,300／学分。",
+    "cost_url": "https://www.cityu.edu.hk/sgs/files/fees/tpg/P79/index.htm",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-data-science/p79",
+    "deadline_note": "香港时间 23:59，本地与非本地同日",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 学年入学",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "申请截止",
+        "date": "2027-03-31",
+        "note": "香港时间 23:59，本地与非本地同日"
+      }
+    ]
+  },
+  {
+    "id": "cityu-p59-2027",
+    "school": "City University of Hong Kong",
+    "name": "计算机与信息工程理学硕士（P59）",
+    "region": "港澳台",
+    "direction": "计算机与信息工程",
+    "degree": "硕士",
+    "requirements_url": "https://www.ee.cityu.edu.hk/prospective_students/graduate_admission/mscie_admission",
+    "requirements": "接受相关理学或工学本科和认可的同等资格。标准路线 30 学分；商业管理及工业研究选项各 45 学分，工业研究选项仅全日制。 官网列为 Combined；非本地生须按获批学习方式修读。",
+    "cost": "2027/28 学费 HK$9,300／学分。院系列明标准路线全程 HK$279,000，商业管理或工业研究选项各 HK$418,500。",
+    "cost_url": "https://www.ee.cityu.edu.hk/prospective_students/graduate_admission/mscie_admission",
+    "is_demo": false,
+    "deadline": "2027-02-28",
+    "deadline_url": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-engineering/department-of-electrical-engineering/p59",
+    "deadline_note": "香港时间 23:59，本地与非本地同日",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 学年入学",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "申请截止",
+        "date": "2027-02-28",
+        "note": "香港时间 23:59，本地与非本地同日"
+      }
+    ]
+  },
+  {
+    "id": "cityu-cs-mphil-2027",
+    "school": "City University of Hong Kong",
+    "name": "计算机科学研究型硕士（MPhil）",
+    "region": "港澳台",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "核对计算机科学系要求、学术资格和英语证明；主轮安排以研究生院公告为准。",
+    "requirements_url": "https://www.cs.cityu.edu.hk/en/academic-programmes/master-philosophy-doctor-philosophy/admissions",
+    "cost": "2027/28 研究型项目学费待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": "2026-12-01",
+    "deadline_url": "https://www.cityu.edu.hk/pg/research-degree-programmes/steps-and-procedures",
+    "deadline_note": "主轮截止；学校全年接收申请。其他轮次及奖学金日期请分别核对。",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 研究型入学",
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "研究型招生主轮截止",
+        "date": "2026-12-01",
+        "note": "学校全年接收申请，请核对院系审理及奖学金安排。"
+      }
+    ]
+  },
+  {
+    "id": "cityu-cs-phd-2027",
+    "school": "City University of Hong Kong",
+    "name": "计算机科学博士（PhD）",
+    "region": "港澳台",
+    "direction": "计算机科学",
+    "degree": "博士",
+    "requirements": "核对计算机科学系博士入口要求及英语证明。香港博士奖学金计划另有提交步骤。",
+    "requirements_url": "https://www.cs.cityu.edu.hk/en/academic-programmes/master-philosophy-doctor-philosophy/admissions",
+    "cost": "2027/28 研究型项目学费待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": "2026-12-01",
+    "deadline_url": "https://www.cityu.edu.hk/pg/research-degree-programmes/steps-and-procedures",
+    "deadline_note": "主轮截止；学校全年接收申请。其他轮次及奖学金日期请分别核对。",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 研究型入学",
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "研究型招生主轮截止",
+        "date": "2026-12-01",
+        "note": "学校全年接收申请，请核对院系审理及奖学金安排。"
+      }
+    ]
+  },
+  {
+    "id": "cityu-ds-phd-2027",
+    "school": "City University of Hong Kong",
+    "name": "数据科学博士（PhD）",
+    "region": "港澳台",
+    "direction": "数据科学",
+    "degree": "博士",
+    "requirements": "官网列有研究型高等学位或一等荣誉学士等申请途径；英语、推荐及证件材料以院系公告为准。",
+    "requirements_url": "https://www.ds.cityu.edu.hk/programmes/postgraduate-programmes/phd-programme-data-science",
+    "cost": "2027/28 研究型项目学费待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": "2026-12-01",
+    "deadline_url": "https://www.cityu.edu.hk/pg/research-degree-programmes/steps-and-procedures",
+    "deadline_note": "主轮截止；学校全年接收申请。其他轮次及奖学金日期请分别核对。",
+    "verified_at": "2026-11-18",
+    "intake": "2027/28 研究型入学",
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "研究型招生主轮截止",
+        "date": "2026-12-01",
+        "note": "学校全年接收申请，请核对院系审理及奖学金安排。"
+      }
+    ]
   }
 ]

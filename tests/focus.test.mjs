@@ -41,3 +41,9 @@ test('CUHK taught and research computing programmes reach the public listing',as
  assert.equal(rows.length,7);
  for(const programme of rows)assert.ok(focus(programme),programme.id);
 });
+
+test('CityUHK taught and research computing programmes reach the public listing',async()=>{
+ const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>p.school==='City University of Hong Kong');
+ assert.equal(rows.length,9);
+ for(const programme of rows)assert.ok(focus(programme),programme.id);
+});

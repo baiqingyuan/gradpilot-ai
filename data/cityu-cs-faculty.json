@@ -1,0 +1,371 @@
+{
+  "source_key": "cityu-cs-faculty",
+  "source_url": "https://www.cs.cityu.edu.hk/en/people/academic-staff",
+  "retrieved_at": "2026-11-18T09:19:55.887287+00:00",
+  "entries": [
+    {
+      "name": "Prof WANG, Cong 王聰",
+      "role": "Head & Chair Professor of Cyber Security",
+      "direction": "Cloud Computing; Data and Computation Outsourcing Security; Access Control; Computer and Mobile Networks",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/cong-wang(f5740c19-f6fa-4e91-a91d-5ffa518c5ece).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof GUAN, Nan 關楠",
+      "role": "Associate Head (Research) & Professor",
+      "direction": "Real-Time Systems; Embedded Systems; Cyber-Physical Systems",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/nan-guan(9e79ca3d-2cca-4f62-87f5-994b68b21f80).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof WONG, Hau San Raymond 黃厚生",
+      "role": "Associate Head (Education) & Professor",
+      "direction": "Multimedia Information Retrieval; Computer Graphics; Pattern Recognition; Bioinformatics",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/hau-san-wong(d4881758-8e9f-4218-b2b5-ad33ebb52a3c).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof FANG, Yuguang Michael 方玉光",
+      "role": "Global STEM Scholar & Chair Professor of Internet of Things",
+      "direction": "Wireless Networks; Mobile/Edge Computing; Security/Privacy/Cybersecurity; Wireless AI/Machine Learning/Federated Learning; Internet of Things, Cyber-physical Systems; 5G/6G and Beyond; Connected and Autonomous Driving; Smart and Connected Health, Smart Grid",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/yuguang-fang(b2d78936-ab0a-4186-9f64-0f468013de23).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof DENG, Xiaotie 鄧小鐵",
+      "role": "Chair Professor of Multi-Agent Economics",
+      "direction": "AI-driven Algorithmic Game Theory, LLM-Based Multiagent Systems, Verifiable Mechanism Design, Digital and Decentralized Markets, Blockchain and FinTech, and AI-enabled Transformation of the Real Economy",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/xiaotie-deng/",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof JIA, Xiaohua 賈小華",
+      "role": "Chair Professor of Computer Science",
+      "direction": "Data Privacy and Security, and Blockchain Technologies; Cloud Computing and Web Technologies; Distributed Systems, Networking, and Mobile Computing",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/xiaohua-jia(1c7937b1-03c9-4df8-994f-45e757464bb0).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof MA, Wei-Ying 馬維英",
+      "role": "Chair Professor of Artificial Intelligence for Science",
+      "direction": "Artificial Intelligence, Generative AI for Biology and Life Sciences, Machine Learning, Natural Language Processing, Search and Data Mining",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/weiying-ma(c2bf066e-d0e3-4aa1-a8ae-9c213f56c127).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof WANG, Jianping 汪建平",
+      "role": "Chair Professor of Smart Mobility",
+      "direction": "Autonomous Driving; Service-oriented Networking; Cloud Computing; Multicast; Optical Networking",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/jianping-wang(0ff9fbf8-eeb5-4061-bcaf-029e3f282463).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof WANG, Jun 王鈞",
+      "role": "Chair Professor of Computational Intelligence",
+      "direction": "Computational inteligence; Neural computation; Optimization methods; Data processing; Intelligent control",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/jun-wang(6d556e00-9da5-4b40-9602-8ee68ce4e526).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof WU, Dapeng 吳大鵬",
+      "role": "Yeung Kin Man Chair Professor in Network Science",
+      "direction": "Artificial Intelligence; Data Science; Signal Processing; Communication; Network Science; Biomedical Engineering",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/dapeng-wu(b99d0792-b295-4cc4-9d6a-08240958df5a).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof ZHANG, Qingfu 張青富",
+      "role": "Chair Professor of Computational Intelligence",
+      "direction": "Evolutionary Computation; Multiobjective Optimization; Computational Intelligence; Modern Heuristics; Machine Learning",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/qingfu-zhang(a25373cf-62a1-4697-ad08-43678bcbf3f2).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof CHAN, Antoni Bert 陳萬師",
+      "role": "Professor",
+      "direction": "Computer Vision; Machine Learning; Explainable AI (XAI); Eye Gaze Analysis; Surveillance; Pattern Recognition; Computer Audition; Music Information Retrieval",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/antoni-bert-chan(4f4a27a4-fd63-4ee5-b64e-4e34b764027a).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof HANCKE, Gerhard Petrus",
+      "role": "Professor",
+      "direction": "System Security; Resilient Cyber-Physical System/Sensing; Industrial Internet-of-Things",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/gerhard-petrus-hancke(9e59c8eb-ba32-4075-97f7-e44e82367742).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof HOU, Junhui David 侯軍輝",
+      "role": "Professor",
+      "direction": "Multimedia Signal Processing; Geometric Modeling; Computer Vision; Applied Machine Learning",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/junhui-hou(1e5e437a-b84d-471d-af08-5f13a2d0b1c3).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof LI, Minming 李閩溟",
+      "role": "Professor",
+      "direction": "Algorithms Design and Analysis; Combinatorial Optimization; Algorithmic Game Theory; Operations Research",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/minming-li(f351532b-5c15-483e-93b4-232fce338fa5).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof LI, Shuaicheng 李帥成",
+      "role": "Professor",
+      "direction": "Bioinformatics; Machine Learning; Algorithms",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/shuaicheng-li(04c5b0fa-682a-4ccb-b14c-59bcb0d3d7b9).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof LI, Zhenjiang 李鎮江",
+      "role": "Professor",
+      "direction": "Edge and Embedded AI Systems; Large Language Model (LLM) Systems; Artificial Internet of Things (AIoT) and Smart Sensing; Low-Power and battery-free IoT Systems",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/zhenjiang-li(23446357-88eb-4f28-9260-6208a6f743ee).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof LIANG, Weifa 梁維發",
+      "role": "Professor",
+      "direction": "Wireless sensor networks and the Internet of Things (IoT); Mobile Edge Computing (MEC) and cloud computing; Software Defined Networking (SDN) and Network Function Virtualization (NFV); Approximation and online algorithms; Graph theory",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/weifa-liang(94ac1780-91ba-485b-ad44-233b839f34df).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof WANG, Lusheng 王魯生",
+      "role": "Professor",
+      "direction": "Algorithms &amp; Data Structures; Bioinformatics and Computational Biology; Information Retrieval; Internet Applications; Artificial Intelligence",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/lusheng-wang(e10b9b10-a252-46ac-b405-35d89bad8dfe).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof WANG, Shiqi 王詩淇",
+      "role": "Professor",
+      "direction": "Image/video compression; Visual quality-of-experience; Multimedia communications; Image/video retrieval and analysis; Multimedia forensics",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/shiqi-wang(78640ee3-78bd-4ec2-bb65-ccfc5cb44918).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof ZHAO, Shengdong 趙盛東",
+      "role": "Professor",
+      "direction": "Human Computer Interaction; Heads-up Computing (合姿計算); Wearable intelligent assistant; Interaction techniques; Interactive systems; Cognitive modelling",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/shengdong-zhao(d5f55de0-2df3-46fa-9811-c7a907052857).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof BAI, Guangdong 白光冬",
+      "role": "Associate Professor",
+      "direction": "Software Security; System Security; Trustworthy Systems; Privacy Compliance",
+      "profile_url": "https://www.cs.cityu.edu.hk/en/people/academic-staff",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof CHAN, Wing Kwong Ricky 陳榮光",
+      "role": "Associate Professor",
+      "direction": "Software Engineering; Program Analysis; Software Scalability and Concurrency; Big Data Software Infrastructure",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/wing-kwong-chan(cd51c182-ea46-446c-8f67-cfadfc1bab1f).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof CHEUNG, Man Hon Michael 張文翰",
+      "role": "Associate Professor",
+      "direction": "Network economics; Wireless networking; Blockchain systems; Unmanned aerial vehicles (UAVs); Behavioral economics",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/man-hon-cheung(0f913a96-a28d-47ea-848c-f444804c16f2).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof KEUNG, Wai Jacky 姜煒",
+      "role": "Associate Professor",
+      "direction": "Software Engineering; Metrics and Mesasurements; Empirical Experiments; Software Effort Estimation; Data Mining and Analytics; Machine Learning; Artificial Intelligence ; Information Retrieval; Cloud Computing; Resource Provisioning; Data Science and Data Analytics; Concept Drift; GPU Compute; Deep Learning; Financial Technology; Blockchain",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/wai-jacky-keung(f82e6183-a98e-4a9b-b480-ae64fd2af676).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof LAM, Kam Yiu 林金耀",
+      "role": "Associate Professor",
+      "direction": "Mobile and Pervasive Computing; Real-time and Embedded Systems; Cyber-Physical Systems",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/kam-yiu-lam(a5f9b563-e51d-4fcb-9589-a84fab642151).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof LEUNG, Wing Ho Howard 梁永豪",
+      "role": "Associate Professor",
+      "direction": "Pattern Recognition; Multimedia and Image Processing; Intelligent Tools for Chinese Handwriting Education; 3D Human Motion Analysis and Retrieval; Web-Based Learning Technologies",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/wing-ho-howard-leung(8946e4a8-b1a3-43bc-8537-2fdb05dd3001).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof LIAO, Jing 廖菁",
+      "role": "Associate Professor",
+      "direction": "Computer Graphics; Computer Vision; Image/Video Processing; Digital Art; Computational Photography",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/jing-liao(45757c38-f737-420d-8a7f-73b58d30c1fd).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof MA, Chen",
+      "role": "Associate Professor",
+      "direction": "Recommender Systems; Data Mining; Deep Learning; Natural Language Processing; Social Computing/Social Good",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/chen-ma(8295a3d5-52ec-463b-86cf-1f477c0cb316).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof MA, Kede 馬柯德",
+      "role": "Associate Professor",
+      "direction": "Perceptual Image Processing; Computational Vision; Computational Photography; Multimedia Forensics",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/kede-ma(4136de50-41a0-410b-8c2d-78d8b142db45).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof SONG, Linqi 宋林琦",
+      "role": "Associate Professor",
+      "direction": "Data Science; Machine Learning; Recommender Systems; Information Theory; Algorithms",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/linqi-song(a665d7a3-8847-404d-a56a-2b10b470327c).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof WONG, Ka Chun 黃家駿",
+      "role": "Associate Professor",
+      "direction": "Data Science; Bioinformatics; Evolutionary Computation; Applied Machine Learning; Natural Computing; Computational Science; Interdisciplinary Research; High-Impact Computing",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/ka-chun-wong(776a3bce-31af-48bf-8244-de9f356e05d7).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof XU, Weitao 徐偉濤",
+      "role": "Associate Professor",
+      "direction": "Internet of Things (IoT); Mobile Computing; IoT Security; Wearable Devices; LPWAN",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/weitao-xu(cd193391-0d3a-4f86-92f8-c8ccb92748f2).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof YIN, Zhimeng 尹知萌",
+      "role": "Associate Professor",
+      "direction": "Internet of things (IoT); Mobile Computing; Wireless Networking; IoT Security; LPWAN; Edge Computing",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/zhimeng-yin(31d80461-b9cc-4c12-8951-79b923d230ed).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof ZHU, Kening 朱克宁",
+      "role": "Associate Professor",
+      "direction": "Multimodal Human Computer Interaction; Mobile Gesture Interaction; Rapid Prototyping; Tangible/Wearable User Interfaces; Virtual/Augmented/Mixed Reality; Interaction Design for Children",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/kening-zhu(5a5d8783-8153-4acb-b3a7-7f1a103d0cfc).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof DONG, Minjing 董旻京",
+      "role": "Assistant Professor",
+      "direction": "Computer Vision; Adversarial Robustness; Calibration; Human Motion Analytics; Neural Architecture Search; Efficient Neural Network",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/minjing-dong(8fb833e6-4c5b-42b7-b455-7fed2f0b6758).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof GUO, Jianyuan 郭健元",
+      "role": "Assistant Professor",
+      "direction": "Computer Vision; Natural Language Processing; Multimodal Understanding; Efficient Neural Network; Model Compression",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/jianyuan-guo(b566ef2d-3be9-42aa-843f-eba5a0ae2cd9).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof HUANG, Heqing 黄河清",
+      "role": "Assistant Professor",
+      "direction": "Software Security and Reliability; Program Analysis; Programming Language",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/heqing-huang(25c09f4a-541e-4b89-8deb-2acea740c15a).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof HUANG, Jun 黃駿",
+      "role": "Assistant Professor",
+      "direction": "Cyber-Physical Systems; Internet of Things; Wireless Communications and Networking; Cyber Security",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/jun-huang(aeefc9db-38ce-4e73-8413-9cf82fb06f29).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof LIU, Chen 劉晨",
+      "role": "Assistant Professor",
+      "direction": "Machine Learning; Optimization; Deep Neural Networks; Robustness",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/chen-liu(af4d9f73-2670-493a-9301-e80542a15e97).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof LU, Zhenliang 盧振亮",
+      "role": "Assistant Professor",
+      "direction": "Blockchain; Consensus; Distributed Computing/Cryptography; Decentralized Finance; Order Fairness",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/zhenliang-lu",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof LU, Zhichao 陸智超",
+      "role": "Assistant Professor",
+      "direction": "Evolutionary Computation; Multi-objective Optimization; Deep Learning; AutoML; Computational Intelligence",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/zhichao-lu(8aec2421-6308-4003-a40b-d197c3bac593).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof LUO, Yuhan 羅雨菡",
+      "role": "Assistant Professor",
+      "direction": "Human-Computer Interaction; Health Informatics; Personal Informatics",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/yuhan-luo(9349cfbb-22d1-4097-bb5e-e3e20aaa13ba).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof MA, Jiawei Phoenix 馬佳葳",
+      "role": "Assistant Professor",
+      "direction": "Representation Learning, Multi-Modal and Computer Vision, Continuous Learning",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/jiawei-ma(49780945-369e-48c4-8222-f7e0d010c47e).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof MA, Ziye 馬梓業",
+      "role": "Assistant Professor",
+      "direction": "Machine Learning; AI Theory; Optimization",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/ziye-ma(00a1dafa-1b4c-4def-957b-e1dcb661fc0d).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof QIU, Junqiao 邱俊喬",
+      "role": "Assistant Professor",
+      "direction": "Programming Systems and Runtime Support for Parallel Computing; Parallelization for Data-intensive Applications; Programming Models for Irregular Applications",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/junqiao-qiu(90fde6de-deb6-4d94-b052-52168fb85a16).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof QIU, Shuang 邱爽",
+      "role": "Assistant Professor",
+      "direction": "Machine Learning; Reinforcement Learning; Large Language Model; Embodied AI; Optimization",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/shuang-qiu(4d0373cb-7d80-4186-bc09-568ed9c1abc6).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof WU, Chenyuan 吴晨源",
+      "role": "Assistant Professor",
+      "direction": "Blockchains; AI-driven Systems; Distributed Data Management",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/chenyuan-wu(b353067a-07c6-4df1-9ba9-fd7a1ab0e3ab).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof ZHANG, Zhisong 張智松",
+      "role": "Assistant Professor",
+      "direction": "Natural Language Processing, Artificial Intelligence, Autonomous Agents",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/zhisong-zhang",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof ZHAO, Qingchuan 趙晴川",
+      "role": "Assistant Professor",
+      "direction": "Mobile Security; IoT and BLE Security; Program Analysis; Reverse Engineering",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/qingchuan-zhao(b0a59676-d9e5-4302-bbb7-8f1afeeb558a).html",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof ZHOU, Qian 周謙",
+      "role": "Assistant Professor",
+      "direction": "Internet of Things; Multimedia Systems; Autonomous Driving",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/qiazhou/",
+      "source_group": "计算机科学系 Academic Staff"
+    },
+    {
+      "name": "Prof ZUO, Jinhang 左金航",
+      "role": "Assistant Professor",
+      "direction": "Machine Learning; Networking; Distributed Systems; Edge Computing",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/jinhang-zuo(a8ac5dd7-1bcf-48a6-9d09-3500d8e2bf6f).html",
+      "source_group": "计算机科学系 Academic Staff"
+    }
+  ]
+}

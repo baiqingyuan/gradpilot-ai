@@ -170,3 +170,22 @@ test('CUHK 2027 entries keep taught deadlines and research schedules distinct',(
   assert.match(p.requirements_url,/regular-admission/);
  }
 });
+
+test('CityUHK uses local time for taught deadlines and preserves fee units and intake',()=>{
+ const selected=programs.filter(p=>p.school==='City University of Hong Kong');
+ assert.equal(selected.length,9);
+ const taught=selected.filter(p=>p.id.startsWith('cityu-p'));
+ assert.equal(taught.length,6);
+ for(const p of taught)assert.match(p.deadline_note,/香港时间 23:59/);
+ const cyber=selected.find(p=>p.id==='cityu-p91-2027');
+ assert.equal(cyber.deadline,'2027-05-31');
+ assert.match(cyber.cost,/本地生 HK\$11,300／学分，非本地生 HK\$12,800／学分/);
+ const cie=selected.find(p=>p.id==='cityu-p59-2027');
+ assert.equal(cie.deadline,'2027-02-28');
+ assert.match(cie.cost,/HK\$279,000.*HK\$418,500/);
+ for(const p of selected.filter(p=>!p.cost_url))assert.match(p.cost,/2027\/28.*待核实/);
+ for(const p of selected.filter(p=>!p.id.startsWith('cityu-p'))){
+  assert.equal(p.deadline,'2026-12-01');
+  assert.match(p.deadline_note,/主轮截止；学校全年接收申请/);
+ }
+});

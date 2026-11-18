@@ -10,6 +10,7 @@ import re
 import sys
 import time
 from datetime import datetime,timezone
+from html import unescape
 from urllib import error, parse, request, robotparser
 try:
  from service.discovery import extract_candidates
@@ -77,6 +78,38 @@ CUHK_ADMISSION_SOURCES = (
 )
 def cuhk_sources(day):
  return (CUHK_ADMISSION_SOURCES[day.toordinal()%len(CUHK_ADMISSION_SOURCES)],)
+CITYU_ADMISSION_SOURCES = (
+ ('cityu-cs-admission', '香港城市大学 Master of Science in Computer Science', 'https://www.cs.cityu.edu.hk/academic-programmes/msc-computer-science/admissions'),
+ ('cityu-ai-admission', '香港城市大学 Master of Science in Artificial Intelligence', 'https://www.cs.cityu.edu.hk/en/academic-programmes/msc-artificial-intelligence/admissions'),
+ ('cityu-cyber-admission', '香港城市大学 Master of Science in Cybersecurity', 'https://www.cs.cityu.edu.hk/en/academic-programmes/msc-cybersecurity/admissions'),
+ ('cityu-ds-admission', '香港城市大学 Master of Science in Data Science', 'https://www.ds.cityu.edu.hk/en/programmes/postgraduate-programmes/msds'),
+ ('cityu-aisci-admission', '香港城市大学 Master of Science in Artificial Intelligence for Sciences', 'https://www.ds.cityu.edu.hk/en/programmes/postgraduate-programmes/msaifs'),
+ ('cityu-cie-admission', "香港城市大学 Master's Programme", 'https://www.ee.cityu.edu.hk/prospective_students/graduate_admission/mscie_admission'),
+ ('cityu-cs-rpg', '香港城市大学 Master of Philosophy / Doctor of Philosophy in Computer Science', 'https://www.cs.cityu.edu.hk/en/academic-programmes/master-philosophy-doctor-philosophy/admissions'),
+ ('cityu-ds-rpg', '香港城市大学 PhD Programme in Data Science', 'https://www.ds.cityu.edu.hk/programmes/postgraduate-programmes/phd-programme-data-science'),
+)
+CITYU_TITLES = {
+ 'cityu-cs-admission': 'Master of Science in Computer Science | Department of Computer Science',
+ 'cityu-ai-admission': 'Master of Science in Artificial Intelligence | Department of Computer Science',
+ 'cityu-cyber-admission': 'Master of Science in Cybersecurity | Department of Computer Science',
+ 'cityu-ds-admission': 'Master of Science in Data Science (MSDS) | Department of Data Science',
+ 'cityu-aisci-admission': 'Master of Science in Artificial Intelligence for Sciences (MSAIFS) | Department of Data Science',
+ 'cityu-cie-admission': "Master's Programme",
+ 'cityu-cs-rpg': 'Master of Philosophy / Doctor of Philosophy in Computer Science | Department of Computer Science',
+ 'cityu-ds-rpg': 'PhD Programme in Data Science | Department of Data Science',
+}
+def cityu_sources(day):
+ return (CITYU_ADMISSION_SOURCES[day.toordinal()%len(CITYU_ADMISSION_SOURCES)],)
+
+def validate_source_page(key,body):
+ expected=CITYU_TITLES.get(key)
+ if expected is None:return
+ title=re.search(rb'<title[^>]*>\s*(.*?)\s*</title>',body,re.I|re.S)
+ if not title or unescape(title.group(1).decode("utf-8", errors="replace"))!=expected:
+  raise ValueError('expected CityUHK programme page')
+ if key=='cityu-cie-admission' and b'MScCIE' not in body:
+  raise ValueError('expected CityUHK P59 programme page')
+
 def recommendation_sources(day):
  return tuple(source for i,source in enumerate(RECOMMEND_SOURCES) if i==day.toordinal()%7)
 def bnu_sources(day):
@@ -155,13 +188,13 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None
    if not allowed(url): status,digest,detail='blocked',None,'robots.txt 不允许访问或不可验证'
    else:
-    body=fetch(url);digest=content_hash(body);status=classify(digest,previous);detail=None
+    body=fetch(url);validate_source_page(source_key,body);digest=content_hash(body);status=classify(digest,previous);detail=None
     if os.environ.get('ENABLE_SOURCE_DISCOVERY') == 'true' and not body.startswith(b'%PDF-'):
      candidates=extract_candidates(source_key,name,url,body)
      if candidates:

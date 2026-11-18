@@ -287,5 +287,138 @@
       "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees",
       "https://www.cse.cuhk.edu.hk/admission/mphil-phd/regular-admission/"
     ]
+  },
+  {
+    "program_id": "cityu-p53-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "官方申请节点",
+      "项目背景要求"
+    ],
+    "summary": "核对 2027/28 申请节点及官方项目资料。该批次学费待核实。",
+    "source_urls": [
+      "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53",
+      "https://www.cs.cityu.edu.hk/academic-programmes/msc-computer-science/admissions"
+    ]
+  },
+  {
+    "program_id": "cityu-p75-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "官方申请节点",
+      "项目背景要求",
+      "学费与计费单位"
+    ],
+    "summary": "核对 2027/28 申请节点及官方项目资料。费用按该批次、学习路线及适用身份记录。",
+    "source_urls": [
+      "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p75",
+      "https://www.cs.cityu.edu.hk/en/academic-programmes/msc-artificial-intelligence/admissions",
+      "https://www.cityu.edu.hk/sgs/tuitionfee/sf_p75.htm"
+    ]
+  },
+  {
+    "program_id": "cityu-p91-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "官方申请节点",
+      "项目背景要求",
+      "学费与计费单位"
+    ],
+    "summary": "核对 2027/28 申请节点及官方项目资料。费用按该批次、学习路线及适用身份记录。",
+    "source_urls": [
+      "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p91",
+      "https://www.cs.cityu.edu.hk/en/academic-programmes/msc-cybersecurity/admissions",
+      "https://www.cityu.edu.hk/sgs/files/fees/tpg/P91/index.htm"
+    ]
+  },
+  {
+    "program_id": "cityu-p70-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "官方申请节点",
+      "项目背景要求"
+    ],
+    "summary": "核对 2027/28 申请节点及官方项目资料。该批次学费待核实。",
+    "source_urls": [
+      "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-data-science/p70",
+      "https://www.ds.cityu.edu.hk/en/programmes/postgraduate-programmes/msds"
+    ]
+  },
+  {
+    "program_id": "cityu-p79-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "官方申请节点",
+      "项目背景要求",
+      "学费与计费单位"
+    ],
+    "summary": "核对 2027/28 申请节点及官方项目资料。费用按该批次、学习路线及适用身份记录。",
+    "source_urls": [
+      "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-data-science/p79",
+      "https://www.ds.cityu.edu.hk/en/programmes/postgraduate-programmes/msaifs",
+      "https://www.cityu.edu.hk/sgs/files/fees/tpg/P79/index.htm"
+    ]
+  },
+  {
+    "program_id": "cityu-p59-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "官方申请节点",
+      "项目背景要求",
+      "学费与计费单位"
+    ],
+    "summary": "核对 2027/28 申请节点及官方项目资料。费用按该批次、学习路线及适用身份记录。",
+    "source_urls": [
+      "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-engineering/department-of-electrical-engineering/p59",
+      "https://www.ee.cityu.edu.hk/prospective_students/graduate_admission/mscie_admission"
+    ]
+  },
+  {
+    "program_id": "cityu-cs-mphil-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "官方申请节点",
+      "项目背景要求"
+    ],
+    "summary": "核对 2027/28 申请节点及官方项目资料。该批次学费待核实。",
+    "source_urls": [
+      "https://www.cityu.edu.hk/pg/research-degree-programmes/steps-and-procedures",
+      "https://www.cs.cityu.edu.hk/en/academic-programmes/master-philosophy-doctor-philosophy/admissions"
+    ]
+  },
+  {
+    "program_id": "cityu-cs-phd-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "官方申请节点",
+      "项目背景要求"
+    ],
+    "summary": "核对 2027/28 申请节点及官方项目资料。该批次学费待核实。",
+    "source_urls": [
+      "https://www.cityu.edu.hk/pg/research-degree-programmes/steps-and-procedures",
+      "https://www.cs.cityu.edu.hk/en/academic-programmes/master-philosophy-doctor-philosophy/admissions"
+    ]
+  },
+  {
+    "program_id": "cityu-ds-phd-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年",
+      "官方申请节点",
+      "项目背景要求"
+    ],
+    "summary": "核对 2027/28 申请节点及官方项目资料。该批次学费待核实。",
+    "source_urls": [
+      "https://www.cityu.edu.hk/pg/research-degree-programmes/steps-and-procedures",
+      "https://www.ds.cityu.edu.hk/programmes/postgraduate-programmes/phd-programme-data-science"
+    ]
   }
 ]

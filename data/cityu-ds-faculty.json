@@ -1,0 +1,231 @@
+{
+  "source_key": "cityu-ds-faculty",
+  "source_url": "https://www.ds.cityu.edu.hk/en/people/academic-staff",
+  "retrieved_at": "2026-11-18T09:21:16.874512+00:00",
+  "entries": [
+    {
+      "name": "Professor Zijun ZHANG",
+      "role": "Head and Professor",
+      "direction": "Data Analytics, Computational Intelligence, System Modeling and Optimization, Renewable Energy",
+      "profile_url": "https://www.ds.cityu.edu.hk/en/people/academic-staff",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Clint Chin Pang HO",
+      "role": "Associate Head and Associate Professor",
+      "direction": "Decision Making under Uncertainty, Robust Optimization, Computational Optimization, Operations Research, Robotics",
+      "profile_url": "https://www.ds.cityu.edu.hk/en/people/academic-staff",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Way KUO",
+      "role": "Senior Fellow of Hong Kong Institute for Advanced Study Emeritus President and University Distinguished Professor",
+      "direction": "Modeling, Evaluating and Estimating Reliability of Modern Systems, with Emphasis on Optimal System Design; Reliability Design for Microelectronics and Nano Products",
+      "profile_url": "https://www.ias.cityu.edu.hk/html/profile/prof-way-kuo/index.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Lishuai LI",
+      "role": "Associate Vice-President (Strategic Research) Professor",
+      "direction": "Intelligent Transportation Systems, Air Transport and Operations, Data Mining and Computational Intelligence",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/lishuai.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Jianping WANG",
+      "role": "Dean of College of Computing Chair Professor of Computer Science",
+      "direction": "Autonomous Driving; Service-oriented Networking; Cloud Computing; Multicast; Optical Networking",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/jianping-wang(0ff9fbf8-eeb5-4061-bcaf-029e3f282463).html",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Jian LU",
+      "role": "Chair Professor of Mechanical Engineering",
+      "direction": "Experimental mechanics, Residual stress, Mechanical properties of metallic and ceramic materials, Metallurgy, 4D printing",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/jian-lu(2e28d779-1155-49a2-bd2a-81aa891225cf).html",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Jun WANG",
+      "role": "Chair Professor of Computational Intelligence",
+      "direction": "Computational Intelligence; Neural Computation; Optimization Methods; Data Processing; Intelligent Control",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/jun-wang(6d556e00-9da5-4b40-9602-8ee68ce4e526).html",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Minghua CHEN",
+      "role": "Professor",
+      "direction": "Online Optimization and Algorithms, Capitalizing the Benefit of Data-driven Prediction in Algorithm/System Design, Machine Learning in Networked and Societal Systems, Energy Systems (e.g., smart power grids and energy-efficient data centers), Intelligent Transportation Systems, Delay-constrained Networking",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/minghua.chen.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Weijun XIE",
+      "role": "Professor",
+      "direction": "Theory and Applications of Stochastic, Discrete, and Convex Optimization, with Applications in Machine Learning, Logistics, Healthcare, Risk Management, and Data-driven Decision-making",
+      "profile_url": "https://www.ds.cityu.edu.hk/en/people/academic-staff/professor-weijun-xie",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Yining DONG",
+      "role": "Associate Professor",
+      "direction": "Process Data Analytics, Multivariate Time Series Modeling, Statistical Machine Learning, Smart Manufacturing and New Material Design",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/Yining.Dong.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Xinyue LI",
+      "role": "Associate Professor",
+      "direction": "Wearable Device Data Analysis, Statistical Genetics, Electronic Health Record Analysis, Precision Medicine, Scalable Statistical Learning and Machine Learning Methods for Large Data Sets",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/xinyueli.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Matthias Hwai-yong TAN",
+      "role": "Associate Professor",
+      "direction": "Statistical Modeling and Inference for Engineering, Uncertainty Quantification in Computer Simulations, Design and Analysis of Experiments, Statistical Quality Improvement",
+      "profile_url": "https://www.ds.cityu.edu.hk/en/people/academic-staff",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Qi WU",
+      "role": "Director of Flagship Programme of College of Computing Associate Professor",
+      "direction": "Quantitative Finance, Financial Technology, Business Analytics",
+      "profile_url": "https://www.ds.cityu.edu.hk/en/people/academic-staff",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Kaidi XU",
+      "role": "Associate Professor Deputy Director of HKAI-Sci",
+      "direction": "Trustworthy AI, Uncertainty Quantification, Formal Verification, AI in Health, Foundation Models",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/kaidixu/",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Yu YANG",
+      "role": "Associate Professor",
+      "direction": "Algorithmic Data Science, Mining Data of Combinatorial Structures, Data-Driven Operations Management, AI-Empowered Digital Medicine",
+      "profile_url": "https://www.ds.cityu.edu.hk/en/people/academic-staff",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Li ZENG",
+      "role": "Associate Professor",
+      "direction": "Statistical Machine Learning, Quality Engineering, Data Analytics in Manufacturing and Biomedical Engineering",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/li.zeng.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Xiangyu ZHAO",
+      "role": "Associate Professor",
+      "direction": "Personalization, Recommender System, Search Engine, Online Advertising, Information Retrieval, Large Language Model & Agents, Trustworthy AI, AutoML, Reinforcement Learning, Multimodal ML, AI + X: Healthcare, Urban Computing & Smart City, Science, Education",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/xyzhao.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Fenglei FAN",
+      "role": "Assistant Professor",
+      "direction": "NeuroAI, Model Compression, Medical Imaging, Industrial Data Analytics, Deep Learning Theory",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/fenglfan/",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Qing KE",
+      "role": "Assistant Professor",
+      "direction": "Innovation, Entrepreneurship, Venture Capital, Intellectual Property, Patents, Science and Technology Policy, Economic Geography, China, Network Science, Social Computing, Social Media",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/qingke.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Samuel Chun Pong LAU",
+      "role": "Assistant Professor",
+      "direction": "Machine Learning, Computer Vision, Biometrics, Adversarial Robustness, Generative AI, Scientific Computing",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/cplau27.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Linyan LI",
+      "role": "Assistant Professor",
+      "direction": "Health Informatics, Digital Intervention, Medical Image Analysis, Multi-omics, Health Impact Assessment, Aging",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/linyanli.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Tanghua LI",
+      "role": "Assistant Professor",
+      "direction": "Climate Change, Sea-Level Change, Numerical Simulation, Geoscience Data, AI for Climate and Sea Level",
+      "profile_url": "https://www.cityu.edu.hk/see/people/prof-tanghua-li",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Gang LIU",
+      "role": "Assistant Professor (HKAI-Sci)",
+      "direction": "Generative AI, Large Language Models, Foundation models",
+      "profile_url": "https://www.ds.cityu.edu.hk/en/people/academic-staff/professor-gang-liu",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Ning MIAO",
+      "role": "Assistant Professor",
+      "direction": "Large language models, especially their reasoning ability; Generative models; Natural language processing",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/ningmiao/",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Yangchen PAN",
+      "role": "Assistant Professor",
+      "direction": "Sequential Decision-Making, Reinforcement Learning, World Models, Continual Learning, Representation Learning, and AI Foundations",
+      "profile_url": "https://www.ds.cityu.edu.hk/en/people/academic-staff/professor-yangchen-pan",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Hao PENG",
+      "role": "Assistant Professor",
+      "direction": "Computational Social Science, Data Science, Science of Innovation, Social Networks, Network Science, Management Science, Complex Systems, Online Media, Diversity, Leadership, Communication, Ethnicity, Gender, NLP, AI",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/haopeng.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Xiao QIAO",
+      "role": "Assistant Professor",
+      "direction": "Financial Economics, Asset Pricing, Financial Data Analytics and Risk Management",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/xiaoqiao.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Lijia WANG",
+      "role": "Assistant Professor",
+      "direction": "Network data analysis; Partial information in social networks; Local clustering; Multiple testing; Confidence interval; Naymen-Person classification; Asymmetric error control; Machine learning.",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/lijiwang.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Ye WEI",
+      "role": "Assistant Professor",
+      "direction": "Applied and Computational Mathematics, Rare Event, Stochastic Modelling and Simulation, Energy Landscape, Machine Learning",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/ye.wei.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Jiaman WU",
+      "role": "Assistant Professor",
+      "direction": "Data-driven modelling, Optimization of energy and transportation systems",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/jm.wu.htm",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Peng YIN",
+      "role": "Assistant Professor",
+      "direction": "Field Robotics, SLAM, Planning, Multi-Agent System, Reinforcement Learning, Embodied AI",
+      "profile_url": "https://scholars.cityu.edu.hk/en/persons/max-yin(0946c1e9-0c41-4406-910d-ad556027672b).html",
+      "source_group": "数据科学系 Academic Staff"
+    },
+    {
+      "name": "Professor Zimu ZHOU",
+      "role": "Assistant Professor",
+      "direction": "Machine Learning for Mobile and IoT Systems, Ubiquitous Sensing, Urban Computing and Spatiotemporal Data Management.",
+      "profile_url": "https://www.cityu.edu.hk/stfprofile/zhouzimu.htm",
+      "source_group": "数据科学系 Academic Staff"
+    }
+  ]
+}
