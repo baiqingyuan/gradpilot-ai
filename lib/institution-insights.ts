@@ -1,6 +1,8 @@
 type Entry={title:string;url:string;checked:string};
 const checked='2026-11-06';
 const sources:Record<string,Entry[]>={
+ "Hong Kong University of Science and Technology":[{"title": "人工智能理学硕士 · 2027/28 秋季目录", "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ai", "checked": "2026-11-18"}, {"title": "大数据科技理学硕士 · 2027/28 秋季目录", "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt", "checked": "2026-11-18"}, {"title": "资讯科技理学硕士 · 2027/28 秋季目录", "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-it", "checked": "2026-11-18"}],
+ "Nanyang Technological University":[{"title": "人工智能理学硕士项目说明", "url": "https://www.ntu.edu.sg/spms/admissions/grad/detail/master-of-science-in-artificial-intelligence", "checked": "2026-11-18"}],
  'Imperial College London':[{title:'Computing AI/ML MSc · 2027',url:'https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing-artificial-intelligence-msc/',checked:'2026-11-15'},{title:'Artificial Intelligence MSc · 2027',url:'https://www.imperial.ac.uk/study/courses/postgraduate-taught/artificial-intelligence/',checked:'2026-11-15'}],
  'University of Edinburgh':[{title:'人工智能 MSc · 2027年入学',url:'https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence',checked:'2026-11-15'}],
  '天津大学':[{title:'计算机学院2027年推免接收办法（历史批次）',url:'https://cs.tju.edu.cn/info/1171/6261.htm',checked:'2026-11-15'}],

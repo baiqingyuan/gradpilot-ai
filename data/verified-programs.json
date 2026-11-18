@@ -1383,5 +1383,133 @@
       "全日制"
     ],
     "source_kind": "official_checked"
+  },
+  {
+    "id": "hkust-msc-ai-fall2027",
+    "school": "Hong Kong University of Science and Technology",
+    "name": "人工智能理学硕士 · 2027年秋季",
+    "region": "港澳台",
+    "direction": "人工智能",
+    "degree": "硕士",
+    "requirements": "计算机工程、计算机科学或相关学科本科背景。其他专业申请人须有至少两年取得学位后的相关工作经验。英语要求请核对目录。",
+    "requirements_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ai",
+    "cost": "2027/28 秋季入学的全日制及非全日制项目总费用均为 HK$400,000。申请费另计 HK$600。",
+    "is_demo": false,
+    "deadline": "2027-03-01",
+    "deadline_note": "官网第2轮截止，适用于本地与非本地申请者及两种修读方式。滚动审理，具体关门时刻请核对申请系统。",
+    "deadline_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ai",
+    "cost_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ai",
+    "verified_at": "2026-11-18T08:29:44.301744+00:00",
+    "intake": "2027年9月。全日制通常1年，非全日制通常2年。",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "第1轮申请截止",
+        "date": "2026-12-01",
+        "note": "本地与非本地申请者同日截止。"
+      },
+      {
+        "label": "第2轮申请截止",
+        "date": "2027-03-01",
+        "note": "官网实行滚动审理。"
+      }
+    ]
+  },
+  {
+    "id": "hkust-msc-bdt-fall2027",
+    "school": "Hong Kong University of Science and Technology",
+    "name": "大数据科技理学硕士 · 2027年秋季",
+    "region": "港澳台",
+    "direction": "大数据、数据科学",
+    "degree": "硕士",
+    "requirements": "接受计算机工程、计算机科学、数学或相关学科背景。其他学科的学位须配合信息技术与数学相关领域的工作经历。英语要求请核对目录。",
+    "requirements_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt",
+    "cost": "2027/28 秋季入学的项目总费用为全日制 HK$350,000、非全日制 HK$290,000。申请费另计 HK$600。",
+    "is_demo": false,
+    "deadline": "2027-03-01",
+    "deadline_note": "官网第2轮截止，适用于本地与非本地申请者及两种修读方式。滚动审理，具体关门时刻请核对申请系统。",
+    "deadline_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt",
+    "cost_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt",
+    "verified_at": "2026-11-18T08:29:44.301744+00:00",
+    "intake": "2027年9月。全日制通常1年，非全日制通常2年。",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "第1轮申请截止",
+        "date": "2026-12-01",
+        "note": "本地与非本地申请者同日截止。"
+      },
+      {
+        "label": "第2轮申请截止",
+        "date": "2027-03-01",
+        "note": "官网实行滚动审理。"
+      }
+    ]
+  },
+  {
+    "id": "hkust-msc-it-fall2027",
+    "school": "Hong Kong University of Science and Technology",
+    "name": "资讯科技理学硕士 · 2027年秋季",
+    "region": "港澳台",
+    "direction": "信息技术、网络安全",
+    "degree": "硕士",
+    "requirements": "需要计算机工程、计算机科学或相关学科本科学位。官网设有可选的网络安全方向，具体课程、项目及英语要求请查目录。",
+    "requirements_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-it",
+    "cost": "2027/28 秋季入学的项目总费用为全日制 HK$320,000、非全日制 HK$260,000。申请费另计 HK$600。",
+    "is_demo": false,
+    "deadline": "2027-03-01",
+    "deadline_note": "官网第2轮截止，适用于本地与非本地申请者及两种修读方式。滚动审理，具体关门时刻请核对申请系统。",
+    "deadline_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-it",
+    "cost_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-it",
+    "verified_at": "2026-11-18T08:29:44.301744+00:00",
+    "intake": "2027年9月。全日制通常1年，非全日制通常2年。",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "第1轮申请截止",
+        "date": "2026-12-01",
+        "note": "本地与非本地申请者同日截止。"
+      },
+      {
+        "label": "第2轮申请截止",
+        "date": "2027-03-01",
+        "note": "官网实行滚动审理。"
+      }
+    ]
+  },
+  {
+    "id": "ntu-msc-ai-ay2027",
+    "school": "Nanyang Technological University",
+    "name": "人工智能理学硕士（MSAI） · 2027/28 学年费用",
+    "region": "海外",
+    "direction": "人工智能、机器学习",
+    "degree": "硕士",
+    "requirements": "要求扎实的数学训练和计算机科学、计算机工程或相关学科背景。官网列出相关荣誉学位，或相关学士学位加两年行业经验两类途径。英语要求请核对项目官网。",
+    "requirements_url": "https://www.ntu.edu.sg/spms/admissions/grad/detail/master-of-science-in-artificial-intelligence",
+    "cost": "2027/28 学年起，按最短修读期计算的学费为 S$65,748.80（含 9% GST）。申请费 S$50。接受录取时缴 S$5,000 押金，金额抵扣首期账单。杂费另计。",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_note": "已核对项目费用适用学年。该项目各入学批次的具体截止日需向项目方确认。",
+    "deadline_url": "https://www.ntu.edu.sg/spms/admissions/grad/detail/master-of-science-in-artificial-intelligence",
+    "cost_url": "https://www.ntu.edu.sg/spms/admissions/grad/detail/master-of-science-in-artificial-intelligence",
+    "verified_at": "2026-11-18T08:29:44.301744+00:00",
+    "intake": "2027/28 学年起费用。全日制最短1年，非全日制最短2年，具体批次请核对。",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "source_kind": "official_checked"
   }
 ]

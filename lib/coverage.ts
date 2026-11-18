@@ -1,5 +1,10 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ {key:'hkust-cse-regular',title:'香港科技大学 · 计算机科学与工程学系教师',scope:'初始快照 53 条 Regular 栏目记录，均含官网研究领域。',url:'https://cse.hkust.edu.hk/admin/people/faculty/?c=regular&d=textview',date:'2026-11-18',method:'配置每周更新，实际运行待核实。'},
+ {"key": "hkust-msc-ai-fall2027", "title": "香港科技大学 · 人工智能理学硕士", "scope": "2027/28 秋季项目费用与两轮申请日期，覆盖全日制及非全日制", "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ai", "date": "2026-11-18", "method": "人工核验，日期及费用请查当年项目官网。"},
+ {"key": "hkust-msc-bdt-fall2027", "title": "香港科技大学 · 大数据科技理学硕士", "scope": "2027/28 秋季项目费用与两轮申请日期，覆盖全日制及非全日制", "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt", "date": "2026-11-18", "method": "人工核验，日期及费用请查当年项目官网。"},
+ {"key": "hkust-msc-it-fall2027", "title": "香港科技大学 · 资讯科技理学硕士", "scope": "2027/28 秋季项目费用与两轮申请日期，覆盖全日制及非全日制", "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-it", "date": "2026-11-18", "method": "人工核验，日期及费用请查当年项目官网。"},
+ {"key": "ntu-msc-ai-ay2027", "title": "南洋理工大学 · 人工智能理学硕士", "scope": "2027/28 学年起学费、申请费、押金抵扣及背景要求，具体截止日待核实", "url": "https://www.ntu.edu.sg/spms/admissions/grad/detail/master-of-science-in-artificial-intelligence", "date": "2026-11-18", "method": "人工核验，日期及费用请查当年项目官网。"},
  {key:'sustech-cse-full-time',title:'南方科技大学 · 计算机科学与工程系全职教师',scope:'初始快照 39 条，核对三页；研究方向待核实，17 条个人链接回退目录',url:'https://cse.sustech.edu.cn/faculty/full-time-faculty/',date:'2026-11-15',method:'配置每周更新，实际运行待核实；分页与重复异常时中止，不合并中英文名录，不代表当年招生名单'},
  {key:'imperial-aiml-2027',title:'帝国理工 · Computing AI/ML MSc',scope:'2027年第2至4轮申请节点，Home/Overseas学费及申请费',url:'https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing-artificial-intelligence-msc/',date:'2026-11-15',method:'人工核验，未配置自动监测；后续轮次可能提前满位，须核对计算机背景要求'},
  {key:'imperial-ai-2027',title:'帝国理工 · AI转换硕士',scope:'2027年轮次及费用；面向较少或无计算机教育背景的申请人',url:'https://www.imperial.ac.uk/study/courses/postgraduate-taught/artificial-intelligence/',date:'2026-11-15',method:'人工核验，未配置自动监测；与Computing AI/ML项目分开核对资格'},

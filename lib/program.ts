@@ -36,6 +36,8 @@ export function deadlineMayHavePassed(deadline:string|null|undefined,now=Date.no
  return Number.isFinite(at)&&new Date(at).toISOString().slice(0,10)===deadline&&now>=at+48*60*60*1000;
 }
 const schoolChineseAliases:Record<string,string>={
+ 'Hong Kong University of Science and Technology':'香港科技大学 港科大 HKUST',
+ 'Nanyang Technological University':'南洋理工大学 南洋理工 NTU',
  'Imperial College London':'帝国理工学院 帝国理工 IC',
  'University of Edinburgh':'爱丁堡大学 爱丁堡',
  'University of Manchester':'曼彻斯特大学 曼大',
@@ -53,6 +55,7 @@ const schoolChineseAliases:Record<string,string>={
  'University of New South Wales':'新南威尔士大学 UNSW',
  'Monash University':'莫纳什大学',
  'University of Oxford':'牛津大学',
+ 'University of Cambridge':'剑桥大学',
  'Carnegie Mellon University':'卡内基梅隆大学',
  'Stanford University':'斯坦福大学',
  'National University of Singapore':'新加坡国立大学',
@@ -79,6 +82,7 @@ export function verificationMayBeStale(verifiedAt:string|null|undefined,now=Date
 }
 /** Only vetted school names are mapped; unlisted schools stay explicitly unlabelled. */
 const schoolCountries:Record<string,string>={
+ 'Hong Kong University of Science and Technology':'中国香港','Nanyang Technological University':'新加坡',
  'Imperial College London':'英国','University of Edinburgh':'英国',
  '天津大学':'中国内地',
  'University of Manchester':'英国','University of Bristol':'英国',

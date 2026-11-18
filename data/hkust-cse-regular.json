@@ -1,0 +1,378 @@
+{
+  "source_key": "hkust-cse-regular",
+  "source_url": "https://cse.hkust.edu.hk/admin/people/faculty/?c=regular&d=textview",
+  "retrieved_at": "2026-11-18T08:29:02.085439+00:00",
+  "entries": [
+    {
+      "name": "Xiaofang ZHOU 周曉方",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/zxf",
+      "direction": "数据、知识与信息管理（Data, Knowledge and Information Management）",
+      "role": "Otto Poon Professor of Engineering Chair Professor and Head",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Song GUO 郭嵩",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/songguo",
+      "direction": "人工智能（Artificial Intelligence）；网络与计算机系统（Networking and Computer Systems）",
+      "role": "Chair Professor and Associate Head",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Raymond Chi-Wing WONG 黃智榮",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/raywong",
+      "direction": "数据、知识与信息管理（Data, Knowledge and Information Management）",
+      "role": "Professor and Associate Head",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Lei CHEN 陳雷",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/leichen",
+      "direction": "数据、知识与信息管理（Data, Knowledge and Information Management）",
+      "role": "Chair Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Shing-Chi CHEUNG 張成志",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/scc",
+      "direction": "软件工程与编程语言（Software Engineering and Programming Languages）",
+      "role": "Chair Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Yike GUO 郭毅可",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yikeguo",
+      "direction": "数据、知识与信息管理（Data, Knowledge and Information Management）",
+      "role": "Chair Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Jiaya JIA 賈佳亞",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/jia",
+      "direction": "计算机视觉与图形学（Vision and Graphics）；人工智能（Artificial Intelligence）",
+      "role": "Chair Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Bo LI 李波",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/bli",
+      "direction": "网络与计算机系统（Networking and Computer Systems）",
+      "role": "Chair Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Huamin QU 屈華民",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/huamin",
+      "direction": "人机交互（Human-Computer Interaction）；计算机视觉与图形学（Vision and Graphics）",
+      "role": "Chair Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Qian ZHANG 張黔",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/qianzh",
+      "direction": "网络与计算机系统（Networking and Computer Systems）",
+      "role": "Tencent Professor of Engineering Chair Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Gary Shueng-Han CHAN 陳雙幸",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/gchan",
+      "direction": "网络与计算机系统（Networking and Computer Systems）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Kai CHEN 陳凱",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/kaichen",
+      "direction": "网络与计算机系统（Networking and Computer Systems）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Siu-Wing CHENG 鄭紹榮",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/scheng",
+      "direction": "理论计算机科学（Theoretical Computer Science）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Albert Chi-Shing CHUNG 鍾志成",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/achung",
+      "direction": "计算机视觉与图形学（Vision and Graphics）；人工智能（Artificial Intelligence）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Cunsheng DING 丁存生",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/cding",
+      "direction": "理论计算机科学（Theoretical Computer Science）；网络安全（Cybersecurity）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Andrew B. HORNER 康立德",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/horner",
+      "direction": "人机交互（Human-Computer Interaction）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "James Tin-Yau KWOK 郭天佑",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/jamesk",
+      "direction": "人工智能（Artificial Intelligence）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Mo LI 李默",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/lim",
+      "direction": "网络与计算机系统（Networking and Computer Systems）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Fangzhen LIN 林方真",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/flin",
+      "direction": "人工智能（Artificial Intelligence）；软件工程与编程语言（Software Engineering and Programming Languages）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Qiong LUO 羅瓊",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/luo",
+      "direction": "数据、知识与信息管理（Data, Knowledge and Information Management）；软件工程与编程语言（Software Engineering and Programming Languages）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Dimitris PAPADIAS 白德善",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/dimitris",
+      "direction": "数据、知识与信息管理（Data, Knowledge and Information Management）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Long QUAN 權龍",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/quan",
+      "direction": "计算机视觉与图形学（Vision and Graphics）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Pedro SANDER 辛達德",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/psander",
+      "direction": "计算机视觉与图形学（Vision and Graphics）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Chi-Keung TANG 鄧智強",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/cktang",
+      "direction": "计算机视觉与图形学（Vision and Graphics）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Ke YI 易珂",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yike",
+      "direction": "理论计算机科学（Theoretical Computer Science）；数据、知识与信息管理（Data, Knowledge and Information Management）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Charles ZHANG 張川",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/charlesz",
+      "direction": "软件工程与编程语言（Software Engineering and Programming Languages）；网络安全（Cybersecurity）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Nevin Lianwen ZHANG 張連文",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/lzhang",
+      "direction": "人工智能（Artificial Intelligence）",
+      "role": "Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Sunil ARYA 安雅信",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/arya",
+      "direction": "理论计算机科学（Theoretical Computer Science）",
+      "role": "Associate Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Brahim BENSAOU 彭卲邦",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/csbb",
+      "direction": "网络与计算机系统（Networking and Computer Systems）",
+      "role": "Associate Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Qifeng CHEN 陳启峰",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/cqf",
+      "direction": "计算机视觉与图形学（Vision and Graphics）；人工智能（Artificial Intelligence）",
+      "role": "Associate Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Xiaojuan MA 麻曉娟",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/mxj",
+      "direction": "人机交互（Human-Computer Interaction）",
+      "role": "Associate Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Wilfred Siu-Hung NG 吳兆鴻",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/wilfred",
+      "direction": "数据、知识与信息管理（Data, Knowledge and Information Management）",
+      "role": "Associate Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Dimitris PAPADOPOULOS",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/dipapado",
+      "direction": "网络安全（Cybersecurity）",
+      "role": "Associate Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Yangqiu SONG 宋陽秋",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yqsong",
+      "direction": "人工智能（Artificial Intelligence）",
+      "role": "Associate Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Shuai WANG 王帥",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/shuaiw",
+      "direction": "网络安全（Cybersecurity）；软件工程与编程语言（Software Engineering and Programming Languages）",
+      "role": "Associate Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Wei WANG 王威",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/weiwa",
+      "direction": "网络与计算机系统（Networking and Computer Systems）",
+      "role": "Associate Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Dan XU 徐旦",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/danxu",
+      "direction": "计算机视觉与图形学（Vision and Graphics）",
+      "role": "Associate Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Hao CHEN 陳浩",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/jhc",
+      "direction": "计算机视觉与图形学（Vision and Graphics）；人工智能（Artificial Intelligence）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Long CHEN 陳隆",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/longchen",
+      "direction": "计算机视觉与图形学（Vision and Graphics）；人工智能（Artificial Intelligence）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Yi R. FUNG 馮一人",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/yrfung",
+      "direction": "人工智能（Artificial Intelligence）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Junxian HE 何俊賢",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/junxianh",
+      "direction": "人工智能（Artificial Intelligence）；软件工程与编程语言（Software Engineering and Programming Languages）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Yaonan JIN 金耀楠",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/jinyaonan",
+      "direction": "理论计算机科学（Theoretical Computer Science）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Chaojian LI 李朝鑒",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/chaojian",
+      "direction": "网络与计算机系统（Networking and Computer Systems）；数据、知识与信息管理（Data, Knowledge and Information Management）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Sehi L'YI 李世熙",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/sehi",
+      "direction": "人机交互（Human-Computer Interaction）；人工智能（Artificial Intelligence）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Arpit NARECHANIA",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/arpit",
+      "direction": "人机交互（Human-Computer Interaction）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Xiaomin OUYANG 歐陽小敏",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/xmouyang",
+      "direction": "网络与计算机系统（Networking and Computer Systems）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Lionel PARREAUX",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/parreaux",
+      "direction": "软件工程与编程语言（Software Engineering and Programming Languages）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Dongdong SHE 佘東冬",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/dongdong",
+      "direction": "网络安全（Cybersecurity）；软件工程与编程语言（Software Engineering and Programming Languages）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Jiasi SHEN 沈嘉思",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/sjs",
+      "direction": "软件工程与编程语言（Software Engineering and Programming Languages）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Yinghao XU 徐英豪",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/justimyhxu",
+      "direction": "人工智能（Artificial Intelligence）；计算机视觉与图形学（Vision and Graphics）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Binhang YUAN 袁彬航",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/biyuan",
+      "direction": "数据、知识与信息管理（Data, Knowledge and Information Management）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Zihan ZHANG 張子函",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/zihanz",
+      "direction": "人工智能（Artificial Intelligence）；理论计算机科学（Theoretical Computer Science）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    },
+    {
+      "name": "Mingxun ZHOU 周銘洵",
+      "profile_url": "https://cse.hkust.edu.hk/admin/people/faculty/profile/mingxunz",
+      "direction": "网络安全（Cybersecurity）；理论计算机科学（Theoretical Computer Science）",
+      "role": "Assistant Professor",
+      "source_group": "Regular（官网栏目）"
+    }
+  ]
+}

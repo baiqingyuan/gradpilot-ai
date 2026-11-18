@@ -1,6 +1,7 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ {school:'Hong Kong University of Science and Technology',title:'香港科技大学计算机科学与工程学系 · Regular',url:'https://cse.hkust.edu.hk/admin/people/faculty/?c=regular&d=textview',checked:'2026-11-18',scope:'本次收录 Regular 栏目。保留官网姓名、职称和研究领域，领域附中文译名。招生情况待向院系核实。'},
  {school:'南方科技大学',title:'计算机科学与工程系 · 全职教师',url:'https://cse.sustech.edu.cn/faculty/full-time-faculty/',checked:'2026-11-15',scope:'仅官网全职教师栏目，三页；研究方向未提取，外部个人网站回退目录；职称不等于导师资格或当年招生'},
  {school:'西北工业大学',title:'计算机学院 · 智能计算系统系',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1515',checked:'2026-11-15',scope:'按官网院系分页收录；空白研究方向不推断，部分个人链接回退目录；可包含跨单位重复，招生情况须另查'},
  {school:'西北工业大学',title:'计算机学院 · 计算机科学与软件系',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1519',checked:'2026-11-15',scope:'按官网院系分页收录；空白研究方向不推断，部分个人链接回退目录；可包含跨单位重复，招生情况须另查'},

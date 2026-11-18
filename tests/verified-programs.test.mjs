@@ -112,3 +112,20 @@ test('Imperial 2027 entries keep course backgrounds, fee status and non-business
 test('Edinburgh keeps tuition unresolved and distinguishes application deadline from document window and deposit',()=>{
  const p=programs.find(p=>p.id==='edinburgh-ai-fulltime-2027');assert.equal(p.school,'University of Edinburgh');assert.equal(p.deadline,'2027-03-30');assert.match(p.intake,/2027年9月13日.*一年全日制/);assert.match(p.deadline_note,/28天/);assert.match(p.requirements,/不能将补件时限当成延长截止/);assert.match(p.cost,/学费金额待核实/);assert.match(p.cost,/申请费为零/);assert.match(p.cost,/£1,500.*抵扣学费/);assert.match(p.cost_url,/year=2027/);
 });
+
+test('HKUST fees and rounds match their study modes and NTU leaves the intake deadline unconfirmed',()=>{
+ const entries=programs.filter(p=>p.id.startsWith('hkust-msc-'));
+ assert.equal(entries.length,3);
+ for(const p of entries){
+  assert.equal(p.region,'港澳台');
+  assert.deepEqual(p.study_modes,['全日制','非全日制']);
+  assert.deepEqual(p.key_dates.map(d=>d.date),['2026-12-01','2027-03-01']);
+  assert.equal(p.deadline,'2027-03-01');
+  assert.match(p.cost,/申请费另计 HK\$600/);
+ }
+ assert.match(entries.find(p=>p.id.includes('-bdt-')).cost,/全日制 HK\$350,000、非全日制 HK\$290,000/);
+ const ntu=programs.find(p=>p.id==='ntu-msc-ai-ay2027');
+ assert.equal(ntu.deadline,null);
+ assert.match(ntu.cost,/S\$65,748\.80.*GST/);
+ assert.match(ntu.cost,/押金，金额抵扣首期账单/);
+});
