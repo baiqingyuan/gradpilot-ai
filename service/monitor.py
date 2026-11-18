@@ -101,12 +101,27 @@ CITYU_TITLES = {
 def cityu_sources(day):
  return (CITYU_ADMISSION_SOURCES[day.toordinal()%len(CITYU_ADMISSION_SOURCES)],)
 
+POLYU_ADMISSION_SOURCES = (
+ ('polyu-tpg-catalogue', '港理工授课型项目目录', 'https://www.polyu.edu.hk/study/pg/taught-postgraduate/find-your-programmes-tpg'),
+ ('polyu-tpg-fees', '港理工授课型学费', 'https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg'),
+ ('polyu-rpg-calendar', '港理工研究型申请截止表', 'https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/application-deadline/'),
+ ('polyu-rpg-fees', '港理工研究型学费及注册费', 'https://www.polyu.edu.hk/study/pg/research-postgraduate/tuition-fee-and-registration-fee-rpg'),
+)
+POLYU_TITLES = {
+ 'polyu-tpg-catalogue': 'Find Your Programmes (TPG) | The Hong Kong Polytechnic University (PolyU)',
+ 'polyu-tpg-fees': 'Tuition Fees (TPG) | The Hong Kong Polytechnic University (PolyU)',
+ 'polyu-rpg-calendar': 'Application Deadline | Graduate School',
+ 'polyu-rpg-fees': 'Tuition Fee and Registration Fee (RPG) | The Hong Kong Polytechnic University (PolyU)',
+}
+def polyu_sources(day):
+ return (POLYU_ADMISSION_SOURCES[day.toordinal()%len(POLYU_ADMISSION_SOURCES)],)
+
 def validate_source_page(key,body):
- expected=CITYU_TITLES.get(key)
+ expected=CITYU_TITLES.get(key) or POLYU_TITLES.get(key)
  if expected is None:return
  title=re.search(rb'<title[^>]*>\s*(.*?)\s*</title>',body,re.I|re.S)
  if not title or unescape(title.group(1).decode("utf-8", errors="replace"))!=expected:
-  raise ValueError('expected CityUHK programme page')
+  raise ValueError('official source page title did not match')
  if key=='cityu-cie-admission' and b'MScCIE' not in body:
   raise ValueError('expected CityUHK P59 programme page')
 
@@ -188,7 +203,7 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None

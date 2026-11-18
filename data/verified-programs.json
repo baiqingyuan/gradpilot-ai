@@ -2241,5 +2241,349 @@
         "note": "学校全年接收申请，请核对院系审理及奖学金安排。"
       }
     ]
+  },
+  {
+    "id": "polyu-61030-2027",
+    "school": "Hong Kong Polytechnic University",
+    "name": "资讯科技理学硕士（61030）",
+    "region": "港澳台",
+    "direction": "计算机信息技术",
+    "degree": "硕士",
+    "requirements": "接受计算机、数学、信息系统、工学或其他理学学士；其他学科申请人须有至少 5 年相关 IT 工作经验方可获考虑。",
+    "requirements_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/61030-fit-pit",
+    "cost": "2027/28 学费 HK$9,500／学分，本地与非本地学生同价。1 学分的学术诚信与伦理科目免学费。",
+    "cost_url": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg",
+    "is_demo": false,
+    "deadline": "2027-02-25",
+    "deadline_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/61030-fit-pit",
+    "deadline_note": "9 月入学主轮，本地与非本地同日",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "九月入学主轮截止",
+        "date": "2027-02-25",
+        "note": "本地与非本地申请人同日；具体时刻请查校方申请系统。"
+      }
+    ]
+  },
+  {
+    "id": "polyu-61036-2027",
+    "school": "Hong Kong Polytechnic University",
+    "name": "区块链科技理学硕士（61036）",
+    "region": "港澳台",
+    "direction": "区块链与分布式计算",
+    "degree": "硕士",
+    "requirements": "接受计算机、工学、信息系统、数学等相关学士。其他学科的学士如有至少 3 年相关 IT 工作经验，也可获考虑。",
+    "requirements_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/61036-fbt-pbt",
+    "cost": "2027/28 学费 HK$14,500／学分，本地与非本地学生同价。1 学分的学术诚信与伦理科目免学费。",
+    "cost_url": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg",
+    "is_demo": false,
+    "deadline": "2027-02-25",
+    "deadline_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/61036-fbt-pbt",
+    "deadline_note": "9 月入学主轮，本地与非本地同日",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "九月入学主轮截止",
+        "date": "2027-02-25",
+        "note": "本地与非本地申请人同日；具体时刻请查校方申请系统。"
+      }
+    ]
+  },
+  {
+    "id": "polyu-61038-2027",
+    "school": "Hong Kong Polytechnic University",
+    "name": "元宇宙科技理学硕士（61038）",
+    "region": "港澳台",
+    "direction": "虚拟现实与计算机图形学",
+    "degree": "硕士",
+    "requirements": "接受计算机、工程、工程科学、数学或相关学科学士；其他学科申请人有至少 3 年相关 IT 工作经验也可获考虑。",
+    "requirements_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/61038-fmt-pmt",
+    "cost": "2027/28 学费 HK$13,800／学分，本地与非本地学生同价。1 学分的学术诚信与伦理科目免学费。",
+    "cost_url": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg",
+    "is_demo": false,
+    "deadline": "2027-02-25",
+    "deadline_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/61038-fmt-pmt",
+    "deadline_note": "9 月入学主轮，本地与非本地同日",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "九月入学主轮截止",
+        "date": "2027-02-25",
+        "note": "本地与非本地申请人同日；具体时刻请查校方申请系统。"
+      }
+    ]
+  },
+  {
+    "id": "polyu-61039-2027",
+    "school": "Hong Kong Polytechnic University",
+    "name": "网络空间安全理学硕士（61039）",
+    "region": "港澳台",
+    "direction": "网络空间安全",
+    "degree": "硕士",
+    "requirements": "接受计算机、工学、信息系统、数学等相关学士。其他学科的学士如有至少 3 年相关 IT 工作经验，也可获考虑。",
+    "requirements_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/61039-fcy-pcy",
+    "cost": "2027/28 学费 HK$14,900／学分，本地与非本地学生同价。1 学分的学术诚信与伦理科目免学费。",
+    "cost_url": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg",
+    "is_demo": false,
+    "deadline": "2027-02-25",
+    "deadline_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/61039-fcy-pcy",
+    "deadline_note": "9 月入学主轮，本地与非本地同日",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "九月入学主轮截止",
+        "date": "2027-02-25",
+        "note": "本地与非本地申请人同日；具体时刻请查校方申请系统。"
+      }
+    ]
+  },
+  {
+    "id": "polyu-61040-2027",
+    "school": "Hong Kong Polytechnic University",
+    "name": "智能体系统理学硕士（61040）",
+    "region": "港澳台",
+    "direction": "人工智能与智能体系统",
+    "degree": "硕士",
+    "requirements": "接受计算机、工学、信息系统、数学等相关学士。其他学科的学士如有至少 3 年相关 IT 工作经验，也可获考虑。",
+    "requirements_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/61040-fas-pas",
+    "cost": "2027/28 学费 HK$14,900／学分，本地与非本地学生同价。1 学分的学术诚信与伦理科目免学费。",
+    "cost_url": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg",
+    "is_demo": false,
+    "deadline": "2027-02-25",
+    "deadline_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/61040-fas-pas",
+    "deadline_note": "9 月入学主轮，本地与非本地同日",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "九月入学主轮截止",
+        "date": "2027-02-25",
+        "note": "本地与非本地申请人同日；具体时刻请查校方申请系统。"
+      }
+    ]
+  },
+  {
+    "id": "polyu-62002-2027",
+    "school": "Hong Kong Polytechnic University",
+    "name": "生成式人工智能理学硕士（62002，开办待批准）",
+    "region": "港澳台",
+    "direction": "生成式人工智能与大模型",
+    "degree": "硕士",
+    "requirements": "该项目开办须待校方批准。接受计算机、工学、信息系统、数学等相关学士。其他学科的学士如有至少 3 年相关 IT 工作经验，也可获考虑。",
+    "requirements_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/62002-gfm-gpm",
+    "cost": "2027/28 学费 HK$14,200／学分，本地与非本地学生同价。1 学分的学术诚信与伦理科目免学费。",
+    "cost_url": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg",
+    "is_demo": false,
+    "deadline": "2027-02-25",
+    "deadline_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/62002-gfm-gpm",
+    "deadline_note": "9 月入学主轮，本地与非本地同日；项目开办待校方批准",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "九月入学主轮截止",
+        "date": "2027-02-25",
+        "note": "本地与非本地申请人同日；具体时刻请查校方申请系统。"
+      }
+    ]
+  },
+  {
+    "id": "polyu-62027-2027",
+    "school": "Hong Kong Polytechnic University",
+    "name": "数据科学及分析理学硕士（62027）",
+    "region": "港澳台",
+    "direction": "数据科学",
+    "degree": "硕士",
+    "requirements": "接受数学、统计、计算机科学及相关学科的荣誉学士。其他学科申请人具备足够的数学或 IT 基础亦可获考虑。",
+    "requirements_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/62027-dfm-dpm",
+    "cost": "2027/28 学费 HK$13,500／学分，本地与非本地学生同价。1 学分的学术诚信与伦理科目免学费。",
+    "cost_url": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg",
+    "is_demo": false,
+    "deadline": "2027-02-25",
+    "deadline_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/62027-dfm-dpm",
+    "deadline_note": "9 月入学主轮，本地与非本地同日",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "九月入学主轮截止",
+        "date": "2027-02-25",
+        "note": "本地与非本地申请人同日；具体时刻请查校方申请系统。"
+      }
+    ]
+  },
+  {
+    "id": "polyu-62037-2027",
+    "school": "Hong Kong Polytechnic University",
+    "name": "人工智能及大数据计算理学硕士（62037）",
+    "region": "港澳台",
+    "direction": "人工智能与大数据计算",
+    "degree": "硕士",
+    "requirements": "接受计算机、工学、信息系统、数学等相关学士。其他学科的学士如有至少 3 年相关 IT 工作经验，也可获考虑。",
+    "requirements_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/62037-fai-pai",
+    "cost": "2027/28 学费 HK$13,500／学分，本地与非本地学生同价。1 学分的学术诚信与伦理科目免学费。",
+    "cost_url": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg",
+    "is_demo": false,
+    "deadline": "2027-02-25",
+    "deadline_url": "https://www.polyu.edu.hk/study/pg/tpg/2027/62037-fai-pai",
+    "deadline_note": "9 月入学主轮，本地与非本地同日",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "九月入学主轮截止",
+        "date": "2027-02-25",
+        "note": "本地与非本地申请人同日；具体时刻请查校方申请系统。"
+      }
+    ]
+  },
+  {
+    "id": "polyu-comp-mphil-2027",
+    "school": "Hong Kong Polytechnic University",
+    "name": "计算机科学研究型硕士（MPhil）",
+    "region": "港澳台",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "核对院系研究方向及适用学术和英语条件，按要求准备研究计划和推荐资料。",
+    "requirements_url": "https://www.polyu.edu.hk/study/pg/rpg/2027/comp",
+    "cost": "2027/28 每学年：全日制无助学金 HK$99,000；全日制有助学金或非全日制 HK$49,500。减免按校方资格审核。",
+    "cost_url": "https://www.polyu.edu.hk/study/pg/research-postgraduate/tuition-fee-and-registration-fee-rpg",
+    "is_demo": false,
+    "deadline": "2027-05-31",
+    "deadline_url": "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/application-deadline/",
+    "deadline_note": "院系 9 月入学常规申请截止；其他批次与 HKPFS 另查",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月研究型入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "常规申请截止",
+        "date": "2027-05-31",
+        "note": "此日期对应院系 2027 年 9 月入学。"
+      }
+    ]
+  },
+  {
+    "id": "polyu-comp-phd-2027",
+    "school": "Hong Kong Polytechnic University",
+    "name": "计算机科学博士（PhD）",
+    "region": "港澳台",
+    "direction": "计算机科学",
+    "degree": "博士",
+    "requirements": "核对研究学位及本科背景要求、英语和研究计划。博士奖学金 HKPFS 走单独通道。",
+    "requirements_url": "https://www.polyu.edu.hk/study/pg/rpg/2027/comp",
+    "cost": "2027/28 每学年：全日制无助学金 HK$99,000；全日制有助学金或非全日制 HK$49,500。减免按校方资格审核。",
+    "cost_url": "https://www.polyu.edu.hk/study/pg/research-postgraduate/tuition-fee-and-registration-fee-rpg",
+    "is_demo": false,
+    "deadline": "2027-05-31",
+    "deadline_url": "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/application-deadline/",
+    "deadline_note": "院系 9 月入学常规申请截止；其他批次与 HKPFS 另查",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月研究型入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "常规申请截止",
+        "date": "2027-05-31",
+        "note": "此日期对应院系 2027 年 9 月入学。"
+      }
+    ]
+  },
+  {
+    "id": "polyu-dsai-mphil-2027",
+    "school": "Hong Kong Polytechnic University",
+    "name": "数据科学及人工智能研究型硕士（MPhil）",
+    "region": "港澳台",
+    "direction": "数据科学与人工智能",
+    "degree": "硕士",
+    "requirements": "核对院系研究方向及适用学术和英语条件，按要求准备研究计划和推荐资料。",
+    "requirements_url": "https://www.polyu.edu.hk/dsai/study/rpg/phd-and-mphil-in-data-science-and-artificial-intelligence/",
+    "cost": "2027/28 每学年：全日制无助学金 HK$99,000；全日制有助学金或非全日制 HK$49,500。减免按校方资格审核。",
+    "cost_url": "https://www.polyu.edu.hk/study/pg/research-postgraduate/tuition-fee-and-registration-fee-rpg",
+    "is_demo": false,
+    "deadline": "2027-05-31",
+    "deadline_url": "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/application-deadline/",
+    "deadline_note": "院系 9 月入学常规申请截止；其他批次与 HKPFS 另查",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月研究型入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "常规申请截止",
+        "date": "2027-05-31",
+        "note": "此日期对应院系 2027 年 9 月入学。"
+      }
+    ]
+  },
+  {
+    "id": "polyu-dsai-phd-2027",
+    "school": "Hong Kong Polytechnic University",
+    "name": "数据科学及人工智能博士（PhD）",
+    "region": "港澳台",
+    "direction": "数据科学与人工智能",
+    "degree": "博士",
+    "requirements": "核对研究学位及本科背景要求、英语和研究计划。博士奖学金 HKPFS 走单独通道。",
+    "requirements_url": "https://www.polyu.edu.hk/dsai/study/rpg/phd-and-mphil-in-data-science-and-artificial-intelligence/",
+    "cost": "2027/28 每学年：全日制无助学金 HK$99,000；全日制有助学金或非全日制 HK$49,500。减免按校方资格审核。",
+    "cost_url": "https://www.polyu.edu.hk/study/pg/research-postgraduate/tuition-fee-and-registration-fee-rpg",
+    "is_demo": false,
+    "deadline": "2027-05-31",
+    "deadline_url": "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/application-deadline/",
+    "deadline_note": "院系 9 月入学常规申请截止；其他批次与 HKPFS 另查",
+    "verified_at": "2026-11-18",
+    "intake": "2027年9月研究型入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "常规申请截止",
+        "date": "2027-05-31",
+        "note": "此日期对应院系 2027 年 9 月入学。"
+      }
+    ]
   }
 ]

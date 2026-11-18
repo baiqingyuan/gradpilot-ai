@@ -189,3 +189,23 @@ test('CityUHK uses local time for taught deadlines and preserves fee units and i
   assert.match(p.deadline_note,/主轮截止；学校全年接收申请/);
  }
 });
+
+test('PolyU separates application deadlines and fees by research or taught intake',()=>{
+ const rows=programs.filter(p=>p.school==='Hong Kong Polytechnic University');
+ assert.equal(rows.length,12);
+ const taught=rows.filter(p=>/^polyu-\d/.test(p.id));
+ assert.equal(taught.length,8);
+ for(const p of taught){
+  assert.equal(p.deadline,'2027-02-25');
+  assert.match(p.deadline_note,/主轮/);
+  assert.match(p.cost,/学分.*免学费/);
+ }
+ const genai=taught.find(p=>p.id==='polyu-62002-2027');
+ assert.match(genai.requirements,/待校方批准/);
+ assert.match(genai.cost,/HK\$14,200／学分/);
+ for(const p of rows.filter(p=>!taught.includes(p))){
+  assert.equal(p.deadline,'2027-05-31');
+  assert.match(p.deadline_note,/常规申请/);
+  assert.match(p.cost,/无助学金 HK\$99,000.*有助学金或非全日制 HK\$49,500/);
+ }
+});

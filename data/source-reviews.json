@@ -420,5 +420,189 @@
       "https://www.cityu.edu.hk/pg/research-degree-programmes/steps-and-procedures",
       "https://www.ds.cityu.edu.hk/programmes/postgraduate-programmes/phd-programme-data-science"
     ]
+  },
+  {
+    "program_id": "polyu-61030-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年与入学批次",
+      "申请截止",
+      "计费方式与适用条件",
+      "申请背景"
+    ],
+    "summary": "已核对 2027/28 年 9 月项目与官网费用。按学分计费，不含其他费用。",
+    "source_urls": [
+      "https://www.polyu.edu.hk/study/pg/tpg/2027/61030-fit-pit",
+      "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg"
+    ]
+  },
+  {
+    "program_id": "polyu-61036-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年与入学批次",
+      "申请截止",
+      "计费方式与适用条件",
+      "申请背景"
+    ],
+    "summary": "已核对 2027/28 年 9 月项目与官网费用。按学分计费，不含其他费用。",
+    "source_urls": [
+      "https://www.polyu.edu.hk/study/pg/tpg/2027/61036-fbt-pbt",
+      "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg"
+    ]
+  },
+  {
+    "program_id": "polyu-61038-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年与入学批次",
+      "申请截止",
+      "计费方式与适用条件",
+      "申请背景"
+    ],
+    "summary": "已核对 2027/28 年 9 月项目与官网费用。按学分计费，不含其他费用。",
+    "source_urls": [
+      "https://www.polyu.edu.hk/study/pg/tpg/2027/61038-fmt-pmt",
+      "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg"
+    ]
+  },
+  {
+    "program_id": "polyu-61039-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年与入学批次",
+      "申请截止",
+      "计费方式与适用条件",
+      "申请背景"
+    ],
+    "summary": "已核对 2027/28 年 9 月项目与官网费用。按学分计费，不含其他费用。",
+    "source_urls": [
+      "https://www.polyu.edu.hk/study/pg/tpg/2027/61039-fcy-pcy",
+      "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg"
+    ]
+  },
+  {
+    "program_id": "polyu-61040-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年与入学批次",
+      "申请截止",
+      "计费方式与适用条件",
+      "申请背景"
+    ],
+    "summary": "已核对 2027/28 年 9 月项目与官网费用。按学分计费，不含其他费用。",
+    "source_urls": [
+      "https://www.polyu.edu.hk/study/pg/tpg/2027/61040-fas-pas",
+      "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg"
+    ]
+  },
+  {
+    "program_id": "polyu-62002-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年与入学批次",
+      "申请截止",
+      "计费方式与适用条件",
+      "申请背景"
+    ],
+    "summary": "已核对 2027/28 年 9 月项目与官网费用。按学分计费，不含其他费用。",
+    "source_urls": [
+      "https://www.polyu.edu.hk/study/pg/tpg/2027/62002-gfm-gpm",
+      "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg"
+    ]
+  },
+  {
+    "program_id": "polyu-62027-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年与入学批次",
+      "申请截止",
+      "计费方式与适用条件",
+      "申请背景"
+    ],
+    "summary": "已核对 2027/28 年 9 月项目与官网费用。按学分计费，不含其他费用。",
+    "source_urls": [
+      "https://www.polyu.edu.hk/study/pg/tpg/2027/62027-dfm-dpm",
+      "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg"
+    ]
+  },
+  {
+    "program_id": "polyu-62037-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年与入学批次",
+      "申请截止",
+      "计费方式与适用条件",
+      "申请背景"
+    ],
+    "summary": "已核对 2027/28 年 9 月项目与官网费用。按学分计费，不含其他费用。",
+    "source_urls": [
+      "https://www.polyu.edu.hk/study/pg/tpg/2027/62037-fai-pai",
+      "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg"
+    ]
+  },
+  {
+    "program_id": "polyu-comp-mphil-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年与入学批次",
+      "申请截止",
+      "计费方式与适用条件",
+      "申请背景"
+    ],
+    "summary": "已核对 2027/28 年 9 月项目与官网费用。学费按研究型身份及奖助条件列示。",
+    "source_urls": [
+      "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/application-deadline/",
+      "https://www.polyu.edu.hk/study/pg/research-postgraduate/tuition-fee-and-registration-fee-rpg",
+      "https://www.polyu.edu.hk/study/pg/rpg/2027/comp"
+    ]
+  },
+  {
+    "program_id": "polyu-comp-phd-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年与入学批次",
+      "申请截止",
+      "计费方式与适用条件",
+      "申请背景"
+    ],
+    "summary": "已核对 2027/28 年 9 月项目与官网费用。学费按研究型身份及奖助条件列示。",
+    "source_urls": [
+      "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/application-deadline/",
+      "https://www.polyu.edu.hk/study/pg/research-postgraduate/tuition-fee-and-registration-fee-rpg",
+      "https://www.polyu.edu.hk/study/pg/rpg/2027/comp"
+    ]
+  },
+  {
+    "program_id": "polyu-dsai-mphil-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年与入学批次",
+      "申请截止",
+      "计费方式与适用条件",
+      "申请背景"
+    ],
+    "summary": "已核对 2027/28 年 9 月项目与官网费用。学费按研究型身份及奖助条件列示。",
+    "source_urls": [
+      "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/application-deadline/",
+      "https://www.polyu.edu.hk/study/pg/research-postgraduate/tuition-fee-and-registration-fee-rpg",
+      "https://www.polyu.edu.hk/dsai/study/rpg/phd-and-mphil-in-data-science-and-artificial-intelligence/"
+    ]
+  },
+  {
+    "program_id": "polyu-dsai-phd-2027",
+    "reviewed_at": "2026-11-18",
+    "checked_fields": [
+      "适用学年与入学批次",
+      "申请截止",
+      "计费方式与适用条件",
+      "申请背景"
+    ],
+    "summary": "已核对 2027/28 年 9 月项目与官网费用。学费按研究型身份及奖助条件列示。",
+    "source_urls": [
+      "https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/application-deadline/",
+      "https://www.polyu.edu.hk/study/pg/research-postgraduate/tuition-fee-and-registration-fee-rpg",
+      "https://www.polyu.edu.hk/dsai/study/rpg/phd-and-mphil-in-data-science-and-artificial-intelligence/"
+    ]
   }
 ]

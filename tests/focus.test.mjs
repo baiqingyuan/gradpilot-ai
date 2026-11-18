@@ -47,3 +47,9 @@ test('CityUHK taught and research computing programmes reach the public listing'
  assert.equal(rows.length,9);
  for(const programme of rows)assert.ok(focus(programme),programme.id);
 });
+
+test('PolyU computing programmes, including blockchain and metaverse, reach the listing',async()=>{
+ const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>p.school==='Hong Kong Polytechnic University');
+ assert.equal(rows.length,12);
+ for(const programme of rows)assert.ok(focus(programme),programme.id);
+});

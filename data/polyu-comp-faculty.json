@@ -1,0 +1,567 @@
+{
+  "source_key": "polyu-comp-faculty",
+  "source_url": "https://www.polyu.edu.hk/comp/people/academic-staff/",
+  "retrieved_at": "2026-11-18T09:44:29.707890+00:00",
+  "entries": [
+    {
+      "name": "Prof. LI Qing",
+      "role": "Chair Professor of Data Science and Head",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-li-qing/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. CAO Jiannong",
+      "role": "Vice President (Education), Otto Poon Charitable Foundation Professor in Data Science, Chair Professor of Distributed and Mobile Computing",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-cao-jiannong/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. CHEN Changwen",
+      "role": "Interim Dean of Faculty of Computer and Mathematical Sciences, Chair Professor of Visual Computing",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-chen-changwen/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. YANG Hongxia",
+      "role": "Executive Director of PAAI (EDoPAAI), Associate Dean (Global Engagement) of Faculty of Computer and Mathematical Sciences, Vobile Group Professor in Generative Artificial Intelligence, Chair Professor of Generative Artificial Intelligence, Director of UCAIC",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-yang-hongxia/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. ZHANG Lei John",
+      "role": "Chair Professor of Computer Vision and Image Analysis",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-zhang-lei-john/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. AU Man Ho Allen",
+      "role": "Professor and Associate Head (Research and Development)",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-au-allen/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. XIAO Bin",
+      "role": "Professor and Associate Head (Partnership & Collaboration)",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-xiao-bin/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. YIU Man Lung Ken",
+      "role": "Professor and Associate Head (Teaching & Learning)",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-yiu-man-lung-ken/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. HOORN Johan",
+      "role": "Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-hoorn-johan/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. LI Wenjie Maggie",
+      "role": "Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-li-wenjie-maggie/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. LI Zhenhui Jessie",
+      "role": "Professor",
+      "direction": "人工智能与机器学习理论（官网研究组组长）",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-li-jessie-zhenhui/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. LUO Xiapu Daniel",
+      "role": "Associate Dean (Research) of Faculty of Computer and Mathematical Sciences, Professor",
+      "direction": "网络安全、隐私与区块链（官网研究组组长）",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-luo-xiapu-daniel/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. YANG Chenguang Charlie",
+      "role": "Professor",
+      "direction": "智能体、机器人与具身智能（官网研究组组长）",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-yang-chenguang-charlie/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. ZHENG Yuanqing",
+      "role": "Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-zheng-yuanqing/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. CAO Yixin",
+      "role": "Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-cao-yixin/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. CHUNG Fu Lai Korris",
+      "role": "Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-chung-fu-lai-korris/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. HUANG Xiao",
+      "role": "Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-huang-xiao/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. JIANG Di",
+      "role": "Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-jiang-di/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. LI Bo",
+      "role": "Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-li-bo/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. LI Jing Amelia",
+      "role": "Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-li-jing-amelia/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. LIU Yan Fiona",
+      "role": "Associate Professor",
+      "direction": "多模型交互与通信（官网研究组组长）",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-liu-yan-fiona/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. LIU Yang Veronica",
+      "role": "Associate Professor, Presidential Young Scholar",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-liu-yang-veronica/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. LOU Wei",
+      "role": "Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-lou-wei/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. NGAI Grace",
+      "role": "Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-ngai-grace/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. PEI Yu Max",
+      "role": "Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-pei-yu-max/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. SHI Jieming",
+      "role": "Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-shi-jieming/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. WANG Qixin",
+      "role": "Associate Professor",
+      "direction": "高级系统软件（官网研究组组长）",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-wang-qixin/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. YANG Bo",
+      "role": "Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-yang-bo/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. YANG Lei Ray",
+      "role": "Associate Professor",
+      "direction": "边缘计算与智能物联网（官网研究组组长）",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-yang-lei-ray/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. FAN Wenqi",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-fan-wenqi/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. GAO Shang Jason",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-gao-shang/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. GUO Jingcai",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-guo-jingcai/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. LI Chen Richard",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-li-chen-richard/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. LIN Wanyu",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-lin-wanyu/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. LIU Ninghao",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-liu-ninghao/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. LIU Yu",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-liu-yu/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. NG Hiu Fung Peter",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-ng-hiu-fung-peter/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. QIN Haotong",
+      "role": "Assistant Professor, Presidential Young Scholar",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-qin-haotong/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. SHEN Yu",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-shen-yu/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. WU Yujie",
+      "role": "Assistant Professor, Presidential Young Scholar",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-wu-yujie/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. XU Songlin",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-xu-songlin/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. ZHANG Chen Jason",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-zhang-chen-jason/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. ZHOU Kai",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-zhou-kai/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr CHANG Yijia",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-chang-yijia/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr CHEN Long",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-chen-long/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr DI Yining",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-di-yining/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr HE Chenhang",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-he-chenhang/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr HE Ningyu",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-he-ningyu/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr HU Zhejing",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-hu-zhejing/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr JIANG Qinhong",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-jiang-qinhong/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr LI Haoyang",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-li-haoyang/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr LI Yongqi",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-li-yongqi/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr LI Zecheng",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-li-zecheng/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr LU Xingye",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-lu-xingye/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr NI Minheng",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-ni-minheng/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr SHENG Xihua",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-sheng-xihua/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr SIN Ping Tat Zackary",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-sin-zackary/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr WANG Xiangmeng",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-wang-xiangmeng/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr WEN Zhiyuan",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-wen-zhiyuan/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr XIA Xianjin",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-xia-xianjin/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr ZHANG Jia",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-zhang-jia-joyce/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr ZHANG Li",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-zhang-li/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr ZHANG Mingjin",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-zhang-mingjin/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr ZHANG Zhaorui",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-zhang-zhaorui/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr ZHENG Changmeng",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-zheng-changmeng/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr ZHOU Alexander",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-zhou-alexander/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr ZHOU Hao",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-zhou-hao/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. CHUN Andy",
+      "role": "Professor of Practice",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-chun-andy/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. WEI Xiaoyong",
+      "role": "Professor of Practice",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/prof-wei-xiaoyong/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr FUNG Sui Leung Walter",
+      "role": "Associate Professor of Practice",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-fung-sui-leung-walter/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr LEONG Hong Va",
+      "role": "Senior Lecturer",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-leong-hong-va/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr LUI Wing Cheung Richard",
+      "role": "Senior Lecturer",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-lui-wing-cheung-richard/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr MOHAMMED Aquil Mirza",
+      "role": "Senior Lecturer",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-mohammed-aquil-mirza/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr LAI Lotto",
+      "role": "Lecturer",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-lai-lotto/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr PANG Wai Man Raymond",
+      "role": "Lecturer",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-pang-raymond/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr TANG Kai Tai Jeff",
+      "role": "Lecturer",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-tang-jeff/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr TAYYAB Muhammad",
+      "role": "Lecturer",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-tayyab-muhammad/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr XIE Hongcheng",
+      "role": "Lecturer",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-xie-hongcheng/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr LAM Alexander",
+      "role": "Teaching Fellow",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-lam-alexander/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr LYU Mingsong",
+      "role": "Teaching Fellow",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-lyu-mingsong/",
+      "source_group": "官网 Academic Staff 栏目"
+    }
+  ]
+}
