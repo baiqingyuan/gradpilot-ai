@@ -210,7 +210,27 @@ MUST_TITLES = {
  'must-admission-ways': '研究生院 - 未来学生 - 报名及考试 - 入学方式',
  'must-fees-index': '澳门科技大学 - 入读科大 - 学费及其它缴费 - 研究生学费收费',
 }
-SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES, **EDUHK_TITLES, **UM_TITLES, **MUST_TITLES}
+CITYUM_PROSPECTUSES = {
+ 'cityum-mainland-pdf': 'https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf',
+ 'cityum-local-pdf': 'https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%AD%B8%E5%B9%B4%E6%9C%AC%E5%9C%B0%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0202611%E7%89%88.pdf',
+}
+CITYUM_ADMISSION_SOURCES = (
+ ('cityum-mainland', '澳门城市大学内地硕博招生入口', 'https://ado.cityu.edu.mo/list-26/257'),
+ ('cityum-local', '澳门城市大学本地及国际生简章入口', 'https://ado.cityu.edu.mo/list-23/14'),
+ ('cityum-materials', '澳门城市大学研究生报名资料', 'https://ado.cityu.edu.mo/page-73'),
+ ('cityum-mainland-pdf', '澳门城市大学 2027/28 内地招生简章', CITYUM_PROSPECTUSES['cityum-mainland-pdf']),
+ ('cityum-local-pdf', '澳门城市大学 2027/28 本地及国际生简章', CITYUM_PROSPECTUSES['cityum-local-pdf']),
+)
+CITYUM_TITLES = {
+ 'cityum-mainland': '2027/2028學年全日制碩/博士研究生招生簡章 - 澳門城市大學 招生事務處',
+ 'cityum-local': '2027/2028學年本地和國際生招生簡章 - 澳門城市大學 招生事務處',
+ 'cityum-materials': '研究生報名資訊及報讀材料 - 澳門城市大學 招生事務處',
+}
+SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES, **EDUHK_TITLES,
+                 **UM_TITLES, **MUST_TITLES, **CITYUM_TITLES}
+
+def cityum_sources(day):
+ return (CITYUM_ADMISSION_SOURCES[day.toordinal()%len(CITYUM_ADMISSION_SOURCES)],)
 
 def must_sources(day):
  return (MUST_ADMISSION_SOURCES[day.toordinal()%len(MUST_ADMISSION_SOURCES)],)
@@ -225,8 +245,8 @@ def lingnan_sources(day):
  return (LINGNAN_ADMISSION_SOURCES[day.toordinal()%len(LINGNAN_ADMISSION_SOURCES)],)
 
 def validate_source_page(key,body):
- if key in MUST_FEE_FILES and (not body.startswith(b'%PDF-') or not body.rstrip().endswith(b'%%EOF')):
-  raise ValueError('missing or truncated MUST tuition PDF')
+ if (key in MUST_FEE_FILES or key in CITYUM_PROSPECTUSES) and (not body.startswith(b'%PDF-') or not body.rstrip().endswith(b'%%EOF')):
+  raise ValueError('missing or truncated official PDF')
  expected=SOURCE_TITLES.get(key)
  if expected is None:return
  title=re.search(rb'<title[^>]*>\s*(.*?)\s*</title>',body,re.I|re.S)
@@ -245,6 +265,10 @@ def bnu_sources(day):
  return (BNU_INDEX,)+tuple((f'bnu-2027-dept-{code}',f'北京师范大学2027硕士目录院系{code}',f'https://yz.bnu.edu.cn/content/zyml/2027/ssxx_yxsm-{code}.html') for i,code in enumerate(BNU_CODES) if i%7==bucket)
 
 MAX_BYTES = 1024 * 1024
+SOURCE_BYTE_LIMITS = {
+ **dict.fromkeys(UM_LARGER_PAGES,3*MAX_BYTES),
+ **dict.fromkeys(CITYUM_PROSPECTUSES,8*MAX_BYTES),
+}
 TIMEOUT = 15
 
 class NoRedirect(request.HTTPRedirectHandler):
@@ -326,14 +350,13 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None
    if not allowed(url): status,digest,detail='blocked',None,'robots.txt 不允许访问或不可验证'
    else:
-    # The GRS site includes its mobile navigation and inline styles in each page (~2 MB).
-    body=fetch(url,3*MAX_BYTES) if source_key in UM_LARGER_PAGES else fetch(url)
+    body=fetch(url,SOURCE_BYTE_LIMITS[source_key]) if source_key in SOURCE_BYTE_LIMITS else fetch(url)
     digest=source_digest(source_key,body);status=classify(digest,previous);detail=None
     if os.environ.get('ENABLE_SOURCE_DISCOVERY') == 'true' and not body.startswith(b'%PDF-'):
      candidates=extract_candidates(source_key,name,url,body)

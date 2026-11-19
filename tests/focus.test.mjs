@@ -83,3 +83,9 @@ test('MUST computing science, data and intelligent systems reach the public list
  assert.equal(rows.length,12);
  for(const programme of rows)assert.ok(focus(programme),programme.id);
 });
+
+test('Macau CityU computing and related applied data programmes are listed',async()=>{
+ const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>p.school==='City University of Macau');
+ assert.equal(rows.length,7);
+ for(const programme of rows)assert.ok(focus(programme),programme.id);
+});

@@ -4661,5 +4661,251 @@
     "verified_at": "2026-11-19",
     "intake": "2027 年 9 月入学（2027/28 学年）",
     "source_kind": "official_checked"
+  },
+  {
+    "id": "cityum-msc-ds-2027",
+    "school": "City University of Macau",
+    "name": "数据科学硕士（中文学制）",
+    "region": "港澳台",
+    "direction": "数据科学与人工智能",
+    "degree": "硕士",
+    "requirements": "正常修读两年。数据科学学院项目，涵盖数据科学、数据库与人工智能。内地申请人须具获认可的本科学历。应届本科生报考不受考研限制；往届本科生报考须参加 2027 年全国硕士研究生招生考试，初试总成绩达到国家 A 类线。",
+    "requirements_url": "https://fds.cityu.edu.mo/MastersProgramme",
+    "cost": "2027/28 每学年学费：内地及其他非澳门本地生 HKD 125,000，澳门本地生 MOP 42,000。内地生报名费 HKD 500。",
+    "cost_url": "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=3",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://ado.cityu.edu.mo/list-26/257",
+    "deadline_note": "内地、本地和国际生简章所列申请截止同为 2027 年 4 月 30 日。各类别报名材料按对应简章准备。",
+    "key_dates": [
+      {
+        "label": "硕博申请开放",
+        "date": "2026-09-01",
+        "note": "按 2027/28 全日制招生简章。"
+      },
+      {
+        "label": "硕博申请截止",
+        "date": "2027-04-30",
+        "note": "内地、本地和国际生简章公布的日期相同。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "cityum-msc-cs-2027",
+    "school": "City University of Macau",
+    "name": "计算机科学硕士",
+    "region": "港澳台",
+    "direction": "计算机科学、人工智能与信息安全",
+    "degree": "硕士",
+    "requirements": "正常修读两年。数据科学学院项目，有人工智能和信息安全两个专业方向。内地申请人须具获认可的本科学历。应届本科生报考不受考研限制；往届本科生报考须参加 2027 年全国硕士研究生招生考试，初试总成绩达到国家 A 类线。",
+    "requirements_url": "https://fds.cityu.edu.mo/page-136",
+    "cost": "2027/28 每学年学费：内地及其他非澳门本地生 HKD 125,000，澳门本地生 MOP 42,000。内地生报名费 HKD 500。",
+    "cost_url": "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=3",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://ado.cityu.edu.mo/list-26/257",
+    "deadline_note": "内地、本地和国际生简章所列申请截止同为 2027 年 4 月 30 日。各类别报名材料按对应简章准备。",
+    "key_dates": [
+      {
+        "label": "硕博申请开放",
+        "date": "2026-09-01",
+        "note": "按 2027/28 全日制招生简章。"
+      },
+      {
+        "label": "硕博申请截止",
+        "date": "2027-04-30",
+        "note": "内地、本地和国际生简章公布的日期相同。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ],
+    "directions": [
+      {
+        "name": "人工智能"
+      },
+      {
+        "name": "信息安全"
+      }
+    ]
+  },
+  {
+    "id": "cityum-msc-ai-2027",
+    "school": "City University of Macau",
+    "name": "人工智能硕士",
+    "region": "港澳台",
+    "direction": "人工智能、自然语言处理与计算机视觉",
+    "degree": "硕士",
+    "requirements": "正常修读两年。数据科学学院项目，包含机器学习、深度学习、自然语言处理与计算机视觉。内地申请人须具获认可的本科学历。应届本科生报考不受考研限制；往届本科生报考须参加 2027 年全国硕士研究生招生考试，初试总成绩达到国家 A 类线。",
+    "requirements_url": "https://fds.cityu.edu.mo/page-248",
+    "cost": "2027/28 每学年学费：内地及其他非澳门本地生 HKD 125,000，澳门本地生 MOP 42,000。内地生报名费 HKD 500。",
+    "cost_url": "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=3",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://ado.cityu.edu.mo/list-26/257",
+    "deadline_note": "内地、本地和国际生简章所列申请截止同为 2027 年 4 月 30 日。各类别报名材料按对应简章准备。",
+    "key_dates": [
+      {
+        "label": "硕博申请开放",
+        "date": "2026-09-01",
+        "note": "按 2027/28 全日制招生简章。"
+      },
+      {
+        "label": "硕博申请截止",
+        "date": "2027-04-30",
+        "note": "内地、本地和国际生简章公布的日期相同。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "cityum-phd-ds-2027",
+    "school": "City University of Macau",
+    "name": "数据科学博士（中文学制）",
+    "region": "港澳台",
+    "direction": "数据科学研究",
+    "degree": "博士",
+    "requirements": "正常修读三年。数据科学学院的研究型博士，研究方向与导师安排以院系为准。内地申请人须具获认可的硕士学历，应届及往届硕士均可申请。",
+    "requirements_url": "https://fds.cityu.edu.mo/DoctorateProgramme",
+    "cost": "2027/28 每学年学费：内地及其他非澳门本地生 HKD 105,000，澳门本地生 MOP 50,000。内地生报名费 HKD 500。",
+    "cost_url": "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=3",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://ado.cityu.edu.mo/list-26/257",
+    "deadline_note": "内地、本地和国际生简章所列申请截止同为 2027 年 4 月 30 日。各类别报名材料按对应简章准备。",
+    "key_dates": [
+      {
+        "label": "硕博申请开放",
+        "date": "2026-09-01",
+        "note": "按 2027/28 全日制招生简章。"
+      },
+      {
+        "label": "硕博申请截止",
+        "date": "2027-04-30",
+        "note": "内地、本地和国际生简章公布的日期相同。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "cityum-phd-cs-2027",
+    "school": "City University of Macau",
+    "name": "计算机科学博士",
+    "region": "港澳台",
+    "direction": "计算机科学研究",
+    "degree": "博士",
+    "requirements": "正常修读三年。数据科学学院的研究型博士，研究方向与导师安排以院系为准。内地申请人须具获认可的硕士学历，应届及往届硕士均可申请。",
+    "requirements_url": "https://fds.cityu.edu.mo/page-133",
+    "cost": "2027/28 每学年学费：内地及其他非澳门本地生 HKD 105,000，澳门本地生 MOP 50,000。内地生报名费 HKD 500。",
+    "cost_url": "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=3",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://ado.cityu.edu.mo/list-26/257",
+    "deadline_note": "内地、本地和国际生简章所列申请截止同为 2027 年 4 月 30 日。各类别报名材料按对应简章准备。",
+    "key_dates": [
+      {
+        "label": "硕博申请开放",
+        "date": "2026-09-01",
+        "note": "按 2027/28 全日制招生简章。"
+      },
+      {
+        "label": "硕博申请截止",
+        "date": "2027-04-30",
+        "note": "内地、本地和国际生简章公布的日期相同。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "cityum-msc-fintech-2027",
+    "school": "City University of Macau",
+    "name": "金融科技硕士",
+    "region": "港澳台",
+    "direction": "金融科技与大数据分析",
+    "degree": "硕士",
+    "requirements": "正常修读两年。金融学院项目，课程含金融大数据分析、机器学习和云计算应用。内地申请人须具获认可的本科学历。应届本科生报考不受考研限制；往届本科生报考须参加 2027 年全国硕士研究生招生考试，初试总成绩达到国家 A 类线。",
+    "requirements_url": "https://fof.cityu.edu.mo/en/list-15/776",
+    "cost": "2027/28 每学年学费：内地及其他非澳门本地生 HKD 120,000，澳门本地生 MOP 42,000。内地生报名费 HKD 500。",
+    "cost_url": "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=3",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://ado.cityu.edu.mo/list-26/257",
+    "deadline_note": "内地、本地和国际生简章所列申请截止同为 2027 年 4 月 30 日。各类别报名材料按对应简章准备。",
+    "key_dates": [
+      {
+        "label": "硕博申请开放",
+        "date": "2026-09-01",
+        "note": "按 2027/28 全日制招生简章。"
+      },
+      {
+        "label": "硕博申请截止",
+        "date": "2027-04-30",
+        "note": "内地、本地和国际生简章公布的日期相同。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "cityum-msc-management-analytics-2027",
+    "school": "City University of Macau",
+    "name": "管理分析硕士",
+    "region": "港澳台",
+    "direction": "管理分析、数据驱动决策与人工智能应用",
+    "degree": "硕士",
+    "requirements": "正常修读两年。商学院交叉项目，结合数据分析与管理决策。课程安排以学院为准。内地申请人须具获认可的本科学历。应届本科生报考不受考研限制；往届本科生报考须参加 2027 年全国硕士研究生招生考试，初试总成绩达到国家 A 类线。",
+    "requirements_url": "https://www.cityu.edu.mo/zh/09oct2026-01/",
+    "cost": "2027/28 每学年学费：内地及其他非澳门本地生 HKD 125,000，澳门本地生 MOP 42,000。内地生报名费 HKD 500。",
+    "cost_url": "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=3",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://ado.cityu.edu.mo/list-26/257",
+    "deadline_note": "内地、本地和国际生简章所列申请截止同为 2027 年 4 月 30 日。各类别报名材料按对应简章准备。",
+    "key_dates": [
+      {
+        "label": "硕博申请开放",
+        "date": "2026-09-01",
+        "note": "按 2027/28 全日制招生简章。"
+      },
+      {
+        "label": "硕博申请截止",
+        "date": "2027-04-30",
+        "note": "内地、本地和国际生简章公布的日期相同。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
   }
 ]

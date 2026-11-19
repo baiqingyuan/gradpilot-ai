@@ -1,5 +1,13 @@
 /** Initial published snapshot sizes, not live database counts. */
 export const sourceCoverage=[
+ {"key": "cityum-fds-faculty", "title": "澳门城市大学 · 数据科学学院师资", "scope": "初始快照 63 条，其中 15 条有研究方向。收录数据科学学院中文官网的全部七页名录。部分教师研究主题取自固定个人页的研究方向栏目。", "url": "https://fds.cityu.edu.mo/members", "date": "2026-11-19", "method": "配置每周更新，首次定时运行待核实。"},
+ {"key": "cityum-msc-ds-2027", "title": "澳门城市大学 · 数据科学硕士（中文学制）", "scope": "2027/28 全日制申请，截止日期、学费及适用人群。", "url": "https://ado.cityu.edu.mo/list-26/257", "date": "2026-11-19", "method": "人工核验。内地及本地／国际生简章网址纳入轮查。"},
+ {"key": "cityum-msc-cs-2027", "title": "澳门城市大学 · 计算机科学硕士", "scope": "2027/28 全日制申请，截止日期、学费及适用人群。", "url": "https://ado.cityu.edu.mo/list-26/257", "date": "2026-11-19", "method": "人工核验。内地及本地／国际生简章网址纳入轮查。"},
+ {"key": "cityum-msc-ai-2027", "title": "澳门城市大学 · 人工智能硕士", "scope": "2027/28 全日制申请，截止日期、学费及适用人群。", "url": "https://ado.cityu.edu.mo/list-26/257", "date": "2026-11-19", "method": "人工核验。内地及本地／国际生简章网址纳入轮查。"},
+ {"key": "cityum-phd-ds-2027", "title": "澳门城市大学 · 数据科学博士（中文学制）", "scope": "2027/28 全日制申请，截止日期、学费及适用人群。", "url": "https://ado.cityu.edu.mo/list-26/257", "date": "2026-11-19", "method": "人工核验。内地及本地／国际生简章网址纳入轮查。"},
+ {"key": "cityum-phd-cs-2027", "title": "澳门城市大学 · 计算机科学博士", "scope": "2027/28 全日制申请，截止日期、学费及适用人群。", "url": "https://ado.cityu.edu.mo/list-26/257", "date": "2026-11-19", "method": "人工核验。内地及本地／国际生简章网址纳入轮查。"},
+ {"key": "cityum-msc-fintech-2027", "title": "澳门城市大学 · 金融科技硕士", "scope": "2027/28 全日制申请，截止日期、学费及适用人群。", "url": "https://ado.cityu.edu.mo/list-26/257", "date": "2026-11-19", "method": "人工核验。内地及本地／国际生简章网址纳入轮查。"},
+ {"key": "cityum-msc-management-analytics-2027", "title": "澳门城市大学 · 管理分析硕士", "scope": "2027/28 全日制申请，截止日期、学费及适用人群。", "url": "https://ado.cityu.edu.mo/list-26/257", "date": "2026-11-19", "method": "人工核验。内地及本地／国际生简章网址纳入轮查。"},
  {"key": "must-cse-faculty", "title": "澳门科技大学 · 教研团队", "scope": "初始快照 61 条，其中 19 条有研究主题。覆盖计算机科学与工程学院教研团队，研究方向来自指定教师的官网个人页。", "url": "https://fie.must.edu.mo/person/id-1444.html?locale=zh_CN", "date": "2026-11-19", "method": "配置每周更新，实际运行待确认。"},
  {"key": "must-cse-supervisors", "title": "澳门科技大学 · 硕士及博士学位导师", "scope": "初始快照 62 条，其中 17 条有研究主题。官网星号标注博士指导资格，招生情况须向院系核实。部分研究方向附自同院系个人页。", "url": "https://fie.must.edu.mo/person/id-1447.html?locale=zh_CN", "date": "2026-11-19", "method": "配置每周更新，实际运行待确认。"},
  {"key": "must-msc-it-2027", "title": "澳门科技大学 · 理学硕士（资讯科技）", "scope": "2027/28 秋季入学，普通第二轮、推免日期及首年学费。", "url": "https://sgs.must.edu.mo/news.pg/article/view/id-43448.html?locale=zh_CN", "date": "2026-11-19", "method": "人工核验。官方招生和收费文件纳入轮查。"},

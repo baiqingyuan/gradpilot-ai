@@ -1,0 +1,448 @@
+{
+  "source_key": "cityum-fds-faculty",
+  "source_url": "https://fds.cityu.edu.mo/members",
+  "retrieved_at": "2026-11-19T14:35:59.188214+00:00",
+  "entries": [
+    {
+      "name": "周萬雷",
+      "role": "教授 · 副校長",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/177",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "朱天清",
+      "role": "教授 · 學院負責人",
+      "direction": "人工智能安全；隐私保护；数据与网络安全",
+      "profile_url": "https://fds.cityu.edu.mo/members/336",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "劉文堅",
+      "role": "副教授 · 副院長",
+      "direction": "生成式人工智能；医疗人工智能",
+      "profile_url": "https://fds.cityu.edu.mo/members/143",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "朱家偉",
+      "role": "副教授 · 副院長",
+      "direction": "聚类分析；预测分析",
+      "profile_url": "https://fds.cityu.edu.mo/members/147",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "應作斌",
+      "role": "副教授 · 課程主任",
+      "direction": "隐私计算；数据与网络安全；区块链；应用密码学",
+      "profile_url": "https://fds.cityu.edu.mo/members/188",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "江愷瑤",
+      "role": "副教授 · 課程主任",
+      "direction": "图像处理；大数据分析；数据可视化",
+      "profile_url": "https://fds.cityu.edu.mo/members/144",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "吳庚申",
+      "role": "助理教授 · 課程主任",
+      "direction": "计算机视觉；机器学习；信息检索",
+      "profile_url": "https://fds.cityu.edu.mo/members/227",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "劉馳",
+      "role": "助理教授 · 課程主任",
+      "direction": "生成式人工智能；人工智能安全",
+      "profile_url": "https://fds.cityu.edu.mo/members/339",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "張樂峰",
+      "role": "助理教授 · 課程主任",
+      "direction": "差分隐私；博弈论",
+      "profile_url": "https://fds.cityu.edu.mo/members/293",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "辜嘉",
+      "role": "教授",
+      "direction": "机器人；计算机视觉；医疗人工智能",
+      "profile_url": "https://fds.cityu.edu.mo/members/338",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "孫鑫",
+      "role": "教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/337",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "李楊民",
+      "role": "教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/564",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "唐飛龍",
+      "role": "教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/565",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "葛仕明",
+      "role": "教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/566",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "郭永德",
+      "role": "副教授",
+      "direction": "计算机视觉；图像处理；模式识别；深度学习；遥感数据处理",
+      "profile_url": "https://fds.cityu.edu.mo/members/175",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "段俊偉",
+      "role": "副教授",
+      "direction": "具身智能；医疗人工智能；类脑智能；情感计算",
+      "profile_url": "https://fds.cityu.edu.mo/members/340",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "丁聖勇",
+      "role": "副教授",
+      "direction": "多模态大模型；空间智能；智能体；具身智能；机器人",
+      "profile_url": "https://fds.cityu.edu.mo/members/238",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "葉大庸",
+      "role": "副教授(研究)",
+      "direction": "智能体；隐私保护",
+      "profile_url": "https://fds.cityu.edu.mo/members/531",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "李悦翔",
+      "role": "副教授",
+      "direction": "基础模型；计算机视觉；医疗人工智能",
+      "profile_url": "https://fds.cityu.edu.mo/members/540",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "敬馮時",
+      "role": "副教授",
+      "direction": "医疗人工智能；社会计算；复杂网络",
+      "profile_url": "https://fds.cityu.edu.mo/members/292",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "葛東嬌",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/244",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "王淳",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/228",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "黃志峰",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/259",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "魏中倫",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/281",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "高萬鑫",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/282",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "鍾婍",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/286",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "吳曉鋒",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/283",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "崔三帥",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/284",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "張琪",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/279",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "羅英喆",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/285",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "朱聰聰",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/341",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "戚敏鋒",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/358",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "周帥",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/367",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "王銘浩",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/383",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "李興風",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/379",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "孫慧",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/382",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "孫晶",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/381",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "余蔚",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/391",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "眭相傑",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/390",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "秦鵬",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/380",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "鐘宇宸",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/387",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "諶華傑",
+      "role": "助理教授(研究)",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/384",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "蔡劍平",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/386",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "陳昊",
+      "role": "助理教授(研究)",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/445",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "朱泓光",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/462",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "徐衡",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/491",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "吳世卿",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/442",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "劉銀龍",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/444",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "陳昶璐",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/443",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "賴姝穎",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/498",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "左旭含",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/496",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "劉恆竹",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/495",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "周大為",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/497",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "萬偉",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/493",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "牛朝西",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/500",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "管發乾",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/494",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "陳輝強",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/502",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "岑明燦",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/504",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "張博南",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/539",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "高坤",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/567",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "宋安霄",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/569",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "姜嫣娜",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/568",
+      "source_group": "数据科学学院师资队伍"
+    },
+    {
+      "name": "江小鳳",
+      "role": "講師",
+      "direction": "",
+      "profile_url": "https://fds.cityu.edu.mo/members/204",
+      "source_group": "数据科学学院师资队伍"
+    }
+  ]
+}

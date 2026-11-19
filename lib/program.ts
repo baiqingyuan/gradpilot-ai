@@ -36,6 +36,7 @@ export function deadlineMayHavePassed(deadline:string|null|undefined,now=Date.no
  return Number.isFinite(at)&&new Date(at).toISOString().slice(0,10)===deadline&&now>=at+48*60*60*1000;
 }
 const schoolChineseAliases:Record<string,string>={
+ 'City University of Macau':'澳门城市大学 澳門城市大學 澳城大 澳门城大',
  'Macau University of Science and Technology':'澳门科技大学 澳門科技大學 澳科大 MUST',
  'University of Macau':'澳门大学 澳門大學 澳大 Universidade de Macau',
  'Education University of Hong Kong':'香港教育大学 香港教育大學 港教大 教大 EdUHK',
@@ -94,6 +95,7 @@ export function verificationMayBeStale(verifiedAt:string|null|undefined,now=Date
 }
 /** Only vetted school names are mapped; unlisted schools stay explicitly unlabelled. */
 const schoolCountries:Record<string,string>={
+ 'City University of Macau':'中国澳门',
  'Macau University of Science and Technology':'中国澳门',
  'University of Macau':'中国澳门',
  'Education University of Hong Kong':'中国香港',

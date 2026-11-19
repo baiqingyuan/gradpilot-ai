@@ -93,6 +93,13 @@ test('manual review evidence links to the programme sources and names its field 
      `https://www.must.edu.mo/images/pdf/${degree}FT_${residence}_cn.pdf`)),
    ])supportingSources.add(url);
   }
+  if(p.school==='City University of Macau'){
+   for(const url of [
+    'https://ado.cityu.edu.mo/page-73',
+    'https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=5',
+    ...[4,6].map(page=>`https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%AD%B8%E5%B9%B4%E6%9C%AC%E5%9C%B0%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0202611%E7%89%88.pdf#page=${page}`),
+   ])supportingSources.add(url);
+  }
   assert.ok(r.source_urls.some(url=>primarySources.includes(url)));
   for(const url of r.source_urls){
    assert.equal(new URL(url).protocol,'https:');
@@ -317,4 +324,22 @@ test('MUST distinguishes first-year tuition by residency and dates by admission 
  const networks=rows.find(p=>p.id==='must-phd-networks-2027');
  assert.match(networks.cost,/MOP 80,000，非澳门居民 HKD 116,000/);
  assert.ok(rows.find(p=>p.id==='must-msc-it-2027').directions.some(d=>d.name==='通讯工程'));
+});
+
+test('Macau CityU retains annual costs, full-time application dates and mainland qualifications',()=>{
+ const school=programs.filter(p=>p.school==='City University of Macau');
+ assert.equal(school.length,7);
+ assert.ok(school.every(p=>p.deadline==='2027-04-30'&&p.study_modes.includes('全日制')));
+ for(const p of school.filter(p=>p.degree==='硕士')){
+  assert.match(p.cost,/每学年学费.*澳门本地生 MOP 42,000.*报名费 HKD 500/);
+  assert.match(p.requirements,/应届本科生报考不受考研限制.*往届本科生.*国家 A 类线/);
+ }
+ for(const p of school.filter(p=>p.degree==='博士')){
+  assert.match(p.cost,/非澳门本地生 HKD 105,000，澳门本地生 MOP 50,000/);
+  assert.match(p.requirements,/硕士学历/);
+ }
+ const it=school.find(p=>p.id==='cityum-msc-cs-2027');
+ assert.match(it.cost,/非澳门本地生 HKD 125,000/);
+ assert.ok(it.directions.some(x=>x.name==='信息安全'));
+ assert.match(school.find(p=>p.id==='cityum-msc-fintech-2027').cost,/HKD 120,000/);
 });

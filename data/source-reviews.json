@@ -1626,5 +1626,138 @@
       "https://www.must.edu.mo/images/pdf/DoctorFT_Macao_residents_cn.pdf",
       "https://www.must.edu.mo/images/pdf/DoctorFT_Non_Macao_residents_cn.pdf"
     ]
+  },
+  {
+    "program_id": "cityum-msc-ds-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "申请人类别",
+      "2027/28 截止日期",
+      "每学年学费",
+      "课程及内地生申请条件"
+    ],
+    "summary": "对照内地与本地及国际生简章。区分报名费与年度学费，并核对内地应届和往届申请条件。",
+    "source_urls": [
+      "https://ado.cityu.edu.mo/list-26/257",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=3",
+      "https://fds.cityu.edu.mo/MastersProgramme",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=5",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%AD%B8%E5%B9%B4%E6%9C%AC%E5%9C%B0%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0202611%E7%89%88.pdf#page=4",
+      "https://ado.cityu.edu.mo/page-73"
+    ]
+  },
+  {
+    "program_id": "cityum-msc-cs-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "申请人类别",
+      "2027/28 截止日期",
+      "每学年学费",
+      "课程及内地生申请条件"
+    ],
+    "summary": "对照内地与本地及国际生简章。区分报名费与年度学费，并核对内地应届和往届申请条件。",
+    "source_urls": [
+      "https://ado.cityu.edu.mo/list-26/257",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=3",
+      "https://fds.cityu.edu.mo/page-136",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=5",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%AD%B8%E5%B9%B4%E6%9C%AC%E5%9C%B0%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0202611%E7%89%88.pdf#page=4",
+      "https://ado.cityu.edu.mo/page-73"
+    ]
+  },
+  {
+    "program_id": "cityum-msc-ai-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "申请人类别",
+      "2027/28 截止日期",
+      "每学年学费",
+      "课程及内地生申请条件"
+    ],
+    "summary": "对照内地与本地及国际生简章。区分报名费与年度学费，并核对内地应届和往届申请条件。",
+    "source_urls": [
+      "https://ado.cityu.edu.mo/list-26/257",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=3",
+      "https://fds.cityu.edu.mo/page-248",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=5",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%AD%B8%E5%B9%B4%E6%9C%AC%E5%9C%B0%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0202611%E7%89%88.pdf#page=4",
+      "https://ado.cityu.edu.mo/page-73"
+    ]
+  },
+  {
+    "program_id": "cityum-phd-ds-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "申请人类别",
+      "2027/28 截止日期",
+      "每学年学费",
+      "课程及内地生申请条件"
+    ],
+    "summary": "对照内地与本地及国际生简章。区分报名费与年度学费，并核对内地应届和往届申请条件。",
+    "source_urls": [
+      "https://ado.cityu.edu.mo/list-26/257",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=3",
+      "https://fds.cityu.edu.mo/DoctorateProgramme",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=5",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%AD%B8%E5%B9%B4%E6%9C%AC%E5%9C%B0%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0202611%E7%89%88.pdf#page=6",
+      "https://ado.cityu.edu.mo/page-73"
+    ]
+  },
+  {
+    "program_id": "cityum-phd-cs-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "申请人类别",
+      "2027/28 截止日期",
+      "每学年学费",
+      "课程及内地生申请条件"
+    ],
+    "summary": "对照内地与本地及国际生简章。区分报名费与年度学费，并核对内地应届和往届申请条件。",
+    "source_urls": [
+      "https://ado.cityu.edu.mo/list-26/257",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=3",
+      "https://fds.cityu.edu.mo/page-133",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=5",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%AD%B8%E5%B9%B4%E6%9C%AC%E5%9C%B0%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0202611%E7%89%88.pdf#page=6",
+      "https://ado.cityu.edu.mo/page-73"
+    ]
+  },
+  {
+    "program_id": "cityum-msc-fintech-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "申请人类别",
+      "2027/28 截止日期",
+      "每学年学费",
+      "课程及内地生申请条件"
+    ],
+    "summary": "对照内地与本地及国际生简章。区分报名费与年度学费，并核对内地应届和往届申请条件。",
+    "source_urls": [
+      "https://ado.cityu.edu.mo/list-26/257",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=3",
+      "https://fof.cityu.edu.mo/en/list-15/776",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=5",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%AD%B8%E5%B9%B4%E6%9C%AC%E5%9C%B0%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0202611%E7%89%88.pdf#page=4",
+      "https://ado.cityu.edu.mo/page-73"
+    ]
+  },
+  {
+    "program_id": "cityum-msc-management-analytics-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "申请人类别",
+      "2027/28 截止日期",
+      "每学年学费",
+      "课程及内地生申请条件"
+    ],
+    "summary": "对照内地与本地及国际生简章。区分报名费与年度学费，并核对内地应届和往届申请条件。",
+    "source_urls": [
+      "https://ado.cityu.edu.mo/list-26/257",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=3",
+      "https://www.cityu.edu.mo/zh/09oct2026-01/",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%B9%B4%E5%86%85%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0202611%E7%89%88.pdf#page=5",
+      "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%AD%B8%E5%B9%B4%E6%9C%AC%E5%9C%B0%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0202611%E7%89%88.pdf#page=4",
+      "https://ado.cityu.edu.mo/page-73"
+    ]
   }
 ]

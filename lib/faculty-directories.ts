@@ -1,6 +1,7 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ {school:'City University of Macau',title:'澳门城市大学 · 数据科学学院师资队伍',url:'https://fds.cityu.edu.mo/members',checked:'2026-11-19',scope:'收录数据科学学院中文官网的全部七页名录。部分教师研究主题取自固定个人页的研究方向栏目。'},
  {school:'Macau University of Science and Technology',title:'澳门科技大学 · 教研团队',url:'https://fie.must.edu.mo/person/id-1444.html?locale=zh_CN',checked:'2026-11-19',scope:'覆盖计算机科学与工程学院教研团队，研究方向来自指定教师的官网个人页。'},
  {school:'Macau University of Science and Technology',title:'澳门科技大学 · 硕士及博士学位导师',url:'https://fie.must.edu.mo/person/id-1447.html?locale=zh_CN',checked:'2026-11-19',scope:'官网星号标注博士指导资格，招生情况须向院系核实。部分研究方向附自同院系个人页。'},
  {school:'Macau University of Science and Technology',title:'澳门科技大学 · 工程科学系学位导师',url:'https://fie.must.edu.mo/person/id-850.html?locale=zh_CN',checked:'2026-11-19',scope:'官方入口，涵盖智能科学与系统等课程的院系导师。'},
