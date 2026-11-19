@@ -1759,5 +1759,165 @@
       "https://ado.cityu.edu.mo/uploads/userfiles/2027%E5%AD%B8%E5%B9%B4%E6%9C%AC%E5%9C%B0%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0202611%E7%89%88.pdf#page=4",
       "https://ado.cityu.edu.mo/page-73"
     ]
+  },
+  {
+    "program_id": "mpu-phd-cat-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对普通招生时段、分学位开课月份、学历与材料。按四类生源列全程学费及通用报名费。",
+    "source_urls": [
+      "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_local/en/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_overseas/zh/fees_scholarships.html",
+      "https://fca.mpu.edu.mo/zh-hant/study/doctoral-degree-programmes/doctor-of-philosophy-in-computer-applied-technology-applicable-to-20232024-intake-and-onwards"
+    ]
+  },
+  {
+    "program_id": "mpu-phd-aidd-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对普通招生时段、分学位开课月份、学历与材料。按四类生源列全程学费及通用报名费。",
+    "source_urls": [
+      "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_local/en/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_overseas/zh/fees_scholarships.html",
+      "https://fca.mpu.edu.mo/zh-hant/study/doctoral-degree-programmes/doctor-of-philosophy-in-artificial-intelligence-driven-drug-discovery"
+    ]
+  },
+  {
+    "program_id": "mpu-phd-edtech-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对普通招生时段、分学位开课月份、学历与材料。按四类生源列全程学费及通用报名费。",
+    "source_urls": [
+      "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_local/en/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_overseas/zh/fees_scholarships.html",
+      "https://fca.mpu.edu.mo/zh-hant/study/doctoral-degree-programmes/doctor-of-philosophy-in-educational-technology-and-innovation"
+    ]
+  },
+  {
+    "program_id": "mpu-phd-ai-ageing-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对普通招生时段、分学位开课月份、学历与材料。按四类生源列全程学费及通用报名费。",
+    "source_urls": [
+      "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_local/en/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_overseas/zh/fees_scholarships.html",
+      "https://fca.mpu.edu.mo/zh-hant/study/doctoral-degree-programmes/doctor-of-philosophy-in-artificial-intelligence-empowered-smart-healthy-ageing"
+    ]
+  },
+  {
+    "program_id": "mpu-msc-bdiot-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对普通招生时段、分学位开课月份、学历与材料。按四类生源列全程学费及通用报名费。",
+    "source_urls": [
+      "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_local/en/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_overseas/zh/fees_scholarships.html",
+      "https://fca.mpu.edu.mo/zh-hant/study/master-degree-programmes/master-of-science-in-big-data-and-internet-of-things-applicable-to-20232024-intake-and-onwards"
+    ]
+  },
+  {
+    "program_id": "mpu-msc-ei-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对普通招生时段、分学位开课月份、学历与材料。按四类生源列全程学费及通用报名费。",
+    "source_urls": [
+      "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_local/en/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_overseas/zh/fees_scholarships.html",
+      "https://fca.mpu.edu.mo/zh-hant/study/master-degree-programmes/master-of-science-in-environmental-intelligence"
+    ]
+  },
+  {
+    "program_id": "mpu-msc-sti-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对普通招生时段、分学位开课月份、学历与材料。按四类生源列全程学费及通用报名费。",
+    "source_urls": [
+      "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_local/en/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_overseas/zh/fees_scholarships.html",
+      "https://fca.mpu.edu.mo/zh-hant/study/master-degree-programmes/master-of-science-in-sports-technology-and-innovation"
+    ]
+  },
+  {
+    "program_id": "mpu-msc-fda-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对普通招生时段、分学位开课月份、学历与材料。按四类生源列全程学费及通用报名费。",
+    "source_urls": [
+      "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+      "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_local/en/fees_scholarships_grants.html",
+      "https://www.mpu.edu.mo/admission_overseas/zh/fees_scholarships.html",
+      "https://fcg.mpu.edu.mo/zh-hant/study/master-degree-programmes/master-of-science-in-finance-with-data-analytics"
+    ]
   }
 ]

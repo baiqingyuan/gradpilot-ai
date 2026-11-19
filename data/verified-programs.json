@@ -4907,5 +4907,277 @@
     "study_modes": [
       "全日制"
     ]
+  },
+  {
+    "id": "mpu-phd-cat-2027",
+    "school": "Macao Polytechnic University",
+    "name": "计算机应用技术博士",
+    "region": "港澳台",
+    "direction": "计算机科学与技术",
+    "degree": "博士",
+    "requirements": "3 年，英语授课。要求计算机、信息与通信技术、计算数学、自动化等相关专业硕士或同等学历。须提交英文简历和英文研究计划书。若简历列有已发表或获接收的论文，应按官网要求提供全文及适用的接收证明。官网注明在澳门及横琴校区上课。 报考人处于相关学位最后一年时可提交在学证明和现有成绩单，入学登记前须取得相应学位。须提交两封由推荐人上传的推荐函。",
+    "requirements_url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+    "cost": "全程学费（3 年，分 3 期）：内地及香港、台湾学生 MOP 145,500，澳门本地学生 MOP 120,000，其他外地学生 MOP 195,000。报名费 MOP 250。官网标准适用于 2024/25 及以后入学，费用可能调整。",
+    "cost_url": "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+    "is_demo": false,
+    "deadline": "2027-05-15",
+    "deadline_url": "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+    "deadline_note": "普通申请分批甄选，预计 2027 年 2月起公布结果，9月开课。须在官网公布的报名期内缴费并上传材料。官网未列具体截止时刻，日期可能调整。",
+    "key_dates": [
+      {
+        "label": "普通报名开放",
+        "date": "2026-10-15",
+        "note": "开始网上申请并提交材料。"
+      },
+      {
+        "label": "普通报名截止",
+        "date": "2027-05-15",
+        "note": "内地、澳门本地及国际生入口均列此日期。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027年9月入学",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "mpu-phd-aidd-2027",
+    "school": "Macao Polytechnic University",
+    "name": "人工智能药物发现博士",
+    "region": "港澳台",
+    "direction": "人工智能与药物发现",
+    "degree": "博士",
+    "requirements": "3 年，中文或英语授课。要求计算机、信息科学、药学等相关专业硕士或同等学历，并提供完整简历、论文列表、相关领域研究计划书及代表性学术刊物全文。官网注明在澳门及横琴校区上课。 报考人处于相关学位最后一年时可提交在学证明和现有成绩单，入学登记前须取得相应学位。须提交两封由推荐人上传的推荐函。",
+    "requirements_url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+    "cost": "全程学费（3 年，分 3 期）：内地及香港、台湾学生 MOP 145,500，澳门本地学生 MOP 120,000，其他外地学生 MOP 195,000。报名费 MOP 250。官网标准适用于 2024/25 及以后入学，费用可能调整。",
+    "cost_url": "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+    "is_demo": false,
+    "deadline": "2027-05-15",
+    "deadline_url": "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+    "deadline_note": "普通申请分批甄选，预计 2027 年 2月起公布结果，9月开课。须在官网公布的报名期内缴费并上传材料。官网未列具体截止时刻，日期可能调整。",
+    "key_dates": [
+      {
+        "label": "普通报名开放",
+        "date": "2026-10-15",
+        "note": "开始网上申请并提交材料。"
+      },
+      {
+        "label": "普通报名截止",
+        "date": "2027-05-15",
+        "note": "内地、澳门本地及国际生入口均列此日期。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027年9月入学",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "mpu-phd-edtech-2027",
+    "school": "Macao Polytechnic University",
+    "name": "教育技术与创新博士",
+    "region": "港澳台",
+    "direction": "教育技术与计算机辅助学习",
+    "degree": "博士",
+    "requirements": "3 年，中文或英语授课。要求相关硕士或同等学历。英文简历应列相关课程及成绩、既有研究及博士研习意向。英文研究计划围绕教育技术开发、测试、应用或管理，按官网要求提供文献综述、研究问题、设计及引文。官网注明在澳门及横琴校区上课。 报考人处于相关学位最后一年时可提交在学证明和现有成绩单，入学登记前须取得相应学位。须提交两封由推荐人上传的推荐函。",
+    "requirements_url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+    "cost": "全程学费（3 年，分 3 期）：内地及香港、台湾学生 MOP 145,500，澳门本地学生 MOP 120,000，其他外地学生 MOP 195,000。报名费 MOP 250。官网标准适用于 2024/25 及以后入学，费用可能调整。",
+    "cost_url": "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+    "is_demo": false,
+    "deadline": "2027-05-15",
+    "deadline_url": "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+    "deadline_note": "普通申请分批甄选，预计 2027 年 2月起公布结果，9月开课。须在官网公布的报名期内缴费并上传材料。官网未列具体截止时刻，日期可能调整。",
+    "key_dates": [
+      {
+        "label": "普通报名开放",
+        "date": "2026-10-15",
+        "note": "开始网上申请并提交材料。"
+      },
+      {
+        "label": "普通报名截止",
+        "date": "2027-05-15",
+        "note": "内地、澳门本地及国际生入口均列此日期。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027年9月入学",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "mpu-phd-ai-ageing-2027",
+    "school": "Macao Polytechnic University",
+    "name": "人工智能智慧康养博士",
+    "region": "港澳台",
+    "direction": "人工智能与智慧康养",
+    "degree": "博士",
+    "requirements": "3 年，英语授课。要求计算机、信息科学、物联网、大数据、生物医学工程、统计学等相关专业硕士或同等学历。须提交完整简历及相关研究计划。如有论文列表和代表性成果，按要求附上，代表性成果不超过 5 项。官网注明在澳门及横琴校区上课。 报考人处于相关学位最后一年时可提交在学证明和现有成绩单，入学登记前须取得相应学位。须提交两封由推荐人上传的推荐函。",
+    "requirements_url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+    "cost": "全程学费（3 年，分 3 期）：内地及香港、台湾学生 MOP 145,500，澳门本地学生 MOP 120,000，其他外地学生 MOP 195,000。报名费 MOP 250。官网标准适用于 2024/25 及以后入学，费用可能调整。",
+    "cost_url": "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+    "is_demo": false,
+    "deadline": "2027-05-15",
+    "deadline_url": "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+    "deadline_note": "普通申请分批甄选，预计 2027 年 2月起公布结果，9月开课。须在官网公布的报名期内缴费并上传材料。官网未列具体截止时刻，日期可能调整。",
+    "key_dates": [
+      {
+        "label": "普通报名开放",
+        "date": "2026-10-15",
+        "note": "开始网上申请并提交材料。"
+      },
+      {
+        "label": "普通报名截止",
+        "date": "2027-05-15",
+        "note": "内地、澳门本地及国际生入口均列此日期。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027年9月入学",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "mpu-msc-bdiot-2027",
+    "school": "Macao Polytechnic University",
+    "name": "大数据与物联网硕士",
+    "region": "港澳台",
+    "direction": "大数据与物联网",
+    "degree": "硕士",
+    "requirements": "2 年，英语授课。要求计算机或相关领域学士或同等学历。项目涉及物联网系统及大数据处理。须提交注明 GPA 的英文简历。官网注明在澳门及横琴校区上课。 内地往届本科毕业生、专升本毕业生以及通过自考或网络授课取得本科学位者，须提交应届全国硕士研究生招生考试初试成绩，达到国家一区分数线。 报考人处于相关学位最后一年时可提交在学证明和现有成绩单，入学登记前须取得相应学位。须提交两封由推荐人上传的推荐函。",
+    "requirements_url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+    "cost": "全程学费（2 年，分 2 期）：内地及香港、台湾学生 MOP 170,000，澳门本地学生 MOP 94,000，其他外地学生 MOP 190,000。报名费 MOP 250。官网标准适用于 2024/25 及以后入学，费用可能调整。",
+    "cost_url": "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+    "is_demo": false,
+    "deadline": "2027-05-15",
+    "deadline_url": "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+    "deadline_note": "普通申请分批甄选，预计 2027 年 3月起公布结果，8月开课。须在官网公布的报名期内缴费并上传材料。官网未列具体截止时刻，日期可能调整。",
+    "key_dates": [
+      {
+        "label": "普通报名开放",
+        "date": "2026-10-15",
+        "note": "开始网上申请并提交材料。"
+      },
+      {
+        "label": "普通报名截止",
+        "date": "2027-05-15",
+        "note": "内地、澳门本地及国际生入口均列此日期。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027年8月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "mpu-msc-ei-2027",
+    "school": "Macao Polytechnic University",
+    "name": "环境智能硕士",
+    "region": "港澳台",
+    "direction": "环境数据科学与机器学习",
+    "degree": "硕士",
+    "requirements": "2 年，英语授课。要求计算机、人工智能、环境科学、城市规划或相关领域学士或同等学历。课程结合环境数据分析与机器学习。须提交注明 GPA 的英文简历。官网注明在澳门及横琴校区上课。 内地往届本科毕业生、专升本毕业生以及通过自考或网络授课取得本科学位者，须提交应届全国硕士研究生招生考试初试成绩，达到国家一区分数线。 报考人处于相关学位最后一年时可提交在学证明和现有成绩单，入学登记前须取得相应学位。须提交两封由推荐人上传的推荐函。",
+    "requirements_url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+    "cost": "全程学费（2 年，分 2 期）：内地及香港、台湾学生 MOP 170,000，澳门本地学生 MOP 94,000，其他外地学生 MOP 190,000。报名费 MOP 250。官网标准适用于 2024/25 及以后入学，费用可能调整。",
+    "cost_url": "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+    "is_demo": false,
+    "deadline": "2027-05-15",
+    "deadline_url": "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+    "deadline_note": "普通申请分批甄选，预计 2027 年 3月起公布结果，8月开课。须在官网公布的报名期内缴费并上传材料。官网未列具体截止时刻，日期可能调整。",
+    "key_dates": [
+      {
+        "label": "普通报名开放",
+        "date": "2026-10-15",
+        "note": "开始网上申请并提交材料。"
+      },
+      {
+        "label": "普通报名截止",
+        "date": "2027-05-15",
+        "note": "内地、澳门本地及国际生入口均列此日期。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027年8月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "mpu-msc-sti-2027",
+    "school": "Macao Polytechnic University",
+    "name": "运动科技与创新硕士",
+    "region": "港澳台",
+    "direction": "人工智能与运动数据分析",
+    "degree": "硕士",
+    "requirements": "2 年，英语授课。要求计算机、运动科技、体育学或相关领域学士或同等学历。课程结合运动数据分析、人工智能及智能感知。须提交注明 GPA 的英文简历。官网注明在澳门及横琴校区上课。 内地往届本科毕业生、专升本毕业生以及通过自考或网络授课取得本科学位者，须提交应届全国硕士研究生招生考试初试成绩，达到国家一区分数线。 报考人处于相关学位最后一年时可提交在学证明和现有成绩单，入学登记前须取得相应学位。须提交两封由推荐人上传的推荐函。",
+    "requirements_url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+    "cost": "全程学费（2 年，分 2 期）：内地及香港、台湾学生 MOP 170,000，澳门本地学生 MOP 94,000，其他外地学生 MOP 190,000。报名费 MOP 250。官网标准适用于 2024/25 及以后入学，费用可能调整。",
+    "cost_url": "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+    "is_demo": false,
+    "deadline": "2027-05-15",
+    "deadline_url": "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+    "deadline_note": "普通申请分批甄选，预计 2027 年 3月起公布结果，8月开课。须在官网公布的报名期内缴费并上传材料。官网未列具体截止时刻，日期可能调整。",
+    "key_dates": [
+      {
+        "label": "普通报名开放",
+        "date": "2026-10-15",
+        "note": "开始网上申请并提交材料。"
+      },
+      {
+        "label": "普通报名截止",
+        "date": "2027-05-15",
+        "note": "内地、澳门本地及国际生入口均列此日期。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027年8月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "mpu-msc-fda-2027",
+    "school": "Macao Polytechnic University",
+    "name": "金融与数据分析理学硕士",
+    "region": "港澳台",
+    "direction": "金融数据科学与分析",
+    "degree": "硕士",
+    "requirements": "2 年，招生目录列为英语授课。要求学士或同等学历，提交中文或英文简历。课程聚焦金融和数据科学应用。内地往届本科毕业生、专升本毕业生以及通过自考或网络授课取得本科学位者，须提交应届全国硕士研究生招生考试初试成绩，达到国家一区分数线。 上述考生还须注明成绩对应的学科门类或专业。 报考人处于相关学位最后一年时可提交在学证明和现有成绩单，入学登记前须取得相应学位。须提交两封由推荐人上传的推荐函。",
+    "requirements_url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+    "cost": "全程学费（2 年，分 2 期）：内地及香港、台湾学生 MOP 170,000，澳门本地学生 MOP 94,000，其他外地学生 MOP 190,000。报名费 MOP 250。官网标准适用于 2024/25 及以后入学，费用可能调整。",
+    "cost_url": "https://www.mpu.edu.mo/admission_mainland/zh/fees_scholarships_grants.html",
+    "is_demo": false,
+    "deadline": "2027-05-15",
+    "deadline_url": "https://www.mpu.edu.mo/admission_mainland/zh/pg_admissionroutes.html",
+    "deadline_note": "普通申请分批甄选，预计 2027 年 3月起公布结果，8月开课。须在官网公布的报名期内缴费并上传材料。官网未列具体截止时刻，日期可能调整。",
+    "key_dates": [
+      {
+        "label": "普通报名开放",
+        "date": "2026-10-15",
+        "note": "开始网上申请并提交材料。"
+      },
+      {
+        "label": "普通报名截止",
+        "date": "2027-05-15",
+        "note": "内地、澳门本地及国际生入口均列此日期。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027年8月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
   }
 ]

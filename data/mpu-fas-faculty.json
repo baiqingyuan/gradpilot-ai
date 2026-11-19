@@ -1,0 +1,427 @@
+{
+  "source_key": "mpu-fas-faculty",
+  "source_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+  "retrieved_at": "2026-11-19T14:53:29.548570+00:00",
+  "entries": [
+    {
+      "name": "林燦堂",
+      "direction": "机器学习；图像处理；通信技术",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/ctlam",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "教授；院長"
+    },
+    {
+      "name": "柯韋",
+      "direction": "区块链；形式方法；软件工程",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/wke",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "教授；副院長"
+    },
+    {
+      "name": "劉煥香",
+      "direction": "人工智能",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/hxliu",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "客座教授；人工智能藥物發現博士學位課程 · 課程主任 (客座教授)；人工智能藥物發現博士學位課程 · 客座教授 (客座教授)"
+    },
+    {
+      "name": "李克峰",
+      "direction": "多模态；数据挖掘；算法与优化；智慧康养",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/kefengl",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "客座副教授；人工智能智慧康養博士學位課程 · 課程主任 (客座副教授)；人工智能智慧康養博士學位課程 · 客座副教授 (客座副教授)"
+    },
+    {
+      "name": "韋衛",
+      "direction": "教育技术",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/weiwei",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授；教育技術與創新博士學位課程 · 課程主任 (副教授)；教育技術與創新博士學位課程 · 副教授 (副教授)"
+    },
+    {
+      "name": "袁小晨",
+      "direction": "人工智能模型安全；多媒体安全；数字水印；深度学习；图像处理",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/xcyuan",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授；計算機應用技術博士學位課程 · 課程主任 (副教授)；計算機應用技術博士學位課程 · 副教授 (副教授)"
+    },
+    {
+      "name": "李舒",
+      "direction": "",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/shuli",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "客座講師；人工智能藥物發現博士學位課程 · 助理課程主任 (客座講師)；人工智能藥物發現博士學位課程 · 客座講師 (客座講師)"
+    },
+    {
+      "name": "劉玥",
+      "direction": "机器学习；深度学习；强化学习；图像处理；通信技术",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/yue.liu",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師；計算機應用技術博士學位課程 · 助理課程主任 (講師)；計算機應用技術博士學位課程 · 講師 (講師)"
+    },
+    {
+      "name": "王軻",
+      "direction": "人工智能；算法与优化；通信技术",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/kewang",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師；計算機應用技術博士學位課程 · 助理課程主任 (講師)；計算機應用技術博士學位課程 · 講師 (講師)"
+    },
+    {
+      "name": "吳冠祺",
+      "direction": "人工智能；机器学习；通信技术；信号处理",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/bng",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授；大數據與物聯網碩士學位課程 · 課程主任 (副教授)；大數據與物聯網碩士學位課程 · 副教授 (副教授)"
+    },
+    {
+      "name": "林子健",
+      "direction": "大数据",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/cklamsta",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師；環境智能碩士學位課程 · 助理課程主任 (講師)；環境智能碩士學位課程 · 講師 (講師)"
+    },
+    {
+      "name": "林宏",
+      "direction": "深度学习；计算机视觉；图像处理；模式识别",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/linhong",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師；運動科技與創新碩士學位 課程 · 助理課程主任 (講師)；運動科技與創新碩士學位 課程 · 講師 (講師)"
+    },
+    {
+      "name": "彭祥佑",
+      "direction": "人工智能；人机交互；教育技术",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/research/strengths",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授；電腦學理學士學位課程 · 課程主任 (副教授)；電腦學理學士學位課程 · 副教授 (副教授)"
+    },
+    {
+      "name": "王雅鵬",
+      "direction": "大语言模型；多模态；通信技术；机器人",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/yapengwang",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授；人工智能理學士學位課程 · 課程主任 (副教授)；人工智能理學士學位課程 · 副教授 (副教授)"
+    },
+    {
+      "name": "陳美寶",
+      "direction": "数据挖掘；教育技术",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/research/strengths",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師；電腦學理學士學位課程 · 助理課程主任 (講師)；電腦學理學士學位課程 · 講師 (講師)"
+    },
+    {
+      "name": "蔡嘉靜",
+      "direction": "数字水印；人工智能",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/rebeccachoi",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師；電腦學理學士學位課程 · 助理課程主任 (講師)；電腦學理學士學位課程 · 講師 (講師)"
+    },
+    {
+      "name": "呂而立",
+      "direction": "深度学习；机器人",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/erlilyu",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師；人工智能理學士學位課程 · 助理課程主任 (講師)；人工智能理學士學位課程 · 講師 (講師)"
+    },
+    {
+      "name": "MANUELA CRISTINA DA COSTA FERREIRA DIAS DE REZENDE PINTO",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "客座講師；中國與葡語系國家經貿關係學士學位課程 · 課程主任 (客座講師)；中國與葡語系國家經貿關係學士學位課程 · 客座講師 (客座講師)"
+    },
+    {
+      "name": "檀韜",
+      "direction": "人工智能；医学影像",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/taotan",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "客座副教授；智能醫學計算實驗室主任 · 智能醫學計算實驗室主任 (客座副教授)；智能醫學計算實驗室主任 · 客座副教授 (客座副教授)"
+    },
+    {
+      "name": "張毅",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "教授"
+    },
+    {
+      "name": "姚小軍",
+      "direction": "人工智能；人工智能药物发现",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/research/strengths",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "教授"
+    },
+    {
+      "name": "ADRIAN JOHN DAVIS",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授"
+    },
+    {
+      "name": "段宏亮",
+      "direction": "人工智能",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/hduan",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授"
+    },
+    {
+      "name": "韓麗麗",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授"
+    },
+    {
+      "name": "何家忠",
+      "direction": "教育技术",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/kcho",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授"
+    },
+    {
+      "name": "KIM SONGKYOO",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授"
+    },
+    {
+      "name": "羅家倫",
+      "direction": "物联网",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/eddielaw",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授"
+    },
+    {
+      "name": "李日昇",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授"
+    },
+    {
+      "name": "羅吳蔓",
+      "direction": "多模态；人工智能；大数据；数据挖掘；数据分析；城市计算",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/luowuman",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授"
+    },
+    {
+      "name": "蕭嘉明",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授"
+    },
+    {
+      "name": "蕭詠然",
+      "direction": "",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/shirleysiu",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授"
+    },
+    {
+      "name": "鄧樹傑",
+      "direction": "网络安全；人工智能；物联网；城市计算",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/sktang",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授"
+    },
+    {
+      "name": "王興華",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授"
+    },
+    {
+      "name": "黃智謙",
+      "direction": "算法与优化",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/cwong",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "副教授"
+    },
+    {
+      "name": "黃秋",
+      "direction": "人工智能；医学影像",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/qhuang",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "客座副教授"
+    },
+    {
+      "name": "ANTONIO FRANCISCO KATCHI",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "陳蓮娟",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "陳榮山",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "馮瑞冰",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "顧曄夫",
+      "direction": "人工智能",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/yfgu",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "韓路易",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "賈燈強",
+      "direction": "人工智能；医学影像",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/dengqiang.jia",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "江黎",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "李堅",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "劉賢涇",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "呂軒瑜",
+      "direction": "人工智能",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/hylu",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "盧昱寰",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "毛佳",
+      "direction": "机器学习；算法与优化",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/research/strengths",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "饒文旺",
+      "direction": "人工智能",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/raoww",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "孫悅",
+      "direction": "人工智能；深度学习；图像处理",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/yuesun",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "孫毓奇",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "黃遠雄",
+      "direction": "人工智能",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/chesterwong",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "邢政",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "楊旭",
+      "direction": "人工智能；深度学习；计算机视觉；数据挖掘；数据分析；通信技术",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/xuyang",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "葉祝一帆",
+      "direction": "人工智能；机器学习；算法与优化",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/zhuyifanye",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "尹曉丹",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "張杰",
+      "direction": "",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/jpeter.zhang",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "張倩倩",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "張書涵",
+      "direction": "",
+      "profile_url": "https://fca.mpu.edu.mo/zh-hant/about/academic-staff",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "講師"
+    },
+    {
+      "name": "王鐸",
+      "direction": "",
+      "profile_url": "https://fca-portal.mpu.edu.mo/profile/duo.wang",
+      "source_group": "应用科学学院官网学术人员",
+      "role": "客座講師"
+    }
+  ]
+}

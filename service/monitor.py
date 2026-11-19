@@ -226,8 +226,23 @@ CITYUM_TITLES = {
  'cityum-local': '2027/2028學年本地和國際生招生簡章 - 澳門城市大學 招生事務處',
  'cityum-materials': '研究生報名資訊及報讀材料 - 澳門城市大學 招生事務處',
 }
+MPU_ADMISSIONS = (
+ ('mpu-mainland', '澳门理工大学内地研究生报名日期和材料', 'admission_mainland/zh/pg_admissionroutes.html', '重要日期', '其他所需文件'),
+ ('mpu-degrees', '澳门理工大学内地研究生课程目录', 'admission_mainland/zh/postgraduate_mainland.html', '学位课程', '报考条件'),
+ ('mpu-mainland-fees', '澳门理工大学内地学费', 'admission_mainland/zh/fees_scholarships_grants.html', '费用与奖学金', '课程全额学费'),
+ ('mpu-local', '澳门理工大学澳门本地研究生报名日期和材料', 'admission_local/zh/pg_routes.html', '重要日期', '其他所需文件'),
+ ('mpu-local-fees', '澳门理工大学澳门本地学费', 'admission_local/en/fees_scholarships_grants.html', 'Fees for local students', 'full tuition'),
+ ('mpu-overseas', '澳门理工大学香港、台湾及其他外地研究生日期和材料', 'admission_overseas/zh/pg_admission_routes.html', '重要日期', '其他所需文件'),
+ ('mpu-overseas-fees', '澳门理工大学香港、台湾及其他外地学费', 'admission_overseas/zh/fees_scholarships.html', '費用與獎學金', '其他外地學生'),
+)
+MPU_MARKERS = {key: (heading, detail) for key, _, _, heading, detail in MPU_ADMISSIONS}
 SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES, **EDUHK_TITLES,
-                 **UM_TITLES, **MUST_TITLES, **CITYUM_TITLES}
+                 **UM_TITLES, **MUST_TITLES, **CITYUM_TITLES,
+                 **dict.fromkeys(MPU_MARKERS, 'Macao Polytechnic University')}
+
+def mpu_sources(day):
+ key,name,path,_,_=MPU_ADMISSIONS[day.toordinal()%len(MPU_ADMISSIONS)]
+ return ((key,name,'https://www.mpu.edu.mo/'+path),)
 
 def cityum_sources(day):
  return (CITYUM_ADMISSION_SOURCES[day.toordinal()%len(CITYUM_ADMISSION_SOURCES)],)
@@ -255,6 +270,8 @@ def validate_source_page(key,body):
   actual=actual.removesuffix(AAPSEF_TITLE_SUFFIX).removesuffix(' [*Subject to University’s Approval]') if actual.endswith(AAPSEF_TITLE_SUFFIX) else ''
  if actual!=expected:
   raise ValueError('official source page title did not match')
+ if key in MPU_MARKERS and not all(marker.encode('utf-8') in body for marker in MPU_MARKERS[key]):
+  raise ValueError('MPU official page sections did not match')
  if key=='cityu-cie-admission' and b'MScCIE' not in body:
   raise ValueError('expected CityUHK P59 programme page')
 
@@ -350,7 +367,7 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today) + mpu_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None

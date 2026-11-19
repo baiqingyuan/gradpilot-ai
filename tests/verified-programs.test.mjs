@@ -93,6 +93,17 @@ test('manual review evidence links to the programme sources and names its field 
      `https://www.must.edu.mo/images/pdf/${degree}FT_${residence}_cn.pdf`)),
    ])supportingSources.add(url);
   }
+  if(p.school==='Macao Polytechnic University'){
+   for(const url of [
+    'https://www.mpu.edu.mo/admission_local/en/fees_scholarships_grants.html',
+    'https://www.mpu.edu.mo/admission_overseas/zh/fees_scholarships.html',
+   ])supportingSources.add(url);
+   const catalogueSources=await readFile('lib/institution-insights.ts','utf8');
+   const line=catalogueSources.split('\n').find(line=>line.startsWith(' "Macao Polytechnic University":'));
+   for(const row of JSON.parse(line.slice(line.indexOf('['),-1))){
+    if(row.title===p.name+' · 项目说明')supportingSources.add(row.url);
+   }
+  }
   if(p.school==='City University of Macau'){
    for(const url of [
     'https://ado.cityu.edu.mo/page-73',
@@ -342,4 +353,21 @@ test('Macau CityU retains annual costs, full-time application dates and mainland
  assert.match(it.cost,/非澳门本地生 HKD 125,000/);
  assert.ok(it.directions.some(x=>x.name==='信息安全'));
  assert.match(school.find(p=>p.id==='cityum-msc-fintech-2027').cost,/HKD 120,000/);
+});
+
+test('MPU keeps doctoral and masters intake dates, fee categories and route-specific qualifications distinct',()=>{
+ const school=programs.filter(p=>p.school==='Macao Polytechnic University');
+ assert.equal(school.length,8);
+ assert.equal(school.filter(p=>p.degree==='硕士').length,4);
+ for(const p of school){
+  const masters=p.degree==='硕士';
+  assert.equal(p.deadline,'2027-05-15');
+  assert.deepEqual(p.key_dates.map(d=>d.date),['2026-10-15','2027-05-15']);
+  assert.deepEqual(p.study_modes,['全日制']);
+  assert.match(p.intake,masters?/2027年8月/:/2027年9月/);
+  assert.match(p.cost,masters?/全程学费.*170,000.*94,000.*190,000/:/全程学费.*145,500.*120,000.*195,000/);
+  assert.equal(/国家一区分数线/.test(p.requirements),masters);
+ }
+ assert.match(school.find(p=>p.id==='mpu-phd-cat-2027').requirements,/英文研究计划书/);
+ assert.match(school.find(p=>p.id==='mpu-msc-fda-2027').requirements,/学科门类或专业/);
 });
