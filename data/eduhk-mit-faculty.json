@@ -1,0 +1,336 @@
+{
+  "source_key": "eduhk-mit-faculty",
+  "source_url": "https://www.eduhk.hk/mit/en/people/",
+  "retrieved_at": "2026-11-19",
+  "entries": [
+    {
+      "name": "Ling Man Ho Alpha",
+      "role": "署理系主任、副教授",
+      "direction": "可靠性与生存数据分析；统计计算",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/amhling",
+      "source_group": "系主任及副系主任"
+    },
+    {
+      "name": "Chui Hin Leung Mike",
+      "role": "副系主任、高级讲师 II",
+      "direction": "数字艺术教育；STEAM 项目式学习",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/mikechui",
+      "source_group": "系主任及副系主任"
+    },
+    {
+      "name": "Sun Daner",
+      "role": "副系主任、副教授",
+      "direction": "人工智能教育；计算思维；互动学习系统",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/dsun",
+      "source_group": "系主任及副系主任"
+    },
+    {
+      "name": "Wang Yue",
+      "role": "副系主任、副教授",
+      "direction": "深度学习；自然语言处理；商业分析",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/wyue",
+      "source_group": "系主任及副系主任"
+    },
+    {
+      "name": "Kong Siu Cheung",
+      "role": "电子学习与数码能力研究讲座教授",
+      "direction": "人工智能素养；计算思维；数字教学",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/sckong",
+      "source_group": "讲座教授"
+    },
+    {
+      "name": "Li Wai Keung",
+      "role": "数据科学研究讲座教授",
+      "direction": "时间序列分析；大数据分析；环境统计",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/waikeungli",
+      "source_group": "讲座教授"
+    },
+    {
+      "name": "Neri Ferrante",
+      "role": "机器学习与人工智能讲座教授",
+      "direction": "机器学习；神经架构搜索；生成模型；进化优化",
+      "profile_url": "https://p-blog.eduhk.hk/en/experts/professor-neri-ferrante",
+      "source_group": "讲座教授"
+    },
+    {
+      "name": "Wang Minjuan",
+      "role": "新兴科技与未来教育讲座教授",
+      "direction": "人工智能辅助语言学习；元宇宙教学",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/mwangcp",
+      "source_group": "讲座教授"
+    },
+    {
+      "name": "Xu Guandong",
+      "role": "人工智能讲座教授",
+      "direction": "人工智能；数据科学；推荐系统；社会计算",
+      "profile_url": "https://www.eduhk.hk/en/about/university-administration/assistant-vice-president-artificial-intelligence-and-education-innovation",
+      "source_group": "讲座教授"
+    },
+    {
+      "name": "Song Yanjie",
+      "role": "教授",
+      "direction": "增强现实与虚拟现实；人工智能教育；多模态学习分析",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/ysong",
+      "source_group": "教授"
+    },
+    {
+      "name": "Yu Leung Ho Philip",
+      "role": "教授",
+      "direction": "数据科学；时空建模；偏好学习；人工智能辅助语言学习",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/plhyu",
+      "source_group": "教授"
+    },
+    {
+      "name": "Suen Chun Kit Anthony",
+      "role": "副教授",
+      "direction": "偏微分方程；流体数学模型",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/acksuen",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Cheng Kwok Shing Gary",
+      "role": "副教授",
+      "direction": "计算机编程教育；学习分析；线上学习系统",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/chengks",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Chiu Mei Choi",
+      "role": "副教授",
+      "direction": "随机最优控制；数学金融；运筹学",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/mcchiu",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Fu Hong",
+      "role": "副教授",
+      "direction": "计算机视觉；医疗与教育人工智能；眼动追踪",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/hfu",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Lai Yiu Chi",
+      "role": "教学副教授",
+      "direction": "资讯科技课程与教学；编程教育",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/yiuchi",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Lo Chung Kwan",
+      "role": "副教授",
+      "direction": "技术辅助学习；学习分析；翻转课堂",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/chungkwanlo",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Bai Shurui Tiffany",
+      "role": "助理教授",
+      "direction": "技术辅助学习；游戏化；学习动机",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/tstbai",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Chan Tse Tin David",
+      "role": "助理教授",
+      "direction": "无线通信与网络；物联网；通信中的机器学习",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/tsetinchan",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Cheung Ka Luen",
+      "role": "教学助理教授",
+      "direction": "创客教育；编程教育",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/kaluen",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Fu Yujun Eugene",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://www.eduhk.hk/mit/en/people/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Ho Kwok Pun Victor",
+      "role": "助理教授",
+      "direction": "调和分析；函数空间；小波",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/vkpho",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Li Wenjuan",
+      "role": "助理教授",
+      "direction": "网络安全；入侵检测；区块链；物联网与人工智能安全",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/lwenjuan",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Li Xin Stephen",
+      "role": "助理教授",
+      "direction": "数据科学；智能算法；组合优化与机器学习",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/stephenli",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Lin Zhidi",
+      "role": "助理教授",
+      "direction": "统计信号处理；概率机器学习；动力系统",
+      "profile_url": "https://www.eduhk.hk/mit/zht/staff/linz",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Ng Tsz Kit Davy",
+      "role": "助理教授",
+      "direction": "生成式人工智能素养；元宇宙教育；STEAM 教育",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/davyngtk",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Poon Kin Keung Eric",
+      "role": "助理教授",
+      "direction": "数学教育技术；离散数学；复动力系统",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/kkpoon",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Wei Zhengyuan",
+      "role": "助理教授",
+      "direction": "软件测试；程序分析；深度学习编译；区块链安全；人工智能教育",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/zywei",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Yang Yin Nicole",
+      "role": "助理教授",
+      "direction": "人工智能素养；计算机辅助语言学习；自我调节学习",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/yyin",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Yang Yu",
+      "role": "助理教授",
+      "direction": "人工智能教育；智能体；大语言模型角色扮演；图表示学习",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/yangyy",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Yee Tat Leung Tony",
+      "role": "助理教授",
+      "direction": "应用分析；可积系统奇异性分析",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/tlyee",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Yin Nan",
+      "role": "助理教授",
+      "direction": "图学习；深度学习；类脑学习",
+      "profile_url": "https://www.eduhk.hk/mit/zht/staff/nyin",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Yuen Man Wai",
+      "role": "助理教授",
+      "direction": "非线性偏微分方程；STEM 教育",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/yuenmw",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Zhang Junyi",
+      "role": "助理教授",
+      "direction": "贝叶斯非参数方法；贝叶斯机器学习",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/zhangjunyi",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Ye Huiyan",
+      "role": "研究助理教授",
+      "direction": "",
+      "profile_url": "https://www.eduhk.hk/mit/en/people/",
+      "source_group": "研究助理教授"
+    },
+    {
+      "name": "Zhang Ying Bob",
+      "role": "研究助理教授",
+      "direction": "",
+      "profile_url": "https://www.eduhk.hk/mit/en/people/",
+      "source_group": "研究助理教授"
+    },
+    {
+      "name": "So Chi Fuk Henry",
+      "role": "高级讲师 I",
+      "direction": "数字健康；信号处理；深度学习；数据分析",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/hcfso",
+      "source_group": "高级讲师"
+    },
+    {
+      "name": "Ting Fridolin Sze Thou",
+      "role": "高级讲师 I",
+      "direction": "",
+      "profile_url": "https://www.eduhk.hk/mit/en/people/",
+      "source_group": "高级讲师"
+    },
+    {
+      "name": "Chan Wing Sum",
+      "role": "高级讲师 II",
+      "direction": "数学教育与教具",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/wingsum",
+      "source_group": "高级讲师"
+    },
+    {
+      "name": "Cheng Kell Hiu Fai",
+      "role": "高级讲师 II",
+      "direction": "数论；STEM 教育与数字化数学学习",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/khfcheng",
+      "source_group": "高级讲师"
+    },
+    {
+      "name": "Cheung Ho Yin Haoran",
+      "role": "讲师 I",
+      "direction": "创客教育；编程；计算思维；人工智能辅助教学",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/hyincheung",
+      "source_group": "讲师"
+    },
+    {
+      "name": "Lee Yat Fai",
+      "role": "讲师 I",
+      "direction": "数学教育；数学解题与数学史",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/yatfai",
+      "source_group": "讲师"
+    },
+    {
+      "name": "Singh, Manpreet",
+      "role": "讲师 I",
+      "direction": "STEM 与人工智能教育；仿真学习环境",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/manpreet",
+      "source_group": "讲师"
+    },
+    {
+      "name": "Wang Dichen",
+      "role": "讲师 I",
+      "direction": "",
+      "profile_url": "https://www.eduhk.hk/mit/en/people/",
+      "source_group": "讲师"
+    },
+    {
+      "name": "Heung Yuk Mui Elly",
+      "role": "讲师 II",
+      "direction": "技术辅助学习；游戏化；计算思维",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/eymheung",
+      "source_group": "讲师"
+    },
+    {
+      "name": "Hong Tsz Lam Samuel",
+      "role": "讲师 II",
+      "direction": "",
+      "profile_url": "https://www.eduhk.hk/mit/en/people/",
+      "source_group": "讲师"
+    },
+    {
+      "name": "Xie Yishan Ellen",
+      "role": "讲师 II",
+      "direction": "应用人工智能；机器人；STEM 教育",
+      "profile_url": "https://www.eduhk.hk/mit/en/staff/ellenxie",
+      "source_group": "讲师"
+    }
+  ]
+}

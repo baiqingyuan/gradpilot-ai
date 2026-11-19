@@ -29,7 +29,7 @@ export function CoverageDetailSummary({row,programmesReady,facultyReady,facultyL
   facultyLoading:boolean;
 }){
   const otherProgrammes=row?row.programmes.length-row.verifiedProgrammes-row.catalogueProgrammes:0;
-  const olderFaculty=row?.faculty.filter(s=>facultyFreshnessWarning(s.retrievedAt,true)).length??0;
+  const olderFaculty=row?.faculty.filter(s=>facultyFreshnessWarning(s.retrievedAt,s.origin!=='reviewed')).length??0;
   return <section className="card detail-wide">
     <h2>资料覆盖与时效</h2>
     <dl className="fact-list">
@@ -48,11 +48,11 @@ export function CoverageDetailSummary({row,programmesReady,facultyReady,facultyL
         <dd>{facultyReady?`${row?.faculty.length??0} 个目录，${row?.facultyRecords??0} 条`:facultyLoading?'读取中':'待确认'}</dd>
       </div>
       {!!row?.facultyRecords&&<div><dt>含研究方向</dt><dd>{row.facultyWithDirections} 条目录记录</dd></div>}
-      {!!row?.newestFacultySnapshot&&<div><dt>最近师资采集</dt><dd>{campusDate(row.newestFacultySnapshot)}</dd></div>}
+      {!!row?.newestFacultySnapshot&&<div><dt>最近师资核验或采集</dt><dd>{campusDate(row.newestFacultySnapshot)}</dd></div>}
       {!!row?.manualResearchers&&<div><dt>人工整理师资资料</dt><dd>{row.manualResearchers} 条库内记录</dd></div>}
     </dl>
     {!!row?.olderProgrammes&&<p className="muted text-sm">{row.olderProgrammes} 个项目的核验或提取时间已达到 45 天，请核对官网。</p>}
-    {!!olderFaculty&&<p className="muted text-sm">{olderFaculty} 个师资目录的采集时间超过 8 天或时间异常。具体见来源明细。</p>}
+    {!!olderFaculty&&<p className="muted text-sm">{olderFaculty} 个师资目录需要复核。具体见来源明细。</p>}
     <p className="muted text-sm mt-3">同一教师可能出现在多个目录。项目要求、费用及教师招生情况以院系官网为准。</p>
   </section>;
 }

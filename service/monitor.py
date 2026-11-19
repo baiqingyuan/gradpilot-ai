@@ -151,7 +151,25 @@ LINGNAN_TITLES = {
  'lingnan-idai-fees': 'Tuition Fees, Scholarships & Financial Aid | Data Science | Lingnan University',
  'lingnan-scta-admission': 'Application Procedures | MSc SCTA | Lingnan University',
 }
-SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES}
+EDUHK_ADMISSION_SOURCES = (
+ ('eduhk-rpg', '香港教育大学研究型招生与学费', 'https://gs.eduhk.hk/prospective/rpg/'),
+ ('eduhk-aiep', '香港教育大学高级管理人员人工智能项目', 'https://aapsef.eduhk.hk/study/prospective-students/academic-programmes/master-of-science-in-artificial-intelligence-for-executive-professionals-msc-aiep'),
+ ('eduhk-cyber', '香港教育大学网络安全项目（待批准）', 'https://aapsef.eduhk.hk/study/prospective-students/academic-programmes/MScCS'),
+ ('eduhk-cllt', '香港教育大学计算语言学项目（待批准）', 'https://aapsef.eduhk.hk/study/prospective-students/academic-programmes/MScCLLT'),
+ ('eduhk-aiiv', '香港教育大学人工智能创新与创业项目（待批准）', 'https://aapsef.eduhk.hk/study/prospective-students/academic-programmes/MScAIIV'),
+)
+AAPSEF_TITLE_SUFFIX = ' | Academy for Applied Policy Studies and Education Futures'
+EDUHK_TITLES = {
+ 'eduhk-rpg': 'Doctor of Philosophy (PhD) & Master of Philosophy (MPhil) – Graduate School, The Education University of Hong Kong',
+ 'eduhk-aiep': 'Master of Science in Artificial Intelligence for Executive Professionals [MSc(AIEP)]' + AAPSEF_TITLE_SUFFIX,
+ 'eduhk-cyber': 'Master of Science in Cyber Security [MSc(CS)]',
+ 'eduhk-cllt': 'Master of Science in Computational Linguistics and Language Technology [MSc(CLLT)]',
+ 'eduhk-aiiv': 'Master of Science in Artificial Intelligence Innovation and Venture [MSc(AIIV)]',
+}
+SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES, **EDUHK_TITLES}
+
+def eduhk_sources(day):
+ return (EDUHK_ADMISSION_SOURCES[day.toordinal()%len(EDUHK_ADMISSION_SOURCES)],)
 
 def lingnan_sources(day):
  return (LINGNAN_ADMISSION_SOURCES[day.toordinal()%len(LINGNAN_ADMISSION_SOURCES)],)
@@ -160,7 +178,10 @@ def validate_source_page(key,body):
  expected=SOURCE_TITLES.get(key)
  if expected is None:return
  title=re.search(rb'<title[^>]*>\s*(.*?)\s*</title>',body,re.I|re.S)
- if not title or unescape(title.group(1).decode("utf-8", errors="replace"))!=expected:
+ actual=unescape(title.group(1).decode('utf-8', errors='replace')) if title else ''
+ if key in ('eduhk-cyber','eduhk-cllt','eduhk-aiiv'):
+  actual=actual.removesuffix(AAPSEF_TITLE_SUFFIX).removesuffix(' [*Subject to University’s Approval]') if actual.endswith(AAPSEF_TITLE_SUFFIX) else ''
+ if actual!=expected:
   raise ValueError('official source page title did not match')
  if key=='cityu-cie-admission' and b'MScCIE' not in body:
   raise ValueError('expected CityUHK P59 programme page')
@@ -249,7 +270,7 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None

@@ -916,5 +916,124 @@
       "https://www.ln.edu.hk/rpg/admission/fees",
       "https://www.ln.edu.hk/rpg/admission/requirement/additional-for-mphil-phd-in-data-science-programmes"
     ]
+  },
+  {
+    "program_id": "eduhk-ai-edtech-emi-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "日期与适用范围",
+      "学费或待核实状态",
+      "项目条件"
+    ],
+    "summary": "核对 2027 年 9 月批次。区分项目专属日期、全校通用时间表及研究型申请截止。学费保留批次和暂定说明。",
+    "source_urls": [
+      "https://www.eduhk.hk/acadprog/postgrad/schedule_index.html",
+      "https://www.eduhk.hk/mit/en/mscait"
+    ]
+  },
+  {
+    "program_id": "eduhk-applied-data-science-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "日期与适用范围",
+      "学费或待核实状态",
+      "项目条件"
+    ],
+    "summary": "核对 2027 年 9 月批次。区分项目专属日期、全校通用时间表及研究型申请截止。学费保留批次和暂定说明。",
+    "source_urls": [
+      "https://www.eduhk.hk/acadprog/postgrad/schedule_index.html",
+      "https://www.eduhk.hk/mit/en/mscads"
+    ]
+  },
+  {
+    "program_id": "eduhk-ai-language-learning-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "日期与适用范围",
+      "学费或待核实状态",
+      "项目条件"
+    ],
+    "summary": "核对 2027 年 9 月批次。区分项目专属日期、全校通用时间表及研究型申请截止。学费保留批次和暂定说明。",
+    "source_urls": [
+      "https://www.eduhk.hk/fhm/postgraduate-programme/master-of-arts-in-artificial-intelligence-technology-and-language-learning-maatll/admission-and-application",
+      "https://www.eduhk.hk/fhm/postgraduate-programme/master-of-arts-in-artificial-intelligence-technology-and-language-learning-maatll/programme-information/tuition-fee",
+      "https://www.eduhk.hk/fhm/postgraduate-programme/master-of-arts-in-artificial-intelligence-technology-and-language-learning-maatll/programme-information/entrance-requirements"
+    ]
+  },
+  {
+    "program_id": "eduhk-ai-executive-emi-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "日期与适用范围",
+      "学费或待核实状态",
+      "项目条件"
+    ],
+    "summary": "核对 2027 年 9 月批次。区分项目专属日期、全校通用时间表及研究型申请截止。学费保留批次和暂定说明。",
+    "source_urls": [
+      "https://www.eduhk.hk/acadprog/postgrad/schedule_index.html",
+      "https://aapsef.eduhk.hk/study/prospective-students/academic-programmes/master-of-science-in-artificial-intelligence-for-executive-professionals-msc-aiep"
+    ]
+  },
+  {
+    "program_id": "eduhk-ai-executive-cmi-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "日期与适用范围",
+      "学费或待核实状态",
+      "项目条件"
+    ],
+    "summary": "核对 2027 年 9 月批次。区分项目专属日期、全校通用时间表及研究型申请截止。学费保留批次和暂定说明。",
+    "source_urls": [
+      "https://www.eduhk.hk/acadprog/postgrad/schedule_index.html",
+      "https://aapsef.eduhk.hk/study/prospective-students/academic-programmes/master-of-science-in-artificial-intelligence-for-executive-professionals-msc-aiep"
+    ]
+  },
+  {
+    "program_id": "eduhk-mphil-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "日期与适用范围",
+      "学费或待核实状态",
+      "项目条件"
+    ],
+    "summary": "核对 2027 年 9 月批次。区分项目专属日期、全校通用时间表及研究型申请截止。学费保留批次和暂定说明。",
+    "source_urls": [
+      "https://gs.eduhk.hk/prospective/rpg/"
+    ]
+  },
+  {
+    "program_id": "eduhk-phd-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "日期与适用范围",
+      "学费或待核实状态",
+      "项目条件"
+    ],
+    "summary": "核对 2027 年 9 月批次。区分项目专属日期、全校通用时间表及研究型申请截止。学费保留批次和暂定说明。",
+    "source_urls": [
+      "https://gs.eduhk.hk/prospective/rpg/"
+    ]
+  },
+  {
+    "program_id": "eduhk-edd-stem-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "专业博士截止",
+      "学费及适用条件",
+      "申请条件"
+    ],
+    "summary": "教育博士项目与申请流程分开公布。核对 STEM 教育方向与 AI 课程、项目截止和暂定总学费。",
+    "source_urls": [
+      "https://gs.eduhk.hk/prospective/edd/admission-process/",
+      "https://gs.eduhk.hk/prospective/edd/"
+    ]
   }
 ]

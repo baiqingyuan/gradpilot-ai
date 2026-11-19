@@ -3249,5 +3249,301 @@
     "verified_at": "2026-11-19",
     "intake": "2027/28 研究型入学",
     "source_kind": "official_checked"
+  },
+  {
+    "id": "eduhk-ai-edtech-emi-2027",
+    "school": "Education University of Hong Kong",
+    "name": "人工智能与教育科技理学硕士（英语授课）",
+    "region": "港澳台",
+    "direction": "人工智能与教育科技",
+    "degree": "硕士",
+    "requirements": "A1M103，一年全日制。通常须持教育科技、统计、计算机科学、工程相关学士学位或同等资格，并具备编程基础。非英语体系学历通常需满足 IELTS 学术 6.0、CET-6 430、对应日期的 TOEFL 门槛或认可的等效条件。",
+    "requirements_url": "https://www.eduhk.hk/mit/en/mscait",
+    "cost": "2027/28 全程学费 HK$230,500。",
+    "cost_url": "https://www.eduhk.hk/mit/en/mscait",
+    "is_demo": false,
+    "deadline": "2027-02-15",
+    "deadline_url": "https://www.eduhk.hk/acadprog/postgrad/schedule_index.html",
+    "deadline_note": "校方授课型主轮参考日期。各项目可能依剩余名额提前关闭或延长。",
+    "key_dates": [
+      {
+        "label": "学校通用早轮截止",
+        "date": "2027-01-04",
+        "note": "请以项目当前开放状态为准。"
+      },
+      {
+        "label": "学校通用主轮截止",
+        "date": "2027-02-15",
+        "note": "滚动录取，主轮后能否继续申请视名额而定。"
+      },
+      {
+        "label": "学校通用非本地生申请截止",
+        "date": "2027-05-10",
+        "note": "个别项目可能提前关闭。"
+      },
+      {
+        "label": "学校通用本地生申请截止",
+        "date": "2027-05-31",
+        "note": "个别项目可能提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "eduhk-applied-data-science-2027",
+    "school": "Education University of Hong Kong",
+    "name": "应用数据科学理学硕士",
+    "region": "港澳台",
+    "direction": "数据科学与人工智能",
+    "degree": "硕士",
+    "requirements": "A1M137，一年全日制，普通话授课、辅以英语，共 24 学分。须持认可学士或同等学历，优先考虑理工等相关背景，入围者可能须面试。",
+    "requirements_url": "https://www.eduhk.hk/mit/en/mscads",
+    "cost": "2027/28 全程学费 HK$227,700。",
+    "cost_url": "https://www.eduhk.hk/mit/en/mscads",
+    "is_demo": false,
+    "deadline": "2027-02-15",
+    "deadline_url": "https://www.eduhk.hk/acadprog/postgrad/schedule_index.html",
+    "deadline_note": "校方授课型主轮参考日期。各项目可能依剩余名额提前关闭或延长。",
+    "key_dates": [
+      {
+        "label": "学校通用早轮截止",
+        "date": "2027-01-04",
+        "note": "请以项目当前开放状态为准。"
+      },
+      {
+        "label": "学校通用主轮截止",
+        "date": "2027-02-15",
+        "note": "滚动录取，主轮后能否继续申请视名额而定。"
+      },
+      {
+        "label": "学校通用非本地生申请截止",
+        "date": "2027-05-10",
+        "note": "个别项目可能提前关闭。"
+      },
+      {
+        "label": "学校通用本地生申请截止",
+        "date": "2027-05-31",
+        "note": "个别项目可能提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "eduhk-ai-language-learning-2027",
+    "school": "Education University of Hong Kong",
+    "name": "人工智能与语言学习科技文学硕士",
+    "region": "港澳台",
+    "direction": "人工智能与语言科技",
+    "degree": "硕士",
+    "requirements": "接受各专业认可学士或同等学历，入围者可能须面试。非英语体系学历通常需满足 IELTS 学术 6.0、CET-6 430、对应日期的 TOEFL 门槛或认可的等效条件。",
+    "requirements_url": "https://www.eduhk.hk/fhm/postgraduate-programme/master-of-arts-in-artificial-intelligence-technology-and-language-learning-maatll/programme-information/entrance-requirements",
+    "cost": "2027/28 全程学费 HK$250,000，本地与非本地相同，金额暂定。",
+    "cost_url": "https://www.eduhk.hk/fhm/postgraduate-programme/master-of-arts-in-artificial-intelligence-technology-and-language-learning-maatll/programme-information/tuition-fee",
+    "is_demo": false,
+    "deadline": "2027-01-04",
+    "deadline_url": "https://www.eduhk.hk/fhm/postgraduate-programme/master-of-arts-in-artificial-intelligence-technology-and-language-learning-maatll/admission-and-application",
+    "deadline_note": "项目官网载明本地及非本地同日截止；滚动审理，名额可能提前用完。",
+    "key_dates": [
+      {
+        "label": "项目申请截止",
+        "date": "2027-01-04",
+        "note": "适用于全日制及非全日制、本地及非本地申请人。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "eduhk-ai-executive-emi-2027",
+    "school": "Education University of Hong Kong",
+    "name": "高级管理专业人员人工智能理学硕士（英语授课）",
+    "region": "港澳台",
+    "direction": "人工智能与大模型应用",
+    "degree": "硕士",
+    "requirements": "A1M120／C2M049。通常要求认可学士或同等资格及至少两年专业或管理经历，成绩优异的应届生也可能获考虑。部分课程涉及聊天机器人及大模型部署。非英语体系学历通常需满足 IELTS 学术 6.0、CET-6 430、对应日期的 TOEFL 门槛或认可的等效条件。",
+    "requirements_url": "https://aapsef.eduhk.hk/study/prospective-students/academic-programmes/master-of-science-in-artificial-intelligence-for-executive-professionals-msc-aiep",
+    "cost": "2027/28 全程学费 HK$207,900，金额暂定。",
+    "cost_url": "https://aapsef.eduhk.hk/study/prospective-students/academic-programmes/master-of-science-in-artificial-intelligence-for-executive-professionals-msc-aiep",
+    "is_demo": false,
+    "deadline": "2027-02-15",
+    "deadline_url": "https://www.eduhk.hk/acadprog/postgrad/schedule_index.html",
+    "deadline_note": "校方授课型主轮参考日期。各项目可能依剩余名额提前关闭或延长。",
+    "key_dates": [
+      {
+        "label": "学校通用早轮截止",
+        "date": "2027-01-04",
+        "note": "请以项目当前开放状态为准。"
+      },
+      {
+        "label": "学校通用主轮截止",
+        "date": "2027-02-15",
+        "note": "滚动录取，主轮后能否继续申请视名额而定。"
+      },
+      {
+        "label": "学校通用非本地生申请截止",
+        "date": "2027-05-10",
+        "note": "个别项目可能提前关闭。"
+      },
+      {
+        "label": "学校通用本地生申请截止",
+        "date": "2027-05-31",
+        "note": "个别项目可能提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "eduhk-ai-executive-cmi-2027",
+    "school": "Education University of Hong Kong",
+    "name": "高级管理专业人员人工智能理学硕士（中文授课）",
+    "region": "港澳台",
+    "direction": "人工智能与大模型应用",
+    "degree": "硕士",
+    "requirements": "A1M140／C2M063。通常要求认可学士或同等资格及至少两年专业或管理经历，成绩优异的应届生也可能获考虑。部分课程涉及聊天机器人及大模型部署。主要以普通话授课。",
+    "requirements_url": "https://aapsef.eduhk.hk/study/prospective-students/academic-programmes/master-of-science-in-artificial-intelligence-for-executive-professionals-msc-aiep",
+    "cost": "2027/28 全程学费 HK$207,900，金额暂定。",
+    "cost_url": "https://aapsef.eduhk.hk/study/prospective-students/academic-programmes/master-of-science-in-artificial-intelligence-for-executive-professionals-msc-aiep",
+    "is_demo": false,
+    "deadline": "2027-02-15",
+    "deadline_url": "https://www.eduhk.hk/acadprog/postgrad/schedule_index.html",
+    "deadline_note": "校方授课型主轮参考日期。各项目可能依剩余名额提前关闭或延长。",
+    "key_dates": [
+      {
+        "label": "学校通用早轮截止",
+        "date": "2027-01-04",
+        "note": "请以项目当前开放状态为准。"
+      },
+      {
+        "label": "学校通用主轮截止",
+        "date": "2027-02-15",
+        "note": "滚动录取，主轮后能否继续申请视名额而定。"
+      },
+      {
+        "label": "学校通用非本地生申请截止",
+        "date": "2027-05-10",
+        "note": "个别项目可能提前关闭。"
+      },
+      {
+        "label": "学校通用本地生申请截止",
+        "date": "2027-05-31",
+        "note": "个别项目可能提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "eduhk-mphil-2027",
+    "school": "Education University of Hong Kong",
+    "name": "研究型硕士（MPhil） · 数学与资讯科技研究方向",
+    "region": "港澳台",
+    "direction": "数据科学与人工智能研究",
+    "degree": "硕士",
+    "requirements": "学校统一受理研究型申请。数学与资讯科技学系列有人工智能、数据科学及教育科技等研究方向。须持认可学士或同等资格。 英语授课，非英语授课和考核背景通常须提交语言成绩，例如 IELTS 学术 6.5 且单项不低于 6.0。",
+    "requirements_url": "https://gs.eduhk.hk/prospective/rpg/",
+    "cost": "2027/28 学费待核实，学校当前费用表标注适用 2026/27 学年。",
+    "cost_url": "https://gs.eduhk.hk/prospective/rpg/",
+    "is_demo": false,
+    "deadline": "2026-12-01",
+    "deadline_url": "https://gs.eduhk.hk/prospective/rpg/",
+    "deadline_note": "2027 年 9 月研究型申请截止，香港时间。",
+    "key_dates": [
+      {
+        "label": "研究型申请截止",
+        "date": "2026-12-01",
+        "note": "仅适用于 2027 年 9 月批次，香港时间。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "eduhk-phd-2027",
+    "school": "Education University of Hong Kong",
+    "name": "研究型博士（PhD） · 数学与资讯科技研究方向",
+    "region": "港澳台",
+    "direction": "数据科学与人工智能研究",
+    "degree": "博士",
+    "requirements": "学校统一受理研究型申请。数学与资讯科技学系列有人工智能、数据科学及教育科技等研究方向。须持认可硕士或一等荣誉学士，或具同等资格。 英语授课，非英语授课和考核背景通常须提交语言成绩，例如 IELTS 学术 6.5 且单项不低于 6.0。",
+    "requirements_url": "https://gs.eduhk.hk/prospective/rpg/",
+    "cost": "2027/28 学费待核实，学校当前费用表标注适用 2026/27 学年。",
+    "cost_url": "https://gs.eduhk.hk/prospective/rpg/",
+    "is_demo": false,
+    "deadline": "2026-12-01",
+    "deadline_url": "https://gs.eduhk.hk/prospective/rpg/",
+    "deadline_note": "2027 年 9 月研究型申请截止，香港时间。",
+    "key_dates": [
+      {
+        "label": "研究型申请截止",
+        "date": "2026-12-01",
+        "note": "仅适用于 2027 年 9 月批次，香港时间。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "eduhk-edd-stem-2027",
+    "school": "Education University of Hong Kong",
+    "name": "教育博士（EdD） · STEM 教育方向",
+    "region": "港澳台",
+    "direction": "人工智能与 STEM 教育",
+    "degree": "博士",
+    "requirements": "专业博士，涉及人工智能与教育创新。须持教育相关或与所选方向相关的硕士学位，有四年以上工作经验者优先。校方建议非本地申请者选全日制。",
+    "requirements_url": "https://gs.eduhk.hk/prospective/edd/",
+    "cost": "2027/28 学费每学分 HK$5,600，72 学分全程 HK$403,200，金额暂定。申请费本地 HK$400，非本地 HK$500。",
+    "cost_url": "https://gs.eduhk.hk/prospective/edd/",
+    "is_demo": false,
+    "deadline": "2027-02-15",
+    "deadline_url": "https://gs.eduhk.hk/prospective/edd/admission-process/",
+    "deadline_note": "研究生院 EdD 项目专属截止，适用于 2027 年 9 月入学。",
+    "key_dates": [
+      {
+        "label": "教育博士申请截止",
+        "date": "2027-02-15",
+        "note": "按研究生院的专业博士申请流程提交。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
   }
 ]

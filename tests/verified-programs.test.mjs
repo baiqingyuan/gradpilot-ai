@@ -244,3 +244,23 @@ test('Lingnan keeps the spring and fall figures, conditional fees, and research 
  assert.deepEqual(phd.key_dates.map(d=>d.date),['2026-12-01','2027-01-15','2027-04-30','2027-08-31']);
  assert.match(phd.key_dates[0].note,/12:00.*23:59/);
 });
+
+test('EdUHK retains program-specific dates and limits of the general timetable',()=>{
+ const rows=programs.filter(p=>p.school==='Education University of Hong Kong');
+ assert.equal(rows.length,8);
+ const entry=key=>rows.find(p=>p.id==='eduhk-'+key+'-2027');
+ const language=entry('ai-language-learning');
+ assert.equal(language.deadline,'2027-01-04');
+ assert.match(language.deadline_note,/本地及非本地同日/);
+ assert.match(language.cost,/HK\$250,000.*暂定/);
+ const ai=entry('ai-edtech-emi');
+ assert.match(ai.cost,/HK\$230,500/);
+ assert.match(ai.deadline_note,/校方授课型主轮参考/);
+ assert.equal(ai.key_dates.find(x=>x.label.includes('非本地生')).date,'2027-05-10');
+ for(const degree of ['mphil','phd']){
+  const p=entry(degree);
+  assert.equal(p.deadline,'2026-12-01');
+  assert.match(p.cost,/2027\/28 学费待核实.*2026\/27/);
+ }
+ assert.ok(!rows.some(p=>/cyber|cllt|aiiv|ai-edtech-cmi/.test(p.id)));
+});

@@ -65,3 +65,9 @@ test('Lingnan computing programmes and separate entry cohorts reach the public l
  assert.equal(rows.length,12);
  for(const programme of rows)assert.ok(focus(programme),programme.id);
 });
+
+test('EdUHK technical and applied AI programmes reach the public listing',async()=>{
+ const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>p.school==='Education University of Hong Kong');
+ assert.equal(rows.length,8);
+ for(const programme of rows)assert.ok(focus(programme),programme.id);
+});

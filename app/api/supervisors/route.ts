@@ -1,3 +1,4 @@
+import eduhkFaculty from '@/data/eduhk-mit-faculty.json';
 import lingnanSeed from '@/data/lingnan-sds-faculty.json';
 import polyuCompSeed from '@/data/polyu-comp-faculty.json';
 import polyuDsaiSeed from '@/data/polyu-dsai-faculty.json';
@@ -54,7 +55,8 @@ import sduYjy from '@/data/sdu-cs-yjy.json';
 import sduFyjy from '@/data/sdu-cs-fyjy.json';
 export const dynamic='force-dynamic';
 type Snapshot=SourceSnapshot;
-const specs:Record<string,{school:string;department:string;major:string;kind:'supervisor'|'faculty'}>={
+const specs:Record<string,{school:string;department:string;major:string;kind:'supervisor'|'faculty';reviewed?:true}>={
+ 'eduhk-mit-faculty':{school:'Education University of Hong Kong',department:'数学与资讯科技学系',major:'',kind:'faculty',reviewed:true},
  'lingnan-sds-faculty':{school:'Lingnan University',department:'数据科学学院',major:'',kind:'faculty'},
  'polyu-comp-faculty':{school:'Hong Kong Polytechnic University',department:'计算机系',major:'',kind:'faculty'},
  'polyu-dsai-faculty':{school:'Hong Kong Polytechnic University',department:'数据科学及人工智能系',major:'',kind:'faculty'},
@@ -108,13 +110,14 @@ function toRecords(snapshots:Snapshot[]){return snapshots.flatMap(snapshot=>{
  return snapshot.entries.map(x=>({name:x.name,...spec,direction:x.direction,source_group:x.source_group||'',listed_role:x.role,profile_url:x.profile_url,source_url:snapshot.source_url,retrieved_at:snapshot.retrieved_at}));
 })}
 function supervisorResponse(status:'connected'|'partial',snapshots:Snapshot[],rejected:string[],coverageOnly:boolean){
+ const published=[eduhkFaculty,...snapshots];
  const data={
   status,
-  coverage:facultyCoverage(snapshots,seeds,specs,rejected),
+  coverage:facultyCoverage(published,seeds,specs,rejected),
   warningSchools:[...new Set(rejected.map(key=>specs[key]?.school).filter(Boolean))],
  };
  const headers={'Cache-Control':status==='connected'?'public, max-age=300, s-maxage=3600':'no-store'};
- return NextResponse.json(coverageOnly?data:{...data,records:toRecords(snapshots)},{headers});
+ return NextResponse.json(coverageOnly?data:{...data,records:toRecords(published)},{headers});
 }
 export async function GET(request:Request){
  const coverageOnly=new URL(request.url).searchParams.get('view')==='coverage';
