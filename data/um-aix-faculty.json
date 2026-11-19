@@ -1,0 +1,133 @@
+{
+  "source_key": "um-aix-faculty",
+  "source_url": "https://fic.um.edu.mo/aix/acadstaff/",
+  "entries": [
+    {
+      "name": "Chi Man PUN",
+      "role": "教授",
+      "direction": "可信与安全；信息安全与隐私；图像处理；模式识别；机器学习",
+      "profile_url": "https://fic.um.edu.mo/people/cmpun/",
+      "source_group": "教授"
+    },
+    {
+      "name": "Jianbing SHEN",
+      "role": "教授",
+      "direction": "计算机视觉；图像处理；深度学习；自动驾驶；计算医学与数字健康",
+      "profile_url": "https://fic.um.edu.mo/people/jianbingshen/",
+      "source_group": "教授"
+    },
+    {
+      "name": "Fai WONG, Derek",
+      "role": "教授",
+      "direction": "自然语言处理；机器翻译；机器学习",
+      "profile_url": "https://fic.um.edu.mo/people/derekfw/",
+      "source_group": "教授"
+    },
+    {
+      "name": "Jiantao ZHOU",
+      "role": "教授",
+      "direction": "信息安全与隐私；大数据与数据分析；信号处理与空间感知",
+      "profile_url": "https://fic.um.edu.mo/people/jtzhou/",
+      "source_group": "教授"
+    },
+    {
+      "name": "Yicong ZHOU",
+      "role": "教授",
+      "direction": "计算机视觉；图像处理；模式识别",
+      "profile_url": "https://fic.um.edu.mo/people/yicongzhou/",
+      "source_group": "教授"
+    },
+    {
+      "name": "Long CHEN",
+      "role": "副教授",
+      "direction": "图像处理；机器学习；AI for Science",
+      "profile_url": "https://fic.um.edu.mo/people/longchen/",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Chi Man VONG, Matthew",
+      "role": "副教授",
+      "direction": "自动驾驶；信号处理与空间感知",
+      "profile_url": "https://fic.um.edu.mo/people/cmvong/",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Yibo Bob ZHANG",
+      "role": "副教授",
+      "direction": "图像处理；模式识别；计算医学与数字健康",
+      "profile_url": "https://fic.um.edu.mo/people/bobzhang/",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Hou Pong CHAN, Ken",
+      "role": "助理教授",
+      "direction": "大语言模型；检索增强生成；智能体；可信与安全；自然语言处理",
+      "profile_url": "https://fic.um.edu.mo/people/hpchan/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Gaojie JIN",
+      "role": "助理教授",
+      "direction": "生成式人工智能；可信与安全；统计学习",
+      "profile_url": "https://fic.um.edu.mo/people/gaojiejin/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Shu KONG",
+      "role": "助理教授",
+      "direction": "计算机视觉；机器学习",
+      "profile_url": "https://fic.um.edu.mo/people/skong/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Zhenning LI",
+      "role": "助理教授",
+      "direction": "自动驾驶",
+      "profile_url": "https://feg.um.edu.mo/people/zhenningli/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Dian WANG",
+      "role": "助理教授",
+      "direction": "机器人学习与具身智能",
+      "profile_url": "https://fic.um.edu.mo/people/dianwang/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Peng WANG",
+      "role": "助理教授",
+      "direction": "机器学习；优化",
+      "profile_url": "https://fic.um.edu.mo/people/pengw/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Ye WANG, Kanye",
+      "role": "助理教授",
+      "direction": "信息安全与隐私；分布式系统与算法；区块链；人机交互",
+      "profile_url": "https://fic.um.edu.mo/people/wangye/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Huanle XU",
+      "role": "助理教授",
+      "direction": "分布式系统与算法；大数据与数据分析；机器学习",
+      "profile_url": "https://fic.um.edu.mo/people/huanlexu/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Liming ZHANG",
+      "role": "助理教授",
+      "direction": "计算机视觉；图像处理；教育技术；信号处理与空间感知",
+      "profile_url": "https://fic.um.edu.mo/people/lmzhang/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Zhedong ZHENG",
+      "role": "助理教授",
+      "direction": "生成式人工智能；计算机视觉；统计学习；信号处理与空间感知",
+      "profile_url": "https://fic.um.edu.mo/people/zhedongzheng/",
+      "source_group": "助理教授"
+    }
+  ],
+  "retrieved_at": "2026-11-19T14:02:19.785076+00:00"
+}

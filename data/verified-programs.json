@@ -3545,5 +3545,673 @@
       "全日制",
       "非全日制"
     ]
+  },
+  {
+    "id": "um-msc-cs-2027",
+    "school": "University of Macau",
+    "name": "计算机科学理学硕士",
+    "region": "港澳台",
+    "direction": "计算机科学与软件系统",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSCICCOS，正常修读 三学年，英文授课。涵盖软件与计算机系统设计。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。开设主校区夜间班及横琴办学点与主校区合办班，班别由学院在录取时通知。",
+    "requirements_url": "https://fic.um.edu.mo/programmes/msc_computer_science/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。 首轮日程在研究生院和学院页存在差异，详见时间节点。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "信息学院页第一阶段截止",
+        "date": "2026-10-23",
+        "note": "学院总览所列日期；内地硕士章程第一期日期不同。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-ai-2027",
+    "school": "University of Macau",
+    "name": "人工智能理学硕士",
+    "region": "港澳台",
+    "direction": "人工智能与机器学习",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSICAI，正常修读 两学年，英文授课。结合计算机科学和数学训练。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。开设主校区夜间班及横琴办学点与主校区合办班，班别由学院在录取时通知。",
+    "requirements_url": "https://fic.um.edu.mo/programmes/msc_artificial_intelligence/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。 首轮日程在研究生院和学院页存在差异，详见时间节点。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "信息学院页第一阶段截止",
+        "date": "2026-10-23",
+        "note": "学院总览所列日期；内地硕士章程第一期日期不同。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-fintech-2027",
+    "school": "University of Macau",
+    "name": "金融科技理学硕士",
+    "region": "港澳台",
+    "direction": "金融科技与数据科学",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSICFNT，正常修读 两学年，英文授课。涵盖金融科技、人工智能和定量分析。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。",
+    "requirements_url": "https://fic.um.edu.mo/programmes/msc_financial_technology/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。 首轮日程在研究生院和学院页存在差异，详见时间节点。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "信息学院页第一阶段截止",
+        "date": "2026-10-23",
+        "note": "学院总览所列日期；内地硕士章程第一期日期不同。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-iot-2027",
+    "school": "University of Macau",
+    "name": "物联网理学硕士",
+    "region": "港澳台",
+    "direction": "物联网与通信网络技术",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSICIOT，正常修读 两学年，英文授课。涵盖物联网架构、联网设备和通信网络。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。开设主校区夜间班及横琴办学点与主校区合办班，班别由学院在录取时通知。",
+    "requirements_url": "https://fic.um.edu.mo/programmes/msc_iot/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。 首轮日程在研究生院和学院页存在差异，详见时间节点。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "信息学院页第一阶段截止",
+        "date": "2026-10-23",
+        "note": "学院总览所列日期；内地硕士章程第一期日期不同。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-robotics-2027",
+    "school": "University of Macau",
+    "name": "机器人与自主系统理学硕士",
+    "region": "港澳台",
+    "direction": "机器人与自主系统",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSICRAS，正常修读 两学年，英文授课。包括机器人与自主系统课程及项目报告。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。开设主校区夜间班及横琴办学点与主校区合办班，班别由学院在录取时通知。",
+    "requirements_url": "https://fic.um.edu.mo/programmes/msc_ras/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。 首轮日程在研究生院和学院页存在差异，详见时间节点。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "信息学院页第一阶段截止",
+        "date": "2026-10-23",
+        "note": "学院总览所列日期；内地硕士章程第一期日期不同。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-ai-education-2027",
+    "school": "University of Macau",
+    "name": "人工智能与教育理学硕士",
+    "region": "港澳台",
+    "direction": "人工智能与教育科技",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSEDAIE，正常修读 两学年，中／英文授课。教育学院项目。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。",
+    "requirements_url": "https://fed.um.edu.mo/degree-programmes/master-of-science-in-artificial-intelligence-and-education-programme/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-ece-2027",
+    "school": "University of Macau",
+    "name": "电机及电脑工程理学硕士",
+    "region": "港澳台",
+    "direction": "计算机工程与嵌入式系统",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSEGECT，正常修读 两学年，英文授课。工学院项目，具体专业课程请核对官网。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。开设主校区夜间班及横琴办学点与主校区合办班，班别由学院在录取时通知。",
+    "requirements_url": "https://feg.um.edu.mo/ece/msc-programme-ece/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-business-analytics-2027",
+    "school": "University of Macau",
+    "name": "商业分析理学硕士",
+    "region": "港澳台",
+    "direction": "数据科学与商业分析",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSBBAS，正常修读 两学年，英文授课。包括商业数据分析和机器学习应用。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。开设主校区夜间班及横琴办学点与主校区合办班，班别由学院在录取时通知。",
+    "requirements_url": "https://fba.um.edu.mo/pgraduate/mscba/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-ds-ai-2027",
+    "school": "University of Macau",
+    "name": "数据科学理学硕士 · 人工智能应用",
+    "region": "港澳台",
+    "direction": "数据科学与人工智能应用",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSABDTSAIS，正常修读 两学年，英文／中文授课。数据科学下的独立申请方向。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。",
+    "requirements_url": "https://iaibs.um.edu.mo/cds-master-programme/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。 首轮日程在研究生院和学院页存在差异，详见时间节点。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "信息学院页第一阶段截止",
+        "date": "2026-10-23",
+        "note": "学院总览所列日期；内地硕士章程第一期日期不同。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-ds-marketing-2027",
+    "school": "University of Macau",
+    "name": "数据科学理学硕士 · 市场营销分析",
+    "region": "港澳台",
+    "direction": "数据科学与市场营销分析",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSABDTSMKA，正常修读 两学年，英文／中文授课。数据科学下的独立申请方向。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。开设主校区夜间班及横琴办学点与主校区合办班，班别由学院在录取时通知。",
+    "requirements_url": "https://iaibs.um.edu.mo/cds-master-programme/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-ds-fintech-2027",
+    "school": "University of Macau",
+    "name": "数据科学理学硕士 · 金融科技",
+    "region": "港澳台",
+    "direction": "数据科学与金融科技",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSABDTSFIT，正常修读 两学年，英文／中文授课。数据科学下的独立申请方向。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。开设主校区夜间班及横琴办学点与主校区合办班，班别由学院在录取时通知。",
+    "requirements_url": "https://iaibs.um.edu.mo/cds-master-programme/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-ds-governance-2027",
+    "school": "University of Macau",
+    "name": "数据科学理学硕士 · 数据战略与合规管理",
+    "region": "港澳台",
+    "direction": "数据科学与数据战略与合规管理",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSABDTSDSC，正常修读 两学年，英文／中文授课。数据科学下的独立申请方向。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。",
+    "requirements_url": "https://iaibs.um.edu.mo/cds-master-programme/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-ds-precision-medicine-2027",
+    "school": "University of Macau",
+    "name": "数据科学理学硕士 · 精准医学",
+    "region": "港澳台",
+    "direction": "数据科学与精准医学",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSABDTSPMD，正常修读 两学年，英文／中文授课。数据科学下的独立申请方向。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。",
+    "requirements_url": "https://iaibs.um.edu.mo/cds-master-programme/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-ds-linguistics-2027",
+    "school": "University of Macau",
+    "name": "数据科学理学硕士 · 计算语言学",
+    "region": "港澳台",
+    "direction": "数据科学与计算语言学",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSABDTSCPG，正常修读 两学年，英文／中文授课。数据科学下的独立申请方向。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。",
+    "requirements_url": "https://iaibs.um.edu.mo/cds-master-programme/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-ds-learning-2027",
+    "school": "University of Macau",
+    "name": "数据科学理学硕士 · 教学分析",
+    "region": "港澳台",
+    "direction": "数据科学与教学分析",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSABDTSATL，正常修读 两学年，英文／中文授课。数据科学下的独立申请方向。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。",
+    "requirements_url": "https://iaibs.um.edu.mo/cds-master-programme/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-msc-ds-public-sector-2027",
+    "school": "University of Macau",
+    "name": "数据科学理学硕士 · 智慧政务",
+    "region": "港澳台",
+    "direction": "数据科学与智慧政务",
+    "degree": "硕士",
+    "requirements": "内地申请代码 MSABDTSSGO，正常修读 两学年，英文／中文授课。数据科学下的独立申请方向。内地申请一般须持认可学士或同等学历，毕业均分达到澳大所列 C+ 门槛；按项目规定提交语言证明。",
+    "requirements_url": "https://iaibs.um.edu.mo/cds-master-programme/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。 内地普通申请报名费 MOP 250 或 HKD 250。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+    "deadline_note": "以内地普通申请第二期为准。",
+    "key_dates": [
+      {
+        "label": "内地推免申请截止",
+        "date": "2026-10-15",
+        "note": "推免是单独渠道，须由本科院校确认推免资格。"
+      },
+      {
+        "label": "内地普通申请第一期截止",
+        "date": "2026-12-03",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      },
+      {
+        "label": "内地普通申请第二期截止",
+        "date": "2027-04-30",
+        "note": "依据研究生院面向内地申请人的 2027/28 硕士章程。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-phd-cs-first-2027",
+    "school": "University of Macau",
+    "name": "计算机科学博士 · 第一学期入学",
+    "region": "港澳台",
+    "direction": "计算机科学与人工智能",
+    "degree": "博士",
+    "requirements": "研究型项目。一般入学要求按研究生院的普通入学、直博或转读资格区分。2027/28 第一学期资料列明论文语言为英语。校本部或横琴办学点的安排以录取通知为准。研究生院当期 PDF 提供计算机科学潜在导师名录。",
+    "requirements_url": "https://fic.um.edu.mo/programmes/phd_computer_science/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/",
+    "deadline_note": "第一学期的最后一批截止日期。",
+    "key_dates": [
+      {
+        "label": "第一学期第一批截止",
+        "date": "2026-10-23",
+        "note": "适用于 2027/28 年度第一学期。"
+      },
+      {
+        "label": "澳大博士奖学金／教学研究助理申请期截止",
+        "date": "2027-01-08",
+        "note": "独立的资助申请期，资格与安排请查研究生院。"
+      },
+      {
+        "label": "第一学期第二批截止",
+        "date": "2027-04-30",
+        "note": "以校方博士申请时间表为准。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年第一学期",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "um-phd-cs-second-2027",
+    "school": "University of Macau",
+    "name": "计算机科学博士 · 第二学期入学",
+    "region": "港澳台",
+    "direction": "计算机科学与人工智能",
+    "degree": "博士",
+    "requirements": "研究型项目。一般入学要求按研究生院的普通入学、直博或转读资格区分。2027/28 第一学期资料列明论文语言为英语。校本部或横琴办学点的安排以录取通知为准。具体研究方向及可选导师须按第二学期安排复核。",
+    "requirements_url": "https://fic.um.edu.mo/programmes/phd_computer_science/",
+    "cost": "2027/28 学费待公布。澳大研究生院费用页已列该年度栏目，待校方更新。",
+    "cost_url": "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+    "is_demo": false,
+    "deadline": "2027-07-30",
+    "deadline_url": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/",
+    "deadline_note": "第二学期的最后一批截止日期。",
+    "key_dates": [
+      {
+        "label": "第二学期第三批截止",
+        "date": "2027-07-30",
+        "note": "申请期自 2027 年 5 月 4 日开始。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 学年第二学期",
+    "source_kind": "official_checked"
   }
 ]

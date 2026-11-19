@@ -1,6 +1,9 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ {school:'University of Macau',title:'澳门大学 · 计算机科学系',url:'https://fic.um.edu.mo/csc/acadstaff/',checked:'2026-11-19',scope:'收录教师名录的职称分组及个人研究兴趣关键词，含官网列出的荣休教师。'},
+ {school:'University of Macau',title:'澳门大学 · 人工智能系',url:'https://fic.um.edu.mo/aix/acadstaff/',checked:'2026-11-19',scope:'收录教师名录的职称分组及个人研究兴趣关键词，部分与计算机科学系交叉。'},
+ {school:'University of Macau',title:'澳门大学 · 计算机科学博士潜在导师',url:'https://grs.um.edu.mo/wp-content/uploads/PhD_admission_requirements__specializations_2728.pdf#page=7',checked:'2026-11-19',scope:'来自研究生院 2027/28 第一学期表第 7 页，研究主题补充自可匹配的院系名录。'},
  {school:'Education University of Hong Kong',title:'香港教育大学 · 数学与资讯科技学系',url:'https://www.eduhk.hk/mit/en/people/',checked:'2026-11-19',scope:'收录官网系主任、副系主任、教授及讲师等栏目，研究方向来自院系或学校公布的个人资料。'},
  {school:'Lingnan University',title:'岭南大学 · 数据科学学院教师名录',url:'https://www.ln.edu.hk/sds/the-school-management-board/people',checked:'2026-11-19',scope:'收录学院管理、杰出教授和学术人员栏目；部分研究方向来自研究生院公布的个人研究兴趣。'},
  {school:'Hong Kong Baptist University',title:'香港浸会大学 · 学者平台计算机系目录',url:'https://scholars.hkbu.edu.hk/en/organisations/department-of-computer-science/persons/',checked:'2026-11-19',scope:'提供官网入口。自动请求未获有效目录；站内部分个人资料由人工核验。招生须向院系确认。'},

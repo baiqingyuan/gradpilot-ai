@@ -74,7 +74,18 @@ test('manual review evidence links to the programme sources and names its field 
  for(const r of reviews){
   const p=programs.find(p=>p.id===r.program_id);assert.ok(p);assert.ok(r.checked_fields.length&&r.summary&&r.source_urls.length);
   assert.ok(Number.isFinite(Date.parse(r.reviewed_at)));assert.ok(Date.parse(r.reviewed_at)<=Date.parse(p.verified_at));
-  for(const url of r.source_urls){assert.equal(new URL(url).protocol,'https:');assert.ok([p.deadline_url,p.cost_url,p.requirements_url].includes(url));}
+  const primarySources=[p.deadline_url,p.cost_url,p.requirements_url];
+  const supportingSources=new Set(p.school==='University of Macau'?[
+   'https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/',
+   'https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/',
+   'https://fic.um.edu.mo/programmes/pg_admission/',
+   'https://grs.um.edu.mo/wp-content/uploads/PhD_admission_requirements__specializations_2728.pdf',
+  ]:[]);
+  assert.ok(r.source_urls.some(url=>primarySources.includes(url)));
+  for(const url of r.source_urls){
+   assert.equal(new URL(url).protocol,'https:');
+   assert.ok(primarySources.includes(url)||supportingSources.has(url));
+  }
  }
  const cmu=programs.find(p=>p.id==='cmu-mscs-fall2027');
  assert.match(cmu.requirements,/2026年11月18日15:00 EST/);assert.match(cmu.requirements,/GRE 为强烈建议/);
@@ -263,4 +274,21 @@ test('EdUHK retains program-specific dates and limits of the general timetable',
   assert.match(p.cost,/2027\/28 学费待核实.*2026\/27/);
  }
  assert.ok(!rows.some(p=>/cyber|cllt|aiiv|ai-edtech-cmi/.test(p.id)));
+});
+
+test('University of Macau uses current mainland application windows, programmes and published fee status',()=>{
+ const rows=programs.filter(p=>p.school==='University of Macau');
+ assert.equal(rows.length,18);
+ assert.equal(rows.filter(p=>p.id.startsWith('um-msc-ds-')).length,8);
+ const entry=id=>rows.find(p=>p.id===id);
+ const cs=entry('um-msc-cs-2027');
+ assert.match(cs.requirements,/MSCICCOS.*三学年.*横琴/);
+ assert.equal(cs.deadline,'2027-04-30');
+ assert.equal(cs.key_dates.find(x=>x.label.includes('第一阶段')).date,'2026-10-23');
+ assert.equal(cs.key_dates.find(x=>x.label.includes('第一期')).date,'2026-12-03');
+ for(const p of rows)assert.match(p.cost,/2027\/28 学费待公布/);
+ assert.match(cs.cost,/MOP 250 或 HKD 250/);
+ assert.equal(entry('um-phd-cs-first-2027').deadline,'2027-04-30');
+ assert.equal(entry('um-phd-cs-second-2027').deadline,'2027-07-30');
+ assert.match(entry('um-phd-cs-second-2027').requirements,/按第二学期安排复核/);
 });

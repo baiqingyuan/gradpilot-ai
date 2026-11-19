@@ -1035,5 +1035,332 @@
       "https://gs.eduhk.hk/prospective/edd/admission-process/",
       "https://gs.eduhk.hk/prospective/edd/"
     ]
+  },
+  {
+    "program_id": "um-msc-cs-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "对照研究生院和信息学院日期，记录首轮表述差异。信息学院页列第一阶段于 2026-10-23 截止；研究生院内地章程列第一期于 2026-12-03 截止，两处末轮均为 2027-04-30。请向学院确认分批审理安排。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://fic.um.edu.mo/programmes/msc_computer_science/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/",
+      "https://fic.um.edu.mo/programmes/pg_admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-ai-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "对照研究生院和信息学院日期，记录首轮表述差异。信息学院页列第一阶段于 2026-10-23 截止；研究生院内地章程列第一期于 2026-12-03 截止，两处末轮均为 2027-04-30。请向学院确认分批审理安排。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://fic.um.edu.mo/programmes/msc_artificial_intelligence/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/",
+      "https://fic.um.edu.mo/programmes/pg_admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-fintech-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "对照研究生院和信息学院日期，记录首轮表述差异。信息学院页列第一阶段于 2026-10-23 截止；研究生院内地章程列第一期于 2026-12-03 截止，两处末轮均为 2027-04-30。请向学院确认分批审理安排。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://fic.um.edu.mo/programmes/msc_financial_technology/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/",
+      "https://fic.um.edu.mo/programmes/pg_admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-iot-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "对照研究生院和信息学院日期，记录首轮表述差异。信息学院页列第一阶段于 2026-10-23 截止；研究生院内地章程列第一期于 2026-12-03 截止，两处末轮均为 2027-04-30。请向学院确认分批审理安排。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://fic.um.edu.mo/programmes/msc_iot/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/",
+      "https://fic.um.edu.mo/programmes/pg_admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-robotics-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "对照研究生院和信息学院日期，记录首轮表述差异。信息学院页列第一阶段于 2026-10-23 截止；研究生院内地章程列第一期于 2026-12-03 截止，两处末轮均为 2027-04-30。请向学院确认分批审理安排。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://fic.um.edu.mo/programmes/msc_ras/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/",
+      "https://fic.um.edu.mo/programmes/pg_admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-ai-education-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "核对 2027/28 年度及对应申请批次。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://fed.um.edu.mo/degree-programmes/master-of-science-in-artificial-intelligence-and-education-programme/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-ece-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "核对 2027/28 年度及对应申请批次。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://feg.um.edu.mo/ece/msc-programme-ece/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-business-analytics-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "核对 2027/28 年度及对应申请批次。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://fba.um.edu.mo/pgraduate/mscba/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-ds-ai-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "对照研究生院和信息学院日期，记录首轮表述差异。信息学院页列第一阶段于 2026-10-23 截止；研究生院内地章程列第一期于 2026-12-03 截止，两处末轮均为 2027-04-30。请向学院确认分批审理安排。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://iaibs.um.edu.mo/cds-master-programme/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/",
+      "https://fic.um.edu.mo/programmes/pg_admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-ds-marketing-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "核对 2027/28 年度及对应申请批次。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://iaibs.um.edu.mo/cds-master-programme/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-ds-fintech-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "核对 2027/28 年度及对应申请批次。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://iaibs.um.edu.mo/cds-master-programme/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-ds-governance-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "核对 2027/28 年度及对应申请批次。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://iaibs.um.edu.mo/cds-master-programme/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-ds-precision-medicine-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "核对 2027/28 年度及对应申请批次。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://iaibs.um.edu.mo/cds-master-programme/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-ds-linguistics-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "核对 2027/28 年度及对应申请批次。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://iaibs.um.edu.mo/cds-master-programme/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-ds-learning-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "核对 2027/28 年度及对应申请批次。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://iaibs.um.edu.mo/cds-master-programme/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/"
+    ]
+  },
+  {
+    "program_id": "um-msc-ds-public-sector-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "核对 2027/28 年度及对应申请批次。",
+    "source_urls": [
+      "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-27_28.pdf",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://iaibs.um.edu.mo/cds-master-programme/",
+      "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/",
+      "https://grs.um.edu.mo/index.php/prospective-students/recommended-direct-admission/"
+    ]
+  },
+  {
+    "program_id": "um-phd-cs-first-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "核对 2027/28 年度及对应申请批次。",
+    "source_urls": [
+      "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://fic.um.edu.mo/programmes/phd_computer_science/",
+      "https://grs.um.edu.mo/wp-content/uploads/PhD_admission_requirements__specializations_2728.pdf"
+    ]
+  },
+  {
+    "program_id": "um-phd-cs-second-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "招生批次",
+      "申请截止及适用对象",
+      "学费公布状态",
+      "项目与申请条件"
+    ],
+    "summary": "核对 2027/28 年度及对应申请批次。",
+    "source_urls": [
+      "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/",
+      "https://grs.um.edu.mo/index.php/current-students/tuition-fee/",
+      "https://fic.um.edu.mo/programmes/phd_computer_science/"
+    ]
   }
 ]

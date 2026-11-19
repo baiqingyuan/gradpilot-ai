@@ -71,3 +71,9 @@ test('EdUHK technical and applied AI programmes reach the public listing',async(
  assert.equal(rows.length,8);
  for(const programme of rows)assert.ok(focus(programme),programme.id);
 });
+
+test('University of Macau computing programmes and data science specializations pass the listing filter',async()=>{
+ const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>p.school==='University of Macau');
+ assert.equal(rows.length,18);
+ for(const programme of rows)assert.ok(focus(programme),programme.id);
+});

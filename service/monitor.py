@@ -166,7 +166,28 @@ EDUHK_TITLES = {
  'eduhk-cllt': 'Master of Science in Computational Linguistics and Language Technology [MSc(CLLT)]',
  'eduhk-aiiv': 'Master of Science in Artificial Intelligence Innovation and Venture [MSc(AIIV)]',
 }
-SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES, **EDUHK_TITLES}
+UM_GRS = 'https://grs.um.edu.mo/index.php/'
+UM_ADMISSION_SOURCES = (
+ ('um-master', '澳门大学硕士申请与目录', UM_GRS+'prospective-students/master-postgraduate-certificate-diploma-programmes/'),
+ ('um-mainland-master', '澳门大学内地硕士申请章程入口', UM_GRS+'prospective-students/master-postgraduate-certificate-diploma-programmes/mainland-china-students/'),
+ ('um-doctoral', '澳门大学博士申请与目录', UM_GRS+'prospective-students/doctoral-degrees-programmes/'),
+ ('um-fees', '澳门大学研究生学费发布页', UM_GRS+'current-students/tuition-fee/'),
+ ('um-fic-admission', '澳门大学信息学院研究生招生', 'https://fic.um.edu.mo/programmes/pg_admission/'),
+ ('um-rda', '澳门大学内地推免', UM_GRS+'prospective-students/recommended-direct-admission/'),
+)
+UM_TITLES = {
+ 'um-master': "Master's Degree & Postgraduate Certificate/Diploma Programmes - UM GRS",
+ 'um-mainland-master': 'Chinese Mainland Students - UM GRS',
+ 'um-doctoral': 'PhD and Other Doctoral Degree Programmes - UM GRS',
+ 'um-fees': 'Tuition Fee - UM GRS',
+ 'um-fic-admission': 'Admission Details for Master’s and Ph.D. Degree Programmes – Faculty of Information Science and Computing | University of Macau',
+ 'um-rda': 'Recommended Direct Admission - UM GRS',
+}
+UM_LARGER_PAGES = frozenset(key for key, _, url in UM_ADMISSION_SOURCES if url.startswith(UM_GRS))
+SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES, **EDUHK_TITLES, **UM_TITLES}
+
+def um_sources(day):
+ return (UM_ADMISSION_SOURCES[day.toordinal()%len(UM_ADMISSION_SOURCES)],)
 
 def eduhk_sources(day):
  return (EDUHK_ADMISSION_SOURCES[day.toordinal()%len(EDUHK_ADMISSION_SOURCES)],)
@@ -270,13 +291,15 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None
    if not allowed(url): status,digest,detail='blocked',None,'robots.txt 不允许访问或不可验证'
    else:
-    body=fetch(url);digest=source_digest(source_key,body);status=classify(digest,previous);detail=None
+    # The GRS site includes its mobile navigation and inline styles in each page (~2 MB).
+    body=fetch(url,3*MAX_BYTES) if source_key in UM_LARGER_PAGES else fetch(url)
+    digest=source_digest(source_key,body);status=classify(digest,previous);detail=None
     if os.environ.get('ENABLE_SOURCE_DISCOVERY') == 'true' and not body.startswith(b'%PDF-'):
      candidates=extract_candidates(source_key,name,url,body)
      if candidates:

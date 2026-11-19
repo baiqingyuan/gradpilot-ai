@@ -1,0 +1,294 @@
+{
+  "source_key": "um-csc-faculty",
+  "source_url": "https://fic.um.edu.mo/csc/acadstaff/",
+  "entries": [
+    {
+      "name": "Cheng-Zhong XU",
+      "role": "讲座教授",
+      "direction": "云计算；分布式系统与算法；区块链；大数据与数据分析；自动驾驶",
+      "profile_url": "https://fic.um.edu.mo/people/czxu/",
+      "source_group": "讲座教授"
+    },
+    {
+      "name": "Xiao-Chuan CAI",
+      "role": "讲座教授",
+      "direction": "科学计算",
+      "profile_url": "https://fic.um.edu.mo/people/xccai/",
+      "source_group": "讲座教授"
+    },
+    {
+      "name": "Christian MONTAG",
+      "role": "杰出教授",
+      "direction": "计算医学与数字健康",
+      "profile_url": "https://ccbs.iaibs.um.edu.mo/professor/prof-christian-montag/",
+      "source_group": "杰出教授"
+    },
+    {
+      "name": "Jerome YEN",
+      "role": "杰出教授",
+      "direction": "区块链；金融科技",
+      "profile_url": "https://fic.um.edu.mo/people/jeromeyen/",
+      "source_group": "杰出教授"
+    },
+    {
+      "name": "Xiaobo ZHOU",
+      "role": "杰出教授",
+      "direction": "云计算；机器学习；高性能计算",
+      "profile_url": "https://fic.um.edu.mo/people/waynexzhou/",
+      "source_group": "杰出教授"
+    },
+    {
+      "name": "Yanjie FU",
+      "role": "教授",
+      "direction": "数据挖掘",
+      "profile_url": "https://fic.um.edu.mo/people/yanjiefu/",
+      "source_group": "教授"
+    },
+    {
+      "name": "Zhiguo GONG",
+      "role": "教授",
+      "direction": "数据挖掘；数据库；信息检索；机器学习",
+      "profile_url": "https://fic.um.edu.mo/people/fstzgg/",
+      "source_group": "教授"
+    },
+    {
+      "name": "Chi Man PUN",
+      "role": "教授",
+      "direction": "可信与安全；信息安全与隐私；图像处理；模式识别；机器学习",
+      "profile_url": "https://fic.um.edu.mo/people/cmpun/",
+      "source_group": "教授"
+    },
+    {
+      "name": "Fai WONG, Derek",
+      "role": "教授",
+      "direction": "自然语言处理；机器翻译；机器学习",
+      "profile_url": "https://fic.um.edu.mo/people/derekfw/",
+      "source_group": "教授"
+    },
+    {
+      "name": "Yuan WU",
+      "role": "教授",
+      "direction": "物联网；通信与网络",
+      "profile_url": "https://fic.um.edu.mo/people/yuanwu/",
+      "source_group": "教授"
+    },
+    {
+      "name": "Yicong ZHOU",
+      "role": "教授",
+      "direction": "计算机视觉；图像处理；模式识别",
+      "profile_url": "https://fic.um.edu.mo/people/yicongzhou/",
+      "source_group": "教授"
+    },
+    {
+      "name": "Long CHEN",
+      "role": "副教授",
+      "direction": "图像处理；机器学习；AI for Science",
+      "profile_url": "https://fic.um.edu.mo/people/longchen/",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Simon FONG James",
+      "role": "副教授",
+      "direction": "信息安全与隐私；数据挖掘；通信与网络；信息系统",
+      "profile_url": "https://fic.um.edu.mo/people/ccfong/",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Ruiyang GE",
+      "role": "副教授",
+      "direction": "认知与脑成像研究",
+      "profile_url": "https://ccbs.iaibs.um.edu.mo/professor/prof-ruiyang-ge/",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Guohao LAN",
+      "role": "副教授",
+      "direction": "可信与安全；边缘智能",
+      "profile_url": "https://fic.um.edu.mo/people/guohaolan/",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Yain Whar SI, Lawrence",
+      "role": "副教授",
+      "direction": "金融科技；大数据与数据分析；可视化",
+      "profile_url": "https://fic.um.edu.mo/people/fstasp/",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Michiel SPAPÉ",
+      "role": "副教授",
+      "direction": "人机交互；认知与脑成像研究",
+      "profile_url": "https://ccbs.iaibs.um.edu.mo/professor/prof-michiel-spape/",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Leong Hou U, Ryan",
+      "role": "副教授",
+      "direction": "数据挖掘；数据库；信息检索；优化",
+      "profile_url": "https://fic.um.edu.mo/people/ryanlhu/",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Chi Man VONG, Matthew",
+      "role": "副教授",
+      "direction": "自动驾驶；信号处理与空间感知",
+      "profile_url": "https://fic.um.edu.mo/people/cmvong/",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Xiaowei WU",
+      "role": "副教授",
+      "direction": "数据挖掘；理论计算机与算法",
+      "profile_url": "https://fic.um.edu.mo/people/xiaoweiwu/",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Dingqi YANG",
+      "role": "副教授",
+      "direction": "大数据与数据分析",
+      "profile_url": "https://fic.um.edu.mo/people/dingqiyang/",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Yibo Bob ZHANG",
+      "role": "副教授",
+      "direction": "图像处理；模式识别；计算医学与数字健康",
+      "profile_url": "https://fic.um.edu.mo/people/bobzhang/",
+      "source_group": "副教授"
+    },
+    {
+      "name": "Hou Pong CHAN, Ken",
+      "role": "助理教授",
+      "direction": "大语言模型；检索增强生成；智能体；可信与安全；自然语言处理",
+      "profile_url": "https://fic.um.edu.mo/people/hpchan/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Gaojie JIN",
+      "role": "助理教授",
+      "direction": "生成式人工智能；可信与安全；统计学习",
+      "profile_url": "https://fic.um.edu.mo/people/gaojiejin/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Shu KONG",
+      "role": "助理教授",
+      "direction": "计算机视觉；机器学习",
+      "profile_url": "https://fic.um.edu.mo/people/skong/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Li LI",
+      "role": "助理教授",
+      "direction": "云计算；分布式系统与算法；联邦学习；边缘智能",
+      "profile_url": "https://fic.um.edu.mo/people/llili/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Shutian LUO",
+      "role": "助理教授",
+      "direction": "大语言模型；云计算；优化；高性能计算",
+      "profile_url": "https://fic.um.edu.mo/people/shutianluo/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Meng QU",
+      "role": "助理教授",
+      "direction": "智能体；AI for Science",
+      "profile_url": "https://fic.um.edu.mo/people/mengqu/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Dian WANG",
+      "role": "助理教授",
+      "direction": "机器人学习与具身智能",
+      "profile_url": "https://fic.um.edu.mo/people/dianwang/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Peng WANG",
+      "role": "助理教授",
+      "direction": "机器学习；优化",
+      "profile_url": "https://fic.um.edu.mo/people/pengw/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Pengyang WANG",
+      "role": "助理教授",
+      "direction": "大数据与数据分析；数据挖掘；机器学习",
+      "profile_url": "https://fic.um.edu.mo/people/pywang/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Ye WANG, Kanye",
+      "role": "助理教授",
+      "direction": "信息安全与隐私；分布式系统与算法；区块链；人机交互",
+      "profile_url": "https://fic.um.edu.mo/people/wangye/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Huanle XU",
+      "role": "助理教授",
+      "direction": "分布式系统与算法；大数据与数据分析；机器学习",
+      "profile_url": "https://fic.um.edu.mo/people/huanlexu/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Qiwen XU",
+      "role": "助理教授",
+      "direction": "分布式系统与算法；形式化方法；并发与事务系统；嵌入式与实时系统",
+      "profile_url": "https://fic.um.edu.mo/people/qwxu/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Liming ZHANG",
+      "role": "助理教授",
+      "direction": "计算机视觉；图像处理；教育技术；信号处理与空间感知",
+      "profile_url": "https://fic.um.edu.mo/people/lmzhang/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Zhedong ZHENG",
+      "role": "助理教授",
+      "direction": "生成式人工智能；计算机视觉；统计学习；信号处理与空间感知",
+      "profile_url": "https://fic.um.edu.mo/people/zhedongzheng/",
+      "source_group": "助理教授"
+    },
+    {
+      "name": "Miguel GOMES DA COSTA Junior",
+      "role": "高级导师",
+      "direction": "教育技术；信息系统",
+      "profile_url": "https://fic.um.edu.mo/people/mcosta/",
+      "source_group": "高级导师"
+    },
+    {
+      "name": "Teng LAM",
+      "role": "高级导师",
+      "direction": "人机交互；可视化；计算机图形学",
+      "profile_url": "https://fic.um.edu.mo/people/tlam/",
+      "source_group": "高级导师"
+    },
+    {
+      "name": "Kam Hou VAT",
+      "role": "高级导师",
+      "direction": "教育技术",
+      "profile_url": "https://fic.um.edu.mo/people/fstkhv/",
+      "source_group": "高级导师"
+    },
+    {
+      "name": "Yuan Yan TANG",
+      "role": "荣休讲座教授",
+      "direction": "信息安全与隐私；模式识别",
+      "profile_url": "https://fic.um.edu.mo/people/yytang/",
+      "source_group": "荣休讲座教授"
+    },
+    {
+      "name": "Enhua WU",
+      "role": "荣休教授",
+      "direction": "可视化；计算机图形学；虚拟现实",
+      "profile_url": "https://fic.um.edu.mo/people/ehwu/",
+      "source_group": "荣休教授"
+    }
+  ],
+  "retrieved_at": "2026-11-19T14:02:13.554221+00:00"
+}
