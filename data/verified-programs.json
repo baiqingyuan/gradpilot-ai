@@ -2585,5 +2585,286 @@
         "note": "此日期对应院系 2027 年 9 月入学。"
       }
     ]
+  },
+  {
+    "id": "hkbu-daai-2027",
+    "school": "Hong Kong Baptist University",
+    "name": "数据分析和人工智能理学硕士",
+    "region": "港澳台",
+    "direction": "数据科学与人工智能",
+    "degree": "硕士",
+    "requirements": "科学、工程、信息技术或相关领域本科。录取及英语条件按项目官网核对。",
+    "requirements_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-data-analytics-and-artificial-intelligence",
+    "cost": "2027/28 全程学费 本地生 HK$260,000；非本地生 HK$300,000。",
+    "cost_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+    "is_demo": false,
+    "deadline": "2027-02-01",
+    "deadline_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+    "deadline_note": "教务处总表列本地与非本地同日",
+    "key_dates": [
+      {
+        "label": "本地申请截止",
+        "date": "2027-02-01",
+        "note": "教务处 2027/28 招生总表"
+      },
+      {
+        "label": "非本地申请截止",
+        "date": "2027-02-01",
+        "note": "教务处 2027/28 招生总表"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "hkbu-aidm-2027",
+    "school": "Hong Kong Baptist University",
+    "name": "人工智能与数码媒体理学硕士",
+    "region": "港澳台",
+    "direction": "人工智能与数字媒体",
+    "degree": "硕士",
+    "requirements": "须持有认可机构授予的荣誉学士学位。项目将人工智能、数据分析和传媒结合。",
+    "requirements_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-ai-and-digital-media",
+    "cost": "2027/28 全程学费 HK$180,000。",
+    "cost_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+    "is_demo": false,
+    "deadline": "2027-06-07",
+    "deadline_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+    "deadline_note": "非本地申请截止，本地日期见时间节点",
+    "key_dates": [
+      {
+        "label": "本地申请截止",
+        "date": "2027-07-23",
+        "note": "教务处 2027/28 招生总表"
+      },
+      {
+        "label": "非本地申请截止",
+        "date": "2027-06-07",
+        "note": "教务处 2027/28 招生总表"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "hkbu-aib-2027",
+    "school": "Hong Kong Baptist University",
+    "name": "人工智能及商业理学硕士",
+    "region": "港澳台",
+    "direction": "应用人工智能",
+    "degree": "硕士",
+    "requirements": "接受不同学科的学士。非 STEM 申请人需提供量化课程证明，并证明具有 IT、信息系统或商业相关基础。",
+    "requirements_url": "https://mscaib.hkbu.edu.hk/Admission/Admission-Requirement.html",
+    "cost": "2027/28 全程学费 HK$360,000。",
+    "cost_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+    "is_demo": false,
+    "deadline": "2027-06-07",
+    "deadline_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+    "deadline_note": "非本地申请截止，本地日期见时间节点",
+    "key_dates": [
+      {
+        "label": "本地申请截止",
+        "date": "2027-07-23",
+        "note": "教务处 2027/28 招生总表"
+      },
+      {
+        "label": "非本地申请截止",
+        "date": "2027-06-07",
+        "note": "教务处 2027/28 招生总表"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "hkbu-dabe-2027",
+    "school": "Hong Kong Baptist University",
+    "name": "数据分析及商业经济学理学硕士",
+    "region": "港澳台",
+    "direction": "数据科学与商业经济学",
+    "degree": "硕士",
+    "requirements": "须持认可的学士学位或同等资格，并有符合要求的成绩。",
+    "requirements_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-data-analytics-and-business-economics",
+    "cost": "2027/28 全程学费 本地生 HK$260,000；非本地生 HK$318,000。",
+    "cost_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+    "is_demo": false,
+    "deadline": "2026-12-14",
+    "deadline_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+    "deadline_note": "教务处总表列本地与非本地同日",
+    "key_dates": [
+      {
+        "label": "本地申请截止",
+        "date": "2026-12-14",
+        "note": "教务处 2027/28 招生总表"
+      },
+      {
+        "label": "非本地申请截止",
+        "date": "2026-12-14",
+        "note": "教务处 2027/28 招生总表"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "hkbu-fintech-2027",
+    "school": "Hong Kong Baptist University",
+    "name": "金融科技及金融分析理学硕士",
+    "region": "港澳台",
+    "direction": "金融科技与机器学习",
+    "degree": "硕士",
+    "requirements": "认可的学士学位或同等专业资格，须符合项目英语要求。课程涉及金融计算与数据分析。",
+    "requirements_url": "https://mscfinance-fintech.hkbu.edu.hk/programme-summary.html",
+    "cost": "2027/28 全程学费 HK$335,000。",
+    "cost_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+    "is_demo": false,
+    "deadline": "2027-02-28",
+    "deadline_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+    "deadline_note": "教务处总表及申请系统列 2 月 28 日。项目简介另列较晚日期，须向学校确认。",
+    "key_dates": [
+      {
+        "label": "本地申请截止",
+        "date": "2027-02-28",
+        "note": "教务处 2027/28 招生总表"
+      },
+      {
+        "label": "非本地申请截止",
+        "date": "2027-02-28",
+        "note": "教务处 2027/28 招生总表"
+      },
+      {
+        "label": "项目简介另列非本地日期",
+        "date": "2027-06-07",
+        "note": "与教务处总表及申请系统日期不同，请向学校确认。"
+      },
+      {
+        "label": "项目简介另列本地日期",
+        "date": "2027-07-30",
+        "note": "与教务处总表及申请系统日期不同，请向学校确认。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "hkbu-orbs-2027",
+    "school": "Hong Kong Baptist University",
+    "name": "运筹学及商业统计理学硕士",
+    "region": "港澳台",
+    "direction": "数据科学与统计建模",
+    "degree": "硕士",
+    "requirements": "通常接受数学、统计、计算机科学、物理、工程等学士或同等资格。",
+    "requirements_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-operational-research-and-business-statistics",
+    "cost": "2027/28 全程学费 HK$230,000。",
+    "cost_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+    "is_demo": false,
+    "deadline": "2027-06-07",
+    "deadline_url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+    "deadline_note": "非本地申请截止，本地日期见时间节点",
+    "key_dates": [
+      {
+        "label": "本地申请截止",
+        "date": "2027-07-30",
+        "note": "教务处 2027/28 招生总表"
+      },
+      {
+        "label": "非本地申请截止",
+        "date": "2027-06-07",
+        "note": "教务处 2027/28 招生总表"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "hkbu-cs-mphil-2027",
+    "school": "Hong Kong Baptist University",
+    "name": "计算机科学研究型硕士（MPhil）",
+    "region": "港澳台",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "按研究生院和院系的学术、英语及研究计划要求提交申请。",
+    "requirements_url": "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-master-of-philosophy-department-of-computer-science",
+    "cost": "2027/28 每学年：UGC／RGC 资助全日制 HK$49,500；自资全日制 HK$99,000；非全日制 HK$49,500。",
+    "cost_url": "https://gs.hkbu.edu.hk/sc/fees-scholarships-and-financial-aid",
+    "is_demo": false,
+    "deadline": "2027-04-15",
+    "deadline_url": "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-master-of-philosophy-department-of-computer-science",
+    "deadline_note": "常规通道补录轮，名额以学校为准。",
+    "key_dates": [
+      {
+        "label": "常规轮截止",
+        "date": "2026-12-01",
+        "note": "常规研究型项目申请。"
+      },
+      {
+        "label": "补录轮截止",
+        "date": "2027-04-15",
+        "note": "按剩余名额考虑；奖学金通道日期另行核对。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 研究型入学",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "hkbu-cs-phd-2027",
+    "school": "Hong Kong Baptist University",
+    "name": "计算机科学博士（PhD）",
+    "region": "港澳台",
+    "direction": "计算机科学",
+    "degree": "博士",
+    "requirements": "按研究生院和院系的学术、英语及研究计划要求提交申请。HKPFS 另有独立程序。",
+    "requirements_url": "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-master-of-philosophy-department-of-computer-science",
+    "cost": "2027/28 每学年：UGC／RGC 资助全日制 HK$49,500；自资全日制 HK$99,000；非全日制 HK$49,500。",
+    "cost_url": "https://gs.hkbu.edu.hk/sc/fees-scholarships-and-financial-aid",
+    "is_demo": false,
+    "deadline": "2027-04-15",
+    "deadline_url": "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-master-of-philosophy-department-of-computer-science",
+    "deadline_note": "常规通道补录轮，名额以学校为准。HKPFS 另行申请，补录轮日期不适用。",
+    "key_dates": [
+      {
+        "label": "常规轮截止",
+        "date": "2026-12-01",
+        "note": "常规研究型项目申请。"
+      },
+      {
+        "label": "补录轮截止",
+        "date": "2027-04-15",
+        "note": "按剩余名额考虑；奖学金通道日期另行核对。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 研究型入学",
+    "source_kind": "official_checked"
   }
 ]

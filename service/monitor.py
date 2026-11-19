@@ -14,8 +14,10 @@ from html import unescape
 from urllib import error, parse, request, robotparser
 try:
  from service.discovery import extract_candidates
+ from service.hkbu_admissions import OFFER_URL as HKBU_OFFER_URL, parse_offers
 except ModuleNotFoundError:
  from discovery import extract_candidates
+ from hkbu_admissions import OFFER_URL as HKBU_OFFER_URL, parse_offers
 
 USER_AGENT = 'GradPilotMonitor/1.0 (+https://github.com/baiqingyuan/gradpilot-ai)'
 # Fixed official HTTPS URLs; no database-provided URLs or redirects are followed.
@@ -116,8 +118,21 @@ POLYU_TITLES = {
 def polyu_sources(day):
  return (POLYU_ADMISSION_SOURCES[day.toordinal()%len(POLYU_ADMISSION_SOURCES)],)
 
+HKBU_ADMISSION_SOURCES = (
+ ('hkbu-tpg-offers', '港浸会六个授课型计算机相关项目', HKBU_OFFER_URL),
+ ('hkbu-rpg-comp', '港浸会计算机科学研究型项目', 'https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-master-of-philosophy-department-of-computer-science'),
+ ('hkbu-rpg-fees', '港浸会研究型学费', 'https://gs.hkbu.edu.hk/sc/fees-scholarships-and-financial-aid'),
+)
+HKBU_TITLES = {
+ 'hkbu-rpg-comp': 'MPhil / PhD in Computer Science | HKBU Graduate School',
+ 'hkbu-rpg-fees': 'RPg Programmes  Fees, Scholarships & Financial Aid| HKBU Graduate School',
+}
+
+def hkbu_sources(day):
+ return (HKBU_ADMISSION_SOURCES[day.toordinal()%len(HKBU_ADMISSION_SOURCES)],)
+
 def validate_source_page(key,body):
- expected=CITYU_TITLES.get(key) or POLYU_TITLES.get(key)
+ expected=CITYU_TITLES.get(key) or POLYU_TITLES.get(key) or HKBU_TITLES.get(key)
  if expected is None:return
  title=re.search(rb'<title[^>]*>\s*(.*?)\s*</title>',body,re.I|re.S)
  if not title or unescape(title.group(1).decode("utf-8", errors="replace"))!=expected:
@@ -167,6 +182,12 @@ def content_hash(body):
  # Normalize whitespace only; dynamic page changes may still create false positives.
  return hashlib.sha256(body if body.startswith(b'%PDF-') else re.sub(rb'\s+',b' ',body).strip()).hexdigest()
 
+def source_digest(key,body):
+ if key=='hkbu-tpg-offers':
+  return content_hash(json.dumps(parse_offers(body),sort_keys=True).encode())
+ validate_source_page(key,body)
+ return content_hash(body)
+
 def classify(digest, previous):
  if previous is None:return 'baseline'
  return 'unchanged' if digest==previous else 'changed'
@@ -203,13 +224,13 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None
    if not allowed(url): status,digest,detail='blocked',None,'robots.txt 不允许访问或不可验证'
    else:
-    body=fetch(url);validate_source_page(source_key,body);digest=content_hash(body);status=classify(digest,previous);detail=None
+    body=fetch(url);digest=source_digest(source_key,body);status=classify(digest,previous);detail=None
     if os.environ.get('ENABLE_SOURCE_DISCOVERY') == 'true' and not body.startswith(b'%PDF-'):
      candidates=extract_candidates(source_key,name,url,body)
      if candidates:

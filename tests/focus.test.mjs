@@ -53,3 +53,9 @@ test('PolyU computing programmes, including blockchain and metaverse, reach the 
  assert.equal(rows.length,12);
  for(const programme of rows)assert.ok(focus(programme),programme.id);
 });
+
+test('HKBU programmes in the computing-related scope reach the public listing',async()=>{
+ const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>p.school==='Hong Kong Baptist University');
+ assert.equal(rows.length,8);
+ for(const programme of rows)assert.ok(focus(programme),programme.id);
+});

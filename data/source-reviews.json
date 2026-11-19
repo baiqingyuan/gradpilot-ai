@@ -604,5 +604,125 @@
       "https://www.polyu.edu.hk/study/pg/research-postgraduate/tuition-fee-and-registration-fee-rpg",
       "https://www.polyu.edu.hk/dsai/study/rpg/phd-and-mphil-in-data-science-and-artificial-intelligence/"
     ]
+  },
+  {
+    "program_id": "hkbu-daai-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "2027/28 入学学年",
+      "申请轮次或本地与非本地日期",
+      "费用与适用类别",
+      "背景要求"
+    ],
+    "summary": "核对官网适用条件和收费单位。",
+    "source_urls": [
+      "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+      "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-data-analytics-and-artificial-intelligence"
+    ]
+  },
+  {
+    "program_id": "hkbu-aidm-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "2027/28 入学学年",
+      "申请轮次或本地与非本地日期",
+      "费用与适用类别",
+      "背景要求"
+    ],
+    "summary": "核对官网适用条件和收费单位。",
+    "source_urls": [
+      "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+      "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-ai-and-digital-media"
+    ]
+  },
+  {
+    "program_id": "hkbu-aib-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "2027/28 入学学年",
+      "申请轮次或本地与非本地日期",
+      "费用与适用类别",
+      "背景要求"
+    ],
+    "summary": "核对官网适用条件和收费单位。",
+    "source_urls": [
+      "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+      "https://mscaib.hkbu.edu.hk/Admission/Admission-Requirement.html"
+    ]
+  },
+  {
+    "program_id": "hkbu-dabe-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "2027/28 入学学年",
+      "申请轮次或本地与非本地日期",
+      "费用与适用类别",
+      "背景要求"
+    ],
+    "summary": "核对官网适用条件和收费单位。",
+    "source_urls": [
+      "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+      "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-data-analytics-and-business-economics"
+    ]
+  },
+  {
+    "program_id": "hkbu-fintech-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "2027/28 入学学年",
+      "申请轮次或本地与非本地日期",
+      "费用与适用类别",
+      "背景要求"
+    ],
+    "summary": "教务处总表和申请系统的日期早于项目简介所列日期，保留不同口径供核对。",
+    "source_urls": [
+      "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+      "https://mscfinance-fintech.hkbu.edu.hk/programme-summary.html"
+    ]
+  },
+  {
+    "program_id": "hkbu-orbs-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "2027/28 入学学年",
+      "申请轮次或本地与非本地日期",
+      "费用与适用类别",
+      "背景要求"
+    ],
+    "summary": "核对官网适用条件和收费单位。",
+    "source_urls": [
+      "https://ar.hkbu.edu.hk/tpg-admissions/programmes-on-offer-2027-28-intake",
+      "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-operational-research-and-business-statistics"
+    ]
+  },
+  {
+    "program_id": "hkbu-cs-mphil-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "2027/28 入学学年",
+      "申请轮次或本地与非本地日期",
+      "费用与适用类别",
+      "背景要求"
+    ],
+    "summary": "核对官网适用条件和收费单位。",
+    "source_urls": [
+      "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-master-of-philosophy-department-of-computer-science",
+      "https://gs.hkbu.edu.hk/sc/fees-scholarships-and-financial-aid"
+    ]
+  },
+  {
+    "program_id": "hkbu-cs-phd-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "2027/28 入学学年",
+      "申请轮次或本地与非本地日期",
+      "费用与适用类别",
+      "背景要求"
+    ],
+    "summary": "核对官网适用条件和收费单位。",
+    "source_urls": [
+      "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-master-of-philosophy-department-of-computer-science",
+      "https://gs.hkbu.edu.hk/sc/fees-scholarships-and-financial-aid"
+    ]
   }
 ]

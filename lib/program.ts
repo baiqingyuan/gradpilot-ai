@@ -36,6 +36,7 @@ export function deadlineMayHavePassed(deadline:string|null|undefined,now=Date.no
  return Number.isFinite(at)&&new Date(at).toISOString().slice(0,10)===deadline&&now>=at+48*60*60*1000;
 }
 const schoolChineseAliases:Record<string,string>={
+ 'Hong Kong Baptist University':'香港浸会大学 香港浸會大學 港浸会 浸会 HKBU',
  'Hong Kong Polytechnic University':'香港理工大学 香港理工大學 港理工 理大 PolyU HKPU',
  'City University of Hong Kong':'香港城市大学 香港城市大學 港城大 城大 CityUHK CityU',
  'Chinese University of Hong Kong':'香港中文大学 港中文 中大 CUHK',
@@ -89,6 +90,7 @@ export function verificationMayBeStale(verifiedAt:string|null|undefined,now=Date
 }
 /** Only vetted school names are mapped; unlisted schools stay explicitly unlabelled. */
 const schoolCountries:Record<string,string>={
+ 'Hong Kong Baptist University':'中国香港',
  'Hong Kong Polytechnic University':'中国香港',
  'City University of Hong Kong':'中国香港',
  'Chinese University of Hong Kong':'中国香港',

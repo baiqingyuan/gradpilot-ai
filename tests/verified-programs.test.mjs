@@ -209,3 +209,18 @@ test('PolyU separates application deadlines and fees by research or taught intak
   assert.match(p.cost,/无助学金 HK\$99,000.*有助学金或非全日制 HK\$49,500/);
  }
 });
+
+test('HKBU honours separate applicant deadlines and surfaces the finance date conflict',()=>{
+ const entries=programs.filter(p=>p.school==='Hong Kong Baptist University');
+ assert.equal(entries.length,8);
+ const aidm=entries.find(p=>p.id==='hkbu-aidm-2027');
+ assert.equal(aidm.deadline,'2027-06-07');
+ assert.ok(aidm.key_dates.some(d=>d.label==='本地申请截止'&&d.date==='2027-07-23'));
+ const finance=entries.find(p=>p.id==='hkbu-fintech-2027');
+ assert.equal(finance.deadline,'2027-02-28');
+ assert.match(finance.deadline_note,/项目简介另列较晚日期/);
+ assert.ok(finance.key_dates.some(d=>d.label==='项目简介另列非本地日期'&&d.date==='2027-06-07'));
+ const phd=entries.find(p=>p.id==='hkbu-cs-phd-2027');
+ assert.equal(phd.deadline,'2027-04-15');
+ assert.match(phd.cost,/资助全日制 HK\$49,500；自资全日制 HK\$99,000；非全日制 HK\$49,500/);
+});
