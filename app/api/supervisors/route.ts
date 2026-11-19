@@ -1,3 +1,5 @@
+import mustFaculty from '@/data/must-cse-faculty.json';
+import mustSupervisors from '@/data/must-cse-supervisors.json';
 import umCscSeed from '@/data/um-csc-faculty.json';
 import umAiSeed from '@/data/um-aix-faculty.json';
 import umPhdSupervisors from '@/data/um-cs-phd-supervisors.json';
@@ -59,6 +61,8 @@ import sduFyjy from '@/data/sdu-cs-fyjy.json';
 export const dynamic='force-dynamic';
 type Snapshot=SourceSnapshot;
 const specs:Record<string,{school:string;department:string;major:string;kind:'supervisor'|'faculty';reviewed?:true}>={
+ 'must-cse-faculty':{school:'Macau University of Science and Technology',department:'计算机科学与工程学院',major:'',kind:'faculty'},
+ 'must-cse-supervisors':{school:'Macau University of Science and Technology',department:'计算机科学与工程学院 · 学位导师',major:'',kind:'supervisor'},
  'um-csc-faculty':{school:'University of Macau',department:'信息学院 · 计算机科学系',major:'',kind:'faculty'},
  'um-aix-faculty':{school:'University of Macau',department:'信息学院 · 人工智能系',major:'',kind:'faculty'},
  'um-cs-phd-supervisors':{school:'University of Macau',department:'信息学院 · 计算机科学博士',major:'计算机科学',kind:'supervisor',reviewed:true},
@@ -110,7 +114,7 @@ const specs:Record<string,{school:string;department:string;major:string;kind:'su
  'cambridge-cs-faculty':{school:'University of Cambridge',department:'Department of Computer Science and Technology',major:'',kind:'faculty'},
 };
 const reviewedSeeds=[eduhkFaculty,umPhdSupervisors];
-const seeds=[umCscSeed,umAiSeed,lingnanSeed,polyuCompSeed,polyuDsaiSeed,cityCsSeed,cityDsSeed,cuhkSeed,hkuCsSeed,hkuAiSeed,hkustSeed,sustechSeed,npu1515Seed,npu1519Seed,npu1523Seed,npu1527Seed,npu1685Seed,npu1533Seed,bitDoctorSeed,bitMasterSeed,csuSeed,xjtuSeed,whuSeed,dlutSeed,seuSeed,jluSeed,xmuJs,xmuFjs,xmuZljs,sduJs,sduFjs,sduZljs,sduYjy,sduFyjy,hustSeed,nankaiAssociateSeed,nankaiSeed,ecnuSeed,hit0Seed,hit1Seed,hit2Seed,hit3Seed,hit4Seed,shuSeed,scuSeed,ustcSeed,ustcAssociateSeed,njuSeed,njuAssociateSeed,oxfordSeed,buaaSeed,cambridgeSeed];
+const seeds=[mustFaculty,mustSupervisors,umCscSeed,umAiSeed,lingnanSeed,polyuCompSeed,polyuDsaiSeed,cityCsSeed,cityDsSeed,cuhkSeed,hkuCsSeed,hkuAiSeed,hkustSeed,sustechSeed,npu1515Seed,npu1519Seed,npu1523Seed,npu1527Seed,npu1685Seed,npu1533Seed,bitDoctorSeed,bitMasterSeed,csuSeed,xjtuSeed,whuSeed,dlutSeed,seuSeed,jluSeed,xmuJs,xmuFjs,xmuZljs,sduJs,sduFjs,sduZljs,sduYjy,sduFyjy,hustSeed,nankaiAssociateSeed,nankaiSeed,ecnuSeed,hit0Seed,hit1Seed,hit2Seed,hit3Seed,hit4Seed,shuSeed,scuSeed,ustcSeed,ustcAssociateSeed,njuSeed,njuAssociateSeed,oxfordSeed,buaaSeed,cambridgeSeed];
 const expectedSources:Record<string,string>={...Object.fromEntries(seeds.map(s=>[s.source_key,s.source_url])),'pku-cs-supervisors':'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm'};
 function toRecords(snapshots:Snapshot[]){return snapshots.flatMap(snapshot=>{
  const spec=specs[snapshot.source_key];if(!spec||!Array.isArray(snapshot.entries))return [];

@@ -4213,5 +4213,453 @@
     "verified_at": "2026-11-19",
     "intake": "2027/28 学年第二学期",
     "source_kind": "official_checked"
+  },
+  {
+    "id": "must-msc-it-2027",
+    "school": "Macau University of Science and Technology",
+    "name": "理学硕士（资讯科技）",
+    "region": "港澳台",
+    "direction": "计算机与资讯系统、通讯工程",
+    "degree": "硕士",
+    "requirements": "正常修读两年。中文／英文授课。须修读资讯科技或相关专业，提交英语能力证明。官网列明色盲者不可报读。",
+    "requirements_url": "https://fie.must.edu.mo/id-1439/program/view/id-210.html?locale=zh_CN",
+    "cost": "2027/28 首年学费为澳门居民 MOP 73,000，非澳门居民 HKD 125,500。后续学年以财务处收费为准。",
+    "cost_url": "https://www.must.edu.mo/file/id-13699.html?locale=zh_CN",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_url": "https://sgs.must.edu.mo/news.pg/article/view/id-43448.html?locale=zh_CN",
+    "deadline_note": "秋季普通申请第二轮，截止日北京时间 18:00；可能满额提前关闭。",
+    "key_dates": [
+      {
+        "label": "内地推免硕士截止",
+        "date": "2026-10-15",
+        "note": "推免渠道单独申请，须已获本科院校推免资格，并满足该渠道的成绩、材料及课程要求。"
+      },
+      {
+        "label": "秋季普通申请首轮截止",
+        "date": "2026-11-16",
+        "note": "研究生院第一轮公告。"
+      },
+      {
+        "label": "秋季普通申请第二轮截止",
+        "date": "2027-03-31",
+        "note": "北京时间 18:00。滚动审核，项目满额可提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "directions": [
+      {
+        "name": "计算机与资讯系统"
+      },
+      {
+        "name": "通讯工程"
+      }
+    ]
+  },
+  {
+    "id": "must-msc-math-data-2027",
+    "school": "Macau University of Science and Technology",
+    "name": "应用数学与数据科学硕士",
+    "region": "港澳台",
+    "direction": "数据科学与计算数学",
+    "degree": "硕士",
+    "requirements": "正常修读两年。中文／英文授课。接受数学、物理、计算机、工程、统计、经济、生物、医学或相关专业，须提交英语能力证明。",
+    "requirements_url": "https://fie.must.edu.mo/id-1439/program/view/id-215.html?locale=zh_CN",
+    "cost": "2027/28 首年学费为澳门居民 MOP 73,000，非澳门居民 HKD 125,500。后续学年以财务处收费为准。",
+    "cost_url": "https://www.must.edu.mo/file/id-13699.html?locale=zh_CN",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_url": "https://sgs.must.edu.mo/news.pg/article/view/id-43448.html?locale=zh_CN",
+    "deadline_note": "秋季普通申请第二轮，截止日北京时间 18:00；可能满额提前关闭。",
+    "key_dates": [
+      {
+        "label": "内地推免硕士截止",
+        "date": "2026-10-15",
+        "note": "推免渠道单独申请，须已获本科院校推免资格，并满足该渠道的成绩、材料及课程要求。"
+      },
+      {
+        "label": "秋季普通申请首轮截止",
+        "date": "2026-11-16",
+        "note": "研究生院第一轮公告。"
+      },
+      {
+        "label": "秋季普通申请第二轮截止",
+        "date": "2027-03-31",
+        "note": "北京时间 18:00。滚动审核，项目满额可提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "must-msc-intelligent-tech-2027",
+    "school": "Macau University of Science and Technology",
+    "name": "智能技术硕士",
+    "region": "港澳台",
+    "direction": "人工智能与智能技术",
+    "degree": "硕士",
+    "requirements": "正常修读两年。中文／英文授课。接受计算机、数学、统计、控制、机械与其他相关理工专业学士，须提交英语能力证明。",
+    "requirements_url": "https://fie.must.edu.mo/id-1439/program/view/id-218.html?locale=zh_CN",
+    "cost": "2027/28 首年学费为澳门居民 MOP 73,000，非澳门居民 HKD 120,000。后续学年以财务处收费为准。",
+    "cost_url": "https://www.must.edu.mo/file/id-13699.html?locale=zh_CN",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_url": "https://sgs.must.edu.mo/news.pg/article/view/id-43448.html?locale=zh_CN",
+    "deadline_note": "秋季普通申请第二轮，截止日北京时间 18:00；可能满额提前关闭。",
+    "key_dates": [
+      {
+        "label": "内地推免硕士截止",
+        "date": "2026-10-15",
+        "note": "推免渠道单独申请，须已获本科院校推免资格，并满足该渠道的成绩、材料及课程要求。"
+      },
+      {
+        "label": "秋季普通申请首轮截止",
+        "date": "2026-11-16",
+        "note": "研究生院第一轮公告。"
+      },
+      {
+        "label": "秋季普通申请第二轮截止",
+        "date": "2027-03-31",
+        "note": "北京时间 18:00。滚动审核，项目满额可提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "must-msc-ai-2027",
+    "school": "Macau University of Science and Technology",
+    "name": "人工智能硕士",
+    "region": "港澳台",
+    "direction": "人工智能与大模型",
+    "degree": "硕士",
+    "requirements": "正常修读两年。英文授课。课程涉及深度学习与大模型。具有数学、物理、计算机、工程、统计、经济、生物、医学或相关专业学士学位，须提交英语能力证明。",
+    "requirements_url": "https://sgs.must.edu.mo/masters/faculty/view/388.html?locale=zh_CN",
+    "cost": "2027/28 首年学费为澳门居民 MOP 77,000，非澳门居民 HKD 125,500。后续学年以财务处收费为准。",
+    "cost_url": "https://www.must.edu.mo/file/id-13699.html?locale=zh_CN",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_url": "https://sgs.must.edu.mo/news.pg/article/view/id-43448.html?locale=zh_CN",
+    "deadline_note": "秋季普通申请第二轮，截止日北京时间 18:00；可能满额提前关闭。",
+    "key_dates": [
+      {
+        "label": "内地推免硕士截止",
+        "date": "2026-10-15",
+        "note": "推免渠道单独申请，须已获本科院校推免资格，并满足该渠道的成绩、材料及课程要求。"
+      },
+      {
+        "label": "秋季普通申请首轮截止",
+        "date": "2026-11-16",
+        "note": "研究生院第一轮公告。"
+      },
+      {
+        "label": "秋季普通申请第二轮截止",
+        "date": "2027-03-31",
+        "note": "北京时间 18:00。滚动审核，项目满额可提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "must-msc-fintech-2027",
+    "school": "Macau University of Science and Technology",
+    "name": "金融科技硕士",
+    "region": "港澳台",
+    "direction": "金融科技与人工智能应用",
+    "degree": "硕士",
+    "requirements": "正常修读两年。中文／英文授课。接受各专业申请，金融或资讯技术背景优先。课程包括机器学习与金融科技应用。",
+    "requirements_url": "https://sgs.must.edu.mo/masters/faculty/view/380.html?locale=zh_CN",
+    "cost": "2027/28 首年学费为澳门居民 MOP 73,000，非澳门居民 HKD 127,500。后续学年以财务处收费为准。",
+    "cost_url": "https://www.must.edu.mo/file/id-13699.html?locale=zh_CN",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_url": "https://sgs.must.edu.mo/news.pg/article/view/id-43448.html?locale=zh_CN",
+    "deadline_note": "秋季普通申请第二轮，截止日北京时间 18:00；可能满额提前关闭。",
+    "key_dates": [
+      {
+        "label": "内地推免硕士截止",
+        "date": "2026-10-15",
+        "note": "推免渠道单独申请，须已获本科院校推免资格，并满足该渠道的成绩、材料及课程要求。"
+      },
+      {
+        "label": "秋季普通申请首轮截止",
+        "date": "2026-11-16",
+        "note": "研究生院第一轮公告。"
+      },
+      {
+        "label": "秋季普通申请第二轮截止",
+        "date": "2027-03-31",
+        "note": "北京时间 18:00。滚动审核，项目满额可提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "must-msc-spatial-data-2027",
+    "school": "Macau University of Science and Technology",
+    "name": "空间大数据分析学硕士",
+    "region": "港澳台",
+    "direction": "空间大数据与遥感数据处理",
+    "degree": "硕士",
+    "requirements": "正常修读两年。中文／英文授课。接受计算机、大数据、地球科学、遥感、数学、物理、天文学及相关理工专业。",
+    "requirements_url": "https://ssi-sklp.must.edu.mo/curriculum-admission/program/view/id-298.html",
+    "cost": "2027/28 首年学费为澳门居民 MOP 73,000，非澳门居民 HKD 120,000。后续学年以财务处收费为准。",
+    "cost_url": "https://www.must.edu.mo/file/id-13699.html?locale=zh_CN",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_url": "https://sgs.must.edu.mo/news.pg/article/view/id-43448.html?locale=zh_CN",
+    "deadline_note": "秋季普通申请第二轮，截止日北京时间 18:00；可能满额提前关闭。",
+    "key_dates": [
+      {
+        "label": "内地推免硕士截止",
+        "date": "2026-10-15",
+        "note": "推免渠道单独申请，须已获本科院校推免资格，并满足该渠道的成绩、材料及课程要求。"
+      },
+      {
+        "label": "秋季普通申请首轮截止",
+        "date": "2026-11-16",
+        "note": "研究生院第一轮公告。"
+      },
+      {
+        "label": "秋季普通申请第二轮截止",
+        "date": "2027-03-31",
+        "note": "北京时间 18:00。滚动审核，项目满额可提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "must-msc-business-analytics-2027",
+    "school": "Macau University of Science and Technology",
+    "name": "商业分析学硕士",
+    "region": "港澳台",
+    "direction": "数据科学与商业分析",
+    "degree": "硕士",
+    "requirements": "正常修读两年。中文／英文授课。接受各专业申请，科目包括数据挖掘和数据仓库。",
+    "requirements_url": "https://msb.must.edu.mo/page/id-3561.html?locale=zh_CN",
+    "cost": "2027/28 首年学费为澳门居民 MOP 67,500，非澳门居民 HKD 125,500。后续学年以财务处收费为准。",
+    "cost_url": "https://www.must.edu.mo/file/id-13699.html?locale=zh_CN",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_url": "https://sgs.must.edu.mo/news.pg/article/view/id-43448.html?locale=zh_CN",
+    "deadline_note": "秋季普通申请第二轮，截止日北京时间 18:00；可能满额提前关闭。",
+    "key_dates": [
+      {
+        "label": "内地推免硕士截止",
+        "date": "2026-10-15",
+        "note": "推免渠道单独申请，须已获本科院校推免资格，并满足该渠道的成绩、材料及课程要求。"
+      },
+      {
+        "label": "秋季普通申请首轮截止",
+        "date": "2026-11-16",
+        "note": "研究生院第一轮公告。"
+      },
+      {
+        "label": "秋季普通申请第二轮截止",
+        "date": "2027-03-31",
+        "note": "北京时间 18:00。滚动审核，项目满额可提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "must-msc-low-altitude-tech-2027",
+    "school": "Macau University of Science and Technology",
+    "name": "低空经济与技术理学硕士",
+    "region": "港澳台",
+    "direction": "人工智能与自主无人系统",
+    "degree": "硕士",
+    "requirements": "正常修读两年。英文授课。包括人工智能与自主无人系统、智能感知、决策规划等课程内容。具有数学、物理、计算机、工程、统计、经济、生物、医学或相关专业学士学位，须提交英语能力证明。",
+    "requirements_url": "https://fie.must.edu.mo/id-1439/program/view/id-327.html?locale=zh_CN",
+    "cost": "2027/28 首年学费为澳门居民 MOP 77,000，非澳门居民 HKD 125,500。后续学年以财务处收费为准。",
+    "cost_url": "https://www.must.edu.mo/file/id-13699.html?locale=zh_CN",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_url": "https://sgs.must.edu.mo/news.pg/article/view/id-43448.html?locale=zh_CN",
+    "deadline_note": "秋季普通申请第二轮，截止日北京时间 18:00；可能满额提前关闭。",
+    "key_dates": [
+      {
+        "label": "内地推免硕士截止",
+        "date": "2026-10-15",
+        "note": "推免渠道单独申请，须已获本科院校推免资格，并满足该渠道的成绩、材料及课程要求。"
+      },
+      {
+        "label": "秋季普通申请首轮截止",
+        "date": "2026-11-16",
+        "note": "研究生院第一轮公告。"
+      },
+      {
+        "label": "秋季普通申请第二轮截止",
+        "date": "2027-03-31",
+        "note": "北京时间 18:00。滚动审核，项目满额可提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "must-phd-science-2027",
+    "school": "Macau University of Science and Technology",
+    "name": "理学博士（计算机与电子资讯方向）",
+    "region": "港澳台",
+    "direction": "计算机技术与电子资讯",
+    "degree": "博士",
+    "requirements": "正常修读三年。中文／英文授课。须修读资讯科技或相关专业，提交英语能力证明。官网列明色盲者不可报读。",
+    "requirements_url": "https://fie.must.edu.mo/id-1439/program/view/id-212.html?locale=zh_CN",
+    "cost": "2027/28 首年学费为澳门居民 MOP 80,000，非澳门居民 HKD 116,000。后续学年以财务处收费为准。",
+    "cost_url": "https://www.must.edu.mo/file/id-13699.html?locale=zh_CN",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_url": "https://sgs.must.edu.mo/news.pg/article/view/id-43448.html?locale=zh_CN",
+    "deadline_note": "秋季普通申请第二轮，截止日北京时间 18:00；可能满额提前关闭。",
+    "key_dates": [
+      {
+        "label": "内地推免本科直博截止",
+        "date": "2026-10-15",
+        "note": "推免渠道单独申请，须已获本科院校推免资格，并满足该渠道的成绩、材料及课程要求。"
+      },
+      {
+        "label": "秋季普通申请首轮截止",
+        "date": "2026-11-16",
+        "note": "研究生院第一轮公告。"
+      },
+      {
+        "label": "秋季普通申请第二轮截止",
+        "date": "2027-03-31",
+        "note": "北京时间 18:00。滚动审核，项目满额可提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "directions": [
+      {
+        "name": "计算机技术及其应用"
+      },
+      {
+        "name": "电子资讯科技"
+      }
+    ]
+  },
+  {
+    "id": "must-phd-ai-2027",
+    "school": "Macau University of Science and Technology",
+    "name": "人工智能博士",
+    "region": "港澳台",
+    "direction": "人工智能与机器学习",
+    "degree": "博士",
+    "requirements": "正常修读三年。中文／英文授课。须具计算机科学与技术、软件工程、控制、资讯通信、电子、统计、数学、医学或相关专业背景，并提交英语能力证明。",
+    "requirements_url": "https://fie.must.edu.mo/id-1439/program/view/id-217.html?locale=zh_CN",
+    "cost": "2027/28 首年学费为澳门居民 MOP 80,000，非澳门居民 HKD 122,000。后续学年以财务处收费为准。",
+    "cost_url": "https://www.must.edu.mo/file/id-13699.html?locale=zh_CN",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_url": "https://sgs.must.edu.mo/news.pg/article/view/id-43448.html?locale=zh_CN",
+    "deadline_note": "秋季普通申请第二轮，截止日北京时间 18:00；可能满额提前关闭。",
+    "key_dates": [
+      {
+        "label": "内地推免本科直博截止",
+        "date": "2026-10-15",
+        "note": "推免渠道单独申请，须已获本科院校推免资格，并满足该渠道的成绩、材料及课程要求。"
+      },
+      {
+        "label": "秋季普通申请首轮截止",
+        "date": "2026-11-16",
+        "note": "研究生院第一轮公告。"
+      },
+      {
+        "label": "秋季普通申请第二轮截止",
+        "date": "2027-03-31",
+        "note": "北京时间 18:00。滚动审核，项目满额可提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "must-phd-networks-2027",
+    "school": "Macau University of Science and Technology",
+    "name": "网络与通信博士",
+    "region": "港澳台",
+    "direction": "网络技术与通信工程",
+    "degree": "博士",
+    "requirements": "正常修读三年。中文／英文授课。须具计算机科学与技术、软件工程、控制、资讯通信、电子、统计、数学或相关专业背景，并提交英语能力证明。",
+    "requirements_url": "https://sgs.must.edu.mo/doctoral/faculty/view/373.html?locale=zh_CN",
+    "cost": "2027/28 首年学费为澳门居民 MOP 80,000，非澳门居民 HKD 116,000。后续学年以财务处收费为准。",
+    "cost_url": "https://www.must.edu.mo/file/id-13699.html?locale=zh_CN",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_url": "https://sgs.must.edu.mo/news.pg/article/view/id-43448.html?locale=zh_CN",
+    "deadline_note": "秋季普通申请第二轮，截止日北京时间 18:00；可能满额提前关闭。",
+    "key_dates": [
+      {
+        "label": "内地推免本科直博截止",
+        "date": "2026-10-15",
+        "note": "推免渠道单独申请，须已获本科院校推免资格，并满足该渠道的成绩、材料及课程要求。"
+      },
+      {
+        "label": "秋季普通申请首轮截止",
+        "date": "2026-11-16",
+        "note": "研究生院第一轮公告。"
+      },
+      {
+        "label": "秋季普通申请第二轮截止",
+        "date": "2027-03-31",
+        "note": "北京时间 18:00。滚动审核，项目满额可提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "must-phd-intelligent-systems-2027",
+    "school": "Macau University of Science and Technology",
+    "name": "智能科学与系统博士",
+    "region": "港澳台",
+    "direction": "人工智能与智能系统",
+    "degree": "博士",
+    "requirements": "正常修读三年。中文／英文授课。普通申请须持计算机、数学、统计、控制、机械及相关理工专业硕士学位，并提交英语能力证明。",
+    "requirements_url": "https://fie.must.edu.mo/id-1439/program/view/id-214.html?locale=zh_CN",
+    "cost": "2027/28 首年学费为澳门居民 MOP 80,000，非澳门居民 HKD 122,000。后续学年以财务处收费为准。",
+    "cost_url": "https://www.must.edu.mo/file/id-13699.html?locale=zh_CN",
+    "is_demo": false,
+    "deadline": "2027-03-31",
+    "deadline_url": "https://sgs.must.edu.mo/news.pg/article/view/id-43448.html?locale=zh_CN",
+    "deadline_note": "秋季普通申请第二轮，截止日北京时间 18:00；可能满额提前关闭。",
+    "key_dates": [
+      {
+        "label": "内地推免本科直博截止",
+        "date": "2026-10-15",
+        "note": "推免渠道单独申请，须已获本科院校推免资格，并满足该渠道的成绩、材料及课程要求。"
+      },
+      {
+        "label": "秋季普通申请首轮截止",
+        "date": "2026-11-16",
+        "note": "研究生院第一轮公告。"
+      },
+      {
+        "label": "秋季普通申请第二轮截止",
+        "date": "2027-03-31",
+        "note": "北京时间 18:00。滚动审核，项目满额可提前关闭。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked"
   }
 ]

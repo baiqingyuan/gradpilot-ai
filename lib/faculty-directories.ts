@@ -1,6 +1,9 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ {school:'Macau University of Science and Technology',title:'澳门科技大学 · 教研团队',url:'https://fie.must.edu.mo/person/id-1444.html?locale=zh_CN',checked:'2026-11-19',scope:'覆盖计算机科学与工程学院教研团队，研究方向来自指定教师的官网个人页。'},
+ {school:'Macau University of Science and Technology',title:'澳门科技大学 · 硕士及博士学位导师',url:'https://fie.must.edu.mo/person/id-1447.html?locale=zh_CN',checked:'2026-11-19',scope:'官网星号标注博士指导资格，招生情况须向院系核实。部分研究方向附自同院系个人页。'},
+ {school:'Macau University of Science and Technology',title:'澳门科技大学 · 工程科学系学位导师',url:'https://fie.must.edu.mo/person/id-850.html?locale=zh_CN',checked:'2026-11-19',scope:'官方入口，涵盖智能科学与系统等课程的院系导师。'},
  {school:'University of Macau',title:'澳门大学 · 计算机科学系',url:'https://fic.um.edu.mo/csc/acadstaff/',checked:'2026-11-19',scope:'收录教师名录的职称分组及个人研究兴趣关键词，含官网列出的荣休教师。'},
  {school:'University of Macau',title:'澳门大学 · 人工智能系',url:'https://fic.um.edu.mo/aix/acadstaff/',checked:'2026-11-19',scope:'收录教师名录的职称分组及个人研究兴趣关键词，部分与计算机科学系交叉。'},
  {school:'University of Macau',title:'澳门大学 · 计算机科学博士潜在导师',url:'https://grs.um.edu.mo/wp-content/uploads/PhD_admission_requirements__specializations_2728.pdf#page=7',checked:'2026-11-19',scope:'来自研究生院 2027/28 第一学期表第 7 页，研究主题补充自可匹配的院系名录。'},

@@ -77,3 +77,9 @@ test('University of Macau computing programmes and data science specializations 
  assert.equal(rows.length,18);
  for(const programme of rows)assert.ok(focus(programme),programme.id);
 });
+
+test('MUST computing science, data and intelligent systems reach the public listing',async()=>{
+ const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>p.school==='Macau University of Science and Technology');
+ assert.equal(rows.length,12);
+ for(const programme of rows)assert.ok(focus(programme),programme.id);
+});

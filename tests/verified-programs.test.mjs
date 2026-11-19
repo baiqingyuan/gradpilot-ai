@@ -81,6 +81,18 @@ test('manual review evidence links to the programme sources and names its field 
    'https://fic.um.edu.mo/programmes/pg_admission/',
    'https://grs.um.edu.mo/wp-content/uploads/PhD_admission_requirements__specializations_2728.pdf',
   ]:[]);
+  if(p.school==='Macau University of Science and Technology'){
+   for(const url of [
+    'https://sgs.must.edu.mo/news.pg/article/view/id-42429.html?locale=zh_CN',
+    'https://sgs.must.edu.mo/page/id-3170.html',
+    'https://sgs.must.edu.mo/faculty/masters.html?locale=zh_CN',
+    'https://sgs.must.edu.mo/faculty/doctoral.html?locale=zh_CN',
+    'https://sgs.must.edu.mo/id-3592/file/view/id-12664.pdf?locale=zh_CN',
+    'https://sgs.must.edu.mo/id-3592/file/view/id-12665.pdf?locale=zh_CN',
+    ...['Master','Doctor'].flatMap(degree=>['Macao_residents','Non_Macao_residents'].map(residence=>
+     `https://www.must.edu.mo/images/pdf/${degree}FT_${residence}_cn.pdf`)),
+   ])supportingSources.add(url);
+  }
   assert.ok(r.source_urls.some(url=>primarySources.includes(url)));
   for(const url of r.source_urls){
    assert.equal(new URL(url).protocol,'https:');
@@ -291,4 +303,18 @@ test('University of Macau uses current mainland application windows, programmes 
  assert.equal(entry('um-phd-cs-first-2027').deadline,'2027-04-30');
  assert.equal(entry('um-phd-cs-second-2027').deadline,'2027-07-30');
  assert.match(entry('um-phd-cs-second-2027').requirements,/按第二学期安排复核/);
+});
+
+test('MUST distinguishes first-year tuition by residency and dates by admission channel',()=>{
+ const rows=programs.filter(p=>p.school==='Macau University of Science and Technology');
+ assert.equal(rows.length,12);
+ assert.ok(rows.every(p=>p.deadline==='2027-03-31'&&p.deadline_note.includes('北京时间 18:00')));
+ assert.ok(rows.every(p=>p.key_dates.some(d=>d.date==='2026-10-15'&&/推免/.test(d.label))));
+ assert.ok(rows.every(p=>p.key_dates.some(d=>d.date==='2026-11-16'&&/首轮/.test(d.label))));
+ assert.ok(rows.every(p=>p.cost.includes('首年')&&p.cost.includes('MOP')&&p.cost.includes('HKD')));
+ const ai=rows.find(p=>p.id==='must-msc-ai-2027');
+ assert.match(ai.cost,/MOP 77,000，非澳门居民 HKD 125,500/);
+ const networks=rows.find(p=>p.id==='must-phd-networks-2027');
+ assert.match(networks.cost,/MOP 80,000，非澳门居民 HKD 116,000/);
+ assert.ok(rows.find(p=>p.id==='must-msc-it-2027').directions.some(d=>d.name==='通讯工程'));
 });

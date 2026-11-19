@@ -44,3 +44,13 @@ test('faculty titles and portal supervisor labels stay distinct from verified re
  const [p]=groupSupervisors([base,base,{...base,listed_role:'教授'}]);
  assert.equal(p.fields.length,0);assert.equal(p.listings.length,0);assert.equal(p.listedRoles.length,2);assert.equal(p.listedRoles[0],'教授 / 博士生导师');assert.equal(p.kind,'faculty');
 });
+
+test('verified supervisor rosters keep a listed degree role when research interests are unpublished',()=>{
+ const {groupSupervisors}=moduleFor();
+ const base={name:'测试导师',school:'澳门科技大学',department:'计算机科学与工程学院',major:'',kind:'supervisor',direction:'',
+  listed_role:'官网标注可指导博士及硕士',profile_url:'https://fie.must.edu.mo/person',source_url:'https://fie.must.edu.mo/list',retrieved_at:'2026-11-19'};
+ assert.equal(groupSupervisors([base]).length,0);
+ const [person]=groupSupervisors([{...base,source_group:'官网标注可指导博士及硕士'}]);
+ assert.equal(person.fields.length,0);
+ assert.equal(person.listings[0].role,'官网标注可指导博士及硕士');
+});

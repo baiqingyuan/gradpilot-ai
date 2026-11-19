@@ -184,7 +184,36 @@ UM_TITLES = {
  'um-rda': 'Recommended Direct Admission - UM GRS',
 }
 UM_LARGER_PAGES = frozenset(key for key, _, url in UM_ADMISSION_SOURCES if url.startswith(UM_GRS))
-SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES, **EDUHK_TITLES, **UM_TITLES}
+MUST_SGS = 'https://sgs.must.edu.mo'
+MUST_FINANCE = 'https://www.must.edu.mo'
+MUST_FEE_FILES = {
+ 'must-masters-macao-fees': 'MasterFT_Macao_residents_cn.pdf',
+ 'must-masters-non-macao-fees': 'MasterFT_Non_Macao_residents_cn.pdf',
+ 'must-doctoral-macao-fees': 'DoctorFT_Macao_residents_cn.pdf',
+ 'must-doctoral-non-macao-fees': 'DoctorFT_Non_Macao_residents_cn.pdf',
+}
+MUST_ADMISSION_SOURCES = (
+ ('must-dates', '澳门科技大学招生重要日程', MUST_SGS+'/page/id-3170.html'),
+ ('must-round2', '澳门科技大学 2027/28 秋季第二轮', MUST_SGS+'/news.pg/article/view/id-43448.html?locale=zh_CN'),
+ ('must-masters', '澳门科技大学硕士课程目录', MUST_SGS+'/faculty/masters.html?locale=zh_CN'),
+ ('must-doctoral', '澳门科技大学博士课程目录', MUST_SGS+'/faculty/doctoral.html?locale=zh_CN'),
+ ('must-admission-ways', '澳门科技大学普通及推免入学方式', MUST_SGS+'/page/admission.ways.html?locale=zh_CN'),
+ ('must-fees-index', '澳门科技大学研究生学费入口', MUST_FINANCE+'/file/id-13699.html?locale=zh_CN'),
+ *[(key, '澳门科技大学研究生学费 · '+filename, MUST_FINANCE+'/images/pdf/'+filename)
+   for key, filename in MUST_FEE_FILES.items()],
+)
+MUST_TITLES = {
+ 'must-dates': '研究生院 - 未來學生 - 報名及考試 - 重要日程',
+ 'must-round2': '研究生院 - 更多 - 最新消息 - 拟入读生',
+ 'must-masters': '研究生院 - 未来学生 - 简章及课程 - 硕士课程',
+ 'must-doctoral': '研究生院 - 未来学生 - 简章及课程 - 博士课程',
+ 'must-admission-ways': '研究生院 - 未来学生 - 报名及考试 - 入学方式',
+ 'must-fees-index': '澳门科技大学 - 入读科大 - 学费及其它缴费 - 研究生学费收费',
+}
+SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES, **EDUHK_TITLES, **UM_TITLES, **MUST_TITLES}
+
+def must_sources(day):
+ return (MUST_ADMISSION_SOURCES[day.toordinal()%len(MUST_ADMISSION_SOURCES)],)
 
 def um_sources(day):
  return (UM_ADMISSION_SOURCES[day.toordinal()%len(UM_ADMISSION_SOURCES)],)
@@ -196,6 +225,8 @@ def lingnan_sources(day):
  return (LINGNAN_ADMISSION_SOURCES[day.toordinal()%len(LINGNAN_ADMISSION_SOURCES)],)
 
 def validate_source_page(key,body):
+ if key in MUST_FEE_FILES and (not body.startswith(b'%PDF-') or not body.rstrip().endswith(b'%%EOF')):
+  raise ValueError('missing or truncated MUST tuition PDF')
  expected=SOURCE_TITLES.get(key)
  if expected is None:return
  title=re.search(rb'<title[^>]*>\s*(.*?)\s*</title>',body,re.I|re.S)
@@ -229,15 +260,19 @@ def fetch(url, limit=MAX_BYTES):
   if len(body)>limit: raise ValueError('response too large')
   return body
 
-def allowed(url):
+def allowed(url, rules_cache=None):
  parsed=parse.urlsplit(url)
  robots=f'{parsed.scheme}://{parsed.netloc}/robots.txt'
- try: content=fetch(robots, 200_000).decode('utf-8',errors='replace')
- except error.HTTPError as e:
-  if e.code == 404: return True
-  return False
- except (OSError,ValueError): return False
- parser=robotparser.RobotFileParser();parser.set_url(robots);parser.parse(content.splitlines())
+ if rules_cache is not None and robots in rules_cache:
+  parser=rules_cache[robots]
+ else:
+  try: content=fetch(robots, 200_000).decode('utf-8',errors='replace')
+  except error.HTTPError as e:
+   if e.code!=404:return False
+   content=''
+  except (OSError,ValueError): return False
+  parser=robotparser.RobotFileParser();parser.set_url(robots);parser.parse(content.splitlines())
+  if rules_cache is not None:rules_cache[robots]=parser
  if not parser.can_fetch(USER_AGENT,url):return False
  delay=float(parser.crawl_delay(USER_AGENT) or 0);rate=parser.request_rate(USER_AGENT)
  if rate and rate.requests:delay=max(delay,rate.seconds/rate.requests)
@@ -291,7 +326,7 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None

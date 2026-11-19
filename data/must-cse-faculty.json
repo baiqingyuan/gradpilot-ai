@@ -1,0 +1,434 @@
+{
+  "source_key": "must-cse-faculty",
+  "source_url": "https://fie.must.edu.mo/person/id-1444.html?locale=zh_CN",
+  "retrieved_at": "2026-11-19T14:19:06.266622+00:00",
+  "entries": [
+    {
+      "name": "蔡占川",
+      "role": "院长/教授",
+      "direction": "信息与软件安全；计算机图形学；图像处理；数据科学与分析；科学计算；遥感数据处理；智能信息处理",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-11446.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "李建庆",
+      "role": "助理院長/教授",
+      "direction": "网络安全；机器学习；物联网；光通信与传感；无线网络",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-1909.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "张渡",
+      "role": "特聘讲座教授",
+      "direction": "数据科学与分析；软件工程；知识系统",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-11443.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "万军",
+      "role": "特聘教授",
+      "direction": "计算机视觉；人脸与手语识别；机器学习",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-523.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "杨美基",
+      "role": "特聘教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-13749.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "雷震",
+      "role": "特聘教授",
+      "direction": "人工智能；计算机视觉；模式与生物特征识别",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-13213.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "汪文勇",
+      "role": "特聘教授",
+      "direction": "人工智能；网络管理与下一代互联网",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-548.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "杨军",
+      "role": "特聘教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-547.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "邹志刚",
+      "role": "特聘教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-544.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "冯丽",
+      "role": "教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-1895.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "黄如兵",
+      "role": "教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-504.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "李东",
+      "role": "教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-1893.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "李险峰",
+      "role": "課程主任/教授",
+      "direction": "人工智能；可解释人工智能；边缘智能；高性能计算",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-1892.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "李晓东",
+      "role": "教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-541.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "卢晓平",
+      "role": "課程主任/教授",
+      "direction": "机器学习；深度学习；强化学习；数据科学与分析；高性能计算",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-481.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "钱涛",
+      "role": "教授(研究)",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-540.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "田小林",
+      "role": "教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-539.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "曾祥财",
+      "role": "教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-538.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "王文敏",
+      "role": "課程主任/教授",
+      "direction": "多模态信息处理；人工智能；计算机视觉；机器学习",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-536.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "黄汉青",
+      "role": "教授",
+      "direction": "计算机视觉；计算机图形学；图像处理",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-534.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "张宏纲",
+      "role": "教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-13682.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "张涛",
+      "role": "教授",
+      "direction": "信息与软件安全；软件工程",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-474.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "赵庆林",
+      "role": "教授",
+      "direction": "智能体；生成式人工智能；多模态信息处理；可信人工智能与安全；机器学习；深度学习；边缘智能；物联网",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-530.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "周勇",
+      "role": "教授(研究)",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-545.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "郑泽峰",
+      "role": "实验室协调主任/副教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-516.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "李大刚",
+      "role": "副教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-1876.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "梁延研",
+      "role": "副教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-484.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "梁之遥",
+      "role": "副教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-455.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "林铖",
+      "role": "副教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-13658.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "罗少龙",
+      "role": "副教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-453.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "Subrota Kumar Mondal",
+      "role": "副教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-441.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "彭宇阳",
+      "role": "副教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-444.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "余建德",
+      "role": "副教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-437.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "肖玄玄",
+      "role": "副教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-479.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "杨蕾",
+      "role": "副教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-476.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "叶建成",
+      "role": "副教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-12475.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "Ricardo Brito",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-12923.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "方晓楠",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-1473.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "金铭",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-467.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "兰霆",
+      "role": "助理教授",
+      "direction": "计算机图形学；图像处理；深度学习；数据科学与分析",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-1877.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "李楠楠",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-458.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "麦伟雄",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-450.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "毛宇毅",
+      "role": "助理教授",
+      "direction": "边缘智能；物联网；无线网络；联邦学习",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-12707.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "潘媛媛",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-447.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "田晋宇",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-440.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "任小蕾",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-12435.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "王鼎臣",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-14519.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "王黎",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-435.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "王泽",
+      "role": "助理教授(研究)",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-1475.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "魏俊秋",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-12708.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "黄智中",
+      "role": "助理教授",
+      "direction": "计算机视觉；计算机图形学；深度学习；增强现实与虚拟现实；自动驾驶",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-423.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "吴泱",
+      "role": "助理教授",
+      "direction": "图论",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-1567.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "谢轩",
+      "role": "助理教授",
+      "direction": "大语言模型；智能体；可信人工智能与安全；强化学习",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-13660.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "杨钧翔",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-1476.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "杨宇清",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-14518.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "叶奔",
+      "role": "助理教授",
+      "direction": "机器学习；深度学习",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-403.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "叶志京",
+      "role": "助理教授(研究)",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-393.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "張晶",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-13841.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "赵锐",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-13799.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "周玲",
+      "role": "助理教授",
+      "direction": "",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-375.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    },
+    {
+      "name": "朱建军",
+      "role": "助理教授",
+      "direction": "图像处理；手术机器人",
+      "profile_url": "https://fie.must.edu.mo/id-1444/person/view/id-13655.html?locale=zh_CN",
+      "source_group": "计算机科学与工程学院教研团队"
+    }
+  ]
+}
