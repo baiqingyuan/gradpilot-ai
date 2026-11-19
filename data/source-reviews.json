@@ -724,5 +724,197 @@
       "https://gs.hkbu.edu.hk/programmes/doctor-of-philosophy-master-of-philosophy-department-of-computer-science",
       "https://gs.hkbu.edu.hk/sc/fees-scholarships-and-financial-aid"
     ]
+  },
+  {
+    "program_id": "lingnan-dais-sep2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "申请轮次",
+      "官网所列学费及适用条件",
+      "项目概况"
+    ],
+    "summary": "核对适用批次与日期。学费适用条件或待批准状态随条目保留。",
+    "source_urls": [
+      "https://www.ln.edu.hk/sgs/programmes-on-offer",
+      "https://www.ln.edu.hk/sds/dai/dais/programme-overview/fees",
+      "https://www.ln.edu.hk/sds/dai/dais/application-admission/admission-requirements"
+    ]
+  },
+  {
+    "program_id": "lingnan-ads-sep2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "申请轮次",
+      "官网所列学费及适用条件",
+      "项目概况"
+    ],
+    "summary": "核对适用批次与日期。学费适用条件或待批准状态随条目保留。",
+    "source_urls": [
+      "https://www.ln.edu.hk/sgs/programmes-on-offer",
+      "https://www.ln.edu.hk/sds/dai/ads/application-admission/tuition-fees-scholarships-financial-assistance",
+      "https://www.ln.edu.hk/sds/dai/ads/application-admission/admission-requirements"
+    ]
+  },
+  {
+    "program_id": "lingnan-aais-sep2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "申请轮次",
+      "官网所列学费及适用条件",
+      "项目概况"
+    ],
+    "summary": "核对适用批次与日期。学费适用条件或待批准状态随条目保留。",
+    "source_urls": [
+      "https://www.ln.edu.hk/sds/dai/mscaais/admission-and-application/application-procedure",
+      "https://www.ln.edu.hk/sds/dai/mscaais/admission-and-application/tuition-fee-scholarships-and-financial-assistance",
+      "https://www.ln.edu.hk/sds/dai/mscaais"
+    ]
+  },
+  {
+    "program_id": "lingnan-aais-jan2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "申请轮次",
+      "官网所列学费及适用条件",
+      "项目概况"
+    ],
+    "summary": "核对适用批次与日期。学费适用条件或待批准状态随条目保留。",
+    "source_urls": [
+      "https://www.ln.edu.hk/sds/dai/mscaais/admission-and-application/application-procedure",
+      "https://www.ln.edu.hk/sds/dai/mscaais/admission-and-application/tuition-fee-scholarships-and-financial-assistance",
+      "https://www.ln.edu.hk/sds/dai/mscaais"
+    ]
+  },
+  {
+    "program_id": "lingnan-aiba-sep2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "申请轮次",
+      "官网所列学费及适用条件",
+      "项目概况"
+    ],
+    "summary": "核对适用批次与日期。学费适用条件或待批准状态随条目保留。",
+    "source_urls": [
+      "https://www.ln.edu.hk/sgs/programmes-on-offer",
+      "https://www.ln.edu.hk/cht/sds/dai/mscaiba/application-and-admission/tuition-fees-scholarships-and-financial-assistance",
+      "https://www.ln.edu.hk/sds/dai/mscaiba"
+    ]
+  },
+  {
+    "program_id": "lingnan-ds-sep2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "申请轮次",
+      "官网所列学费及适用条件",
+      "项目概况"
+    ],
+    "summary": "核对适用批次与日期。学费适用条件或待批准状态随条目保留。",
+    "source_urls": [
+      "https://www.ln.edu.hk/sgs/programmes-on-offer",
+      "https://www.ln.edu.hk/sds/dai/mscds/admissions/tuition-fees-scholarships-financial-assistance",
+      "https://www.ln.edu.hk/sds/dai/mscds"
+    ]
+  },
+  {
+    "program_id": "lingnan-ida-sep2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "申请轮次",
+      "官网所列学费及适用条件",
+      "项目概况"
+    ],
+    "summary": "核对适用批次与日期。学费适用条件或待批准状态随条目保留。",
+    "source_urls": [
+      "https://www.ln.edu.hk/sgs/programmes-on-offer",
+      "https://www.ln.edu.hk/sds/dids/ida/admission-and-application/tuition-fee-scholarships-and-financial-assistance",
+      "https://www.ln.edu.hk/sds/dids/ida/admission-and-application/admission-requirements"
+    ]
+  },
+  {
+    "program_id": "lingnan-idai-sep2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "申请轮次",
+      "官网所列学费及适用条件",
+      "项目概况"
+    ],
+    "summary": "核对适用批次与日期。学费适用条件或待批准状态随条目保留。",
+    "source_urls": [
+      "https://www.ln.edu.hk/sds/dids/idai/admission-and-application/application-procedure",
+      "https://www.ln.edu.hk/chs/sds/dids/idai/admission-and-application/tuition-fee-scholarships-and-financial-assistance",
+      "https://www.ln.edu.hk/sds/dids/idai"
+    ]
+  },
+  {
+    "program_id": "lingnan-idai-jan2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "申请轮次",
+      "官网所列学费及适用条件",
+      "项目概况"
+    ],
+    "summary": "核对适用批次与日期。学费适用条件或待批准状态随条目保留。",
+    "source_urls": [
+      "https://www.ln.edu.hk/sds/dids/idai/admission-and-application/application-procedure",
+      "https://www.ln.edu.hk/chs/sds/dids/idai/admission-and-application/tuition-fee-scholarships-and-financial-assistance",
+      "https://www.ln.edu.hk/sds/dids/idai"
+    ]
+  },
+  {
+    "program_id": "lingnan-scta-sep2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "申请轮次",
+      "官网所列学费及适用条件",
+      "项目概况"
+    ],
+    "summary": "核对适用批次与日期。学费适用条件或待批准状态随条目保留。",
+    "source_urls": [
+      "https://www.ln.edu.hk/sds/dids/scta/application-admission/application-procedures",
+      "https://www.ln.edu.hk/sds/dids/scta/application-admission/tuition-fees-scholarships-financial-assistance",
+      "https://www.ln.edu.hk/sds/dids/scta"
+    ]
+  },
+  {
+    "program_id": "lingnan-ds-mphil-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "申请轮次",
+      "官网所列学费及适用条件",
+      "项目概况"
+    ],
+    "summary": "核对适用批次与日期。学费适用条件或待批准状态随条目保留。",
+    "source_urls": [
+      "https://www.ln.edu.hk/rpg/admission/application-for-admission",
+      "https://www.ln.edu.hk/rpg/admission/fees",
+      "https://www.ln.edu.hk/rpg/admission/requirement/additional-for-mphil-phd-in-data-science-programmes"
+    ]
+  },
+  {
+    "program_id": "lingnan-ds-phd-2027",
+    "reviewed_at": "2026-11-19",
+    "checked_fields": [
+      "适用批次",
+      "申请轮次",
+      "官网所列学费及适用条件",
+      "项目概况"
+    ],
+    "summary": "核对适用批次与日期。学费适用条件或待批准状态随条目保留。",
+    "source_urls": [
+      "https://www.ln.edu.hk/rpg/admission/application-for-admission",
+      "https://www.ln.edu.hk/rpg/admission/fees",
+      "https://www.ln.edu.hk/rpg/admission/requirement/additional-for-mphil-phd-in-data-science-programmes"
+    ]
   }
 ]

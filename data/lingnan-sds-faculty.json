@@ -1,0 +1,350 @@
+{
+  "source_key": "lingnan-sds-faculty",
+  "source_url": "https://www.ln.edu.hk/sds/the-school-management-board/people",
+  "entries": [
+    {
+      "name": "Professor SONG Yongduan",
+      "role": "Dean, School of Data ScienceHenry Y. W. Fong Chair Professor of Industrial Data Science",
+      "direction": "神经网络与学习控制；控制理论与应用；智能机器人系统",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/yongduan-song/",
+      "source_group": "学院管理"
+    },
+    {
+      "name": "Professor XIE Haoran",
+      "role": "Associate Dean, School of Data ScienceDirector, LEO Dr David P. Chan Institute of Data ScienceProgramme Director, Bachelor of Science (Honours) in Data ScienceProfessor & Person-in-Charge, Division of Artificial Intelligence",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/haoran-xie",
+      "source_group": "学院管理"
+    },
+    {
+      "name": "Professor ZHANG Dian",
+      "role": "Associate Dean, School of Data ScienceAssociate Professor & Person-in-Charge, Division of Industrial Data Science",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/dian-zhang/",
+      "source_group": "学院管理"
+    },
+    {
+      "name": "Professor QIN Si Zhao Joe",
+      "role": "President Wai Kee Kau Chair Professor of Data Science",
+      "direction": "数据科学与分析；机器学习",
+      "profile_url": "https://www.ln.edu.hk/po/people/professor-qin-s-joe",
+      "source_group": "杰出教授"
+    },
+    {
+      "name": "Professor CHAN Raymond Hon Fu",
+      "role": "Vice-President (Academics) cum Provost Lam Man Tsan Chair Professor of Scientific Computing",
+      "direction": "数值线性代数；数值分析；图像处理",
+      "profile_url": "https://www.ln.edu.hk/po/people/professor-raymond-chan-hon-fu",
+      "source_group": "杰出教授"
+    },
+    {
+      "name": "Professor YAO Xin",
+      "role": "Vice-President (Research and Innovation) Tong Tin Sun Chair Professor of Machine Learning",
+      "direction": "进化计算；智能优化；机器学习；人工智能",
+      "profile_url": "https://www.ln.edu.hk/po/people/professor-xin-yao",
+      "source_group": "杰出教授"
+    },
+    {
+      "name": "Professor KWONG Sam Tak Wu",
+      "role": "Associate Vice-President (Strategic Research)Dean, School of Graduate StudiesJ. K. Lee Chair Professor of Computational Intelligence",
+      "direction": "进化算法；视频编码；模式识别；机器学习",
+      "profile_url": "https://www.ln.edu.hk/po/people/professor-sam-kwong-tak-wu",
+      "source_group": "杰出教授"
+    },
+    {
+      "name": "Professor MOREL Jean-michel Henri Olivier",
+      "role": "Chair Professor",
+      "direction": "图像与视频处理；遥感；模式识别",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/jean-michel-morel/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor LIU Jialin",
+      "role": "Programme Director, Master of Science in Smart City Technologies and ApplicationsAssociate Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/jialin-liu",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor LI Zongxi",
+      "role": "Programme Director, Master of Science in Artificial Intelligence and Business AnalyticsAssistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/zongxi-li",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor MO Yanfang",
+      "role": "Programme Director, Master of Science in Industrial Data AnalyticsAssistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/yanfang-mo",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor SHEN Jiaxing",
+      "role": "Programme Director, Master of Science in Data ScienceAssistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/jiaxing-shen",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor WU Liupengfei",
+      "role": "Programme Director, Master of Science in Innovative Design and Artificial Intelligence Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/liupengfei-wu",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor DONG Chengzu",
+      "role": "Programme Director, Master of Research in Advanced Data ScienceAssistant Professor of Teaching",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/chengzu-dong",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor LI Nan",
+      "role": "Programme Director, Master of Science in Agentic AI SystemsAssistant Professor of Teaching",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/nan-li",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor YU Lisha",
+      "role": "Programme Director, Doctor of Artificial Intelligence StudiesAssistant Professor of Teaching",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/lisha-yu",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor CHIU Hon Wing, Billy",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/hon-wing-billy-chiu",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor HOU Zhimin",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/zhimin-hou/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor LIU Zhengzhe",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/zhengzhe-liu",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor LIN Zehong",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/zehong-lin/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor QIAN Yangyang",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/yangyang-qian",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor WANG Shimin",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/shimin-wang/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor WANG Yu",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/yu-wang",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor WU Daoyuan",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/daoyuan-wu",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor LEE Kwan Yeung, Kester",
+      "role": "Assistant Professor of Teaching",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/kwan-yeung-kester-lee",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor YANG Yuyun",
+      "role": "Assistant Professor of Teaching",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/yuyun-yang",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor CHEN Honghua",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/honghua-chen",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor DENG Yiqin",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/yiqin-deng/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor GUO Haifeng",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/haifeng-guo",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor HE Pengfei",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/pengfei-he/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor HUANG Fuxiang",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/fuxiang-huang",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor LI Jicheng",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/jicheng-li/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor LI Jingwen",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/jingwen-li/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor LI Zeqiang",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/zeqiang-li/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor LIEW Jia Xiang",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/jia-xiang-liew",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor LIU Yiren",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/yiren-liu",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor LU Kangdi",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/kangdi-lu/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor LUAN Meng",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/meng-luan/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor PAN Xiang",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/xiang-pan",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor RUAN Gan",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/gan-ruan",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor TONG Hao",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/hao-tong",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor WANG Jiaorao",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/jiaorao-wang",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor WANG Ningxia, Nova",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/ningxia-wang",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor XU Lingling",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/lingling-xu",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor XU Xinmeng",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/xinmeng-xu/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor YAO Wenfang",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/wenfang-yao/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor YU Jiaxin",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/jiaxin-yu/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Professor ZHOU Yuzhi",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/yuzhi-zhou/",
+      "source_group": "学术人员"
+    },
+    {
+      "name": "Dr. LI Yanhao",
+      "role": "Postdoctoral Fellow",
+      "direction": "",
+      "profile_url": "https://scholars.ln.edu.hk/en/persons/yanhao-li/",
+      "source_group": "学术人员"
+    }
+  ],
+  "retrieved_at": "2026-11-19T03:29:45.152921+00:00"
+}

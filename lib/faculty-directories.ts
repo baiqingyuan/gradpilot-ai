@@ -1,6 +1,7 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ {school:'Lingnan University',title:'岭南大学 · 数据科学学院教师名录',url:'https://www.ln.edu.hk/sds/the-school-management-board/people',checked:'2026-11-19',scope:'收录学院管理、杰出教授和学术人员栏目；部分研究方向来自研究生院公布的个人研究兴趣。'},
  {school:'Hong Kong Baptist University',title:'香港浸会大学 · 学者平台计算机系目录',url:'https://scholars.hkbu.edu.hk/en/organisations/department-of-computer-science/persons/',checked:'2026-11-19',scope:'提供官网入口。自动请求未获有效目录；站内部分个人资料由人工核验。招生须向院系确认。'},
  {school:'Hong Kong Polytechnic University',title:'香港理工大学 · 计算机系',url:'https://www.polyu.edu.hk/comp/people/academic-staff/',checked:'2026-11-18',scope:'收录官网教师名录，研究方向仅标示官网明确关联的研究组或研究领域。'},
  {school:'Hong Kong Polytechnic University',title:'香港理工大学 · 数据科学及人工智能系',url:'https://www.polyu.edu.hk/dsai/people/academic-staff/',checked:'2026-11-18',scope:'收录官网教师名录，研究方向仅标示官网明确关联的研究组或研究领域。'},

@@ -2866,5 +2866,388 @@
     "verified_at": "2026-11-19",
     "intake": "2027/28 研究型入学",
     "source_kind": "official_checked"
+  },
+  {
+    "id": "lingnan-dais-sep2027",
+    "school": "Lingnan University",
+    "name": "人工智能研究博士（DAIS） · 2027 年 9 月",
+    "region": "港澳台",
+    "direction": "人工智能",
+    "degree": "博士",
+    "requirements": "自资专业博士。中文班与英文班均要求 STEM 相关硕士或同等资历；中文班另有工作年限要求。",
+    "requirements_url": "https://www.ln.edu.hk/sds/dai/dais/application-admission/admission-requirements",
+    "cost": "官网学费页列全程 HK$920,000，待校方批准。该费用页未注明适用批次，2027/28 金额请向校方确认。申请费 HK$600。",
+    "cost_url": "https://www.ln.edu.hk/sds/dai/dais/programme-overview/fees",
+    "is_demo": false,
+    "deadline": "2027-06-30",
+    "deadline_url": "https://www.ln.edu.hk/sgs/programmes-on-offer",
+    "deadline_note": "研究生院总表所列 9 月批次申请期结束日",
+    "key_dates": [
+      {
+        "label": "9 月入学申请期结束",
+        "date": "2027-06-30",
+        "note": "不同批次适用日期请核对申请系统。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "lingnan-ads-sep2027",
+    "school": "Lingnan University",
+    "name": "高级数据科学研究硕士（MRes） · 2027 年 9 月",
+    "region": "港澳台",
+    "direction": "数据科学",
+    "degree": "硕士",
+    "requirements": "接受相关工程或理学等学科的一等、二等荣誉学士或同等资格。学位包含数据科学项目和研究论文。",
+    "requirements_url": "https://www.ln.edu.hk/sds/dai/ads/application-admission/admission-requirements",
+    "cost": "2027/28 全程 HK$351,000，本地与非本地同价，待校方批准。申请费 HK$400。",
+    "cost_url": "https://www.ln.edu.hk/sds/dai/ads/application-admission/tuition-fees-scholarships-financial-assistance",
+    "is_demo": false,
+    "deadline": "2027-06-30",
+    "deadline_url": "https://www.ln.edu.hk/sgs/programmes-on-offer",
+    "deadline_note": "研究生院总表所列 9 月批次申请期结束日",
+    "key_dates": [
+      {
+        "label": "9 月入学申请期结束",
+        "date": "2027-06-30",
+        "note": "不同批次适用日期请核对申请系统。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "lingnan-aais-sep2027",
+    "school": "Lingnan University",
+    "name": "智能体系统理学硕士 · 2027 年 9 月",
+    "region": "港澳台",
+    "direction": "人工智能与智能体系统",
+    "degree": "硕士",
+    "requirements": "一年制授课型项目，涉及智能体系统设计及应用。学术背景与英语条件以官网为准。",
+    "requirements_url": "https://www.ln.edu.hk/sds/dai/mscaais",
+    "cost": "2027 年 9 月入学全程 HK$293,000，本地与非本地同价。申请费 HK$400。",
+    "cost_url": "https://www.ln.edu.hk/sds/dai/mscaais/admission-and-application/tuition-fee-scholarships-and-financial-assistance",
+    "is_demo": false,
+    "deadline": "2027-06-30",
+    "deadline_url": "https://www.ln.edu.hk/sds/dai/mscaais/admission-and-application/application-procedure",
+    "deadline_note": "9 月入学最终轮；首轮见时间节点",
+    "key_dates": [
+      {
+        "label": "9 月入学首轮截止",
+        "date": "2027-04-30",
+        "note": "按院系申请页。"
+      },
+      {
+        "label": "9 月入学最终轮截止",
+        "date": "2027-06-30",
+        "note": "不同批次适用日期请核对申请系统。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "lingnan-aais-jan2027",
+    "school": "Lingnan University",
+    "name": "智能体系统理学硕士 · 2027 年 1 月",
+    "region": "港澳台",
+    "direction": "人工智能与智能体系统",
+    "degree": "硕士",
+    "requirements": "一年制授课型项目，涉及智能体系统设计及应用。学术背景与英语条件以官网为准。",
+    "requirements_url": "https://www.ln.edu.hk/sds/dai/mscaais",
+    "cost": "2027 年 1 月入学全程 HK$289,000，本地与非本地同价。申请费 HK$400。",
+    "cost_url": "https://www.ln.edu.hk/sds/dai/mscaais/admission-and-application/tuition-fee-scholarships-and-financial-assistance",
+    "is_demo": false,
+    "deadline": "2026-11-30",
+    "deadline_url": "https://www.ln.edu.hk/sds/dai/mscaais/admission-and-application/application-procedure",
+    "deadline_note": "1 月入学；滚动审理，满额可能提前结束",
+    "key_dates": [
+      {
+        "label": "1 月入学申请截止",
+        "date": "2026-11-30",
+        "note": "滚动审理，名额可能提前用完。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 1 月入学（2026/27 学年春季）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "lingnan-aiba-sep2027",
+    "school": "Lingnan University",
+    "name": "人工智能与商业分析理学硕士 · 2027 年 9 月",
+    "region": "港澳台",
+    "direction": "人工智能与数据分析",
+    "degree": "硕士",
+    "requirements": "将人工智能与商业数据分析结合；学术背景及相应预科要求以项目官网为准。",
+    "requirements_url": "https://www.ln.edu.hk/sds/dai/mscaiba",
+    "cost": "2027/28 全程 HK$293,000，本地与非本地同价，待校方批准。申请费 HK$400。",
+    "cost_url": "https://www.ln.edu.hk/cht/sds/dai/mscaiba/application-and-admission/tuition-fees-scholarships-and-financial-assistance",
+    "is_demo": false,
+    "deadline": "2027-06-30",
+    "deadline_url": "https://www.ln.edu.hk/sgs/programmes-on-offer",
+    "deadline_note": "研究生院总表所列 9 月批次申请期结束日",
+    "key_dates": [
+      {
+        "label": "9 月入学申请期结束",
+        "date": "2027-06-30",
+        "note": "不同批次适用日期请核对申请系统。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "lingnan-ds-sep2027",
+    "school": "Lingnan University",
+    "name": "数据科学理学硕士 · 2027 年 9 月",
+    "region": "港澳台",
+    "direction": "数据科学",
+    "degree": "硕士",
+    "requirements": "涵盖数据分析、机器学习及相关应用；学术与语言要求以项目官网为准。",
+    "requirements_url": "https://www.ln.edu.hk/sds/dai/mscds",
+    "cost": "2027/28 全程 HK$293,000，本地与非本地同价。申请费 HK$400。",
+    "cost_url": "https://www.ln.edu.hk/sds/dai/mscds/admissions/tuition-fees-scholarships-financial-assistance",
+    "is_demo": false,
+    "deadline": "2027-06-30",
+    "deadline_url": "https://www.ln.edu.hk/sgs/programmes-on-offer",
+    "deadline_note": "研究生院总表所列 9 月批次申请期结束日",
+    "key_dates": [
+      {
+        "label": "9 月入学申请期结束",
+        "date": "2027-06-30",
+        "note": "不同批次适用日期请核对申请系统。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "lingnan-ida-sep2027",
+    "school": "Lingnan University",
+    "name": "工业数据分析理学硕士 · 2027 年 9 月",
+    "region": "港澳台",
+    "direction": "工业数据科学",
+    "degree": "硕士",
+    "requirements": "计算机或统计基础不足时需修读不计学分的预科课程。院系申请页部分细节仍在更新。",
+    "requirements_url": "https://www.ln.edu.hk/sds/dids/ida/admission-and-application/admission-requirements",
+    "cost": "2027/28 全程 HK$293,000，本地与非本地同价。申请费 HK$400。",
+    "cost_url": "https://www.ln.edu.hk/sds/dids/ida/admission-and-application/tuition-fee-scholarships-and-financial-assistance",
+    "is_demo": false,
+    "deadline": "2027-06-30",
+    "deadline_url": "https://www.ln.edu.hk/sgs/programmes-on-offer",
+    "deadline_note": "研究生院总表所列 9 月批次申请期结束日",
+    "key_dates": [
+      {
+        "label": "9 月入学申请期结束",
+        "date": "2027-06-30",
+        "note": "不同批次适用日期请核对申请系统。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "lingnan-idai-sep2027",
+    "school": "Lingnan University",
+    "name": "创新设计与人工智能理学硕士 · 2027 年 9 月",
+    "region": "港澳台",
+    "direction": "人工智能与设计计算",
+    "degree": "硕士",
+    "requirements": "融合人工智能、设计思维和系统工程；学术和英语要求请核对项目官网。",
+    "requirements_url": "https://www.ln.edu.hk/sds/dids/idai",
+    "cost": "2027 年 9 月入学全程 HK$293,000，本地与非本地同价，待校方批准。申请费 HK$400。",
+    "cost_url": "https://www.ln.edu.hk/chs/sds/dids/idai/admission-and-application/tuition-fee-scholarships-and-financial-assistance",
+    "is_demo": false,
+    "deadline": "2027-06-30",
+    "deadline_url": "https://www.ln.edu.hk/sds/dids/idai/admission-and-application/application-procedure",
+    "deadline_note": "9 月入学最终轮；首轮见时间节点",
+    "key_dates": [
+      {
+        "label": "9 月入学首轮截止",
+        "date": "2027-04-30",
+        "note": "按院系申请页。"
+      },
+      {
+        "label": "9 月入学最终轮截止",
+        "date": "2027-06-30",
+        "note": "不同批次适用日期请核对申请系统。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "lingnan-idai-jan2027",
+    "school": "Lingnan University",
+    "name": "创新设计与人工智能理学硕士 · 2027 年 1 月",
+    "region": "港澳台",
+    "direction": "人工智能与设计计算",
+    "degree": "硕士",
+    "requirements": "融合人工智能、设计思维和系统工程；学术和英语要求请核对项目官网。",
+    "requirements_url": "https://www.ln.edu.hk/sds/dids/idai",
+    "cost": "2027 年 1 月入学全程 HK$289,000，本地与非本地同价。申请费 HK$400。",
+    "cost_url": "https://www.ln.edu.hk/chs/sds/dids/idai/admission-and-application/tuition-fee-scholarships-and-financial-assistance",
+    "is_demo": false,
+    "deadline": "2026-11-30",
+    "deadline_url": "https://www.ln.edu.hk/sds/dids/idai/admission-and-application/application-procedure",
+    "deadline_note": "1 月入学；滚动审理，满额可能提前结束",
+    "key_dates": [
+      {
+        "label": "1 月入学申请截止",
+        "date": "2026-11-30",
+        "note": "滚动审理，名额可能提前用完。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 1 月入学（2026/27 学年春季）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "lingnan-scta-sep2027",
+    "school": "Lingnan University",
+    "name": "智慧城市技术与应用理学硕士 · 2027 年 9 月",
+    "region": "港澳台",
+    "direction": "人工智能与智慧城市",
+    "degree": "硕士",
+    "requirements": "包含城市数据分析及人工智能应用，专业背景和语言条件请核对官网。",
+    "requirements_url": "https://www.ln.edu.hk/sds/dids/scta",
+    "cost": "2027/28 全程 HK$293,000，本地与非本地同价。申请费 HK$400。",
+    "cost_url": "https://www.ln.edu.hk/sds/dids/scta/application-admission/tuition-fees-scholarships-financial-assistance",
+    "is_demo": false,
+    "deadline": "2027-06-30",
+    "deadline_url": "https://www.ln.edu.hk/sds/dids/scta/application-admission/application-procedures",
+    "deadline_note": "9 月入学最终轮；首轮见时间节点",
+    "key_dates": [
+      {
+        "label": "9 月入学首轮截止",
+        "date": "2027-04-30",
+        "note": "按院系申请页。"
+      },
+      {
+        "label": "9 月入学最终轮截止",
+        "date": "2027-06-30",
+        "note": "不同批次适用日期请核对申请系统。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027 年 9 月入学（2027/28 学年）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "lingnan-ds-mphil-2027",
+    "school": "Lingnan University",
+    "name": "数据科学研究型硕士（MPhil）",
+    "region": "港澳台",
+    "direction": "数据科学",
+    "degree": "硕士",
+    "requirements": "按校方研究型项目要求准备资料。数据科学学位另要求完成至少 11 学分课程，具体课程与减免按院系规定。",
+    "requirements_url": "https://www.ln.edu.hk/rpg/admission/requirement/additional-for-mphil-phd-in-data-science-programmes",
+    "cost": "2027/28 标准全日制学费 HK$49,500／学年；自资全日制 HK$99,000／学年，自资非全日制 HK$56,134；联合项目可能另有费率。",
+    "cost_url": "https://www.ln.edu.hk/rpg/admission/fees",
+    "is_demo": false,
+    "deadline": "2027-01-15",
+    "deadline_url": "https://www.ln.edu.hk/rpg/admission/application-for-admission",
+    "deadline_note": "直接申请主轮，香港时间 23:59；补录视名额",
+    "key_dates": [
+      {
+        "label": "直接申请主轮截止",
+        "date": "2027-01-15",
+        "note": "香港时间 23:59。"
+      },
+      {
+        "label": "直接申请第一补录轮截止",
+        "date": "2027-04-30",
+        "note": "香港时间 23:59，视剩余名额。"
+      },
+      {
+        "label": "直接申请第二补录轮截止",
+        "date": "2027-08-31",
+        "note": "香港时间 23:59，视剩余名额。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 研究型入学",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "lingnan-ds-phd-2027",
+    "school": "Lingnan University",
+    "name": "数据科学博士（PhD）",
+    "region": "港澳台",
+    "direction": "数据科学",
+    "degree": "博士",
+    "requirements": "按校方研究型项目要求准备资料。数据科学学位另要求完成至少 14 学分课程，具体课程与减免按院系规定。",
+    "requirements_url": "https://www.ln.edu.hk/rpg/admission/requirement/additional-for-mphil-phd-in-data-science-programmes",
+    "cost": "2027/28 标准全日制学费 HK$49,500／学年；自资全日制 HK$99,000／学年，自资非全日制 HK$56,134；联合项目可能另有费率。",
+    "cost_url": "https://www.ln.edu.hk/rpg/admission/fees",
+    "is_demo": false,
+    "deadline": "2027-01-15",
+    "deadline_url": "https://www.ln.edu.hk/rpg/admission/application-for-admission",
+    "deadline_note": "直接申请主轮，香港时间 23:59；补录视名额；HKPFS 另有申请步骤",
+    "key_dates": [
+      {
+        "label": "HKPFS 两步申请截止",
+        "date": "2026-12-01",
+        "note": "先于香港时间 12:00 向研资局提交初步申请，再于 23:59 前向岭南提交完整申请。"
+      },
+      {
+        "label": "直接申请主轮截止",
+        "date": "2027-01-15",
+        "note": "香港时间 23:59。"
+      },
+      {
+        "label": "直接申请第一补录轮截止",
+        "date": "2027-04-30",
+        "note": "香港时间 23:59，视剩余名额。"
+      },
+      {
+        "label": "直接申请第二补录轮截止",
+        "date": "2027-08-31",
+        "note": "香港时间 23:59，视剩余名额。"
+      }
+    ],
+    "verified_at": "2026-11-19",
+    "intake": "2027/28 研究型入学",
+    "source_kind": "official_checked"
   }
 ]

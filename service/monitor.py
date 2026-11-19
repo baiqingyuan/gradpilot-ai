@@ -131,8 +131,33 @@ HKBU_TITLES = {
 def hkbu_sources(day):
  return (HKBU_ADMISSION_SOURCES[day.toordinal()%len(HKBU_ADMISSION_SOURCES)],)
 
+LINGNAN_ADMISSION_SOURCES = (
+ ('lingnan-offer', '岭南研究生院项目总表', 'https://www.ln.edu.hk/sgs/programmes-on-offer'),
+ ('lingnan-rpg', '岭南研究型申请时间', 'https://www.ln.edu.hk/rpg/admission/application-for-admission'),
+ ('lingnan-rpgfee', '岭南研究型学费', 'https://www.ln.edu.hk/rpg/admission/fees'),
+ ('lingnan-aais-admission', '岭南智能体系统硕士轮次', 'https://www.ln.edu.hk/sds/dai/mscaais/admission-and-application/application-procedure'),
+ ('lingnan-aais-fees', '岭南智能体系统硕士学费', 'https://www.ln.edu.hk/sds/dai/mscaais/admission-and-application/tuition-fee-scholarships-and-financial-assistance'),
+ ('lingnan-idai-admission', '岭南创新设计与人工智能硕士轮次', 'https://www.ln.edu.hk/sds/dids/idai/admission-and-application/application-procedure'),
+ ('lingnan-idai-fees', '岭南创新设计与人工智能硕士学费', 'https://www.ln.edu.hk/sds/dids/idai/admission-and-application/tuition-fee-scholarships-and-financial-assistance'),
+ ('lingnan-scta-admission', '岭南智慧城市硕士轮次', 'https://www.ln.edu.hk/sds/dids/scta/application-admission/application-procedures'),
+)
+LINGNAN_TITLES = {
+ 'lingnan-offer': 'Programmes on Offer | School of Graduate Studies',
+ 'lingnan-rpg': 'Application for Admission | Research Postgraduate Programmes',
+ 'lingnan-rpgfee': 'Fees | Research Postgraduate Programmes',
+ 'lingnan-aais-admission': 'Application Procedure | Master of Science in Agentic AI Systems (MSCAAIS)',
+ 'lingnan-aais-fees': 'Tuition Fee, Scholarships and Financial Assistance | Master of Science in Agentic AI Systems (MSCAAIS)',
+ 'lingnan-idai-admission': 'Application Procedure & Guide | Data & AI | Lingnan University',
+ 'lingnan-idai-fees': 'Tuition Fees, Scholarships & Financial Aid | Data Science | Lingnan University',
+ 'lingnan-scta-admission': 'Application Procedures | MSc SCTA | Lingnan University',
+}
+SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES}
+
+def lingnan_sources(day):
+ return (LINGNAN_ADMISSION_SOURCES[day.toordinal()%len(LINGNAN_ADMISSION_SOURCES)],)
+
 def validate_source_page(key,body):
- expected=CITYU_TITLES.get(key) or POLYU_TITLES.get(key) or HKBU_TITLES.get(key)
+ expected=SOURCE_TITLES.get(key)
  if expected is None:return
  title=re.search(rb'<title[^>]*>\s*(.*?)\s*</title>',body,re.I|re.S)
  if not title or unescape(title.group(1).decode("utf-8", errors="replace"))!=expected:
@@ -224,7 +249,7 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None

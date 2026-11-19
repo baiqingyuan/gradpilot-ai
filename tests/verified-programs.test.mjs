@@ -224,3 +224,23 @@ test('HKBU honours separate applicant deadlines and surfaces the finance date co
  assert.equal(phd.deadline,'2027-04-15');
  assert.match(phd.cost,/资助全日制 HK\$49,500；自资全日制 HK\$99,000；非全日制 HK\$49,500/);
 });
+
+test('Lingnan keeps the spring and fall figures, conditional fees, and research rounds separate',()=>{
+ const rows=programs.filter(p=>p.school==='Lingnan University');
+ assert.equal(rows.length,12);
+ for(const key of ['aais','idai']){
+  const spring=rows.find(p=>p.id===`lingnan-${key}-jan2027`);
+  const fall=rows.find(p=>p.id===`lingnan-${key}-sep2027`);
+  assert.equal(spring.deadline,'2026-11-30');
+  assert.match(spring.cost,/HK\$289,000/);
+  assert.equal(fall.deadline,'2027-06-30');
+  assert.deepEqual(fall.key_dates.map(d=>d.date),['2027-04-30','2027-06-30']);
+  assert.match(fall.cost,/HK\$293,000/);
+ }
+ const dais=rows.find(p=>p.id==='lingnan-dais-sep2027');
+ assert.match(dais.cost,/未注明适用批次/);
+ const phd=rows.find(p=>p.id==='lingnan-ds-phd-2027');
+ assert.equal(phd.deadline,'2027-01-15');
+ assert.deepEqual(phd.key_dates.map(d=>d.date),['2026-12-01','2027-01-15','2027-04-30','2027-08-31']);
+ assert.match(phd.key_dates[0].note,/12:00.*23:59/);
+});
