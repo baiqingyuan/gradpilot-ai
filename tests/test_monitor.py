@@ -25,7 +25,7 @@ def only_monitor_sources(monitor, sources):
  with ExitStack() as stack:
   stack.enter_context(patch.object(monitor,'SOURCES',sources))
   for provider in ('bnu','recommendation','hku','cuhk','cityu','polyu','hkbu','lingnan','eduhk',
-                   'um','must','cityum','mpu','ntu','nus'):
+                   'um','must','cityum','mpu','ntu','nus','smu'):
    stack.enter_context(patch.object(monitor,provider+'_sources',return_value=()))
   yield
 
@@ -221,5 +221,21 @@ class NusMonitorTests(unittest.TestCase):
   for key,_,_,title,section in monitor.NUS_SOURCES:
    html=f'<title>{title}</title>'
    self.assertTrue(monitor.source_digest(key,(html+section).encode()))
+   with self.assertRaises(ValueError):
+    monitor.source_digest(key,html.encode())
+
+
+class SmuMonitorTests(unittest.TestCase):
+ def test_rotation_and_guard_against_wrong_page(self):
+  from datetime import date, timedelta
+  from service import monitor
+
+  day=date(2026,11,23)
+  schedule=[monitor.smu_sources(day+timedelta(days=n)) for n in range(6)]
+  self.assertTrue(all(len(x)==2 for x in schedule))
+  self.assertEqual({row[0] for pair in schedule for row in pair},set(monitor.SMU_SECTIONS))
+  for key,_,_,title,section in monitor.SMU_SOURCES:
+   html=f'<title>{title}</title>'
+   self.assertTrue(monitor.source_digest(key,(html+f'<h2>{section}</h2>').encode()))
    with self.assertRaises(ValueError):
     monitor.source_digest(key,html.encode())

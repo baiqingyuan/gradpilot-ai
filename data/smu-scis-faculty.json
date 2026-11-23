@@ -1,0 +1,679 @@
+{
+  "source_key": "smu-scis-faculty",
+  "source_url": "https://computing.smu.edu.sg/people/full-time-faculty",
+  "retrieved_at": "2026-11-23T00:48:40.544314+00:00",
+  "entries": [
+    {
+      "name": "Rajesh Krishna BALAN",
+      "role": "Professor of Computer Science; Urban Fellow (Urban Systems); LSEI Fellow",
+      "direction": "具身与普适计算系统；教育技术；公共安全；老龄化与心理健康；生物医学信息学；生活方式与健康；分布式系统；操作系统",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/591/rajesh-krishna-balan-591",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Rafael J. BARROS",
+      "role": "Senior Lecturer of Information Systems; Director, BSc (Information Systems) Programme; Coordinator, BSc (IS) Product Development Track",
+      "direction": "教育技术；未来工作；数据分析与决策支持；信息技术实践",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/436/rafael-j-barros-436",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "CAO Zhiguang",
+      "role": "Assistant Professor of Computer Science; Lee Kong Chian Fellow",
+      "direction": "决策与优化；机器学习与人工智能；城市交通与智慧环境；城市物流与可持续性",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7411/cao-zhiguang-7411",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Jason CHAN",
+      "role": "Senior Lecturer of Computer Science",
+      "direction": "教育技术",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6511/jason-chan-6511",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "CHEN, Dongyao",
+      "role": "Assistant Professor of Computer Science",
+      "direction": "具身与普适计算系统；人机交互；网络安全；机器人",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/8616/chen-dongyao-8616",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "CHENG Shih-Fen",
+      "role": "Associate Professor of Computer Science; Urban Fellow (Urban Systems); LSEI Fellow",
+      "direction": "决策与优化；机器学习与人工智能；数据分析与决策支持；城市交通与智慧环境；城市物流与可持续性",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/366/cheng-shih-fen-366",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Michelle CHEONG",
+      "role": "Professor of Information Systems (Education); Associate Dean (Postgraduate Professional Programmes); Director, Doctor of Engineering",
+      "direction": "决策与优化；教育技术；数据分析与决策支持",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/456/michelle-cheong-456",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "DAI Bing Tian",
+      "role": "Associate Professor of Computer Science (Education); Director, MITB (Artificial Intelligence) Programme; LSEI Fellow",
+      "direction": "机器学习与人工智能；教育技术；数据分析与决策支持；社会数据分析；自然语言处理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/361/dai-bing-tian-361",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "DENG Yang",
+      "role": "Assistant Professor of Computer Science; Lee Kong Chian Fellow; LSEI Fellow",
+      "direction": "数据管理与数据挖掘；机器学习与人工智能；人机交互；老龄化与心理健康；数字平台与设备可信性；大语言模型；自然语言处理；信息检索",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7801/deng-yang-7801",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Robert H DENG",
+      "role": "Deputy Dean; Lee Kong Chian Chair Professor of Computer Science",
+      "direction": "网络安全；数字平台与设备可信性；隐私保护数据共享与分析；软件与人工智能安全治理；密码学；隐私保护",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/891/robert-h-deng-891",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "DING Xuhua",
+      "role": "Professor of Computer Science; Co-Director, Centre on Security, Mobile Applications and Cryptography (S",
+      "direction": "网络安全；数字平台与设备可信性；隐私保护",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/356/ding-xuhua-356",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "DUAN Yue",
+      "role": "Assistant Professor of Computer Science",
+      "direction": "软件工程；网络安全；软件与人工智能安全治理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7421/duan-yue-7421",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Randall E. DURAN",
+      "role": "Senior Lecturer of Information Systems; Coordinator, BSc (IS) Financial Technology Track",
+      "direction": "机器学习与人工智能；网络安全；信息系统管理；教育技术；数据分析与决策支持；信息技术实践",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/496/randall-e-duran-496",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "FANG Yuan",
+      "role": "Associate Professor of Computer Science; Lee Kong Chian Fellow",
+      "direction": "数据管理与数据挖掘；机器学习与人工智能；生物医学信息学；社会数据分析",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/351/fang-yuan-351",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "FWA Hua Leong",
+      "role": "Senior Lecturer of Information Systems",
+      "direction": "数据管理与数据挖掘；机器学习与人工智能；教育技术",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6251/fwa-hua-leong-6251",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Benjamin GAN",
+      "role": "Associate Professor of Information Systems (Education); Member, University Tribunal",
+      "direction": "人机交互；软件工程；信息系统管理；教育技术",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/506/benjamin-gan-506",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Debin GAO",
+      "role": "Associate Dean (Research); Professor of Computer Science; Director, Centre on Security, Mobile Applications and Cryptography (SMC)",
+      "direction": "具身与普适计算系统；软件工程；网络安全；数字平台与设备可信性；软件与人工智能安全治理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/346/debin-gao-346",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Wei GAO",
+      "role": "Associate Professor of Computer Science",
+      "direction": "数据管理与数据挖掘；决策与优化；机器学习与人工智能；社会数据分析；虚假信息研究；自然语言处理；信息检索",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/526/wei-gao-526",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Swapna GOTTIPATI",
+      "role": "Associate Professor of Information Systems (Education); Associate Dean (Undergraduate Education); ResWORK Fellow",
+      "direction": "决策与优化；机器学习与人工智能；教育技术；老龄化与心理健康；自然语言处理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/426/swapna-gottipati-426",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Swetha GOTTIPATI",
+      "role": "Lecturer of Information Systems",
+      "direction": "软件工程；信息系统管理；教育技术；社会数据分析；数字平台与设备可信性",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7806/swetha-gottipati-7806",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Paul Robert GRIFFIN",
+      "role": "Associate Professor of Information Systems (Practice)",
+      "direction": "机器学习与人工智能；软件工程；信息系统管理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/451/paul-robert-griffin-451",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Aldy GUNAWAN",
+      "role": "Associate Professor of Computer Science (Practice)",
+      "direction": "决策与优化；机器学习与人工智能；数据分析与决策支持；城市物流与可持续性",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/386/aldy-gunawan-386",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "HARA, Kotaro",
+      "role": "Associate Professor of Computer Science; LSEI Fellow",
+      "direction": "人机交互；未来工作；城市交通与智慧环境；老龄化与心理健康",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/321/hara-kotaro-321",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "HE Shengfeng",
+      "role": "Associate Professor of Computer Science; College of Graduate Research Studies (CGRS) Faculty Fellow; Lee Kong Chian Fellow",
+      "direction": "机器学习与人工智能；具身与普适计算系统；多媒体系统；数字平台与设备可信性；虚假信息研究；软件与人工智能安全治理；计算机视觉",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7261/he-shengfeng-7261",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "HOE Siu Loon",
+      "role": "Associate Professor of Information Systems (Practice)",
+      "direction": "信息系统管理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/396/hoe-siu-loon-396",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Steven HOI",
+      "role": "Professor of Computer Science",
+      "direction": "数据管理与数据挖掘；决策与优化；机器学习与人工智能；多媒体系统；自然语言处理；计算机视觉",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6686/steven-hoi-6686",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "HUO Yintong",
+      "role": "Assistant Professor of Computer Science",
+      "direction": "机器学习与人工智能；人机交互；软件工程；软件与人工智能安全治理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7951/huo-yintong-7951",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "JIANG Lingxiao",
+      "role": "Professor of Computer Science; Director, Centre for Research for Intelligent Software Engineering",
+      "direction": "数据管理与数据挖掘；软件工程；网络安全；教育技术；数字平台与设备可信性；软件与人工智能安全治理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/896/jiang-lingxiao-896",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "KAESTNER Doan Hoang Linh",
+      "role": "Assistant Professor of Computer Science",
+      "direction": "机器学习与人工智能；人机交互",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/8386/kaestner-doan-hoang-linh-8386",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "KAM Tin Seong",
+      "role": "Associate Professor of Information Systems (Practice)",
+      "direction": "数据管理与数据挖掘；机器学习与人工智能；数据分析与决策支持；城市交通与智慧环境；社会数据分析",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/486/kam-tin-seong-486",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Thivya KANDAPPU",
+      "role": "Assistant Professor of Computer Science; ResWORK Fellow; LSEI Fellow",
+      "direction": "具身与普适计算系统；人机交互；教育技术；未来工作；生物医学信息学",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/541/thivya-kandappu-541",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "KE Ping Fan",
+      "role": "Assistant Professor of Information Systems",
+      "direction": "网络安全；信息系统管理；数字平台与设备可信性；虚假信息研究；软件与人工智能安全治理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/481/ke-ping-fan-481",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "KOH Kwan Chin",
+      "role": "Lecturer of Computer Science",
+      "direction": "教育技术",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/8381/koh-kwan-chin-8381",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Akshat KUMAR",
+      "role": "Associate Professor of Computer Science",
+      "direction": "决策与优化；机器学习与人工智能；城市交通与智慧环境",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/381/akshat-kumar-381",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "LAU Hoong Chuin",
+      "role": "Professor of Computer Science; LSEI Fellow",
+      "direction": "决策与优化；机器学习与人工智能；城市交通与智慧环境；城市物流与可持续性；公共安全；老龄化与心理健康",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/631/lau-hoong-chuin-631",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "LAU Yi Meng",
+      "role": "Lecturer of Information Systems",
+      "direction": "信息系统管理；教育技术；未来工作",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6451/lau-yi-meng-6451",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Hady W. LAUW",
+      "role": "Associate Professor of Computer Science; Director, BSc (Computer Science) Programme; Lee Kong Chian Fellow",
+      "direction": "数据管理与数据挖掘；机器学习与人工智能",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/341/hady-w-lauw-341",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Antoine LEDENT",
+      "role": "Assistant Professor of Computer Science",
+      "direction": "数据管理与数据挖掘；机器学习与人工智能",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6456/antoine-ledent-6456",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "LEE, Min",
+      "role": "Assistant Professor of Computer Science; LSEI Fellow",
+      "direction": "决策与优化；机器学习与人工智能；具身与普适计算系统；人机交互；生物医学信息学；数字平台与设备可信性",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6256/lee-min-6256",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "LEE Yeow Leong",
+      "role": "Principal Lecturer of Computer Science; Director, Undergraduate Matters",
+      "direction": "软件工程",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/626/lee-yeow-leong-626",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Pius LEE",
+      "role": "Lecturer of Computer Science; Coordinator, BSc (CS) Cyber-Physical Systems Track",
+      "direction": "软件工程；教育技术",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7826/pius-lee-7826",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "LI Jiannan",
+      "role": "Assistant Professor of Computer Science; LSEI Fellow",
+      "direction": "具身与普适计算系统；人机交互；未来工作；老龄化与心理健康",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7441/li-jiannan-7441",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "LI Yuchen",
+      "role": "Associate Professor of Computer Science",
+      "direction": "数据管理与数据挖掘；社会数据分析；虚假信息研究",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/621/li-yuchen-621",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Zhize LI",
+      "role": "Assistant Professor of Computer Science",
+      "direction": "决策与优化；机器学习与人工智能；隐私保护数据共享与分析",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7661/zhize-li-7661",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "LIAO Lizi",
+      "role": "Assistant Professor of Computer Science",
+      "direction": "机器学习与人工智能；多媒体系统",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6261/liao-lizi-6261",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "LIM Ee Peng",
+      "role": "Professor of Computer Science; Director, Artificial Intelligence & Data Science Cluster; LSEI Fellow",
+      "direction": "数据管理与数据挖掘；未来工作；老龄化与心理健康",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/616/lim-ee-peng-616",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "LIM How Khang",
+      "role": "Assistant Professor of Law and Computer Science (Practice); Director, BSc (Computing & Law) Programme",
+      "direction": "机器学习与人工智能；自然语言处理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6736/lim-how-khang-6736",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "David LO",
+      "role": "Vice Provost (Research); OUB Chair Professor of Computer Science; Co-Director, Centre for Research for Intelligent Software Engineering; Institutional Official for Research (IO for Research)",
+      "direction": "数据管理与数据挖掘；机器学习与人工智能；软件工程；网络安全；未来工作；软件与人工智能安全治理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/901/david-lo-901",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "LO Siaw Ling",
+      "role": "Associate Professor of Information Systems (Education); Mentor, SCIS Pedagogy Course; ResWORK Fellow; Faculty Lead (AI in Education)",
+      "direction": "数据管理与数据挖掘；信息系统管理；教育技术；未来工作；数据分析与决策支持；社会数据分析；自然语言处理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/466/lo-siaw-ling-466",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Luo, Dongsheng",
+      "role": "SMU Presidential Assistant Professor of Computer Science",
+      "direction": "数据管理与数据挖掘；机器学习与人工智能；人机交互；城市交通与智慧环境；生物医学信息学",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/8626/luo-dongsheng-8626",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Hanjia Lyu",
+      "role": "Assistant Professor of Computer Science",
+      "direction": "机器学习与人工智能；多媒体系统；数据分析与决策支持；社会数据分析；数字平台与设备可信性",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/8621/hanjia-lyu-8621",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Dan MA",
+      "role": "Associate Professor of Information Systems",
+      "direction": "决策与优化；网络安全；信息系统管理；社会数据分析",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/501/dan-ma-501",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "MA Yunshan",
+      "role": "Assistant Professor of Computer Science",
+      "direction": "数据管理与数据挖掘；机器学习与人工智能；多媒体系统",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7956/ma-yunshan-7956",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "MAI Anh Tien",
+      "role": "Assistant Professor of Information Systems",
+      "direction": "决策与优化；数据分析与决策支持；城市交通与智慧环境；城市物流与可持续性",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/461/mai-anh-tien-461",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Alan MEGARGEL",
+      "role": "Associate Professor of Information Systems (Practice)",
+      "direction": "软件工程；信息系统管理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/926/alan-megargel-926",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Archan MISRA",
+      "role": "Lee Kong Chian Professor of Computer Science; Interim Director, SMU Resilient Workforces Institute",
+      "direction": "具身与普适计算系统；人机交互；未来工作",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/376/archan-misra-376",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "MOK, Heng Ngee",
+      "role": "Senior Lecturer of Computer Science; Director, BSc (Software Engineering) WSDeg Programme",
+      "direction": "软件工程；教育技术",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/5841/mok-heng-ngee-5841",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Kyriakos MOURATIDIS",
+      "role": "Professor of Computer Science; Senate Exco Member",
+      "direction": "数据管理与数据挖掘；决策与优化；数据分析与决策支持",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/606/kyriakos-mouratidis-606",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "NAH, Fiona Fui-Hoon",
+      "role": "Professor of Information Systems; ResWORK Fellow; LSEI Fellow",
+      "direction": "人机交互；信息系统管理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7861/nah-fiona-fui-hoon-7861",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "NGO Chong Wah",
+      "role": "Lee Kong Chian Professor of Computer Science; Pillar Lead (Optimising Human-Machine Collaboration), SMU Resilient Workforces (ResWORK) Institute; Director, Human-Machine Collaborative Systems Cluster; LSEI Fellow",
+      "direction": "多媒体系统；教育技术；未来工作；老龄化与心理健康；生活方式与健康；计算机视觉；信息检索",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/601/ngo-chong-wah-601",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "OUH Eng Lieh",
+      "role": "Associate Professor of Computer Science (Education)",
+      "direction": "机器学习与人工智能；人机交互；软件工程；教育技术",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/576/ouh-eng-lieh-576",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Guansong PANG",
+      "role": "Assistant Professor of Computer Science",
+      "direction": "数据管理与数据挖掘；机器学习与人工智能；多媒体系统；网络安全；虚假信息研究；软件与人工智能安全治理；计算机视觉",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6271/guansong-pang-6271",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "PANG Hwee Hwa",
+      "role": "Vice Provost (Postgraduate Professional Education); Professor of Computer Science",
+      "direction": "数据管理与数据挖掘；网络安全；数字平台与设备可信性；隐私保护数据共享与分析",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/571/pang-hwee-hwa-571",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Chris POSKITT",
+      "role": "Associate Professor of Computer Science (Education); Director, BSc (IS) Smart-City Management & Technology Major; Director, Undergraduate Administration; Supervisor, SCIS UG Instructors",
+      "direction": "软件工程；网络安全；教育技术；数字平台与设备可信性；形式化方法",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/331/chris-poskitt-331",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Kiruthika RAMANATHAN",
+      "role": "Senior Lecturer of Information Systems; Director, MITB (Digital Transformation) Programme; Faculty Manager, IS Project Experience (Applications)",
+      "direction": "教育技术；未来工作；城市交通与智慧环境；生活方式与健康",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6476/kiruthika-ramanathan-6476",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Venky SHANKARARAMAN",
+      "role": "Vice Provost (Education Strategy and Innovations); Professor of Information Systems (Education); SMU Fortitude Fellow in Computing Education",
+      "direction": "软件工程；教育技术；数据分析与决策支持；信息技术实践",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/416/venky-shankararaman-416",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "SHAR Lwin Khin",
+      "role": "Associate Professor of Computer Science (Practice); Director, MITB (Cybersecurity) Programme",
+      "direction": "软件工程；网络安全；隐私保护",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6796/shar-lwin-khin-6796",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Kyong Jin SHIM",
+      "role": "Associate Professor of Information Systems (Practice); Coordinator, BSc (IS) Business Analytics Track; PCE Quality Assurance Academic Reviewer",
+      "direction": "机器学习与人工智能；具身与普适计算系统；人机交互；教育技术；未来工作；数据分析与决策支持",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/471/kyong-jin-shim-471",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "SIAU, Keng Leng",
+      "role": "Lee Kong Chian Professor of Information Systems; LSEI Fellow",
+      "direction": "人机交互；信息系统管理；教育技术；未来工作；生活方式与健康",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7866/siau-keng-leng-7866",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "SUN Jun",
+      "role": "Professor of Computer Science; Co-Director, Centre for Research for Intelligent Software Engineering; Lee Kuan Yew Fellow; Director, Information Systems & Technology Cluster",
+      "direction": "机器学习与人工智能；软件工程；网络安全；软件与人工智能安全治理；形式化方法",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6816/sun-jun-6816",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "SUN Qianru",
+      "role": "Associate Professor of Computer Science; Lee Kong Chian Fellow",
+      "direction": "机器学习与人工智能；计算机视觉",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/551/sun-qianru-551",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Arne Jonni SUPPE",
+      "role": "Senior Lecturer of Computer Science",
+      "direction": "决策与优化；机器学习与人工智能",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7491/arne-jonni-suppe-7491",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Don TA",
+      "role": "Associate Professor of Computer Science (Education); Faculty Manager, B.Sc. (CS) Project Experience",
+      "direction": "机器学习与人工智能；软件工程；教育技术",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/326/don-ta-326",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "TAN Ah Hwee",
+      "role": "Dean, School of Computing and Information Systems; Lee Kong Chian Professor of Computer Science; LSEI Fellow",
+      "direction": "机器学习与人工智能；教育技术；数据分析与决策支持；老龄化与心理健康；生物医学信息学",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/546/tan-ah-hwee-546",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "TAN Chee Hiang Nicholas",
+      "role": "Senior Lecturer of Information Systems",
+      "direction": "软件工程；信息系统管理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/5586/tan-chee-hiang-nicholas-5586",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "TAN Kar Way",
+      "role": "Associate Professor of Information Systems (Practice); Director, MITB (Analytics) Programme; Advisor (QS Rankings); LSEI Fellow",
+      "direction": "决策与优化；机器学习与人工智能；教育技术；数据分析与决策支持；生活方式与健康",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/421/tan-kar-way-421",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Qian TANG",
+      "role": "Associate Professor of Information Systems; LSEI Fellow",
+      "direction": "信息系统管理；数据分析与决策支持；老龄化与心理健康；社会数据分析；数字平台与设备可信性；软件与人工智能安全治理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/446/qian-tang-446",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "TANG, Tony",
+      "role": "Associate Professor of Computer Science; Deputy Chair, SMU Institutional Review Board; ResWORK Fellow",
+      "direction": "人机交互",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7146/tang-tony-7146",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Patrick THNG",
+      "role": "Principal Lecturer of Information Systems; Director, MITB (Financial Technology & Analytics) Programme",
+      "direction": "信息系统管理；未来工作；数据分析与决策支持；信息技术实践；生活方式与健康",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/441/patrick-thng-441",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Manoj THULASIDAS",
+      "role": "Associate Professor of Computer Science (Education)",
+      "direction": "机器学习与人工智能；教育技术；未来工作；数据分析与决策支持；社会数据分析",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/596/manoj-thulasidas-596",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Christoph TREUDE",
+      "role": "Associate Professor of Computer Science",
+      "direction": "数据管理与数据挖掘；决策与优化；机器学习与人工智能；人机交互；软件工程",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7711/christoph-treude-7711",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Pradeep Reddy VARAKANTHAM",
+      "role": "Professor of Computer Science; Coordinator, BSc (CS) Artificial Intelligence Track; LSEI Fellow",
+      "direction": "决策与优化；机器学习与人工智能；人机交互；城市交通与智慧环境；数字平台与设备可信性",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6836/pradeep-reddy-varakantham-6836",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "WANG Hai",
+      "role": "Associate Professor of Information Systems; LSEI Fellow",
+      "direction": "数据管理与数据挖掘；决策与优化；机器学习与人工智能；数据分析与决策支持；城市交通与智慧环境；城市物流与可持续性",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/411/wang-hai-411",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "WANG Xinrun",
+      "role": "Assistant Professor of Computer Science; Lee Kong Chian Fellow",
+      "direction": "决策与优化；机器学习与人工智能",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7841/wang-xinrun-7841",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "WANG Zhaoxia",
+      "role": "Associate Professor of Computer Science (Practice)",
+      "direction": "数据管理与数据挖掘；机器学习与人工智能；多媒体系统；信息系统管理；信息技术实践；社会数据分析",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/536/wang-zhaoxia-536",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Swavek WLODKOWSKI",
+      "role": "Senior Lecturer of Computer Science",
+      "direction": "决策与优化；多媒体系统；软件工程；网络安全；信息技术实践；软件与人工智能安全治理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6396/swavek-wlodkowski-6396",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "WYNTER Laura",
+      "role": "Associate Professor of Computer Science (Practice)",
+      "direction": "决策与优化；机器学习与人工智能",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7961/wynter-laura-7961",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "XIE Xiaofei",
+      "role": "Assistant Professor of Computer Science; Lee Kong Chian Fellow",
+      "direction": "机器学习与人工智能；软件工程；网络安全；软件与人工智能安全治理；深度学习",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6291/xie-xiaofei-6291",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "XUE, Haiyang",
+      "role": "Assistant Professor of Computer Science",
+      "direction": "网络安全；隐私保护数据共享与分析；密码学",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7846/xue-haiyang-7846",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "YANG Guomin",
+      "role": "Associate Professor of Computer Science; Coordinator, BSc (CS) Cybersecurity Track; Faculty Manager, SMU BSc (IS)-CMU Fast-Track Programme; Lee Kong Chian Fellow",
+      "direction": "网络安全；数字平台与设备可信性；虚假信息研究；隐私保护数据共享与分析；密码学",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/6571/yang-guomin-6571",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "ZHANG Zhiyuan",
+      "role": "Assistant Professor of Computer Science (Practice)",
+      "direction": "机器学习与人工智能；深度学习",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7511/zhang-zhiyuan-7511",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "ZHENG Baihua",
+      "role": "Professor of Computer Science; Associate Dean (Postgraduate Research Programmes); Director, Master of Science in Computing",
+      "direction": "数据管理与数据挖掘；机器学习与人工智能；数据分析与决策支持；城市交通与智慧环境",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/521/zheng-baihua-521",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Joey Tianyi ZHOU",
+      "role": "Associate Professor of Computer Science",
+      "direction": "数据管理与数据挖掘；机器学习与人工智能；多媒体系统；数字平台与设备可信性；隐私保护数据共享与分析",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/8686/joey-tianyi-zhou-8686",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "ZHOU Pan",
+      "role": "Assistant Professor of Computer Science; Lee Kong Chian Fellow",
+      "direction": "决策与优化；机器学习与人工智能；多媒体系统；人机交互；数字平台与设备可信性；计算机视觉",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7776/zhou-pan-7776",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "Bin ZHU",
+      "role": "Assistant Professor of Computer Science; Lee Kong Chian Fellow",
+      "direction": "机器学习与人工智能；具身与普适计算系统；多媒体系统；生活方式与健康；数字平台与设备可信性；计算机视觉",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/7716/bin-zhu-7716",
+      "source_group": "计算与信息系统学院全职师资"
+    },
+    {
+      "name": "ZHU Feida",
+      "role": "Associate Professor of Computer Science; Associate Dean (Partnerships and Engagement); Programme Director, SMU–Fudan Strategic Partnership; Director, DBA (Tech) Programme; LSEI Fellow",
+      "direction": "数据管理与数据挖掘；机器学习与人工智能；未来工作；数字平台与设备可信性；隐私保护数据共享与分析；软件与人工智能安全治理",
+      "profile_url": "https://computing.smu.edu.sg/faculty/profile/516/zhu-feida-516",
+      "source_group": "计算与信息系统学院全职师资"
+    }
+  ]
+}

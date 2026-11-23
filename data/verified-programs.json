@@ -5776,5 +5776,434 @@
     "study_modes": [
       "非全日制"
     ]
+  },
+  {
+    "id": "smu-mitb-jan2027",
+    "school": "Singapore Management University",
+    "name": "商业信息技术硕士（MITB，2027年1月）",
+    "region": "海外",
+    "direction": "人工智能、网络安全和数据科学",
+    "degree": "硕士",
+    "requirements": "须获认可学士学位，提交成绩、履历和推荐材料。通常提交 GMAT、GRE 或 SMU 入学测试；符合校方条件可豁免。非英语授课学历者的常规门槛为 IELTS／UKVI 学术 6.5，或 TOEFL iBT 旧制 90／新制 4.5。各方向背景条件见官网。",
+    "requirements_url": "https://masters.smu.edu.sg/programme/master-of-it-in-business",
+    "cost": "全程学费 S$56,680（含 GST），申请费 S$100。2027 年 1 月批次录取押金 S$10,000 计入总学费；注册费本地公民或永久居民 S$400、国际学生 S$500。",
+    "cost_url": "https://masters.smu.edu.sg/programme/master-of-it-in-business",
+    "is_demo": false,
+    "deadline": "2026-11-30",
+    "deadline_url": "https://masters.smu.edu.sg/programme/master-of-it-in-business",
+    "deadline_note": "官网明确注明 2027 年 1 月批次延期至 2026-11-30。各方向实际名额与模式需核对。",
+    "verified_at": "2026-11-23",
+    "intake": "2027年1月入学（授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "报名开放",
+        "date": "2026-06-01",
+        "note": "官网公布的普通申请窗口。"
+      },
+      {
+        "label": "报名截止",
+        "date": "2026-11-30",
+        "note": "官网明确注明 2027 年 1 月批次延期至 2026-11-30。各方向实际名额与模式需核对。"
+      }
+    ],
+    "directions": [
+      {
+        "code": "AI",
+        "name": "人工智能",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "AI",
+        "name": "人工智能",
+        "study_mode": "非全日制"
+      },
+      {
+        "code": "CYB",
+        "name": "网络安全",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "CYB",
+        "name": "网络安全",
+        "study_mode": "非全日制"
+      },
+      {
+        "code": "DSA",
+        "name": "数据科学与分析",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "DSA",
+        "name": "数据科学与分析",
+        "study_mode": "非全日制"
+      },
+      {
+        "code": "DT",
+        "name": "数字化转型",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "DT",
+        "name": "数字化转型",
+        "study_mode": "非全日制"
+      },
+      {
+        "code": "FTA",
+        "name": "金融科技与数据分析",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "FTA",
+        "name": "金融科技与数据分析",
+        "study_mode": "非全日制"
+      }
+    ]
+  },
+  {
+    "id": "smu-mitb-aug2027",
+    "school": "Singapore Management University",
+    "name": "商业信息技术硕士（MITB，2027年8月）",
+    "region": "海外",
+    "direction": "人工智能、网络安全和数据科学",
+    "degree": "硕士",
+    "requirements": "须获认可学士学位，提交成绩、履历和推荐材料。通常提交 GMAT、GRE 或 SMU 入学测试；符合校方条件可豁免。非英语授课学历者的常规门槛为 IELTS／UKVI 学术 6.5，或 TOEFL iBT 旧制 90／新制 4.5。各方向背景条件见官网。",
+    "requirements_url": "https://masters.smu.edu.sg/programme/master-of-it-in-business",
+    "cost": "官网暂列全程学费 S$56,680（含 GST），申请费 S$100。2027 年 8 月起录取押金 S$8,000 计入学费；年度杂费本地公民或永久居民 S$400、国际学生 S$480（未含 GST）。官网注明本批费用可能调整。",
+    "cost_url": "https://masters.smu.edu.sg/programme/master-of-it-in-business",
+    "is_demo": false,
+    "deadline": "2027-05-31",
+    "deadline_url": "https://masters.smu.edu.sg/programme/master-of-it-in-business",
+    "deadline_note": "官网列 8 月入学常规窗口为上一年 9 月 1 日至当年 5 月 31 日。2027 年 8 月批次列有暂定收费，具体安排请核对。",
+    "verified_at": "2026-11-23",
+    "intake": "2027年8月入学（授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "报名开放",
+        "date": "2026-09-01",
+        "note": "官网公布的普通申请窗口。"
+      },
+      {
+        "label": "报名截止",
+        "date": "2027-05-31",
+        "note": "官网列 8 月入学常规窗口为上一年 9 月 1 日至当年 5 月 31 日。2027 年 8 月批次列有暂定收费，具体安排请核对。"
+      }
+    ],
+    "directions": [
+      {
+        "code": "AI",
+        "name": "人工智能",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "AI",
+        "name": "人工智能",
+        "study_mode": "非全日制"
+      },
+      {
+        "code": "CYB",
+        "name": "网络安全",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "CYB",
+        "name": "网络安全",
+        "study_mode": "非全日制"
+      },
+      {
+        "code": "DSA",
+        "name": "数据科学与分析",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "DSA",
+        "name": "数据科学与分析",
+        "study_mode": "非全日制"
+      },
+      {
+        "code": "DT",
+        "name": "数字化转型",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "DT",
+        "name": "数字化转型",
+        "study_mode": "非全日制"
+      },
+      {
+        "code": "FTA",
+        "name": "金融科技与数据分析",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "FTA",
+        "name": "金融科技与数据分析",
+        "study_mode": "非全日制"
+      }
+    ]
+  },
+  {
+    "id": "smu-msc-computing-aug2027",
+    "school": "Singapore Management University",
+    "name": "计算理学硕士（2027年8月）",
+    "region": "海外",
+    "direction": "计算机科学、数据科学和网络安全",
+    "degree": "硕士",
+    "requirements": "要求相关专业良好荣誉学士学位及两封学术推荐。本科非英语授课者按官网提交 TOEFL／IELTS。GRE／GMAT 适用院校豁免。项目含技术课和实践项目，非全日制仅考虑情况符合且表现出色的申请者。",
+    "requirements_url": "https://computing.smu.edu.sg/mscomputing/admissions-fees-scholarships",
+    "cost": "全程学费 S$21,800（含 GST），申请费 S$15。2027 年 8 月起押金 S$8,000 抵扣学费，年度杂费本地公民或永久居民 S$400、国际学生 S$480（未含 GST）。",
+    "cost_url": "https://computing.smu.edu.sg/mscomputing/admissions-fees-scholarships",
+    "is_demo": false,
+    "deadline": "2027-04-30",
+    "deadline_url": "https://computing.smu.edu.sg/mscomputing/online-application",
+    "deadline_note": "学院申请页明确列出 2027 年 8 月窗口。",
+    "verified_at": "2026-11-23",
+    "intake": "2027年8月入学（应用研究与课程项目）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "报名开放",
+        "date": "2026-11-01",
+        "note": "官网公布的普通申请窗口。"
+      },
+      {
+        "label": "报名截止",
+        "date": "2027-04-30",
+        "note": "学院申请页明确列出 2027 年 8 月窗口。"
+      }
+    ],
+    "directions": [
+      {
+        "code": "DSE",
+        "name": "数据科学与工程",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "DSE",
+        "name": "数据科学与工程",
+        "study_mode": "非全日制",
+        "note": "非全日制录取限特殊情况及表现出色的申请人，请向学院确认。"
+      },
+      {
+        "code": "CYBSEC",
+        "name": "网络安全",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "CYBSEC",
+        "name": "网络安全",
+        "study_mode": "非全日制",
+        "note": "非全日制录取限特殊情况及表现出色的申请人，请向学院确认。"
+      },
+      {
+        "code": "SCPS",
+        "name": "软件与信息物理系统",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "SCPS",
+        "name": "软件与信息物理系统",
+        "study_mode": "非全日制",
+        "note": "非全日制录取限特殊情况及表现出色的申请人，请向学院确认。"
+      }
+    ]
+  },
+  {
+    "id": "smu-msc-computing-jan2028",
+    "school": "Singapore Management University",
+    "name": "计算理学硕士（2028年1月）",
+    "region": "海外",
+    "direction": "计算机科学、数据科学和网络安全",
+    "degree": "硕士",
+    "requirements": "要求相关专业良好荣誉学士学位及两封学术推荐。本科非英语授课者按官网提交 TOEFL／IELTS。GRE／GMAT 适用院校豁免。项目含技术课和实践项目，非全日制仅考虑情况符合且表现出色的申请者。",
+    "requirements_url": "https://computing.smu.edu.sg/mscomputing/admissions-fees-scholarships",
+    "cost": "全程学费 S$21,800（含 GST），申请费 S$15。2027 年 8 月起押金 S$8,000 抵扣学费，年度杂费本地公民或永久居民 S$400、国际学生 S$480（未含 GST）。 金额按现行公布标准，后续批次请复核。",
+    "cost_url": "https://computing.smu.edu.sg/mscomputing/admissions-fees-scholarships",
+    "is_demo": false,
+    "deadline": "2027-09-30",
+    "deadline_url": "https://computing.smu.edu.sg/mscomputing/online-application",
+    "deadline_note": "学院申请页明确列出 2028 年 1 月窗口。",
+    "verified_at": "2026-11-23",
+    "intake": "2028年1月入学（应用研究与课程项目）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "报名开放",
+        "date": "2027-05-01",
+        "note": "官网公布的普通申请窗口。"
+      },
+      {
+        "label": "报名截止",
+        "date": "2027-09-30",
+        "note": "学院申请页明确列出 2028 年 1 月窗口。"
+      }
+    ],
+    "directions": [
+      {
+        "code": "DSE",
+        "name": "数据科学与工程",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "DSE",
+        "name": "数据科学与工程",
+        "study_mode": "非全日制",
+        "note": "非全日制录取限特殊情况及表现出色的申请人，请向学院确认。"
+      },
+      {
+        "code": "CYBSEC",
+        "name": "网络安全",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "CYBSEC",
+        "name": "网络安全",
+        "study_mode": "非全日制",
+        "note": "非全日制录取限特殊情况及表现出色的申请人，请向学院确认。"
+      },
+      {
+        "code": "SCPS",
+        "name": "软件与信息物理系统",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "SCPS",
+        "name": "软件与信息物理系统",
+        "study_mode": "非全日制",
+        "note": "非全日制录取限特殊情况及表现出色的申请人，请向学院确认。"
+      }
+    ]
+  },
+  {
+    "id": "smu-phd-cs-2027",
+    "school": "Singapore Management University",
+    "name": "计算机科学博士",
+    "region": "海外",
+    "direction": "计算机科学、人工智能与网络安全",
+    "degree": "博士",
+    "requirements": "要求相关专业良好荣誉学士学位，两封学术推荐、个人陈述和研究陈述。本科非英语授课者须提交 TOEFL／IELTS。GRE／GMAT 按官网规则提交，符合指定新加坡院校学位条件者可豁免。普通在线申请为全日制。",
+    "requirements_url": "https://computing.smu.edu.sg/phd/admissions-fees-scholarships",
+    "cost": "2027/28 学年费用待核实。校级 AY2026 表仅作参考，申请费 S$15（含 GST）；国际生补助年费 S$25,850，无补助年费 S$40,250（均含 GST）。补助资格、服务义务及奖学金按官网规则。",
+    "cost_url": "https://graduatestudies.smu.edu.sg/phd/admissions/fees",
+    "is_demo": false,
+    "deadline": "2027-01-31",
+    "deadline_url": "https://computing.smu.edu.sg/phd/online-application",
+    "deadline_note": "学院标明 2027 年 8 月批次。全日制在线申请需在截止前缴费及提交材料。",
+    "verified_at": "2026-11-23",
+    "intake": "2027年8月入学（研究型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "报名开放",
+        "date": "2026-08-01",
+        "note": "官网公布的普通申请窗口。"
+      },
+      {
+        "label": "报名截止",
+        "date": "2027-01-31",
+        "note": "学院标明 2027 年 8 月批次。全日制在线申请需在截止前缴费及提交材料。"
+      }
+    ]
+  },
+  {
+    "id": "smu-phd-is-2027",
+    "school": "Singapore Management University",
+    "name": "信息系统博士",
+    "region": "海外",
+    "direction": "信息系统与数据科学",
+    "degree": "博士",
+    "requirements": "要求相关专业良好荣誉学士学位，两封学术推荐、个人陈述和研究陈述。本科非英语授课者须提交 TOEFL／IELTS。GRE／GMAT 按官网规则提交，符合指定新加坡院校学位条件者可豁免。普通在线申请为全日制。",
+    "requirements_url": "https://computing.smu.edu.sg/phd/admissions-fees-scholarships",
+    "cost": "2027/28 学年费用待核实。校级 AY2026 表仅作参考，申请费 S$15（含 GST）；国际生补助年费 S$25,850，无补助年费 S$40,250（均含 GST）。补助资格、服务义务及奖学金按官网规则。",
+    "cost_url": "https://graduatestudies.smu.edu.sg/phd/admissions/fees",
+    "is_demo": false,
+    "deadline": "2027-01-31",
+    "deadline_url": "https://computing.smu.edu.sg/phd/online-application",
+    "deadline_note": "学院标明 2027 年 8 月批次。全日制在线申请需在截止前缴费及提交材料。",
+    "verified_at": "2026-11-23",
+    "intake": "2027年8月入学（研究型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "报名开放",
+        "date": "2026-08-01",
+        "note": "官网公布的普通申请窗口。"
+      },
+      {
+        "label": "报名截止",
+        "date": "2027-01-31",
+        "note": "学院标明 2027 年 8 月批次。全日制在线申请需在截止前缴费及提交材料。"
+      }
+    ]
+  },
+  {
+    "id": "smu-mphil-is-overview",
+    "school": "Singapore Management University",
+    "name": "信息系统研究硕士（MPhil）",
+    "region": "海外",
+    "direction": "信息检索、信息安全与信息系统",
+    "degree": "硕士",
+    "requirements": "研究型全日制项目，官网列出数据管理与信息检索、信息安全、信息系统管理、智能决策支持和软件系统等方向。要求相关专业良好荣誉学士及两封学术推荐。",
+    "requirements_url": "https://computing.smu.edu.sg/mphil-is/admissions-fees-scholarships",
+    "cost": "当前批次学费待核实，参考校级研究硕士费用页的适用年份。",
+    "cost_url": "https://graduatestudies.smu.edu.sg/research-masters/singapore-management-university-smu-mbr-programme-fees",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://computing.smu.edu.sg/mphil-is/online-application",
+    "deadline_note": "在线申请页仍显示 2021 年批次，当前开放状态与截止日待核实。",
+    "verified_at": "2026-11-23",
+    "intake": "当前招生批次待核实",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ],
+    "key_dates": []
+  },
+  {
+    "id": "smu-engd-overview",
+    "school": "Singapore Management University",
+    "name": "工程博士（EngD，计算与信息系统）",
+    "region": "海外",
+    "direction": "计算机应用与工程研究",
+    "degree": "博士",
+    "requirements": "面向有行业背景的申请者，学院要求至少三年相关工作经验和良好的荣誉学士学历，开展企业支持的应用研究。学历、提案及考试要求见入学页面。",
+    "requirements_url": "https://computing.smu.edu.sg/engd/admissions/entry-requirements",
+    "cost": "项目页列全程学费 S$109,000 与申请费 S$100（均含 GST）。AY2027 起押金 S$10,000 抵扣首期；官网列年度杂费本地公民或永久居民 S$400、国际学生 S$480（含 GST）。适用金额请复核当前批次。",
+    "cost_url": "https://computing.smu.edu.sg/engd/admissions/fees",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://computing.smu.edu.sg/engd/admissions/application",
+    "deadline_note": "常规 8 月入学申请为 1 月 1 日至 5 月 31 日；常规 1 月入学申请为上一年 6 月 1 日至 10 月 31 日。页面未标具体入学年份。",
+    "verified_at": "2026-11-23",
+    "intake": "官网列每年 1 月和 8 月批次，本轮待核实",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": []
   }
 ]

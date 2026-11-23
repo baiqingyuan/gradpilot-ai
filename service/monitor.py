@@ -269,11 +269,30 @@ NUS_SOURCES = (
  ('nus-exec-fee', '新加坡国立大学 人工智能与数字化转型高管硕士学费和条件', 'https://www.aidf.nus.edu.sg/executive-master-in-ai-and-digital-transformation/admission-and-financing/', 'Admission and Financing | NUS AIDF Exec Master in AI & Digital Transformation', 'Tuition &amp; Payment Structure'),
 )
 NUS_SECTIONS = {key:section for key, _, _, _, section in NUS_SOURCES}
+SMU_SOURCES = (
+ ('smu-computing-home', '新加坡管理大学 研究生项目入口', 'https://computing.smu.edu.sg/postgraduate', 'Postgraduate Programmes | School of Computing and Information Systems', 'Postgraduate Research Programmes'),
+ ('smu-phd-dates', '新加坡管理大学 博士申请日期', 'https://computing.smu.edu.sg/phd/online-application', 'Online Application | School of Computing and Information Systems', 'Application Deadlines'),
+ ('smu-phd-fees', '新加坡管理大学 博士报考条件及奖学金', 'https://computing.smu.edu.sg/phd/admissions-fees-scholarships', 'Admissions, Fees & Scholarships | School of Computing and Information Systems', 'Main Admission Requirements'),
+ ('smu-ms-dates', '新加坡管理大学 计算理学硕士申请日期', 'https://computing.smu.edu.sg/mscomputing/online-application', 'Online Application | School of Computing and Information Systems', 'Application Deadlines'),
+ ('smu-ms-fees', '新加坡管理大学 计算理学硕士收费及条件', 'https://computing.smu.edu.sg/mscomputing/admissions-fees-scholarships', 'Admissions, Fees & Scholarships | School of Computing and Information Systems', 'Tuition Fees Payment Schedule'),
+ ('smu-ms', '新加坡管理大学 计算理学硕士课程方向', 'https://computing.smu.edu.sg/mscomputing', 'Master of Science in Computing | School of Computing and Information Systems', 'Technology Tracks Overview'),
+ ('smu-mphil-dates', '新加坡管理大学 信息系统研究硕士申请状态', 'https://computing.smu.edu.sg/mphil-is/online-application', 'Online Application | School of Computing and Information Systems', 'Application Deadlines'),
+ ('smu-mphil-fees', '新加坡管理大学 信息系统研究硕士报考与收费', 'https://computing.smu.edu.sg/mphil-is/admissions-fees-scholarships', 'Admissions, Fees & Scholarships | School of Computing and Information Systems', 'Main Admission Requirements'),
+ ('smu-engd-entry', '新加坡管理大学 工程博士报考条件', 'https://computing.smu.edu.sg/engd/admissions/entry-requirements', 'EngD | Entry Requirements | School of Computing and Information Systems', 'Entry Requirements'),
+ ('smu-engd-dates', '新加坡管理大学 工程博士申请日期', 'https://computing.smu.edu.sg/engd/admissions/application', 'EngD | Application | School of Computing and Information Systems', 'Timeline for August Intake'),
+ ('smu-engd-fee', '新加坡管理大学 工程博士费用', 'https://computing.smu.edu.sg/engd/admissions/fees', 'EngD | Fees & Payment Schedule | School of Computing and Information Systems', 'Payment Schedule'),
+ ('smu-mitb-school', '新加坡管理大学 商业信息技术硕士学院入口', 'https://computing.smu.edu.sg/postgraduate/professional', 'Postgraduate Professional Education | School of Computing and Information Systems', 'Postgraduate Professional Programmes'),
+)
+SMU_SECTIONS = {key:section for key, _, _, _, section in SMU_SOURCES}
 SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES, **EDUHK_TITLES,
                  **UM_TITLES, **MUST_TITLES, **CITYUM_TITLES,
                  **dict.fromkeys(MPU_MARKERS, 'Macao Polytechnic University'),
                  **{key: title for key, _, _, title in NTU_SOURCES},
-                 **{key: title for key, _, _, title, _ in NUS_SOURCES}}
+                 **{key: title for key, _, _, title, _ in NUS_SOURCES+SMU_SOURCES}}
+
+def smu_sources(day):
+ first=(2*day.toordinal())%len(SMU_SOURCES)
+ return tuple((key,name,url) for key,name,url,_,_ in SMU_SOURCES[first:first+2])
 
 def nus_sources(day):
  # Alternate admissions and fees, and cover up to two sources per daily run.
@@ -319,6 +338,10 @@ def validate_source_page(key,body):
   raise ValueError('MPU official page sections did not match')
  if key in NUS_SECTIONS and NUS_SECTIONS[key].encode('utf-8') not in body:
   raise ValueError('NUS programme heading did not match')
+ if key in SMU_SECTIONS:
+  headings=re.findall(rb'<h[1-4]\b[^>]*>(.*?)</h[1-4]>',body,re.I|re.S)
+  if not any(SMU_SECTIONS[key].encode('utf-8') in heading for heading in headings):
+   raise ValueError('SMU programme heading did not match')
  if key=='cityu-cie-admission' and b'MScCIE' not in body:
   raise ValueError('expected CityUHK P59 programme page')
 
@@ -414,7 +437,7 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today) + mpu_sources(today) + ntu_sources(today) + nus_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today) + mpu_sources(today) + ntu_sources(today) + nus_sources(today) + smu_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None

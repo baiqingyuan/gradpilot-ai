@@ -2211,5 +2211,141 @@
       "https://www.aidf.nus.edu.sg/executive-master-in-ai-and-digital-transformation/admission-and-financing/",
       "https://www.aidf.nus.edu.sg/emai-2/"
     ]
+  },
+  {
+    "program_id": "smu-mitb-jan2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "官网入学和收费可确认范围如项目所列。当前明确日期或费用未发布时保留待核实。",
+    "source_urls": [
+      "https://masters.smu.edu.sg/programme/master-of-it-in-business"
+    ]
+  },
+  {
+    "program_id": "smu-mitb-aug2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "官网入学和收费可确认范围如项目所列。当前明确日期或费用未发布时保留待核实。",
+    "source_urls": [
+      "https://masters.smu.edu.sg/programme/master-of-it-in-business"
+    ]
+  },
+  {
+    "program_id": "smu-msc-computing-aug2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "官网入学和收费可确认范围如项目所列。当前明确日期或费用未发布时保留待核实。",
+    "source_urls": [
+      "https://computing.smu.edu.sg/mscomputing/admissions-fees-scholarships",
+      "https://computing.smu.edu.sg/mscomputing/online-application",
+      "https://computing.smu.edu.sg/mscomputing"
+    ]
+  },
+  {
+    "program_id": "smu-msc-computing-jan2028",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "官网入学和收费可确认范围如项目所列。当前明确日期或费用未发布时保留待核实。",
+    "source_urls": [
+      "https://computing.smu.edu.sg/mscomputing/admissions-fees-scholarships",
+      "https://computing.smu.edu.sg/mscomputing/online-application",
+      "https://computing.smu.edu.sg/mscomputing"
+    ]
+  },
+  {
+    "program_id": "smu-phd-cs-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "官网入学和收费可确认范围如项目所列。当前明确日期或费用未发布时保留待核实。",
+    "source_urls": [
+      "https://computing.smu.edu.sg/phd/admissions-fees-scholarships",
+      "https://computing.smu.edu.sg/phd/online-application",
+      "https://graduatestudies.smu.edu.sg/phd/admissions/fees",
+      "https://computing.smu.edu.sg/phd"
+    ]
+  },
+  {
+    "program_id": "smu-phd-is-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "官网入学和收费可确认范围如项目所列。当前明确日期或费用未发布时保留待核实。",
+    "source_urls": [
+      "https://computing.smu.edu.sg/phd/admissions-fees-scholarships",
+      "https://computing.smu.edu.sg/phd/online-application",
+      "https://graduatestudies.smu.edu.sg/phd/admissions/fees",
+      "https://computing.smu.edu.sg/phd"
+    ]
+  },
+  {
+    "program_id": "smu-mphil-is-overview",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "官网入学和收费可确认范围如项目所列。当前明确日期或费用未发布时保留待核实。",
+    "source_urls": [
+      "https://computing.smu.edu.sg/mphil-is/admissions-fees-scholarships",
+      "https://computing.smu.edu.sg/mphil-is/online-application",
+      "https://graduatestudies.smu.edu.sg/research-masters/singapore-management-university-smu-mbr-programme-fees",
+      "https://computing.smu.edu.sg/mphil-is"
+    ]
+  },
+  {
+    "program_id": "smu-engd-overview",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "官网入学和收费可确认范围如项目所列。当前明确日期或费用未发布时保留待核实。",
+    "source_urls": [
+      "https://computing.smu.edu.sg/engd/admissions/entry-requirements",
+      "https://computing.smu.edu.sg/engd/admissions/application",
+      "https://computing.smu.edu.sg/engd/admissions/fees",
+      "https://computing.smu.edu.sg/engd"
+    ]
   }
 ]

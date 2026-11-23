@@ -93,6 +93,9 @@ test('manual review evidence links to the programme sources and names its field 
      `https://www.must.edu.mo/images/pdf/${degree}FT_${residence}_cn.pdf`)),
    ])supportingSources.add(url);
   }
+  if(p.school==='Singapore Management University'){
+   for(const path of ['/mscomputing','/phd','/engd','/mphil-is'])supportingSources.add('https://computing.smu.edu.sg'+path);
+  }
   if(p.id.startsWith('nus-phd-'))supportingSources.add('https://www.comp.nus.edu.sg/graduate/');
   if(p.id==='ntu-msc-blockchain-2027')supportingSources.add('https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide');
   if(p.school==='Macao Polytechnic University'){
@@ -416,4 +419,32 @@ test('NUS separates August coursework, December PhD dates and closed executive a
  const exec=nus.find(x=>x.id==='nus-exec-ai-dt-2027');
  assert.equal(exec.deadline,null);
  assert.match(exec.deadline_note,/已关闭/);
+});
+
+test('SMU preserves intake-specific application dates, fee changes and uncertain openings',()=>{
+ const smu=programs.filter(p=>p.school==='Singapore Management University');
+ assert.equal(smu.length,8);
+ const find=id=>smu.find(p=>p.id==='smu-'+id);
+ const jan=find('mitb-jan2027'), aug=find('mitb-aug2027');
+ assert.equal(jan.deadline,'2026-11-30');
+ assert.match(jan.deadline_note,/延期/);
+ assert.match(jan.cost,/10,000.*注册费/);
+ assert.equal(aug.deadline,'2027-05-31');
+ assert.match(aug.cost,/8,000.*480.*未含 GST/);
+ assert.equal(new Set(aug.directions.map(x=>x.code)).size,5);
+ const msc=find('msc-computing-aug2027');
+ assert.equal(msc.deadline,'2027-04-30');
+ assert.match(msc.cost,/21,800/);
+ assert.equal(new Set(msc.directions.map(x=>x.code)).size,3);
+ assert.ok(msc.directions.filter(x=>x.study_mode==='非全日制').every(x=>x.note.includes('特殊情况')));
+ assert.equal(find('msc-computing-jan2028').deadline,'2027-09-30');
+ for(const id of ['phd-cs-2027','phd-is-2027']){
+  assert.equal(find(id).deadline,'2027-01-31');
+  assert.match(find(id).cost,/2027\/28 学年费用待核实.*AY2026/);
+ }
+ assert.equal(find('mphil-is-overview').deadline,null);
+ assert.match(find('mphil-is-overview').deadline_note,/2021.*待核实/);
+ const engd=find('engd-overview');
+ assert.equal(engd.deadline,null);
+ assert.match(engd.cost,/AY2027 起押金 S\$10,000/);
 });
