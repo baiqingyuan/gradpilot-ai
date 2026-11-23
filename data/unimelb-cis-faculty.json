@@ -1,0 +1,245 @@
+{
+  "source_key": "unimelb-cis-faculty",
+  "source_url": "https://cis.unimelb.edu.au/people/academic",
+  "retrieved_at": "2026-11-23",
+  "entries": [
+    {
+      "name": "Adel N. Toosi",
+      "role": "Associate Professor",
+      "direction": "边缘计算；物联网；分布式系统",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/689244-adel-n.-toosi",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Adrian Pearce",
+      "role": "Professor",
+      "direction": "多智能体系统；自动规划；强化学习；基础模型",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/14397-adrian-pearce",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Ben Rubinstein",
+      "role": "Deputy Dean, Research",
+      "direction": "人工智能；对抗机器学习；差分隐私",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/20074-ben-rubinstein",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Caren Han",
+      "role": "Senior Lecturer in Digital Innovation",
+      "direction": "自然语言处理；多模态学习；文档理解；视觉问答",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/1060937-caren-han",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Cezary Kaliszyk",
+      "role": "Professor in Theoretical Computing Science",
+      "direction": "自动定理证明；机器学习推理；形式化数学",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/1063018-cezary-kaliszyk",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Christine de Kock",
+      "role": "Doreen Thomas Fellow",
+      "direction": "自然语言处理；机器学习；计算社会科学",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/1043001-christine-de-kock",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Christopher Leckie",
+      "role": "Professor",
+      "direction": "机器学习；人工智能；数据科学",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/6335-christopher-leckie",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Eduard Hovy",
+      "role": "Executive Director, Melbourne Connect",
+      "direction": "自然语言处理；知识表示；人工智能",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/887453-eduard-hovy",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Ekaterina Vylomova",
+      "role": "Senior Lecturer",
+      "direction": "自然语言处理；语言学",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/738094-ekaterina-vylomova",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Feng Liu",
+      "role": "ARC DECRA Research Fellow",
+      "direction": "可信机器学习；分布偏移；迁移学习",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/958479-feng-liu",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Guang Hu",
+      "role": "Tutor - Education Focussed",
+      "direction": "多智能体规划；大语言模型推理",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/810291-guang-hu",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Jean Honorio",
+      "role": "Senior Lecturer in Machine Learning",
+      "direction": "机器学习；图模型；联邦学习",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/1066217-jean-honorio",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Jean Lee",
+      "role": "Associate Lecturer (Education Specialist)",
+      "direction": "自然语言处理；多模态学习；人工智能教育",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/1108972-jean-lee",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Jey Han Lau",
+      "role": "Associate Professor in NLP",
+      "direction": "自然语言处理；深度学习；文本生成",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/385601-jey-han-lau",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Jianzhong Qi",
+      "role": "Associate Professor",
+      "direction": "人工智能；数据管理；知识库；自然语言处理",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/430525-jianzhong-qi",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Jorge Goncalves",
+      "role": "Associate Professor in Human-Computer Interaction",
+      "direction": "人机交互",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/803639-jorge-goncalves",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Junhao Gan",
+      "role": "Senior Lecturer",
+      "direction": "大规模数据算法；数据结构；数据库理论",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/831627-junhao-gan",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Lars Kulik",
+      "role": "Professor",
+      "direction": "数据隐私",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/97563-lars-kulik",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Lea Frermann",
+      "role": "Senior Lecturer",
+      "direction": "自然语言处理；长文本处理；文本摘要",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/835002-lea-frermann",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Michael Kirley",
+      "role": "Professor",
+      "direction": "数据科学；人工智能；博弈论",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/26129-michael-kirley",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Rajkumar Buyya",
+      "role": "Professor",
+      "direction": "云计算；分布式系统；高性能计算",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/7930-rajkumar-buyya",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Richard Sinnott",
+      "role": "Professor Applied Science & Director, E-Research",
+      "direction": "信息安全；高性能计算；分布式系统",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/342078-richard-sinnott",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Sarah Monazam Erfani",
+      "role": "Professor",
+      "direction": "数据挖掘；机器学习；数据科学",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/639922-sarah-monazam-erfani",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Sean Maynard",
+      "role": "Professor",
+      "direction": "网络安全治理；网络安全策略；信息系统",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/1675-sean-maynard",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Shaanan Cohney",
+      "role": "Senior Lecturer in Cyber Security",
+      "direction": "网络安全；隐私；密码学",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/640004-shaanan-cohney",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Shanika Karunasekera",
+      "role": "Deputy Dean, Academic",
+      "direction": "社交网络分析；分布式数据挖掘；数据流分析",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/18115-shanika-karunasekera",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Simon D'Alfonso",
+      "role": "Senior Lecturer in Digital Health",
+      "direction": "人工智能；普适计算；推荐系统",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/180658-simon-d'alfonso",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Toby Murray",
+      "role": "Professor",
+      "direction": "网络安全；形式化验证；编程语言",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/780796-toby-murray",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Tom Drummond",
+      "role": "Melbourne Connect Chair of Digital Innovation for Society",
+      "direction": "计算机视觉；深度学习；机器人",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/198786-tom-drummond",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Trevor Cohn",
+      "role": "Professor",
+      "direction": "自然语言处理；机器学习；文本挖掘",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/20075-trevor-cohn",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Vassilis Kostakos",
+      "role": "Professor of Human Computer Interaction",
+      "direction": "人机交互；普适计算；移动计算",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/799877-vassilis-kostakos",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Wafa Johal",
+      "role": "Associate Professor, Digital Innovation",
+      "direction": "人机交互；机器人；人与智能体交互",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/892823-wafa-johal",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "William Umboh",
+      "role": "Senior Lecturer in Computational Theory",
+      "direction": "理论计算机科学；近似算法；组合优化",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/1024118-william-umboh",
+      "source_group": "计算与信息系统学院学术人员"
+    },
+    {
+      "name": "Zoey Ziyi Li",
+      "role": "Associate Lecturer (Education Specialist)",
+      "direction": "网络安全；区块链应用；教育技术",
+      "profile_url": "https://findanexpert.unimelb.edu.au/profile/1107461-zoey-ziyi-li",
+      "source_group": "计算与信息系统学院学术人员"
+    }
+  ]
+}

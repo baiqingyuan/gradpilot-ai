@@ -13,6 +13,21 @@ test('published coverage counts and source links match initial snapshots',async(
  }
 });
 
+test('Melbourne publishes a reviewed faculty subset with official profiles and topical coverage',async()=>{
+ const data=JSON.parse(await readFile('data/unimelb-cis-faculty.json','utf8'));
+ const row=exports.sourceCoverage.find(x=>x.key===data.source_key);
+ assert.equal(row.url,data.source_url);
+ assert.equal(row.date,data.retrieved_at);
+ assert.match(row.method,/人工核验/);
+ assert.match(row.title,/部分/);
+ assert.equal(data.entries.length,34);
+ assert.equal(new Set(data.entries.map(p=>p.name)).size,34);
+ assert.equal(new Set(data.entries.map(p=>p.profile_url)).size,34);
+ assert.ok(data.entries.every(p=>p.role&&p.direction&&p.source_group&&new URL(p.profile_url).hostname==='findanexpert.unimelb.edu.au'));
+ assert.match(data.entries.find(p=>p.name==='Toby Murray').direction,/网络安全/);
+ assert.match(data.entries.find(p=>p.name==='Guang Hu').direction,/大语言模型/);
+});
+
 test('EdUHK faculty snapshot records only named academic groups without claiming recruitment',async()=>{
  const data=JSON.parse(await readFile('data/eduhk-mit-faculty.json','utf8'));
  assert.equal(data.entries.length,47);

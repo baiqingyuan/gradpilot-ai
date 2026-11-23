@@ -14,8 +14,29 @@ test('deadline notes preserve official time zones and fee categories',()=>{
  assert.equal(stanford.deadline,'2026-12-08');assert.match(stanford.deadline_note,/未列具体截止时间/);assert.match(stanford.intake,/未写明入学年份/);
 });
 test('Australian programs do not invent international deadlines or prices',()=>{
- for(const id of ['unimelb-mcs-overview','sydney-mcs-overview','unsw-mit-overview']){
+ for(const id of ['sydney-mcs-overview','unsw-mit-overview']){
   const p=programs.find(x=>x.id===id);assert.ok(p);assert.equal(p.deadline,null);assert.match(p.cost,/待核实/);assert.equal(new URL(p.deadline_url).protocol,'https:');
+ }
+});
+test('Melbourne preserves international fees, online intakes and research scholarship rounds',()=>{
+ const rows=programs.filter(p=>p.school==='University of Melbourne');
+ assert.equal(rows.length,9);
+ const fees=['68,480','68,480','68,480','61,440','66,752','42,272','42,272','67,840','67,840'];
+ const actual=rows.map(p=>p.cost.match(/2027 年国际生标准学费 AUD \$([\d,]+)／EFTSL/)[1]);
+ assert.deepEqual(actual,fees);
+ assert.ok(rows.every(p=>new URL(p.cost_url).hostname==='students.unimelb.edu.au'&&p.cost.includes('并非总学费')));
+ const mcs=rows.find(p=>p.id==='unimelb-mcs-overview');
+ assert.ok(mcs.directions.some(d=>d.name==='网络安全'));
+ assert.ok(rows.filter(p=>p.intake.includes('校内')).every(p=>p.deadline===null&&p.key_dates.length===0));
+ for(const p of rows.filter(p=>p.id.includes('-online-'))){
+  assert.equal(p.deadline,'2027-01-04');
+  assert.ok(p.requirements.includes('学生签证（500 类）'));
+  assert.deepEqual(p.key_dates.map(d=>d.date),['2027-01-04','2027-03-01','2027-04-26','2027-06-28','2027-08-23','2027-10-18']);
+ }
+ for(const p of rows.filter(p=>p.id.endsWith('-eit-2027'))){
+  assert.equal(p.deadline,null);
+  assert.ok(p.key_dates.every(d=>d.label.includes('研究奖学金')));
+  assert.deepEqual(p.key_dates.map(d=>d.date),['2026-07-19','2026-10-11','2027-01-17','2027-04-25']);
  }
 });
 test('domestic 2027 entries preserve enrolment mode, intake and conditional directions',async()=>{
@@ -94,6 +115,14 @@ test('manual review evidence links to the programme sources and names its field 
    ])supportingSources.add(url);
   }
   if(p.id.startsWith('sutd-meng-'))supportingSources.add('https://www.sutd.edu.sg/programme-listing/master-of-engineering-research/');
+  if(p.school==='University of Melbourne'){
+   const course=p.requirements_url.replace('entry-requirements/','');
+   for(const url of [
+    course+'structure/',course+'fees/','https://cis.unimelb.edu.au/study/research',
+    'https://online.unimelb.edu.au/online-courses/master-artificial-intelligence',
+    'https://online.unimelb.edu.au/online-courses/master-cyber-security',
+   ])supportingSources.add(url);
+  }
   if(p.school==='Singapore Management University'){
    for(const path of ['/mscomputing','/phd','/engd','/mphil-is'])supportingSources.add('https://computing.smu.edu.sg'+path);
   }

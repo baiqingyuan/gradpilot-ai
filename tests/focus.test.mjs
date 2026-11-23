@@ -30,6 +30,12 @@ test('does not classify broad information labels or management degrees as techni
  assert.equal(cross.directions.length,1);assert.equal(cross.scope_filtered,true);
 });
 
+test('Melbourne coursework and research programmes reach the focused public listing',async()=>{
+ const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>p.school==='University of Melbourne');
+ assert.equal(rows.length,9);
+ for(const p of rows)assert.ok(focus(p),p.id);
+});
+
 test('all five verified HKU computing-related programmes pass the public listing filter',async()=>{
  const published=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>p.school==='University of Hong Kong');
  assert.equal(published.length,5);

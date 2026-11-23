@@ -61,7 +61,8 @@ const schoolChineseAliases:Record<string,string>={
 
  'University College London':'伦敦大学学院 UCL',
  'University of Toronto':'多伦多大学',
- 'University of Melbourne':'墨尔本大学',
+ 'University of Melbourne':'墨尔本大学 墨大 UniMelb',
+ 'The University of Melbourne':'墨尔本大学 墨大 UniMelb',
  'University of Sydney':'悉尼大学',
  'University of New South Wales':'新南威尔士大学 UNSW',
  'Monash University':'莫纳什大学',

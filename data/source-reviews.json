@@ -2594,5 +2594,158 @@
       "https://www.sutd.edu.sg/programme-listing/mibd/application-and-financing/financing/",
       "https://www.sutd.edu.sg/programme-listing/master-of-engineering-research/"
     ]
+  },
+  {
+    "program_id": "unimelb-mcs-overview",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "入学背景与适用条件",
+      "2027 年国际生学费及计费单位",
+      "课程结构",
+      "国际生截止日期核验状态"
+    ],
+    "summary": "国际生具体截止日期待核实。请在申请官网切换为 International students，确认对应入学批次。",
+    "source_urls": [
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/entry-requirements/",
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/how-to-apply/",
+      "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/structure/"
+    ]
+  },
+  {
+    "program_id": "unimelb-mit-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "入学背景与适用条件",
+      "2027 年国际生学费及计费单位",
+      "课程结构",
+      "国际生截止日期核验状态"
+    ],
+    "summary": "国际生具体截止日期待核实。请在申请官网切换为 International students，确认对应入学批次。",
+    "source_urls": [
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-technology/entry-requirements/",
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-technology/how-to-apply/",
+      "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-technology/structure/"
+    ]
+  },
+  {
+    "program_id": "unimelb-mis-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "入学背景与适用条件",
+      "2027 年国际生学费及计费单位",
+      "课程结构",
+      "国际生截止日期核验状态"
+    ],
+    "summary": "国际生具体截止日期待核实。请在申请官网切换为 International students，确认对应入学批次。",
+    "source_urls": [
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-systems/entry-requirements/",
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-systems/how-to-apply/",
+      "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-systems/structure/"
+    ]
+  },
+  {
+    "program_id": "unimelb-mds-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "入学背景与适用条件",
+      "2027 年国际生学费及计费单位",
+      "课程结构",
+      "国际生截止日期核验状态"
+    ],
+    "summary": "国际生具体截止日期待核实。请在申请官网切换为 International students，确认对应入学批次。",
+    "source_urls": [
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-data-science/entry-requirements/",
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-data-science/how-to-apply/",
+      "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-data-science/structure/"
+    ]
+  },
+  {
+    "program_id": "unimelb-mse-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "入学背景与适用条件",
+      "2027 年国际生学费及计费单位",
+      "课程结构",
+      "国际生截止日期核验状态"
+    ],
+    "summary": "国际生具体截止日期待核实。请在申请官网切换为 International students，确认对应入学批次。",
+    "source_urls": [
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-software-engineering/entry-requirements/",
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-software-engineering/how-to-apply/",
+      "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-software-engineering/structure/"
+    ]
+  },
+  {
+    "program_id": "unimelb-mai-online-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "入学背景与适用条件",
+      "2027 年国际生学费及计费单位",
+      "线上 6 个批次截止日",
+      "国际生在线修读与签证限制"
+    ],
+    "summary": "官网列出的 2027 年第 1 期网申截止日。国际生可在线修读，需以澳大利亚学生签证（500 类）赴澳学习者不适用。其余批次见关键日期。",
+    "source_urls": [
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-artificial-intelligence-online/entry-requirements/",
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-artificial-intelligence-online/how-to-apply/",
+      "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+      "https://online.unimelb.edu.au/online-courses/master-artificial-intelligence"
+    ]
+  },
+  {
+    "program_id": "unimelb-cyber-online-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "入学背景与适用条件",
+      "2027 年国际生学费及计费单位",
+      "线上 6 个批次截止日",
+      "国际生在线修读与签证限制"
+    ],
+    "summary": "官网列出的 2027 年第 1 期网申截止日。国际生可在线修读，需以澳大利亚学生签证（500 类）赴澳学习者不适用。其余批次见关键日期。",
+    "source_urls": [
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-cyber-security-online/entry-requirements/",
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-cyber-security-online/how-to-apply/",
+      "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+      "https://online.unimelb.edu.au/online-courses/master-cyber-security"
+    ]
+  },
+  {
+    "program_id": "unimelb-mphil-eit-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "入学背景与适用条件",
+      "2027 年国际生学费及计费单位",
+      "学院研究奖学金轮次"
+    ],
+    "summary": "普通入学截止日期待核实。关键日期显示工程与信息技术学院 2027 年研究奖学金评审轮次。",
+    "source_urls": [
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-philosophy-engineering-and-it/entry-requirements/",
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-philosophy-engineering-and-it/how-to-apply/",
+      "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+      "https://study.unimelb.edu.au/find/courses/graduate/master-of-philosophy-engineering-and-it/fees/",
+      "https://cis.unimelb.edu.au/study/research"
+    ]
+  },
+  {
+    "program_id": "unimelb-phd-eit-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "入学背景与适用条件",
+      "2027 年国际生学费及计费单位",
+      "学院研究奖学金轮次"
+    ],
+    "summary": "普通入学截止日期待核实。关键日期显示工程与信息技术学院 2027 年研究奖学金评审轮次。",
+    "source_urls": [
+      "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-philosophy-engineering-and-it/entry-requirements/",
+      "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-philosophy-engineering-and-it/how-to-apply/",
+      "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+      "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-philosophy-engineering-and-it/fees/",
+      "https://cis.unimelb.edu.au/study/research"
+    ]
   }
 ]

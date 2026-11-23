@@ -87,20 +87,394 @@
   {
     "id": "unimelb-mcs-overview",
     "school": "University of Melbourne",
-    "name": "Master of Computer Science · 项目概览",
+    "name": "计算机科学硕士（MCS）",
     "region": "海外",
     "direction": "计算机科学",
     "degree": "硕士",
-    "requirements": "官网列出全日制两年；国际生入学要求、学习方式和费用身份请在官网切换为 International students 后核验。",
-    "cost": "国际生学费及适用年份待核实；请在官网切换身份查看。",
+    "requirements": "两年全日制，包括研究项目。要求计算机科学或同等相关本科，校方 WAM 门槛 75% 或同等成绩，并修读至少 25 墨大等值学分的大学数学或统计课程。另须满足英语要求。",
+    "requirements_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/entry-requirements/",
+    "cost": "2027 年国际生标准学费 AUD $68,480／EFTSL（一个全日制等量修读年度，并非总学费）。",
+    "cost_url": "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
     "is_demo": false,
     "deadline": null,
-    "deadline_note": "国际生截止日期待核实",
-    "deadline_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/how-to-apply",
-    "cost_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/",
-    "verified_at": "2026-11-10",
-    "intake": "入学批次及国际生申请截止日期待核实",
-    "source_kind": "official_checked"
+    "deadline_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/how-to-apply/",
+    "deadline_note": "国际生具体截止日期待核实。请在申请官网切换为 International students，确认对应入学批次。",
+    "key_dates": [],
+    "verified_at": "2026-11-23",
+    "intake": "2027 年年初入学（校内授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ],
+    "directions": [
+      {
+        "code": "acs",
+        "name": "高级计算机科学",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "ai",
+        "name": "人工智能",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "cyber",
+        "name": "网络安全",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "hci",
+        "name": "人机交互",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "pldc",
+        "name": "编程语言与分布式计算",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "spatial",
+        "name": "空间信息",
+        "study_mode": "全日制"
+      }
+    ]
+  },
+  {
+    "id": "unimelb-mit-2027",
+    "school": "University of Melbourne",
+    "name": "信息技术硕士（MIT）",
+    "region": "海外",
+    "direction": "信息技术",
+    "degree": "硕士",
+    "requirements": "设 100、150 和 200 学分入学路径，学制按既有课程背景及工作经验评估。有四个可选专向，也可不选专向。请按官网各路径核对编程先修及英语要求。",
+    "requirements_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-technology/entry-requirements/",
+    "cost": "2027 年国际生标准学费 AUD $68,480／EFTSL（一个全日制等量修读年度，并非总学费）。",
+    "cost_url": "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-technology/how-to-apply/",
+    "deadline_note": "国际生具体截止日期待核实。请在申请官网切换为 International students，确认对应入学批次。",
+    "key_dates": [],
+    "verified_at": "2026-11-23",
+    "intake": "2027 年年初／年中入学（校内授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ],
+    "directions": [
+      {
+        "code": "ai",
+        "name": "人工智能",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "cyber",
+        "name": "网络安全",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "dc",
+        "name": "分布式计算",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "hci",
+        "name": "人机交互",
+        "study_mode": "全日制"
+      }
+    ]
+  },
+  {
+    "id": "unimelb-mis-2027",
+    "school": "University of Melbourne",
+    "name": "信息系统硕士（MIS）",
+    "region": "海外",
+    "direction": "信息系统与数字化转型",
+    "degree": "硕士",
+    "requirements": "设 100、150 和 200 学分入学路径。校方根据以往学历和相关职业经验评估学制，按页面选择对应路径，以核对学历、工作证明和英语要求。",
+    "requirements_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-systems/entry-requirements/",
+    "cost": "2027 年国际生标准学费 AUD $68,480／EFTSL（一个全日制等量修读年度，并非总学费）。",
+    "cost_url": "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-systems/how-to-apply/",
+    "deadline_note": "国际生具体截止日期待核实。请在申请官网切换为 International students，确认对应入学批次。",
+    "key_dates": [],
+    "verified_at": "2026-11-23",
+    "intake": "2027 年年初／年中入学（校内授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "unimelb-mds-2027",
+    "school": "University of Melbourne",
+    "name": "数据科学硕士（MDS）",
+    "region": "海外",
+    "direction": "数据科学",
+    "degree": "硕士",
+    "requirements": "可申请任意学科本科学历，校方 WAM 门槛 65% 或同等成绩。需符合编程、微积分及线性代数先修要求；分支选择受先修豁免影响。另须满足英语要求。",
+    "requirements_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-data-science/entry-requirements/",
+    "cost": "2027 年国际生标准学费 AUD $61,440／EFTSL（一个全日制等量修读年度，并非总学费）。",
+    "cost_url": "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-data-science/how-to-apply/",
+    "deadline_note": "国际生具体截止日期待核实。请在申请官网切换为 International students，确认对应入学批次。",
+    "key_dates": [],
+    "verified_at": "2026-11-23",
+    "intake": "2027 年年初入学（校内授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "unimelb-mse-2027",
+    "school": "University of Melbourne",
+    "name": "软件工程硕士（MSE）",
+    "region": "海外",
+    "direction": "软件工程",
+    "degree": "硕士",
+    "requirements": "课程涵盖软件系统工程。学习年限取决于已有资历和学分认定，数学及相关本科先修条件按对应入学路径审核。可选人工智能、商业、网络安全、分布式计算及人机交互专向。",
+    "requirements_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-software-engineering/entry-requirements/",
+    "cost": "2027 年国际生标准学费 AUD $66,752／EFTSL（一个全日制等量修读年度，并非总学费）。",
+    "cost_url": "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-software-engineering/how-to-apply/",
+    "deadline_note": "国际生具体截止日期待核实。请在申请官网切换为 International students，确认对应入学批次。",
+    "key_dates": [],
+    "verified_at": "2026-11-23",
+    "intake": "2027 年年初／年中入学（校内授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ],
+    "directions": [
+      {
+        "code": "ai",
+        "name": "人工智能",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "business",
+        "name": "商业",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "cyber",
+        "name": "网络安全",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "dc",
+        "name": "分布式计算",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "hci",
+        "name": "人机交互",
+        "study_mode": "全日制"
+      }
+    ]
+  },
+  {
+    "id": "unimelb-mai-online-2027",
+    "school": "University of Melbourne",
+    "name": "人工智能硕士（线上）",
+    "region": "海外",
+    "direction": "人工智能",
+    "degree": "硕士",
+    "requirements": "相关本科且 WAM 65% 或同等成绩，或任意本科且达同等分数并具有至少两年相关全职工作经验，或至少六年相关全职工作经验。须满足英语要求，可在境外在线修读。需以澳大利亚学生签证（500 类）赴澳学习者不适用。",
+    "requirements_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-artificial-intelligence-online/entry-requirements/",
+    "cost": "2027 年国际生标准学费 AUD $42,272／EFTSL（一个全日制等量修读年度，并非总学费）。",
+    "cost_url": "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+    "is_demo": false,
+    "deadline": "2027-01-04",
+    "deadline_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-artificial-intelligence-online/how-to-apply/",
+    "deadline_note": "官网列出的 2027 年第 1 期网申截止日。国际生可在线修读，需以澳大利亚学生签证（500 类）赴澳学习者不适用。其余批次见关键日期。",
+    "key_dates": [
+      {
+        "label": "线上第 1 期网申截止",
+        "date": "2027-01-04",
+        "note": "对应 2027 年线上课程独立批次，官网未列截止时刻。"
+      },
+      {
+        "label": "线上第 2 期网申截止",
+        "date": "2027-03-01",
+        "note": "对应 2027 年线上课程独立批次，官网未列截止时刻。"
+      },
+      {
+        "label": "线上第 3 期网申截止",
+        "date": "2027-04-26",
+        "note": "对应 2027 年线上课程独立批次，官网未列截止时刻。"
+      },
+      {
+        "label": "线上第 4 期网申截止",
+        "date": "2027-06-28",
+        "note": "对应 2027 年线上课程独立批次，官网未列截止时刻。"
+      },
+      {
+        "label": "线上第 5 期网申截止",
+        "date": "2027-08-23",
+        "note": "对应 2027 年线上课程独立批次，官网未列截止时刻。"
+      },
+      {
+        "label": "线上第 6 期网申截止",
+        "date": "2027-10-18",
+        "note": "对应 2027 年线上课程独立批次，官网未列截止时刻。"
+      }
+    ],
+    "verified_at": "2026-11-23",
+    "intake": "2027 年线上 6 个批次（授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "非全日制"
+    ]
+  },
+  {
+    "id": "unimelb-cyber-online-2027",
+    "school": "University of Melbourne",
+    "name": "网络安全硕士（线上）",
+    "region": "海外",
+    "direction": "网络安全",
+    "degree": "硕士",
+    "requirements": "相关本科且 WAM 65% 或同等成绩，或任意本科且达同等分数并具有至少两年相关全职工作经验，或至少六年相关全职工作经验。须满足英语要求，可在境外在线修读。需以澳大利亚学生签证（500 类）赴澳学习者不适用。",
+    "requirements_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-cyber-security-online/entry-requirements/",
+    "cost": "2027 年国际生标准学费 AUD $42,272／EFTSL（一个全日制等量修读年度，并非总学费）。",
+    "cost_url": "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+    "is_demo": false,
+    "deadline": "2027-01-04",
+    "deadline_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-cyber-security-online/how-to-apply/",
+    "deadline_note": "官网列出的 2027 年第 1 期网申截止日。国际生可在线修读，需以澳大利亚学生签证（500 类）赴澳学习者不适用。其余批次见关键日期。",
+    "key_dates": [
+      {
+        "label": "线上第 1 期网申截止",
+        "date": "2027-01-04",
+        "note": "对应 2027 年线上课程独立批次，官网未列截止时刻。"
+      },
+      {
+        "label": "线上第 2 期网申截止",
+        "date": "2027-03-01",
+        "note": "对应 2027 年线上课程独立批次，官网未列截止时刻。"
+      },
+      {
+        "label": "线上第 3 期网申截止",
+        "date": "2027-04-26",
+        "note": "对应 2027 年线上课程独立批次，官网未列截止时刻。"
+      },
+      {
+        "label": "线上第 4 期网申截止",
+        "date": "2027-06-28",
+        "note": "对应 2027 年线上课程独立批次，官网未列截止时刻。"
+      },
+      {
+        "label": "线上第 5 期网申截止",
+        "date": "2027-08-23",
+        "note": "对应 2027 年线上课程独立批次，官网未列截止时刻。"
+      },
+      {
+        "label": "线上第 6 期网申截止",
+        "date": "2027-10-18",
+        "note": "对应 2027 年线上课程独立批次，官网未列截止时刻。"
+      }
+    ],
+    "verified_at": "2026-11-23",
+    "intake": "2027 年线上 6 个批次（授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "非全日制"
+    ]
+  },
+  {
+    "id": "unimelb-mphil-eit-2027",
+    "school": "University of Melbourne",
+    "name": "哲学硕士（工程与信息技术，CIS 研究方向）",
+    "region": "海外",
+    "direction": "计算机科学、人工智能与信息系统研究",
+    "degree": "硕士",
+    "requirements": "计算与信息系统学院列出这一研究学位路径。先明确研究主题并联系潜在指导教师，准备学历、独立研究能力及英语证明，具体入学要求见官网。",
+    "requirements_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-philosophy-engineering-and-it/entry-requirements/",
+    "cost": "2027 年国际生标准学费 AUD $67,840／EFTSL（一个全日制等量修读年度，并非总学费）。 获奖者的学费减免按奖学金条款执行。",
+    "cost_url": "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-philosophy-engineering-and-it/how-to-apply/",
+    "deadline_note": "普通入学截止日期待核实。关键日期显示工程与信息技术学院 2027 年研究奖学金评审轮次。",
+    "key_dates": [
+      {
+        "label": "学院研究奖学金第 1 轮截止",
+        "date": "2026-07-19",
+        "note": "对应 2027 年 1–6 月 入学。须在该日期前递交完整研究学位申请方可参加该轮奖学金评审。"
+      },
+      {
+        "label": "学院研究奖学金第 2 轮截止",
+        "date": "2026-10-11",
+        "note": "对应 2027 年 1–6 月 入学。须在该日期前递交完整研究学位申请方可参加该轮奖学金评审。"
+      },
+      {
+        "label": "学院研究奖学金第 3 轮截止",
+        "date": "2027-01-17",
+        "note": "对应 2027 年 7–12 月 入学。须在该日期前递交完整研究学位申请方可参加该轮奖学金评审。"
+      },
+      {
+        "label": "学院研究奖学金第 4 轮截止",
+        "date": "2027-04-25",
+        "note": "对应 2027 年 7–12 月 入学。须在该日期前递交完整研究学位申请方可参加该轮奖学金评审。"
+      }
+    ],
+    "verified_at": "2026-11-23",
+    "intake": "2027 年工程与信息技术学院研究学位",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "unimelb-phd-eit-2027",
+    "school": "University of Melbourne",
+    "name": "哲学博士（工程与信息技术，CIS 研究方向）",
+    "region": "海外",
+    "direction": "计算机科学、人工智能与信息系统研究",
+    "degree": "博士",
+    "requirements": "计算与信息系统学院列出这一研究学位路径。先明确研究主题并联系潜在指导教师，准备学历、独立研究能力及英语证明，具体入学要求见官网。",
+    "requirements_url": "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-philosophy-engineering-and-it/entry-requirements/",
+    "cost": "2027 年国际生标准学费 AUD $67,840／EFTSL（一个全日制等量修读年度，并非总学费）。 获奖者的学费减免按奖学金条款执行。",
+    "cost_url": "https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261113.pdf",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-philosophy-engineering-and-it/how-to-apply/",
+    "deadline_note": "普通入学截止日期待核实。关键日期显示工程与信息技术学院 2027 年研究奖学金评审轮次。",
+    "key_dates": [
+      {
+        "label": "学院研究奖学金第 1 轮截止",
+        "date": "2026-07-19",
+        "note": "对应 2027 年 1–6 月 入学。须在该日期前递交完整研究学位申请方可参加该轮奖学金评审。"
+      },
+      {
+        "label": "学院研究奖学金第 2 轮截止",
+        "date": "2026-10-11",
+        "note": "对应 2027 年 1–6 月 入学。须在该日期前递交完整研究学位申请方可参加该轮奖学金评审。"
+      },
+      {
+        "label": "学院研究奖学金第 3 轮截止",
+        "date": "2027-01-17",
+        "note": "对应 2027 年 7–12 月 入学。须在该日期前递交完整研究学位申请方可参加该轮奖学金评审。"
+      },
+      {
+        "label": "学院研究奖学金第 4 轮截止",
+        "date": "2027-04-25",
+        "note": "对应 2027 年 7–12 月 入学。须在该日期前递交完整研究学位申请方可参加该轮奖学金评审。"
+      }
+    ],
+    "verified_at": "2026-11-23",
+    "intake": "2027 年工程与信息技术学院研究学位",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
   },
   {
     "id": "sydney-mcs-overview",
