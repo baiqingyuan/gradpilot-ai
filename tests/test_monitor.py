@@ -1,5 +1,6 @@
 import hashlib
 import unittest
+from contextlib import ExitStack, contextmanager
 from unittest.mock import patch
 from service.monitor import allowed, classify, content_hash, database_url
 
@@ -19,6 +20,15 @@ class MonitorTests(unittest.TestCase):
   with patch.dict('os.environ',{'SUPABASE_URL':'https://supabase.co.evil.example'}):
    with self.assertRaises(ValueError): database_url()
 
+@contextmanager
+def only_monitor_sources(monitor, sources):
+ with ExitStack() as stack:
+  stack.enter_context(patch.object(monitor,'SOURCES',sources))
+  for provider in ('bnu','recommendation','hku','cuhk','cityu','polyu','hkbu','lingnan','eduhk',
+                   'um','must','cityum','mpu','ntu','nus'):
+   stack.enter_context(patch.object(monitor,provider+'_sources',return_value=()))
+  yield
+
 class MonitorRunTests(unittest.TestCase):
  def test_success_blocked_and_fetch_failure_are_recorded_without_false_change(self):
   from service import monitor
@@ -30,7 +40,7 @@ class MonitorRunTests(unittest.TestCase):
    if url.endswith('/broken'): raise OSError('offline')
    return b'new page'
   sources=(('ok','A','https://x.example/ok'),('blocked','B','https://x.example/blocked'),('broken','C','https://x.example/broken'))
-  with patch.object(monitor,'SOURCES',sources), patch.object(monitor,'bnu_sources',return_value=()), patch.object(monitor,'recommendation_sources',return_value=()), patch.object(monitor,'hku_sources',return_value=()), patch.object(monitor,'cuhk_sources',return_value=()), patch.object(monitor,'cityu_sources',return_value=()), patch.object(monitor,'polyu_sources',return_value=()), patch.object(monitor,'hkbu_sources',return_value=()), patch.object(monitor,'lingnan_sources',return_value=()), patch.object(monitor,'eduhk_sources',return_value=()), patch.object(monitor,'um_sources',return_value=()), patch.object(monitor,'must_sources',return_value=()), patch.object(monitor,'cityum_sources',return_value=()), patch.object(monitor,'mpu_sources',return_value=()), patch.object(monitor,'ntu_sources',return_value=()), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'allowed',side_effect=lambda u:not u.endswith('/blocked')), patch.object(monitor,'fetch',side_effect=fetch_page), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key'}):
+  with only_monitor_sources(monitor,sources), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'allowed',side_effect=lambda u:not u.endswith('/blocked')), patch.object(monitor,'fetch',side_effect=fetch_page), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key'}):
    self.assertEqual(monitor.run(),1)
   self.assertEqual([r['status'] for r in records],['changed','blocked','error'])
   self.assertIsNone(records[1]['digest']); self.assertIsNone(records[2]['digest'])
@@ -55,7 +65,7 @@ class DiscoveryIntegrationTests(unittest.TestCase):
    if method=='GET': return [{'digest':monitor.content_hash(body)}]
    writes.append((path,data,ignore_duplicates))
   sources=(('one','University','https://uni.example/list'),)
-  with patch.object(monitor,'SOURCES',sources), patch.object(monitor,'bnu_sources',return_value=()), patch.object(monitor,'recommendation_sources',return_value=()), patch.object(monitor,'hku_sources',return_value=()), patch.object(monitor,'cuhk_sources',return_value=()), patch.object(monitor,'cityu_sources',return_value=()), patch.object(monitor,'polyu_sources',return_value=()), patch.object(monitor,'hkbu_sources',return_value=()), patch.object(monitor,'lingnan_sources',return_value=()), patch.object(monitor,'eduhk_sources',return_value=()), patch.object(monitor,'um_sources',return_value=()), patch.object(monitor,'must_sources',return_value=()), patch.object(monitor,'cityum_sources',return_value=()), patch.object(monitor,'mpu_sources',return_value=()), patch.object(monitor,'ntu_sources',return_value=()), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'allowed',return_value=True), patch.object(monitor,'fetch',return_value=body), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key','ENABLE_SOURCE_DISCOVERY':'true'}):
+  with only_monitor_sources(monitor,sources), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'allowed',return_value=True), patch.object(monitor,'fetch',return_value=body), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key','ENABLE_SOURCE_DISCOVERY':'true'}):
    self.assertEqual(monitor.run(),0)
   self.assertEqual(writes[0][0],'source_candidates?on_conflict=source_key,url')
   self.assertTrue(writes[0][2]);self.assertEqual(writes[0][1][0]['url'],'https://uni.example/admission')
@@ -197,3 +207,19 @@ class NtuMonitorTests(unittest.TestCase):
    self.assertTrue(monitor.source_digest(key,f'<title>{title}</title>'.encode()))
    with self.assertRaises(ValueError):
     monitor.source_digest(key,b'<title>Service Unavailable</title>')
+
+
+class NusMonitorTests(unittest.TestCase):
+ def test_rolling_schedule_and_expected_programme_section(self):
+  from datetime import date, timedelta
+  from service import monitor
+
+  day=date(2026,11,23)
+  daily=[monitor.nus_sources(day+timedelta(days=n)) for n in range(9)]
+  self.assertTrue(all(len(x)==2 for x in daily))
+  self.assertEqual({row[0] for pair in daily for row in pair},set(monitor.NUS_SECTIONS))
+  for key,_,_,title,section in monitor.NUS_SOURCES:
+   html=f'<title>{title}</title>'
+   self.assertTrue(monitor.source_digest(key,(html+section).encode()))
+   with self.assertRaises(ValueError):
+    monitor.source_digest(key,html.encode())

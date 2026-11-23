@@ -93,6 +93,7 @@ test('manual review evidence links to the programme sources and names its field 
      `https://www.must.edu.mo/images/pdf/${degree}FT_${residence}_cn.pdf`)),
    ])supportingSources.add(url);
   }
+  if(p.id.startsWith('nus-phd-'))supportingSources.add('https://www.comp.nus.edu.sg/graduate/');
   if(p.id==='ntu-msc-blockchain-2027')supportingSources.add('https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide');
   if(p.school==='Macao Polytechnic University'){
    for(const url of [
@@ -393,4 +394,26 @@ test('NTU keeps its research calendar, coursework variants and conflicting block
  assert.equal(chain.deadline,'2027-02-26');
  assert.match(chain.deadline_note,/3 月 31 日.*差异/);
  assert.match(chain.cost,/未标入学年份/);
+});
+
+test('NUS separates August coursework, December PhD dates and closed executive admission',()=>{
+ const nus=programs.filter(x=>x.school==='National University of Singapore');
+ assert.equal(nus.length,10);
+ assert.equal(nus.filter(x=>x.deadline==='2027-01-31').length,7);
+ for(const p of nus.filter(x=>x.degree==='博士')){
+  assert.equal(p.deadline,'2026-12-15');
+  assert.deepEqual(p.study_modes,['全日制']);
+  assert.match(p.requirements,/两封推荐信.*GRE 为建议提交/);
+  assert.match(p.cost,/S\$50.*学费.*待核实/);
+ }
+ const specialties=nus.filter(x=>/^nus-mcomp-(cs|is|infosec)-/.test(x.id));
+ assert.equal(new Set(specialties.map(x=>x.requirements_url)).size,3);
+ assert.ok(specialties.every(x=>x.cost.includes('69,215')&&x.cost.includes('40 Units')));
+ assert.notEqual(nus.find(x=>x.id==='nus-mcomp-ai-2027').deadline_url,specialties[0].deadline_url);
+ const ba=nus.find(x=>x.id==='nus-msc-business-analytics-2027');
+ assert.deepEqual(ba.key_dates.map(x=>x.date),['2026-10-05','2026-12-15','2027-01-31']);
+ assert.match(ba.key_dates[1].label,/奖学金/);
+ const exec=nus.find(x=>x.id==='nus-exec-ai-dt-2027');
+ assert.equal(exec.deadline,null);
+ assert.match(exec.deadline_note,/已关闭/);
 });

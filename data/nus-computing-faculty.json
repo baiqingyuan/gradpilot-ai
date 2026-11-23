@@ -1,0 +1,1533 @@
+{
+  "source_key": "nus-computing-faculty",
+  "source_url": "https://www.comp.nus.edu.sg/about/faculty/",
+  "retrieved_at": "2026-11-23T00:35:41.865941+00:00",
+  "entries": [
+    {
+      "name": "Shalinda ADIKARI",
+      "role": "Senior Lecturer",
+      "direction": "数据科学与商业分析",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/shalinda",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Michael D. ADAMS",
+      "role": "Assistant Professor",
+      "direction": "编程语言与软件工程",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/adams",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Nishita AGARWAL",
+      "role": "Adjunct Senior Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/nishita",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Divesh AGGARWAL",
+      "role": "Associate Professor",
+      "direction": "算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/divesh",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "AI Xin",
+      "role": "Lecturer",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/aixin",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Boyd ANDERSON",
+      "role": "Senior Lecturer；Associate Dean",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/boyd",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Eric ANSCHUETZ",
+      "role": "NUS Presidential Young Professor",
+      "direction": "算法与理论；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/e-ans",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Anand BHOJAN",
+      "role": "Associate Professor",
+      "direction": "计算机系统与网络；媒体计算；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/bhojan",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "BIAN Yatao",
+      "role": "Assistant Professor",
+      "direction": "人工智能；计算生物学",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/bianyt",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Vincent David BONNET",
+      "role": "Adjunct Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/bonnet",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "BRESSON Xavier",
+      "role": "Associate Professor",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/xaviercs",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Cristina CARBUNARU",
+      "role": "Senior Lecturer；Assistant Dean (Graduate Student Affairs and Alumni)",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/ccris",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Lawrence CARIN",
+      "role": "Adjunct Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/lcarin",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Trevor E. CARLSON",
+      "role": "Associate Professor",
+      "direction": "计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/tcarlson",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Diptarka CHAKRABORTY",
+      "role": "Assistant Professor",
+      "direction": "算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/diptarka",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "CHAN Chee Yong",
+      "role": "Associate Professor",
+      "direction": "数据库",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/chancy",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "CHAN Mun Choon",
+      "role": "Professor；Vice-Dean",
+      "direction": "计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/chanmc",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "CHANG Ee-Chien",
+      "role": "Associate Professor",
+      "direction": "网络安全",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/changec",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Yi-Jun CHANG",
+      "role": "NUS Presidential Young Professor",
+      "direction": "算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/changyj",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "CHEN Nan",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/chenn",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Nancy Fang Yih CHEN",
+      "role": "Adjunct Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/nchen",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "CHEN Tsuhan",
+      "role": "Distinguished Professor",
+      "direction": "媒体计算；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/tsuhan",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "CHEN Yu",
+      "role": "NUS Presidential Young Professor",
+      "direction": "算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/cheny",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "CHENG Holun",
+      "role": "Senior Lecturer",
+      "direction": "媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/hcheng",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Thomas CHEVRIER",
+      "role": "Adjunct Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/chevrier",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "CHIA Wai Kit, Henry",
+      "role": "Senior Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/hchia",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "CHIN Wei Ngan",
+      "role": "Associate Professor",
+      "direction": "编程语言与软件工程",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/chinwn",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "CHONG Ket Fah",
+      "role": "Senior Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/chongket",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "VASSILIS CHRISTOPHIDES",
+      "role": "Adjunct Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/vassilis",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "CHUA Tat Seng",
+      "role": "Professor",
+      "direction": "媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/chuats",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Eldon CHUNG",
+      "role": "Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/echu21",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "CUI Wei",
+      "role": "Lecturer",
+      "direction": "智能系统；数据科学与商业分析",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/cuiwei",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Ashish Deepak DANDEKAR",
+      "role": "Lecturer",
+      "direction": "网络安全",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/ashishd",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Olivier DANVY",
+      "role": "Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/olivier",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Vikas DEEP",
+      "role": "Assistant Professor",
+      "direction": "数据科学与商业分析",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/dvikas",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "DONG Jin Song",
+      "role": "Professor",
+      "direction": "编程语言与软件工程",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/dongjs",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "DUAN Jiafei",
+      "role": "NUS Presidential Young Professor",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/duanjf",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Jane E",
+      "role": "Assistant Professor",
+      "direction": "媒体计算；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/ejane",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "EE Kiam Keong",
+      "role": "Part-Time Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/eekk",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "FOONG Sew Bun",
+      "role": "Professor；Program Director (MSc, DFinTech)",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/foongsb",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Nicholas Mac Gregor GARCIA",
+      "role": "Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/ngarcia",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Subhroshekhar GHOSH",
+      "role": "Courtesy Appointment - Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/matghos",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Seth Lewis GILBERT",
+      "role": "Professor；Head",
+      "direction": "算法与理论；计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/gilbert",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "GOH Khim Yong",
+      "role": "Professor",
+      "direction": "数据科学与商业分析；数字化转型与平台创新；金融科技；计算社会科学",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/gohky",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Anandha GOPALAN",
+      "role": "Associate Professor；Program Director (MComp AI)",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/axgopala",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Jungpil HAHN",
+      "role": "Provost's Chair Professor",
+      "direction": "数字化转型与平台创新；计算社会科学；数据科学与商业分析；金融科技",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/jungpil",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Steven HALIM",
+      "role": "Associate Professor；Director",
+      "direction": "算法与理论；媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/stevenha",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "HAN Liang Wee Eric",
+      "role": "Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/ehan",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "HE Bingsheng",
+      "role": "Professor",
+      "direction": "数据库；计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/hebs",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "HENG Cheng Suang",
+      "role": "Associate Professor",
+      "direction": "数字化转型与平台创新；计算社会科学",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/hengcs",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "HENZ, Martin J",
+      "role": "Associate Professor",
+      "direction": "编程语言与软件工程；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/henz",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Bryan HOOI Kuen-Yew",
+      "role": "Assistant Professor",
+      "direction": "人工智能；数据库",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/bhooi",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "David HSU",
+      "role": "Provost's Chair Professor",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/dyhsu",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "HSU Wynne",
+      "role": "Provost's Chair Professor",
+      "direction": "人工智能；数据库",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/whsu",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Conghui HU",
+      "role": "Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/huch",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "HUANG Ke Wei",
+      "role": "Associate Professor",
+      "direction": "数据科学与商业分析；金融科技；计算社会科学",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/huangkw",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "HUANG Zhiyong",
+      "role": "Associate Professor",
+      "direction": "媒体计算；数据库",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/huangzy",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Joxan JAFFAR",
+      "role": "Emeritus Professor",
+      "direction": "编程语言与软件工程；算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/joxan",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Rahul JAIN",
+      "role": "Professor",
+      "direction": "网络安全；算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/rahul",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "JAIN, Sanjay",
+      "role": "Provost's Chair Professor",
+      "direction": "算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/sanjay",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "JIANG KAN",
+      "role": "Lecturer",
+      "direction": "编程语言与软件工程",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/jiangkan",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "JIANG Wenqi",
+      "role": "Assistant Professor",
+      "direction": "数据库；计算机系统与网络；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/jiangwq",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "JIN Chen",
+      "role": "Associate Professor；Co-Director",
+      "direction": "数字化转型与平台创新；金融科技",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/jinc",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Christophe JOUFFRAIS",
+      "role": "Adjunct Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/jouffrai",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Mohammad Neamul KABIR",
+      "role": "Lecturer",
+      "direction": "健康信息学；数据科学与商业分析",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/neamul",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "John KALLAUGHER",
+      "role": "Assistant Professor",
+      "direction": "算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/johnk",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "KAN Min-Yen",
+      "role": "Associate Professor；Vice-Dean",
+      "direction": "人工智能；媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/kanmy",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Atreyi KANKANHALLI",
+      "role": "Provost's Chair Professor",
+      "direction": "健康信息学；数字化转型与平台创新；智能系统；计算社会科学",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/atreyi",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "KANKANHALLI Mohan",
+      "role": "Provost's Chair Professor",
+      "direction": "媒体计算；网络安全",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/mohan",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Varun KARAMSHETTY",
+      "role": "Assistant Professor",
+      "direction": "数据科学与商业分析；数字化转型与平台创新",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/varunk",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Kenji KAWAGUCHI",
+      "role": "NUS Presidential Young Professor",
+      "direction": "人工智能；算法与理论；大语言模型；深度学习",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/kenji",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Peter Rowan KELLOCK",
+      "role": "Adjunct Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/kellock",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "KHOO Siau Cheng",
+      "role": "Associate Professor",
+      "direction": "编程语言与软件工程",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/khoosc",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "David KOH",
+      "role": "Honorary Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/dkoh",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Thomas KOK Chun Hong",
+      "role": "Part-Time Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/kokch",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Stanley KOK",
+      "role": "Assistant Professor",
+      "direction": "数字化转型与平台创新；计算社会科学；智能系统",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/skok",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Rucha Ravi KULKARNI",
+      "role": "Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/rucha",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LAI Kok Fung",
+      "role": "Adjunct Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/laikf",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Nitya.Lakshmanan",
+      "role": "Lecturer",
+      "direction": "网络安全",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/nityalak",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LEE Boon Kee",
+      "role": "Senior Lecturer",
+      "direction": "数字化转型与平台创新",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/leebk",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "LEE Gim Hee",
+      "role": "Associate Professor",
+      "direction": "媒体计算；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/leegh",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LEE Hwee Kuan",
+      "role": "Adjunct Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/leehk",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LEE Jiho",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/leejiho",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "LEE Mong Li Janice",
+      "role": "Professor",
+      "direction": "计算生物学；数据库",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/leeml",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LEE Wee Sun",
+      "role": "Professor",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/leews",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LEE Yi-Chieh",
+      "role": "Assistant Professor",
+      "direction": "媒体计算；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/yclee",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LEK Hsiang Hui",
+      "role": "Senior Lecturer；Assistant Dean (Industry Engagement)",
+      "direction": "智能系统",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/lekhsian",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "LEONG Wing Lup, Ben",
+      "role": "Associate Professor",
+      "direction": "计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/bleong",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LEONG Hon Wai",
+      "role": "Honorary Fellow",
+      "direction": "算法与理论；计算生物学",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/leonghw",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LEONG Tze Yun",
+      "role": "Professor",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/leongty",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LEONG Wai Kay",
+      "role": "Senior Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/leongwai",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LEOW Wee Kheng",
+      "role": "Associate Professor",
+      "direction": "媒体计算；算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/leowwk",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Daren LER",
+      "role": "Senior Lecturer；Deputy Director",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/dler",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LI Gujie",
+      "role": "Assistant Professor",
+      "direction": "数字化转型与平台创新；计算社会科学；健康信息学",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/ligj",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Jialin LI",
+      "role": "Sung Kah Kay Assistant Professor",
+      "direction": "计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/lijl",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LI Wei",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/weili",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LI Xiaofan",
+      "role": "Assistant Professor",
+      "direction": "金融科技；数字化转型与平台创新",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/lixf",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "LI Yunyi",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/liyy",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "LIANG Zhenkai",
+      "role": "Associate Professor",
+      "direction": "网络安全；计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/liangzk",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Brian LIM Youliang",
+      "role": "Associate Professor",
+      "direction": "媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/brianlim",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LIM Jie, Freddy",
+      "role": "Assistant Professor",
+      "direction": "数据科学与商业分析；数字化转型与平台创新",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/flim",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "LIM Shi Ying",
+      "role": "Assistant Professor",
+      "direction": "数字化转型与平台创新；计算社会科学；健康信息学",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/sylim",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "LING Chun Kai",
+      "role": "Sung Kah Kay Assistant Professor",
+      "direction": "人工智能；算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/lingck",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LING Tok Wang",
+      "role": "Emeritus Professor",
+      "direction": "数据库",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/lingtw",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Anji LIU",
+      "role": "NUS Presidential Young Professor",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/liuaj",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LIU Na",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/liuna",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "LIU Yuejiang",
+      "role": "NUS Presidential Young Professor",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/liuyj",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LOH Yong Chye",
+      "role": "Part-Time Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/lohyc",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "LOW Kian Hsiang",
+      "role": "Associate Professor",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/lowkh",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "LOW Kok Lim",
+      "role": "Senior Lecturer",
+      "direction": "媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/lowkl",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Vincent LOY Jitchen",
+      "role": "Adjunct Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/vloy",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "LU Yao",
+      "role": "Assistant Professor",
+      "direction": "数据库；计算机系统与网络；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/luyao",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "MA Tianbai, Richard",
+      "role": "Associate Professor；IT Coordinator",
+      "direction": "计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/tbma",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Vivek Sundar MAGESH",
+      "role": "Lecturer",
+      "direction": "数据科学与商业分析",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/sundar",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Umang MATHUR",
+      "role": "NUS Presidential Young Professor",
+      "direction": "编程语言与软件工程；算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/umathur",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Muhammad Rizki Aulia Rahman MAULANA",
+      "role": "Lecturer",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/maulana",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Tulika MITRA",
+      "role": "Provost's Chair Professor；Dean",
+      "direction": "计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/tulika",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Amirhassan MONAJEMI",
+      "role": "Senior Lecturer",
+      "direction": "人工智能；媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/amir",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Suranga NANAYAKKARA",
+      "role": "Associate Professor；Vice-Dean",
+      "direction": "媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/suranga",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Akshay NARAYAN",
+      "role": "Senior Lecturer；Assistant Dean (Undergraduate Student Affairs)",
+      "direction": "人工智能；编程语言与软件工程",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/anarayan",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Prabhu NATARAJAN",
+      "role": "Senior Lecturer",
+      "direction": "人工智能；媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/prabhu",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Ganesh NEELAKANTA IYER",
+      "role": "Senior Lecturer",
+      "direction": "人工智能；编程语言与软件工程",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/gni",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Ivan NG",
+      "role": "Adjunct Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/ngcp",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "NG Hwee Tou",
+      "role": "Provost's Chair Professor",
+      "direction": "人工智能；媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/nght",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "NG See Kiong",
+      "role": "Professor",
+      "direction": "人工智能；计算生物学",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/ngsk",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "NG Teck Khim",
+      "role": "Associate Professor；Vice-Dean",
+      "direction": "媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/ngtk",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Victor NG",
+      "role": "Adjunct Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/vng",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "NIOW Choon Hock",
+      "role": "Adjunct Senior Research Fellow",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/about/faculty/",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "OH Lih Bin",
+      "role": "Associate Professor；Deputy Head (Teaching and Degree Programmes)",
+      "direction": "数字化转型与平台创新",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/ohlb",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "OOI Wei Tsang",
+      "role": "Associate Professor",
+      "direction": "媒体计算；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/ooiwt",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "PEH Li Shiuan",
+      "role": "Provost's Chair Professor",
+      "direction": "计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/peh",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Jerry PING Wenjie",
+      "role": "Part-Time Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/jping",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "PNG Paak Liang Ivan",
+      "role": "Courtesy Appointment - Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/ipng",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "POO Chiang Choon, Danny",
+      "role": "Associate Professor",
+      "direction": "数据科学与商业分析；健康信息学；智能系统",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/dpoo",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Adi Yoga Sidi PRABAWA",
+      "role": "Senior Lecturer；Deputy Director",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/adi-yoga",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "QIAO Dandan",
+      "role": "Associate Professor",
+      "direction": "数字化转型与平台创新；数据科学与商业分析",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/qiaodd",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "QUEK Yihui",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/quekyh",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Damith Chatura RAJAPAKSE",
+      "role": "Associate Professor；Deputy Head (Teaching)",
+      "direction": "编程语言与软件工程",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/damithch",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Anand Mohan RAMCHAND",
+      "role": "Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/anand",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Kisenchand Nathumal Ranai",
+      "role": "Part-Time Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/ranai",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Sanka RASNAYAKA",
+      "role": "Lecturer",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/sanka",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Patrick REBENTROST",
+      "role": "Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/patrick",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Manuel RIGGER",
+      "role": "Assistant Professor",
+      "direction": "编程语言与软件工程；数据库；计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/rigger",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Abhik ROYCHOUDHURY",
+      "role": "Provost's Chair Professor",
+      "direction": "编程语言与软件工程；网络安全",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/abhik",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Sriram SAMI",
+      "role": "Lecturer",
+      "direction": "计算机系统与网络；网络安全",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/srirams",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Prateek SAXENA",
+      "role": "Associate Professor",
+      "direction": "计算机系统与网络；网络安全；算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/prateeks",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Jonathan SCARLETT",
+      "role": "Associate Professor；Assistant Dean (PhD)",
+      "direction": "人工智能；算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/scarlett",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Ilya SERGEY",
+      "role": "Associate Professor",
+      "direction": "编程语言与软件工程；计算机系统与网络；算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/ilya",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "SETIONO, Rudy",
+      "role": "Associate Professor；Program Director (MComp, SPN)",
+      "direction": "数据科学与商业分析；智能系统",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/rudys",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Lin SHAO",
+      "role": "Assistant Professor",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/shaol",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "SHI Jianbo",
+      "role": "Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/shijb",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Qizhe XIE",
+      "role": "Assistant Professor",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/mshieh",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Reza SHOKRI",
+      "role": "Dean's Chair Associate Professor",
+      "direction": "网络安全；人工智能；算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/reza",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Mike SHOU",
+      "role": "Associate Professor",
+      "direction": "媒体计算；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/mikeshou",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "SIM Mong Cheng Terence",
+      "role": "Associate Professor",
+      "direction": "网络安全；人工智能；媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/tsim",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Rajendra Prasad SIRIGINA",
+      "role": "Lecturer",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/srprasad",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Anders Jacobsen SKANDERUP",
+      "role": "Adjunct Associate Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/anders",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Harold SOH Soon Hong",
+      "role": "Associate Professor；Director",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/hsoh",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Flavien Robert Remy SOLT",
+      "role": "Assistant Professor",
+      "direction": "网络安全；计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/flavien",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "SOO Yuen Jien",
+      "role": "Associate Professor",
+      "direction": "计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/sooyj",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "SOW Jin Sze, Samantha",
+      "role": "Senior Lecturer",
+      "direction": "数据科学与商业分析",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/sowjs",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "STEPHAN, Frank Christian",
+      "role": "Professor",
+      "direction": "算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/fstephan",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Oleh STUPAK",
+      "role": "Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/stupak",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Vivy SUHENDRA",
+      "role": "Associate Professor；Program Director (MComp, GT and CET)",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/vivy",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Prakash Chandra SUKHWAL",
+      "role": "Senior Lecturer",
+      "direction": "计算社会科学；健康信息学；数据科学与商业分析；智能系统",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/e0508720",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Warut SUKSOMPONG",
+      "role": "Assistant Professor",
+      "direction": "算法与理论；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/warut",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "TAN Tuck Choy",
+      "role": "Associate Professor；Assistant Dean (Advisement)",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/tantc",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "TAN Cheng Yian Bernard",
+      "role": "Tan Sri Runme Shaw Senior Professor",
+      "direction": "数据科学与商业分析；健康信息学；数字化转型与平台创新；计算社会科学；智能系统",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/btan",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "TAN Chuan Hoo",
+      "role": "Professor",
+      "direction": "健康信息学；数字化转型与平台创新；计算社会科学",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/tancho",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "TAN Keng Yan, Colin",
+      "role": "Associate Professor；Assistant Dean (Outreach)；Director",
+      "direction": "计算机系统与网络；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/ctank",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "TAN Soon Huat Gary",
+      "role": "Associate Professor",
+      "direction": "计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/gtan",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "TAN Kian Lee",
+      "role": "Tan Sri Runme Shaw Senior Professor",
+      "direction": "媒体计算；计算生物学；数据库",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/tankl",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "TAN Swee Lin, Sharon",
+      "role": "Associate Professor；Vice-Dean",
+      "direction": "健康信息学；计算社会科学",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/tansl",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "TAN Sun Teck",
+      "role": "Associate Professor；Emeritus Director",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/tanst",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "TAN Tiow Seng",
+      "role": "Associate Professor",
+      "direction": "媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/tants",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "TAN Wee Kek",
+      "role": "Associate Professor",
+      "direction": "数字化转型与平台创新",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/tanwk",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "TAN Zhi Xuan",
+      "role": "NUS Presidential Young Professor",
+      "direction": "人工智能；编程语言与软件工程",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/tanzx",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Edward TAY Wee Meng",
+      "role": "Adjunct Associate Professor；Director",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/etay",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Y.C. TAY",
+      "role": "Emeritus Professor",
+      "direction": "算法与理论；计算机系统与网络；数据库",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/tayyc",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "TEO Hock Hai",
+      "role": "Provost's Chair Professor",
+      "direction": "健康信息学；数字化转型与平台创新；计算社会科学；智能系统",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/teohh",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "TEO Tat Khai",
+      "role": "Part-Time Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/teotk",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "TUNG Kum Hoe Anthony",
+      "role": "Professor",
+      "direction": "数据库",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/atung",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Jithin VACHERY",
+      "role": "Lecturer",
+      "direction": "数据库",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/jithin",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Prasanna Karthik VAIRAM",
+      "role": "Senior Lecturer",
+      "direction": "网络安全；计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/prasanna",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Ambuj VARSHNEY",
+      "role": "Assistant Professor",
+      "direction": "计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/ambuj",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Prashant Nalini VASUDEVAN",
+      "role": "NUS Presidential Young Professor",
+      "direction": "算法与理论；网络安全",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/prashant",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Bimlesh WADHWA",
+      "role": "Associate Professor；Vice-Dean",
+      "direction": "编程语言与软件工程；媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/bimlesh",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "WANG Bohan",
+      "role": "Assistant Professor",
+      "direction": "媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/wangbh",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "WANG Chengpeng",
+      "role": "Assistant Professor",
+      "direction": "编程语言与软件工程；网络安全；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/wangcp",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Jingxian WANG",
+      "role": "NUS Presidential Young Professor",
+      "direction": "计算机系统与网络；媒体计算；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/wangjx",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "WANG QIUHONG",
+      "role": "Senior Lecturer；Assistant Dean (Mobility)",
+      "direction": "健康信息学；计算社会科学；数据科学与商业分析",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/wangqh",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "WANG Ye",
+      "role": "Associate Professor",
+      "direction": "媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/wangye",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Christian VON DER WETH",
+      "role": "Senior Lecturer",
+      "direction": "人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/chris",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Stefan WINKLER",
+      "role": "Adjunct Associate Professor",
+      "direction": "媒体计算；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/winkler",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "WONG Lim Soon",
+      "role": "KITHCT Chair Professor",
+      "direction": "计算生物学；算法与理论；数据库",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/wongls",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Weng-Fai WONG",
+      "role": "Associate Professor；Associate Dean (Admissions)",
+      "direction": "计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/wongwf",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "XIAO Jiancong",
+      "role": "Assistant Professor",
+      "direction": "算法与理论；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/xiaojc",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Xiaokui XIAO",
+      "role": "Professor；Vice-Dean",
+      "direction": "数据库；算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/xiaoxk",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Shiya, Shamantha YAN",
+      "role": "Part-Time Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/syan",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Shiyan, Shane YAN",
+      "role": "Part-Time Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/syansy",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "YAN Shuicheng",
+      "role": "Distinguished Professor",
+      "direction": "媒体计算；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/yansc",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "YANG Lu",
+      "role": "Senior Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/yanglu",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Angela YAO",
+      "role": "Dean's Chair Associate Professor；Assistant Dean (AI)",
+      "direction": "人工智能；媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/ayao",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "YAP Hock Chuan, Roland",
+      "role": "Associate Professor",
+      "direction": "人工智能；网络安全；编程语言与软件工程；算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/ryap",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "YEO Wee Kiang",
+      "role": "Part-Time Lecturer",
+      "direction": "数据科学与商业分析；智能系统",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/weekiang",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Francis YEOH Song Chian",
+      "role": "Professorial Fellow",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/fyeoh",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "Yang YOU",
+      "role": "NUS Presidential Young Professor",
+      "direction": "人工智能；计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/youy",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "YU Haifeng",
+      "role": "Dean's Chair Associate Professor",
+      "direction": "网络安全；算法与理论；计算机系统与网络",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/yuhf",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Anis Bin Yusof",
+      "role": "Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/anis",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "ZHAI Yingda",
+      "role": "Assistant Professor",
+      "direction": "数字化转型与平台创新；计算社会科学",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/zhaiyd",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "ZHANG Jiaheng",
+      "role": "NUS Presidential Young Professor",
+      "direction": "网络安全；人工智能；算法与理论",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/zhangjh",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Yang ZHANG",
+      "role": "Professor",
+      "direction": "计算生物学；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/zhangy",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "ZHANG Yuxuan",
+      "role": "Assistant Professor",
+      "direction": "算法与理论；人工智能",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/zhangyx",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "ZHAO Jin",
+      "role": "Senior Lecturer；Assistant Dean (Enrichment)",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/zhaojin",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "ZHAO Rui",
+      "role": "Part-Time Lecturer",
+      "direction": "数据科学与商业分析；金融科技",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/zhaor",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "ZHAO Yiliang",
+      "role": "Part-Time Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/disa/people/zhaoyl",
+      "source_group": "信息系统与分析系"
+    },
+    {
+      "name": "ZHOU Lifeng",
+      "role": "Senior Lecturer",
+      "direction": "",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/zhoulife",
+      "source_group": "计算机科学系"
+    },
+    {
+      "name": "Roger ZIMMERMANN",
+      "role": "Professor",
+      "direction": "媒体计算",
+      "profile_url": "https://www.comp.nus.edu.sg/cs/people/rogerz",
+      "source_group": "计算机科学系"
+    }
+  ]
+}

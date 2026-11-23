@@ -2060,5 +2060,156 @@
       "https://www.ntu.edu.sg/admissions/graduate/programme/ccds-phd-computing-datascience",
       "https://www.ntu.edu.sg/admissions/graduate/radmissionguide"
     ]
+  },
+  {
+    "program_id": "nus-mcomp-cs-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "按项目页面核对学历条件、申请窗口或关闭状态、适用批次及费用构成。",
+    "source_urls": [
+      "https://www.comp.nus.edu.sg/programmes/pg/mcs/admissions/",
+      "https://www.comp.nus.edu.sg/programmes/pg/mcs/application/",
+      "https://www.comp.nus.edu.sg/programmes/pg/mcs/scholarships/"
+    ]
+  },
+  {
+    "program_id": "nus-mcomp-is-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "按项目页面核对学历条件、申请窗口或关闭状态、适用批次及费用构成。",
+    "source_urls": [
+      "https://www.comp.nus.edu.sg/programmes/pg/mis/admissions/",
+      "https://www.comp.nus.edu.sg/programmes/pg/mcs/application/",
+      "https://www.comp.nus.edu.sg/programmes/pg/mcs/scholarships/"
+    ]
+  },
+  {
+    "program_id": "nus-mcomp-infosec-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "按项目页面核对学历条件、申请窗口或关闭状态、适用批次及费用构成。",
+    "source_urls": [
+      "https://www.comp.nus.edu.sg/programmes/pg/misc/admissions/",
+      "https://www.comp.nus.edu.sg/programmes/pg/mcs/application/",
+      "https://www.comp.nus.edu.sg/programmes/pg/mcs/scholarships/"
+    ]
+  },
+  {
+    "program_id": "nus-mcomp-ai-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "按项目页面核对学历条件、申请窗口或关闭状态、适用批次及费用构成。",
+    "source_urls": [
+      "https://www.comp.nus.edu.sg/programmes/pg/mcomp-ai/admissions/",
+      "https://www.comp.nus.edu.sg/programmes/pg/mcomp-ai/application/",
+      "https://www.comp.nus.edu.sg/programmes/pg/mcomp-ai/scholarships/"
+    ]
+  },
+  {
+    "program_id": "nus-msc-dfintech-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "按项目页面核对学历条件、申请窗口或关闭状态、适用批次及费用构成。",
+    "source_urls": [
+      "https://www.comp.nus.edu.sg/programmes/pg/mdft/admissions/",
+      "https://www.comp.nus.edu.sg/programmes/pg/mdft/application/",
+      "https://www.comp.nus.edu.sg/programmes/pg/mdft/scholarships/"
+    ]
+  },
+  {
+    "program_id": "nus-msc-business-analytics-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "按项目页面核对学历条件、申请窗口或关闭状态、适用批次及费用构成。",
+    "source_urls": [
+      "https://msba.nus.edu.sg/programme/",
+      "https://msba.nus.edu.sg/apply-now/"
+    ]
+  },
+  {
+    "program_id": "nus-phd-cs-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "博士当期截止日与系级申请要求核对。申请费已核验，学费待核实。",
+    "source_urls": [
+      "https://www.comp.nus.edu.sg/programmes/pg/phdcs/admissions/",
+      "https://www.comp.nus.edu.sg/programmes/pg/phdcs/application/",
+      "https://www.comp.nus.edu.sg/graduate/"
+    ]
+  },
+  {
+    "program_id": "nus-phd-is-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "博士当期截止日与系级申请要求核对。申请费已核验，学费待核实。",
+    "source_urls": [
+      "https://www.comp.nus.edu.sg/programmes/pg/phdis/admissions/",
+      "https://www.comp.nus.edu.sg/programmes/pg/phdis/application/",
+      "https://www.comp.nus.edu.sg/graduate/"
+    ]
+  },
+  {
+    "program_id": "nus-exec-ai-dt-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "按项目页面核对学历条件、申请窗口或关闭状态、适用批次及费用构成。",
+    "source_urls": [
+      "https://www.aidf.nus.edu.sg/executive-master-in-ai-and-digital-transformation/admission-and-financing/",
+      "https://www.aidf.nus.edu.sg/emai-2/"
+    ]
   }
 ]

@@ -69,7 +69,7 @@ const schoolChineseAliases:Record<string,string>={
  'University of Cambridge':'剑桥大学',
  'Carnegie Mellon University':'卡内基梅隆大学',
  'Stanford University':'斯坦福大学',
- 'National University of Singapore':'新加坡国立大学',
+ 'National University of Singapore':'新加坡国立大学 新国大 NUS',
 };
 const normalizedSchoolName=(name:string)=>name.toLocaleLowerCase().replace(/\s+/g,'');
 const schoolNameKeys=new Map<string,string>();

@@ -249,10 +249,37 @@ NTU_SOURCES = (
  ('ntu-coursework', '南洋理工大学 授课型申请指南', 'https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide', 'Coursework Programmes Admission Guide | NTU Singapore'),
  ('ntu-research', '南洋理工大学 研究型申请指南', 'https://www.ntu.edu.sg/admissions/graduate/radmissionguide', 'Research Programmes Admission Guide | NTU Singapore'),
 )
+NUS_SOURCES = (
+ ('nus-graduate', '新加坡国立大学 招生项目总表', 'https://www.comp.nus.edu.sg/graduate/', 'Graduate - NUS Computing', 'Discover Our Programmes'),
+ ('nus-cs-entry', '新加坡国立大学 计算硕士（计算机科学）报考条件', 'https://www.comp.nus.edu.sg/programmes/pg/mcs/admissions/', 'Admission Requirements - NUS Computing', 'MComp (CS Specialisation): Admission Requirements'),
+ ('nus-is-entry', '新加坡国立大学 计算硕士（信息系统）报考条件', 'https://www.comp.nus.edu.sg/programmes/pg/mis/admissions/', 'Admission Requirements - NUS Computing', 'MComp (IS Specialisation): Admission Requirements'),
+ ('nus-sec-entry', '新加坡国立大学 计算硕士（信息通信安全）报考条件', 'https://www.comp.nus.edu.sg/programmes/pg/misc/admissions/', 'Admission Requirements - NUS Computing', 'MComp (InfoSec Specialisation): Admission Requirements'),
+ ('nus-cs-date', '新加坡国立大学 计算硕士三个专业方向申请日期', 'https://www.comp.nus.edu.sg/programmes/pg/mcs/application/', 'Application Information - NUS Computing', 'MComp (CS Specialisation): Application Information'),
+ ('nus-cs-fee', '新加坡国立大学 计算硕士三个专业方向学费', 'https://www.comp.nus.edu.sg/programmes/pg/mcs/scholarships/', 'Fees and Scholarships - NUS Computing', 'MComp (CS Specialisation): Fees and Scholarships'),
+ ('nus-ai-entry', '新加坡国立大学 人工智能计算硕士报考条件', 'https://www.comp.nus.edu.sg/programmes/pg/mcomp-ai/admissions/', 'Admission Requirements - NUS Computing', 'MComp in AI: Admission Requirements'),
+ ('nus-ai-date', '新加坡国立大学 人工智能计算硕士日期', 'https://www.comp.nus.edu.sg/programmes/pg/mcomp-ai/application/', 'Application Information - NUS Computing', 'MComp in AI: Application Information'),
+ ('nus-ai-fee', '新加坡国立大学 人工智能计算硕士学费', 'https://www.comp.nus.edu.sg/programmes/pg/mcomp-ai/scholarships/', 'Fees and Scholarships - NUS Computing', 'MComp in AI: Fees and Scholarships'),
+ ('nus-phdcs-entry', '新加坡国立大学 计算机科学博士报考条件', 'https://www.comp.nus.edu.sg/programmes/pg/phdcs/admissions/', 'Admission Requirements - NUS Computing', 'PhD (by Research): Admission Requirements'),
+ ('nus-phdis-entry', '新加坡国立大学 信息系统博士报考条件', 'https://www.comp.nus.edu.sg/programmes/pg/phdis/admissions/', 'Admission Requirements - NUS Computing', 'PhD (by Research): Admission Requirements'),
+ ('nus-phd-date', '新加坡国立大学 计算机科学博士申请日期', 'https://www.comp.nus.edu.sg/programmes/pg/phdcs/application/', 'Application Information - NUS Computing', 'PhD (by Research): Application Information'),
+ ('nus-phdis-date', '新加坡国立大学 信息系统博士申请日期', 'https://www.comp.nus.edu.sg/programmes/pg/phdis/application/', 'Application Information - NUS Computing', 'PhD (by Research): Application Information'),
+ ('nus-dft-entry', '新加坡国立大学 数字金融科技硕士报考条件', 'https://www.comp.nus.edu.sg/programmes/pg/mdft/admissions/', 'Admission Requirements - NUS Computing', 'MSc DFinTech: Admission Requirements'),
+ ('nus-dft-date', '新加坡国立大学 数字金融科技硕士日期', 'https://www.comp.nus.edu.sg/programmes/pg/mdft/application/', 'Application Information - NUS Computing', 'MSc DFinTech: Application Information'),
+ ('nus-dft-fee', '新加坡国立大学 数字金融科技硕士学费', 'https://www.comp.nus.edu.sg/programmes/pg/mdft/scholarships/', 'Fees and Scholarships - NUS Computing', 'MSc DFinTech: Fees and Scholarships'),
+ ('nus-exec-fee', '新加坡国立大学 人工智能与数字化转型高管硕士学费和条件', 'https://www.aidf.nus.edu.sg/executive-master-in-ai-and-digital-transformation/admission-and-financing/', 'Admission and Financing | NUS AIDF Exec Master in AI & Digital Transformation', 'Tuition &amp; Payment Structure'),
+)
+NUS_SECTIONS = {key:section for key, _, _, _, section in NUS_SOURCES}
 SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES, **EDUHK_TITLES,
                  **UM_TITLES, **MUST_TITLES, **CITYUM_TITLES,
                  **dict.fromkeys(MPU_MARKERS, 'Macao Polytechnic University'),
-                 **{key: title for key, _, _, title in NTU_SOURCES}}
+                 **{key: title for key, _, _, title in NTU_SOURCES},
+                 **{key: title for key, _, _, title, _ in NUS_SOURCES}}
+
+def nus_sources(day):
+ # Alternate admissions and fees, and cover up to two sources per daily run.
+ first=2*day.toordinal()
+ return tuple((key,name,url) for key,name,url,_,_ in
+              (NUS_SOURCES[(first+i)%len(NUS_SOURCES)] for i in range(2)))
 
 def ntu_sources(day):
  key,name,url,_=NTU_SOURCES[day.toordinal()%len(NTU_SOURCES)]
@@ -290,6 +317,8 @@ def validate_source_page(key,body):
   raise ValueError('official source page title did not match')
  if key in MPU_MARKERS and not all(marker.encode('utf-8') in body for marker in MPU_MARKERS[key]):
   raise ValueError('MPU official page sections did not match')
+ if key in NUS_SECTIONS and NUS_SECTIONS[key].encode('utf-8') not in body:
+  raise ValueError('NUS programme heading did not match')
  if key=='cityu-cie-admission' and b'MScCIE' not in body:
   raise ValueError('expected CityUHK P59 programme page')
 
@@ -385,7 +414,7 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today) + mpu_sources(today) + ntu_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today) + mpu_sources(today) + ntu_sources(today) + nus_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None

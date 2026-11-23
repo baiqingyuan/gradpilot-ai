@@ -5480,5 +5480,301 @@
       "全日制",
       "非全日制"
     ]
+  },
+  {
+    "id": "nus-mcomp-cs-2027",
+    "school": "National University of Singapore",
+    "name": "计算硕士（计算机科学方向）",
+    "region": "海外",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "具计算相关荣誉学位；或相关专业荣誉学位、计算专业学士学位或商业相关学位，并按对应途径提交两年相关 IT 行业经验。适用者须提交 GRE、GMAT 或 GATE 及英语成绩。非英语授课毕业者的常规门槛为 IELTS 6.0 或 TOEFL iBT 90（旧制）／4.5（新制）。需至少一封推荐信。 官网区分授课、项目与论文选项，具体修读条件见项目页。",
+    "requirements_url": "https://www.comp.nus.edu.sg/programmes/pg/mcs/admissions/",
+    "cost": "2027/28 学年起，全程学费 S$69,215（含 9% GST，覆盖最多 40 Units）。申请费 S$109，录取接受费 S$6,921.50 可抵扣学费；超过学分额度的费用另计。",
+    "cost_url": "https://www.comp.nus.edu.sg/programmes/pg/mcs/scholarships/",
+    "is_demo": false,
+    "deadline": "2027-01-31",
+    "deadline_url": "https://www.comp.nus.edu.sg/programmes/pg/mcs/application/",
+    "deadline_note": "2027 年 8 月入学。需在截止前提交完整材料并缴费，官网未注明具体截止时刻。",
+    "key_dates": [
+      {
+        "label": "报名开放",
+        "date": "2026-10-01",
+        "note": "本批次网上申请开放。"
+      },
+      {
+        "label": "报名截止",
+        "date": "2027-01-31",
+        "note": "2027 年 8 月入学。需在截止前提交完整材料并缴费，官网未注明具体截止时刻。"
+      }
+    ],
+    "verified_at": "2026-11-23",
+    "intake": "2027年8月入学（授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "nus-mcomp-is-2027",
+    "school": "National University of Singapore",
+    "name": "计算硕士（信息系统方向）",
+    "region": "海外",
+    "direction": "信息系统与数据科学",
+    "degree": "硕士",
+    "requirements": "具计算相关荣誉学位；或相关专业荣誉学位、计算专业学士学位或商业相关学位，并按对应途径提交两年相关 IT 行业经验。适用者须提交 GRE、GMAT 或 GATE 及英语成绩。非英语授课毕业者的常规门槛为 IELTS 6.0 或 TOEFL iBT 90（旧制）／4.5（新制）。需至少一封推荐信。 可探索企业信息系统、数字创新及分析方向。",
+    "requirements_url": "https://www.comp.nus.edu.sg/programmes/pg/mis/admissions/",
+    "cost": "2027/28 学年起，全程学费 S$69,215（含 9% GST，覆盖最多 40 Units）。申请费 S$109，录取接受费 S$6,921.50 可抵扣学费；超过学分额度的费用另计。",
+    "cost_url": "https://www.comp.nus.edu.sg/programmes/pg/mcs/scholarships/",
+    "is_demo": false,
+    "deadline": "2027-01-31",
+    "deadline_url": "https://www.comp.nus.edu.sg/programmes/pg/mcs/application/",
+    "deadline_note": "2027 年 8 月入学。需在截止前提交完整材料并缴费，官网未注明具体截止时刻。",
+    "key_dates": [
+      {
+        "label": "报名开放",
+        "date": "2026-10-01",
+        "note": "本批次网上申请开放。"
+      },
+      {
+        "label": "报名截止",
+        "date": "2027-01-31",
+        "note": "2027 年 8 月入学。需在截止前提交完整材料并缴费，官网未注明具体截止时刻。"
+      }
+    ],
+    "verified_at": "2026-11-23",
+    "intake": "2027年8月入学（授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "nus-mcomp-infosec-2027",
+    "school": "National University of Singapore",
+    "name": "计算硕士（信息通信安全方向）",
+    "region": "海外",
+    "direction": "网络安全与信息安全",
+    "degree": "硕士",
+    "requirements": "具计算相关荣誉学位；或相关专业荣誉学位、计算专业学士学位或商业相关学位，并按对应途径提交两年相关 IT 行业经验。适用者须提交 GRE、GMAT 或 GATE 及英语成绩。非英语授课毕业者的常规门槛为 IELTS 6.0 或 TOEFL iBT 90（旧制）／4.5（新制）。需至少一封推荐信。 方向涵盖网络与软件安全、密码学及信息安全管理。",
+    "requirements_url": "https://www.comp.nus.edu.sg/programmes/pg/misc/admissions/",
+    "cost": "2027/28 学年起，全程学费 S$69,215（含 9% GST，覆盖最多 40 Units）。申请费 S$109，录取接受费 S$6,921.50 可抵扣学费；超过学分额度的费用另计。",
+    "cost_url": "https://www.comp.nus.edu.sg/programmes/pg/mcs/scholarships/",
+    "is_demo": false,
+    "deadline": "2027-01-31",
+    "deadline_url": "https://www.comp.nus.edu.sg/programmes/pg/mcs/application/",
+    "deadline_note": "2027 年 8 月入学。需在截止前提交完整材料并缴费，官网未注明具体截止时刻。",
+    "key_dates": [
+      {
+        "label": "报名开放",
+        "date": "2026-10-01",
+        "note": "本批次网上申请开放。"
+      },
+      {
+        "label": "报名截止",
+        "date": "2027-01-31",
+        "note": "2027 年 8 月入学。需在截止前提交完整材料并缴费，官网未注明具体截止时刻。"
+      }
+    ],
+    "verified_at": "2026-11-23",
+    "intake": "2027年8月入学（授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "nus-mcomp-ai-2027",
+    "school": "National University of Singapore",
+    "name": "人工智能计算硕士",
+    "region": "海外",
+    "direction": "人工智能与机器学习",
+    "degree": "硕士",
+    "requirements": "具计算相关荣誉学位；或相关专业荣誉学位、计算专业学士学位或商业相关学位，并按对应途径提交两年相关 IT 行业经验。适用者须提交 GRE、GMAT 或 GATE 及英语成绩。非英语授课毕业者的常规门槛为 IELTS 6.0 或 TOEFL iBT 90（旧制）／4.5（新制）。需至少一封推荐信。 专门面向人工智能进阶学习。",
+    "requirements_url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-ai/admissions/",
+    "cost": "2027/28 学年起，全程学费 S$69,215（含 9% GST，覆盖最多 40 Units）。申请费 S$109，录取接受费 S$6,921.50 可抵扣学费；超过学分额度的费用另计。",
+    "cost_url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-ai/scholarships/",
+    "is_demo": false,
+    "deadline": "2027-01-31",
+    "deadline_url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-ai/application/",
+    "deadline_note": "2027 年 8 月入学。需在截止前提交完整材料并缴费，官网未注明具体截止时刻。",
+    "key_dates": [
+      {
+        "label": "报名开放",
+        "date": "2026-10-01",
+        "note": "本批次网上申请开放。"
+      },
+      {
+        "label": "报名截止",
+        "date": "2027-01-31",
+        "note": "2027 年 8 月入学。需在截止前提交完整材料并缴费，官网未注明具体截止时刻。"
+      }
+    ],
+    "verified_at": "2026-11-23",
+    "intake": "2027年8月入学（授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "nus-msc-dfintech-2027",
+    "school": "National University of Singapore",
+    "name": "数字金融科技理学硕士",
+    "region": "海外",
+    "direction": "金融数据科学与金融科技",
+    "degree": "硕士",
+    "requirements": "接受计算或 STEM、金融、经济、统计、商科等相关专业学士学位。非计算背景须证明 Python 编程能力或高级定量课程学习；金融科技、AI 或数据分析经验为加分项。考试及推荐材料见项目要求。",
+    "requirements_url": "https://www.comp.nus.edu.sg/programmes/pg/mdft/admissions/",
+    "cost": "2027/28 学年起，全程学费 S$76,409（含 9% GST，最多 52 Units），申请费 S$109。录取接受费 S$7,640.90 可抵扣学费。",
+    "cost_url": "https://www.comp.nus.edu.sg/programmes/pg/mdft/scholarships/",
+    "is_demo": false,
+    "deadline": "2027-01-31",
+    "deadline_url": "https://www.comp.nus.edu.sg/programmes/pg/mdft/application/",
+    "deadline_note": "2027 年 8 月入学。需在截止前提交完整材料并缴费，官网未注明具体截止时刻。",
+    "key_dates": [
+      {
+        "label": "报名开放",
+        "date": "2026-10-01",
+        "note": "本批次网上申请开放。"
+      },
+      {
+        "label": "报名截止",
+        "date": "2027-01-31",
+        "note": "2027 年 8 月入学。需在截止前提交完整材料并缴费，官网未注明具体截止时刻。"
+      }
+    ],
+    "verified_at": "2026-11-23",
+    "intake": "2027年8月入学（授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "nus-msc-business-analytics-2027",
+    "school": "National University of Singapore",
+    "name": "商业分析理学硕士（MSBA）",
+    "region": "海外",
+    "direction": "数据科学与商业分析",
+    "degree": "硕士",
+    "requirements": "官网列良好的学士背景，优先考虑商科、计算、经济、工程、数学、科学或统计，或至少两年相关经验。要求扎实数学基础，强烈建议提交 GRE／GMAT 定量成绩。",
+    "requirements_url": "https://msba.nus.edu.sg/programme/",
+    "cost": "2027/28 学年全程学费 S$87,550（含 9% GST），申请费 S$100。接受录取后 14 天内缴 S$21,800，计入全程学费；学生杂费另计。",
+    "cost_url": "https://msba.nus.edu.sg/programme/",
+    "is_demo": false,
+    "deadline": "2027-01-31",
+    "deadline_url": "https://msba.nus.edu.sg/apply-now/",
+    "deadline_note": "MSBA 官网独立列出 10 月 5 日开放，12 月 15 日为 BAC 奖学金申请截止日，项目普通申请截止为 2027 年 1 月 31 日。",
+    "key_dates": [
+      {
+        "label": "报名开放",
+        "date": "2026-10-05",
+        "note": "本批次网上申请开放。"
+      },
+      {
+        "label": "BAC 奖学金申请截止",
+        "date": "2026-12-15",
+        "note": "仅适用于申请该奖学金的考生。"
+      },
+      {
+        "label": "报名截止",
+        "date": "2027-01-31",
+        "note": "MSBA 官网独立列出 10 月 5 日开放，12 月 15 日为 BAC 奖学金申请截止日，项目普通申请截止为 2027 年 1 月 31 日。"
+      }
+    ],
+    "verified_at": "2026-11-23",
+    "intake": "2027年8月入学（授课型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "nus-phd-cs-2027",
+    "school": "National University of Singapore",
+    "name": "计算机科学博士（PhD）",
+    "region": "海外",
+    "direction": "计算机科学与人工智能",
+    "degree": "博士",
+    "requirements": "要求良好的相关学士或硕士学历、研究能力以及两封推荐信。申请研究奖学金另需计算机或相关领域二等一级荣誉学士或同等学历。GRE 为建议提交；非英语授课申请者按官网提交 TOEFL／IELTS。向两个系申请须分别提交材料及费用。",
+    "requirements_url": "https://www.comp.nus.edu.sg/programmes/pg/phdcs/admissions/",
+    "cost": "申请费 S$50（含适用 GST）。2027/28 学年研究型学费以及补贴或奖学金覆盖金额待核实。",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": "2026-12-15",
+    "deadline_url": "https://www.comp.nus.edu.sg/programmes/pg/phdcs/application/",
+    "deadline_note": "学院当期总表明确列出 2026 年 12 月 15 日为本轮博士截止。申请页列明 8 月批次按 12 月 15 日截止。",
+    "key_dates": [
+      {
+        "label": "报名截止",
+        "date": "2026-12-15",
+        "note": "学院当期总表明确列出 2026 年 12 月 15 日为本轮博士截止。申请页列明 8 月批次按 12 月 15 日截止。"
+      }
+    ],
+    "verified_at": "2026-11-23",
+    "intake": "2027年8月入学（研究型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "nus-phd-is-2027",
+    "school": "National University of Singapore",
+    "name": "信息系统博士（PhD）",
+    "region": "海外",
+    "direction": "信息系统与数据科学",
+    "degree": "博士",
+    "requirements": "要求良好的相关学士或硕士学历、研究能力以及两封推荐信。申请研究奖学金另需计算机或相关领域二等一级荣誉学士或同等学历。GRE 为建议提交；非英语授课申请者按官网提交 TOEFL／IELTS。向两个系申请须分别提交材料及费用。",
+    "requirements_url": "https://www.comp.nus.edu.sg/programmes/pg/phdis/admissions/",
+    "cost": "申请费 S$50（含适用 GST）。2027/28 学年研究型学费以及补贴或奖学金覆盖金额待核实。",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": "2026-12-15",
+    "deadline_url": "https://www.comp.nus.edu.sg/programmes/pg/phdis/application/",
+    "deadline_note": "学院当期总表明确列出 2026 年 12 月 15 日为本轮博士截止。申请页列明 8 月批次按 12 月 15 日截止。",
+    "key_dates": [
+      {
+        "label": "报名截止",
+        "date": "2026-12-15",
+        "note": "学院当期总表明确列出 2026 年 12 月 15 日为本轮博士截止。申请页列明 8 月批次按 12 月 15 日截止。"
+      }
+    ],
+    "verified_at": "2026-11-23",
+    "intake": "2027年8月入学（研究型）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "nus-exec-ai-dt-2027",
+    "school": "National University of Singapore",
+    "name": "人工智能与数字化转型高管硕士",
+    "region": "海外",
+    "direction": "人工智能与数字化转型",
+    "degree": "硕士",
+    "requirements": "高管项目，面向已有从业经验的专业人士。至少八年全职工作经验，需提供学历和职业材料，并满足英语要求。",
+    "requirements_url": "https://www.aidf.nus.edu.sg/executive-master-in-ai-and-digital-transformation/admission-and-financing/",
+    "cost": "2027 年 1 月批次全程学费 S$116,000（含 GST），申请费 S$100。接受录取时缴 S$9,000，计入分期学费；海外模块出行和住宿另计。",
+    "cost_url": "https://www.aidf.nus.edu.sg/executive-master-in-ai-and-digital-transformation/admission-and-financing/",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://www.aidf.nus.edu.sg/emai-2/",
+    "deadline_note": "官方项目页标示 2027 年 1 月批次已关闭。下一批次日期待确认。",
+    "key_dates": [],
+    "verified_at": "2026-11-23",
+    "intake": "2027年1月入学（高管项目，报名已关闭）",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "非全日制"
+    ]
   }
 ]
