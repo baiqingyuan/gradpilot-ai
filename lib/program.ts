@@ -69,6 +69,7 @@ const schoolChineseAliases:Record<string,string>={
  'University of Cambridge':'剑桥大学',
  'Carnegie Mellon University':'卡内基梅隆大学',
  'Stanford University':'斯坦福大学',
+ 'Singapore University of Technology and Design':'新加坡科技设计大学 新科设大 SUTD',
  'Singapore Management University':'新加坡管理大学 新加坡管大 新管大 SMU',
  'National University of Singapore':'新加坡国立大学 新国大 NUS',
 };
@@ -121,6 +122,7 @@ const schoolCountries:Record<string,string>={
  '南京大学':'中国内地','哈尔滨工业大学':'中国内地','上海交通大学':'中国内地','北京交通大学':'中国内地','大连理工大学':'中国内地','北京师范大学':'中国内地','中山大学':'中国内地','南开大学':'中国内地','海南大学':'中国内地','山东大学':'中国内地','北京科技大学':'中国内地','广州大学':'中国内地','华北电力大学':'中国内地','西南大学':'中国内地',
  'University College London':'英国','University of Toronto':'加拿大',
  'University of Oxford':'英国','Carnegie Mellon University':'美国','Stanford University':'美国',
+ 'Singapore University of Technology and Design':'新加坡',
  'Singapore Management University':'新加坡',
  'National University of Singapore':'新加坡','University of Melbourne':'澳大利亚',
  'University of Sydney':'澳大利亚','University of New South Wales':'澳大利亚','Monash University':'澳大利亚',

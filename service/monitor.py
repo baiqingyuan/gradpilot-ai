@@ -284,11 +284,47 @@ SMU_SOURCES = (
  ('smu-mitb-school', '新加坡管理大学 商业信息技术硕士学院入口', 'https://computing.smu.edu.sg/postgraduate/professional', 'Postgraduate Professional Education | School of Computing and Information Systems', 'Postgraduate Professional Programmes'),
 )
 SMU_SECTIONS = {key:section for key, _, _, _, section in SMU_SOURCES}
+SUTD_SOURCES = (
+ ('sutd-ai-app', '新加坡科技设计大学 人工智能 申请', 'https://www.sutd.edu.sg/programme-listing/mtd-artificial-intelligence/application/', 'Application - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (Artificial Intelligence)'),
+ ('sutd-ai-fees', '新加坡科技设计大学 人工智能 学费', 'https://www.sutd.edu.sg/programme-listing/mtd-artificial-intelligence/financing/fees/', 'Fees - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (Artificial Intelligence)'),
+ ('sutd-cyber-app', '新加坡科技设计大学 网络安全 申请', 'https://www.sutd.edu.sg/programme-listing/mtd-cybersecurity/application/', 'Application - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (Cybersecurity)'),
+ ('sutd-cyber-fees', '新加坡科技设计大学 网络安全 学费', 'https://www.sutd.edu.sg/programme-listing/mtd-cybersecurity/financing/fees/', 'Fees - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (Cybersecurity)'),
+ ('sutd-ds-app', '新加坡科技设计大学 数据科学 申请', 'https://www.sutd.edu.sg/programme-listing/mtd-data-science/application/', 'Application - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (Data Science)'),
+ ('sutd-ds-fees', '新加坡科技设计大学 数据科学 学费', 'https://www.sutd.edu.sg/programme-listing/mtd-data-science/financing/fees/', 'Fees - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (Data Science)'),
+ ('sutd-edu-app', '新加坡科技设计大学 人工智能与教育科技 申请', 'https://www.sutd.edu.sg/programme-listing/mtd-ai-and-technology-in-education/application/', 'Application - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (AI and Technology in Education)'),
+ ('sutd-edu-fees', '新加坡科技设计大学 人工智能与教育科技 学费', 'https://www.sutd.edu.sg/programme-listing/mtd-ai-and-technology-in-education/financing/fees/', 'Fees - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (AI and Technology in Education)'),
+ ('sutd-finance-app', '新加坡科技设计大学 人工智能与金融科技 申请', 'https://www.sutd.edu.sg/programme-listing/mtd-ai-and-technology-in-finance/application/', 'Application - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (AI and Technology in Finance)'),
+ ('sutd-finance-fees', '新加坡科技设计大学 人工智能与金融科技 学费', 'https://www.sutd.edu.sg/programme-listing/mtd-ai-and-technology-in-finance/financing/fees/', 'Fees - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (AI and Technology in Finance)'),
+ ('sutd-hcd-app', '新加坡科技设计大学 以人为中心的设计 申请', 'https://www.sutd.edu.sg/programme-listing/mtd-human-centred-design/application/', 'Application - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (Human-Centred Design)'),
+ ('sutd-hcd-fees', '新加坡科技设计大学 以人为中心的设计 学费', 'https://www.sutd.edu.sg/programme-listing/mtd-human-centred-design/financing/fees/', 'Fees - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (Human-Centred Design)'),
+ ('sutd-arc-app', '新加坡科技设计大学 建筑设计计算 申请', 'https://www.sutd.edu.sg/programme-listing/mtd-architectural-design-computation/application/', 'Application - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (Architectural Design Computation)'),
+ ('sutd-arc-fees', '新加坡科技设计大学 建筑设计计算 学费', 'https://www.sutd.edu.sg/programme-listing/mtd-architectural-design-computation/financing/fees/', 'Fees - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (Architectural Design Computation)'),
+ ('sutd-ic-app', '新加坡科技设计大学 先进集成电路设计与技术 申请', 'https://www.sutd.edu.sg/programme-listing/mtd-advanced-ic-design-technology/application/', 'Application - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (Advanced IC Design and Technology)'),
+ ('sutd-ic-fees', '新加坡科技设计大学 先进集成电路设计与技术 学费', 'https://www.sutd.edu.sg/programme-listing/mtd-advanced-ic-design-technology/financing/fees/', 'Fees - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (Advanced IC Design and Technology)'),
+ ('sutd-robotics-app', '新加坡科技设计大学 机器人与自动化 申请', 'https://www.sutd.edu.sg/programme-listing/mtd-robotics-automation/application/', 'Application - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (Robotics & Automation)'),
+ ('sutd-robotics-fees', '新加坡科技设计大学 机器人与自动化 学费', 'https://www.sutd.edu.sg/programme-listing/mtd-robotics-automation/financing/fees/', 'Fees - Singapore University of Technology and Design (SUTD)', 'Master of Science in Technology and Design (Robotics & Automation)'),
+ ('sutd-phd-app', '新加坡科技设计大学 ISTD 博士申请', 'https://www.sutd.edu.sg/programme-listing/sutd-phd-programme/application/', 'Application - Singapore University of Technology and Design (SUTD)', 'SUTD PhD Programme'),
+ ('sutd-phd-fees', '新加坡科技设计大学 博士费用', 'https://www.sutd.edu.sg/programme-listing/sutd-phd-programme/financing/tuition-fees/', 'Tuition fees - Singapore University of Technology and Design (SUTD)', 'SUTD PhD Programme'),
+ ('sutd-engd-app', '新加坡科技设计大学 工程博士申请', 'https://www.sutd.edu.sg/programme-listing/sutd-engineering-doctorate/application/', 'Application - Singapore University of Technology and Design (SUTD)', 'SUTD Engineering Doctorate (EngD) programme'),
+ ('sutd-dai', '新加坡科技设计大学 企业设计与人工智能硕士', 'https://www.sutd.edu.sg/programme-listing/master-of-science-in-design-and-artificial-intelligence-for-enterprise/', 'Master of Science in Design and Artificial Intelligence for Enterprise - Singapore University of Technology and Design (SUTD)', 'Master of Science in Design and Artificial Intelligence for Enterprise'),
+ ('sutd-dai-fees', '新加坡科技设计大学 企业设计与人工智能硕士费用', 'https://www.sutd.edu.sg/programme-listing/master-of-science-in-design-and-artificial-intelligence-for-enterprise/financing/tuition-fees/', 'Tuition fees - Singapore University of Technology and Design (SUTD)', 'Master of Science in Design and Artificial Intelligence for Enterprise'),
+ ('sutd-mssd', '新加坡科技设计大学 安全设计理学硕士', 'https://www.sutd.edu.sg/programme-listing/mssd/', 'Master of Science in Security by Design - Singapore University of Technology and Design (SUTD)', 'Master of Science in Security by Design'),
+ ('sutd-mssd-fee', '新加坡科技设计大学 安全设计理学硕士费用', 'https://www.sutd.edu.sg/programme-listing/mssd/financing/tuition-fees/', 'Tuition fees - Singapore University of Technology and Design (SUTD)', 'Master of Science in Security by Design'),
+ ('sutd-meng', '新加坡科技设计大学 跨学科工程硕士停招公告', 'https://www.sutd.edu.sg/programme-listing/master-of-engineering-research/', 'Master of Engineering (Interdisciplinary) - Singapore University of Technology and Design (SUTD)', 'Master of Engineering (Interdisciplinary)'),
+ ('sutd-mibd-app', '新加坡科技设计大学 设计创新工程硕士申请', 'https://www.sutd.edu.sg/programme-listing/mibd/application-and-financing/application/', 'Application - Singapore University of Technology and Design (SUTD)', 'Master of Engineering (Innovation by Design)'),
+ ('sutd-mibd-fees', '新加坡科技设计大学 设计创新工程硕士费用', 'https://www.sutd.edu.sg/programme-listing/mibd/application-and-financing/financing/', 'Financing - Singapore University of Technology and Design (SUTD)', 'Master of Engineering (Innovation by Design)'),
+)
+SUTD_PROGRAMMES = {key: programme for key, _, _, _, programme in SUTD_SOURCES}
 SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES, **EDUHK_TITLES,
                  **UM_TITLES, **MUST_TITLES, **CITYUM_TITLES,
                  **dict.fromkeys(MPU_MARKERS, 'Macao Polytechnic University'),
                  **{key: title for key, _, _, title in NTU_SOURCES},
-                 **{key: title for key, _, _, title, _ in NUS_SOURCES+SMU_SOURCES}}
+                 **{key: title for key, _, _, title, _ in NUS_SOURCES+SMU_SOURCES+SUTD_SOURCES}}
+
+def sutd_sources(day):
+ start=(2*day.toordinal())%len(SUTD_SOURCES)
+ return tuple((key,name,url) for key,name,url,_,_ in
+              (SUTD_SOURCES[(start+offset)%len(SUTD_SOURCES)] for offset in range(2)))
 
 def smu_sources(day):
  first=(2*day.toordinal())%len(SMU_SOURCES)
@@ -342,6 +378,10 @@ def validate_source_page(key,body):
   headings=re.findall(rb'<h[1-4]\b[^>]*>(.*?)</h[1-4]>',body,re.I|re.S)
   if not any(SMU_SECTIONS[key].encode('utf-8') in heading for heading in headings):
    raise ValueError('SMU programme heading did not match')
+ if key in SUTD_PROGRAMMES:
+  headings=re.findall(rb'<h1\b[^>]*>(.*?)</h1>',body,re.I|re.S)
+  if SUTD_PROGRAMMES[key] not in {unescape(h.decode('utf-8')).strip() for h in headings}:
+   raise ValueError('SUTD programme heading did not match')
  if key=='cityu-cie-admission' and b'MScCIE' not in body:
   raise ValueError('expected CityUHK P59 programme page')
 
@@ -437,7 +477,7 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today) + mpu_sources(today) + ntu_sources(today) + nus_sources(today) + smu_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today) + mpu_sources(today) + ntu_sources(today) + nus_sources(today) + smu_sources(today) + sutd_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None

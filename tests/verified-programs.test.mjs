@@ -93,6 +93,7 @@ test('manual review evidence links to the programme sources and names its field 
      `https://www.must.edu.mo/images/pdf/${degree}FT_${residence}_cn.pdf`)),
    ])supportingSources.add(url);
   }
+  if(p.id.startsWith('sutd-meng-'))supportingSources.add('https://www.sutd.edu.sg/programme-listing/master-of-engineering-research/');
   if(p.school==='Singapore Management University'){
    for(const path of ['/mscomputing','/phd','/engd','/mphil-is'])supportingSources.add('https://computing.smu.edu.sg'+path);
   }
@@ -447,4 +448,26 @@ test('SMU preserves intake-specific application dates, fee changes and uncertain
  const engd=find('engd-overview');
  assert.equal(engd.deadline,null);
  assert.match(engd.cost,/AY2027 起押金 S\$10,000/);
+});
+
+test('SUTD distinguishes current, closed, transitional, and residency-restricted applications',()=>{
+ const sutd=programs.filter(p=>p.school==='Singapore University of Technology and Design');
+ assert.equal(sutd.length,15);
+ const get=id=>sutd.find(x=>x.id==='sutd-'+id);
+ const masters=sutd.filter(x=>x.id.startsWith('sutd-mtd-'));
+ assert.equal(masters.length,9);
+ assert.ok(masters.every(p=>p.deadline==='2027-05-31'&&p.verified_at==='2026-11-23'));
+ assert.deepEqual(get('mtd-ai-2027').study_modes,['全日制']);
+ assert.match(get('mtd-cyber-2027').cost,/27,250.*独立有效准证/);
+ assert.match(get('mtd-edu-2027').requirements,/中英双语/);
+ for(const id of ['phd-istd-2027','engd-2027']){
+  assert.equal(get(id).deadline,'2027-03-31');
+  assert.equal(get(id).key_dates[0].date,'2026-11-23');
+ }
+ assert.match(get('engd-2027').requirements,/仅新加坡公民和永久居民/);
+ assert.match(get('phd-istd-2027').cost,/2027 年新生学费待核实.*AY2026/);
+ const closed=get('meng-interdisciplinary-closed');
+ assert.equal(closed.deadline,null);
+ assert.match(closed.deadline_note,/停止招收新申请并并入设计创新工程硕士/);
+ assert.equal(get('meng-innovation-overview').deadline,null);
 });

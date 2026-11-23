@@ -25,7 +25,7 @@ def only_monitor_sources(monitor, sources):
  with ExitStack() as stack:
   stack.enter_context(patch.object(monitor,'SOURCES',sources))
   for provider in ('bnu','recommendation','hku','cuhk','cityu','polyu','hkbu','lingnan','eduhk',
-                   'um','must','cityum','mpu','ntu','nus','smu'):
+                   'um','must','cityum','mpu','ntu','nus','smu','sutd'):
    stack.enter_context(patch.object(monitor,provider+'_sources',return_value=()))
   yield
 
@@ -239,3 +239,19 @@ class SmuMonitorTests(unittest.TestCase):
    self.assertTrue(monitor.source_digest(key,(html+f'<h2>{section}</h2>').encode()))
    with self.assertRaises(ValueError):
     monitor.source_digest(key,html.encode())
+
+
+class SutdMonitorTests(unittest.TestCase):
+ def test_rotation_and_exact_programme_headings(self):
+  from datetime import date, timedelta
+  from html import escape
+  from service import monitor
+
+  day=date(2026,11,23)
+  schedule=[monitor.sutd_sources(day+timedelta(days=i)) for i in range((len(monitor.SUTD_SOURCES)+1)//2)]
+  self.assertEqual({r[0] for pair in schedule for r in pair}, set(monitor.SUTD_PROGRAMMES))
+  for key,_,_,title,heading in monitor.SUTD_SOURCES:
+   html=f'<title>{title}</title>'
+   monitor.validate_source_page(key,(html+f'<h1>{escape(heading)}</h1>').encode())
+   with self.assertRaises(ValueError):
+    monitor.validate_source_page(key,(html+'<h1>Another programme</h1>').encode())

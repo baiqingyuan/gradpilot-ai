@@ -1,0 +1,301 @@
+{
+  "source_key": "sutd-istd-faculty",
+  "source_url": "https://www.sutd.edu.sg/istd/people/faculty/full-time/",
+  "retrieved_at": "2026-11-23T01:03:52.411287+00:00",
+  "entries": [
+    {
+      "name": "LI Xiaoli",
+      "role": "Head of Pillar (Information Systems Technology and Design)；Kwan Im Thong Hood Cho Temple Chair Professor",
+      "direction": "人工智能与增强智能；数据科学；交互计算；视觉计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/li-xiaoli/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "CHEE Yeow Meng",
+      "role": "Provost；Chief Academic & Innovation Officer；Cheng Tsang Man Chair Professor",
+      "direction": "",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/chee-yeow-meng/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "CHEN Binbin",
+      "role": "Associate Professor；Associate Head of Pillar (Innovation and Enterprise)",
+      "direction": "网络化与自主系统；网络安全与安全计算；软件设计",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/chen-binbin/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "CHEUNG Ngai-Man (Man)",
+      "role": "Associate Professor；Associate Head of Pillar (Education)",
+      "direction": "人工智能与增强智能；数据科学；视觉计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/cheung-ngai-man/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "CHONG Ernest",
+      "role": "Associate Professor；Associate Head of Pillar (Research)",
+      "direction": "人工智能与增强智能；计算理论；数据科学；网络化与自主系统",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/ernest-chong/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "QUEK Tony",
+      "role": "Associate Provost (Artificial Intelligence and Digital Innovation)；Director (FCP)；Cheng Tsang Man Chair Professor",
+      "direction": "人工智能与增强智能；数据科学；网络化与自主系统",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/tony-quek/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "AGRAWAL Pritee",
+      "role": "Lecturer",
+      "direction": "人工智能与增强智能；数据科学",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/pritee-agrawal/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "AGUS Natalie",
+      "role": "Senior Lecturer；Provost’s Chair Teaching Professor",
+      "direction": "交互计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/natalie-agus/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "CAO Rui",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；数据科学；视觉计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/cao-rui/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "CHOO Kenny",
+      "role": "Assistant Professor",
+      "direction": "交互计算；视觉计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/kenny-choo/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "DE MARI Matthieu",
+      "role": "Senior Lecturer；Programme Director (Master of Science in Design and AI for Enterprise)",
+      "direction": "人工智能与增强智能；数据科学；网络化与自主系统",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/matthieu-de-mari/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "FERNANDO Dileepa",
+      "role": "Lecturer",
+      "direction": "人工智能与增强智能；计算理论；网络化与自主系统；网络安全与安全计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/dileepa-fernando/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "HERREMANS Dorien",
+      "role": "Associate Professor",
+      "direction": "人工智能与增强智能；数据科学；交互计算；软件设计",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/dorien-herremans/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "JEGOUREL Cyrille",
+      "role": "Lecturer；Academic Director (MTD Artificial Intelligence)",
+      "direction": "人工智能与增强智能；计算理论；数据科学；网络化与自主系统；软件设计",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/cyrille-jegourel/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "KASSIM Ashraf A.",
+      "role": "Associate Provost (Education and Innovation)",
+      "direction": "人工智能与增强智能；数据科学；交互计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/ashraf-kassim/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "KEONG Jiun-Wen Victor",
+      "role": "Senior Lecturer",
+      "direction": "网络安全与安全计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/victor-jiun-wen-keong/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "KIM Seungnyun",
+      "role": "Assistant Professor；Deputy Director in Innovation (FCP)",
+      "direction": "网络化与自主系统",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/kim-seungnyun/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "KURNIAWAN Oka",
+      "role": "Principal Lecturer；Director (Education), OAIDI",
+      "direction": "计算理论",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/oka-kurniawan/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "LAM Perry",
+      "role": "Lecturer",
+      "direction": "人工智能与增强智能",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/perry-lam/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "LE-CONG Thanh",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；网络安全与安全计算；软件设计",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/thanh-le-cong/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "LEE Norman Tiong Seng",
+      "role": "Senior Lecturer",
+      "direction": "计算理论",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/norman-lee-tiong-seng/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "LEE Yunjeong",
+      "role": "Lecturer",
+      "direction": "交互计算；软件设计",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/lee-yunjeong/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "LOH Felix",
+      "role": "Lecturer",
+      "direction": "网络安全与安全计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/felix-loh/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "LU Kenny Zhuo Ming",
+      "role": "Senior Lecturer",
+      "direction": "计算理论；数据科学；软件设计",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/kenny-lu-zhuo-ming/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "MASHIMA Daisuke",
+      "role": "Associate Professor；Academic Director (MTD Cybersecurity)",
+      "direction": "网络化与自主系统；网络安全与安全计算；软件设计",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/daisuke-mashima/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "MEGHJANI Malika",
+      "role": "Associate Professor",
+      "direction": "人工智能与增强智能；计算理论；数据科学；网络化与自主系统；视觉计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/malika-meghjani/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "MU Wenchuan",
+      "role": "Lecturer",
+      "direction": "人工智能与增强智能；数据科学；交互计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/mu-wenchuan/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "PARK Jihong",
+      "role": "Associate Professor；Kwan Im Thong Hood Cho Temple Chair Professor",
+      "direction": "人工智能与增强智能；数据科学；网络化与自主系统",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/park-jihong/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "PHOON Kok Kwang",
+      "role": "President",
+      "direction": "数据科学",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/phoon-kok-kwang/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "QIN Yanxia",
+      "role": "Lecturer",
+      "direction": "人工智能与增强智能",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/qin-yanxia/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "RAMASAMY Savitha",
+      "role": "Associate Professor",
+      "direction": "人工智能与增强智能；数据科学",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/savitha-ramasamy/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "SIEW Marie Therese Hui Lin",
+      "role": "SUTD Faculty Fellow",
+      "direction": "人工智能与增强智能；数据科学；网络化与自主系统",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/marie-therese-siew-hui-lin/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "SOH De Wen",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；数据科学；网络化与自主系统",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/soh-de-wen/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "SONG Peng",
+      "role": "Assistant Professor",
+      "direction": "视觉计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/song-peng/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "SOREMEKUN Ezekiel",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；网络安全与安全计算；软件设计",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/ezekiel-soremekun/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "SUN Zhu",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；数据科学",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/sun-zhu/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "WANG Bo Angela",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；网络化与自主系统",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/angela-wang-bo/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "YAU David",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；网络化与自主系统；网络安全与安全计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/david-yau/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "ZHANG Wenxuan",
+      "role": "SUTD Assistant Professor",
+      "direction": "人工智能与增强智能；数据科学；网络安全与安全计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/zhang-wenxuan/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "ZHAO Na",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；数据科学；视觉计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/zhao-na/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "ZHAO Ruochen Esther",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/esther-zhao-ruochen/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    },
+    {
+      "name": "ZHOU Jianying",
+      "role": "Professor；Centre Director (iTrust)",
+      "direction": "网络化与自主系统；网络安全与安全计算",
+      "profile_url": "https://www.sutd.edu.sg/istd/profile/zhou-jianying/",
+      "source_group": "信息系统技术与设计学部全职师资"
+    }
+  ]
+}

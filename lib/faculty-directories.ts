@@ -1,6 +1,7 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ {school:'Singapore University of Technology and Design',title:'新加坡科技设计大学 · 信息系统技术与设计学部师资',url:'https://www.sutd.edu.sg/istd/people/faculty/full-time/',checked:'2026-11-23',scope:'初始快照 42 位全职学术人员，其中 41 位有研究方向。遍历 ISTD 官网完整分页并使用其八个研究分类。'},
  {school:'Singapore Management University',title:'新加坡管理大学 · 计算与信息系统学院全职师资',url:'https://computing.smu.edu.sg/people/full-time-faculty',checked:'2026-11-23',scope:'初始快照 96 位，全职名录中 96 位有官网分类方向。附加关键词取自官网明确列出的研究主题。'},
  {school:'National University of Singapore',title:'新加坡国立大学 · 计算学院师资',url:'https://www.comp.nus.edu.sg/about/faculty/',checked:'2026-11-23',scope:'初始快照 218 位，158 位有方向。覆盖计算机科学系与信息系统与分析系的官网学术任职；方向来自官网分类及核验的实验室研究主题。'},
  {school:'Nanyang Technological University',title:'南洋理工大学 · 计算与数据科学学院师资',url:'https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds',checked:'2026-11-23',scope:'初始快照 121 位学术人员，118 位有方向。覆盖计算与数据科学学院目录，研究主题来自官方关键词及明确列出的个人研究兴趣。'},

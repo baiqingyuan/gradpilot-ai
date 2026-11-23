@@ -2347,5 +2347,252 @@
       "https://computing.smu.edu.sg/engd/admissions/fees",
       "https://computing.smu.edu.sg/engd"
     ]
+  },
+  {
+    "program_id": "sutd-mtd-ai-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/mtd-artificial-intelligence/application/",
+      "https://www.sutd.edu.sg/programme-listing/mtd-artificial-intelligence/financing/fees/"
+    ]
+  },
+  {
+    "program_id": "sutd-mtd-cyber-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/mtd-cybersecurity/application/",
+      "https://www.sutd.edu.sg/programme-listing/mtd-cybersecurity/financing/fees/"
+    ]
+  },
+  {
+    "program_id": "sutd-mtd-ds-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/mtd-data-science/application/",
+      "https://www.sutd.edu.sg/programme-listing/mtd-data-science/financing/fees/"
+    ]
+  },
+  {
+    "program_id": "sutd-mtd-edu-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/mtd-ai-and-technology-in-education/application/",
+      "https://www.sutd.edu.sg/programme-listing/mtd-ai-and-technology-in-education/financing/fees/"
+    ]
+  },
+  {
+    "program_id": "sutd-mtd-finance-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/mtd-ai-and-technology-in-finance/application/",
+      "https://www.sutd.edu.sg/programme-listing/mtd-ai-and-technology-in-finance/financing/fees/"
+    ]
+  },
+  {
+    "program_id": "sutd-mtd-hcd-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/mtd-human-centred-design/application/",
+      "https://www.sutd.edu.sg/programme-listing/mtd-human-centred-design/financing/fees/"
+    ]
+  },
+  {
+    "program_id": "sutd-mtd-arc-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/mtd-architectural-design-computation/application/",
+      "https://www.sutd.edu.sg/programme-listing/mtd-architectural-design-computation/financing/fees/"
+    ]
+  },
+  {
+    "program_id": "sutd-mtd-ic-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/mtd-advanced-ic-design-technology/application/",
+      "https://www.sutd.edu.sg/programme-listing/mtd-advanced-ic-design-technology/financing/fees/"
+    ]
+  },
+  {
+    "program_id": "sutd-mtd-robotics-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/mtd-robotics-automation/application/",
+      "https://www.sutd.edu.sg/programme-listing/mtd-robotics-automation/financing/fees/"
+    ]
+  },
+  {
+    "program_id": "sutd-phd-istd-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/sutd-phd-programme/criteria-for-admission/",
+      "https://www.sutd.edu.sg/programme-listing/sutd-phd-programme/application/",
+      "https://www.sutd.edu.sg/programme-listing/sutd-phd-programme/financing/tuition-fees/"
+    ]
+  },
+  {
+    "program_id": "sutd-engd-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/sutd-engineering-doctorate/criteria-for-admission/",
+      "https://www.sutd.edu.sg/programme-listing/sutd-engineering-doctorate/application/",
+      "https://www.sutd.edu.sg/programme-listing/sutd-engineering-doctorate/financing/scholarship/"
+    ]
+  },
+  {
+    "program_id": "sutd-dai-enterprise-overview",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/master-of-science-in-design-and-artificial-intelligence-for-enterprise/criteria-for-admission/",
+      "https://www.sutd.edu.sg/programme-listing/master-of-science-in-design-and-artificial-intelligence-for-enterprise/",
+      "https://www.sutd.edu.sg/programme-listing/master-of-science-in-design-and-artificial-intelligence-for-enterprise/financing/tuition-fees/"
+    ]
+  },
+  {
+    "program_id": "sutd-security-design-overview",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/mssd/criteria-for-admission/",
+      "https://www.sutd.edu.sg/programme-listing/mssd/",
+      "https://www.sutd.edu.sg/programme-listing/mssd/financing/tuition-fees/"
+    ]
+  },
+  {
+    "program_id": "sutd-meng-interdisciplinary-closed",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/master-of-engineering-research/criteria-for-admission/",
+      "https://www.sutd.edu.sg/programme-listing/master-of-engineering-research/application/",
+      "https://www.sutd.edu.sg/programme-listing/master-of-engineering-research/financing/tuition-fees/",
+      "https://www.sutd.edu.sg/programme-listing/master-of-engineering-research/"
+    ]
+  },
+  {
+    "program_id": "sutd-meng-innovation-overview",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对官网当期或最近可见批次、申请条件和费用口径。记录官网明确披露的停招及学籍限制。",
+    "source_urls": [
+      "https://www.sutd.edu.sg/programme-listing/mibd/application-and-financing/application/",
+      "https://www.sutd.edu.sg/programme-listing/mibd/application-and-financing/financing/",
+      "https://www.sutd.edu.sg/programme-listing/master-of-engineering-research/"
+    ]
   }
 ]
