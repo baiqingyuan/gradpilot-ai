@@ -1,0 +1,854 @@
+{
+  "source_key": "ntu-ccds-faculty",
+  "source_url": "https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds",
+  "retrieved_at": "2026-11-23T00:19:44.693388+00:00",
+  "entries": [
+    {
+      "name": "A S Madhukumar",
+      "role": "Associate Professor",
+      "direction": "计算机网络与通信；计算机科学与工程；Electrical and Electronic Engineering；Info-Communication Technology；交互式数字媒体；Internet & Communications",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/A-S-Madhukumar",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Bo An",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；计算智能；Economics；信息科学与系统；机器人与智能系统；Smart Cities",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Bo-An",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Anupam Chattopadhyay",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；计算机硬件与体系结构；Electrical and Electronic Engineering；嵌入式系统；Microelectronics & Applications；Nanotechnology & Nano-Science；Security Studies & Policy Issues",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Anupam-Chattopadhyay",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Anwitaman Datta",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；并行与分布式计算",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Anwitaman-Datta",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Arvind Easwaran",
+      "role": "Professor",
+      "direction": "计算机科学与工程；计算机硬件与体系结构",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Arvind-Easwaran",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Xiaohui Bei",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；Economics；数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Xiaohui-Bei",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Jiawang Bian",
+      "role": "Nanyang Assistant Professor",
+      "direction": "人工智能与增强智能；计算机视觉与感知；机器人与智能系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Jiawang-Bian",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Wentong Cai",
+      "role": "Professor",
+      "direction": "计算机科学与工程；并行与分布式计算",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Wentong-Cai",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Cham Tat Jen",
+      "role": "Professor；Associate Dean (Graduate Studies)",
+      "direction": "人工智能与增强智能；计算智能；计算机视觉与感知；计算机图形学与交互计算",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Cham-Tat-Jen",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Alvin Chan Guo Wei",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Alvin-Chan-Guo-Wei",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Chan Syin",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；Info-Communication Technology；交互式数字媒体；Internet & Communications",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Chan-Syin",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Samantha Chan",
+      "role": "Assistant Professor",
+      "direction": "Ageing；人工智能与增强智能；Brain Machine Interface；计算机图形学与交互计算；Healthy Brain Ageing；Neuroscience；Science of Learning",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Samantha-Chan",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Siu Lun Chau",
+      "role": "Assistant Professor",
+      "direction": "Applied Mathematics and Statistics；人工智能与增强智能；信息科学与系统；数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Siu-Lun-Chau",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Loy Chen Change",
+      "role": "Professor",
+      "direction": "计算机科学与工程",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Chen-Change-Loy",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Long Cheng",
+      "role": "Associate Professor",
+      "direction": "信息科学与系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Long-Cheng",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Chen Wang",
+      "role": "Assistant Professor",
+      "direction": "并行与分布式计算",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Chen-Wang",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Kang Hao Cheong",
+      "role": "Associate Professor",
+      "direction": "人工智能与增强智能；信息科学与系统；数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Kang-Hao-Cheong",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Yeshwanth Cherapanamjeri",
+      "role": "Nanyang Assistant Professor",
+      "direction": "人工智能与增强智能；数学；Neuroscience",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Yeshwanth-Cherapanamjeri",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Chia Liang Tien",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；Info-Communication Technology；交互式数字媒体；Internet & Communications",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Chia-Liang-Tien",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Chng Eng Siong",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；计算智能；Smart Cities；大语言模型",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Chng-Eng-Siong",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Josephine Chong",
+      "role": "Lecturer",
+      "direction": "信息科学与系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Josephine-Chong",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Will Cong",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；Business and Management；Economics；Entrepreneurship and Innovation",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Will-Cong",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Rob Cornish",
+      "role": "Nanyang Assistant Professor",
+      "direction": "人工智能与增强智能",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Rob-Cornish",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Hai Dang Dau",
+      "role": "Nanyang Assistant Professor",
+      "direction": "",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Hai-Dang-Dau",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Deepu Rajan",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；Electrical and Electronic Engineering；Info-Communication Technology；交互式数字媒体",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Deepu-Rajan",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Dmitrii Ustiugov",
+      "role": "Assistant Professor",
+      "direction": "计算机硬件与体系结构；并行与分布式计算",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Dmitrii-Ustiugov",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Sean Du",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；计算智能；计算机视觉与感知",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Xuefeng-Du",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Du Yuxuan",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；信息科学与系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Du-Yuxuan",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Dusit Niyato",
+      "role": "Professor",
+      "direction": "计算机网络与通信；计算机科学与工程；Electrical and Electronic Engineering",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Dusit-Niyato",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Pranjal Dutta",
+      "role": "Nanyang Assistant Professor",
+      "direction": "计算智能；信息科学与系统；数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Pranjal-Dutta",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Erik Cambria",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；计算智能；计算机科学与工程；信息科学与系统；人机交互",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Erik-Cambria",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Fan Xiuyi",
+      "role": "Assistant Professor of Digital Health, Lee Kong Chian School of Medicine Assistant Professor, Lee Kong Chian School of Medicine",
+      "direction": "人工智能与增强智能",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Fan-Xiuyi",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Cong Gao",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；计算机科学与工程；Smart Cities；Sociology",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Cong-Gao",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Xijie Gao",
+      "role": "Assistant Professor",
+      "direction": "Economics",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Xijie-Gao",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Goh Wooi Boon",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；Electrical and Electronic Engineering；交互式数字媒体；Machines & Systems",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Goh-Wooi-Boon",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Themistoklis Gouleakis",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；计算智能；数学；并行与分布式计算",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Themistoklis-Gouleakis",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Chloe Gu",
+      "role": "Senior Lecturer",
+      "direction": "人工智能与增强智能",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Chloe-Gu",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Guan Cuntai",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；生物医学信息学与数据科学；Brain Machine Interface；计算智能",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Guan-Cuntai",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "He Ying",
+      "role": "Professor",
+      "direction": "计算机科学与工程",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/He-Ying",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Huang Shell Ying",
+      "role": "Senior Lecturer",
+      "direction": "Business and Management；计算机科学与工程；Info-Communication Technology；并行与分布式计算；Systems and Engineering Management",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Huang-Shell-Ying",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Hui Siu Cheung",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；Info-Communication Technology；交互式数字媒体；Internet & Communications；数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Hui-Siu-Cheung",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Jagath Chandana Rajapakse",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；Biomedical Engineering；生物医学信息学与数据科学；计算智能；Healthy Brain Ageing；信息科学与系统；Mental Health；Neuroscience",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Jagath-Chandana-Rajapakse",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Jie Xiong",
+      "role": "Nanyang Associate Professor",
+      "direction": "信息科学与系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Jie-Xiong",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Joty Shafiq Rayhan",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；语言学与多语研究",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Joty-Shafiq-Rayhan",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Ke Yiping, Kelly",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Ke-Yiping-Kelly",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Wai Kin Adams Kong",
+      "role": "Associate Professor",
+      "direction": "人工智能与增强智能；生物医学信息学与数据科学；计算智能；计算机视觉与感知",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Wai-Kin-Adams-Kong",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Kwoh Chee Keong",
+      "role": "Associate Professor",
+      "direction": "生物医学信息学与数据科学；Biomedical Sciences & Life Sciences；计算智能；计算机科学与工程；数学；Systems and Engineering Management",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Kwoh-Chee-Keong",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Lam Kwok Yan",
+      "role": "Professor",
+      "direction": "计算机科学与工程；网络安全与数字取证；Info-Communication Technology；Security Studies & Policy Issues；Smart Cities",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Lam-Kwok-Yan",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Lam Siew Kei",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；计算机硬件与体系结构；Electrical and Electronic Engineering；嵌入式系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Lam-Siew-Kei",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Lee Bu Sung",
+      "role": "Associate Professor",
+      "direction": "计算机网络与通信；计算机科学与工程；Info-Communication Technology；Internet & Communications；并行与分布式计算",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Lee-Bu-Sung",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Boyang Albert Li",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Li-Boyang",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Li Fang",
+      "role": "Senior Lecturer",
+      "direction": "计算机科学与工程；Internet & Communications",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Li-Fang",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Li Yi",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Li-Yi",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Li Yi",
+      "role": "Associate Professor",
+      "direction": "数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/yili",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Yingzhen Li",
+      "role": "Associate Professor",
+      "direction": "人工智能与增强智能；计算智能",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Yingzhen-Li",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Lim Wei Yang Bryan",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；物联网；并行与分布式计算；Smart Cities",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Lim-Wei-Yang-Bryan",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Guosheng Lin",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Guosheng-Lin",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Lin Weisi",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；计算机科学与工程；Electrical and Electronic Engineering",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Lin-Weisi",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Siyuan Liu",
+      "role": "Lecturer",
+      "direction": "Ageing；计算智能；网络安全与数字取证；物联网",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Siyuan-Liu",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Liu Weichen",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；计算机硬件与体系结构；嵌入式系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Liu-Weichen",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Liu Yang",
+      "role": "Professor",
+      "direction": "计算机科学与工程；网络安全与数字取证",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Liu-Yang",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Liu Ziwei",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Liu-Ziwei",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Loke Yuan Ren",
+      "role": "Lecturer",
+      "direction": "计算机科学与工程；Electrical and Electronic Engineering；交互式数字媒体；人机交互；Machines & Systems；数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Loke-Yuan-Ren",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Lu Shijian",
+      "role": "Associate Professor",
+      "direction": "计算机视觉与感知；Economics；计算机图形学与交互计算；Neuroscience；Smart Cities",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Lu-Shijian",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Wei Lu",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；计算智能；大语言模型；自然语言处理",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Wei-Lu",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Luo Jun",
+      "role": "Professor",
+      "direction": "计算机网络与通信；计算机视觉与感知；网络安全与数字取证；嵌入式系统；物联网",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Luo-Jun",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Luo Siqiang",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Luo-Siqiang",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Luu Anh Tuan",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Luu-Anh-Tuan",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Miao Chun Yan",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；计算机科学与工程；Info-Communication Technology；交互式数字媒体；Internet & Communications",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Miao-Chun-Yan",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Mohamed M. Sabry",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；计算机硬件与体系结构；Electrical and Electronic Engineering；嵌入式系统；Machines & Systems；Nanotechnology & Nano-Science；Systems and Engineering Management",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Mohamed-M-Sabry",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Atsushi Nitanda",
+      "role": "Associate Professor",
+      "direction": "计算智能；信息科学与系统；数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Atsushi-Nitanda",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Oh Hong Lye",
+      "role": "Senior Lecturer",
+      "direction": "计算机科学与工程",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Oh-Hong-Lye",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Ong Chin Ann",
+      "role": "Lecturer",
+      "direction": "计算机视觉与感知；Curriculum Design and Assessment；网络安全与数字取证；Education and Pedagogy；信息科学与系统；Science of Learning",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Ong-Chin-Ann",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Luke Ong （翁之昊）",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Luke-Ong",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Ong Yew Soon",
+      "role": "Professor",
+      "direction": "计算机科学与工程；Smart Cities",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Ong-Yew-Soon",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Owen Noel Newton Fernando",
+      "role": "Senior Lecturer",
+      "direction": "Education and Pedagogy",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Owen-Noel-Newton-Fernando",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Pan Xingang",
+      "role": "Nanyang Assistant Professor",
+      "direction": "人工智能与增强智能；计算机视觉与感知",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Pan-Xingang",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Daniel Paulin",
+      "role": "Associate Professor",
+      "direction": "人工智能与增强智能；信息科学与系统；数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Daniel-Paulin",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Yewen Pu",
+      "role": "Nanyang Assistant Professor",
+      "direction": "计算智能",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Yewen-Pu",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Qian Kemao",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；Electrical and Electronic Engineering；交互式数字媒体；Mechanical & Manufacturing Engineering；Physics",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Qian-Kemao",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Quek Hiok Chai",
+      "role": "Associate Professor",
+      "direction": "Biomedical Sciences & Life Sciences；计算机科学与工程；Electrical and Electronic Engineering；Financial Engineering & Risk Management；Machines & Systems",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Quek-Hiok-Chai",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Joel Quek",
+      "role": "Lecturer",
+      "direction": "信息科学与系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Joel-Quek",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Shen Zhiqi",
+      "role": "Senior Lecturer",
+      "direction": "Ageing；人工智能与增强智能；计算智能；计算机视觉与感知；计算机图形学与交互计算",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Shen-Zhiqi",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Smitha K G",
+      "role": "Senior Lecturer",
+      "direction": "Brain Machine Interface；计算机科学与工程；Electrical and Electronic Engineering；Machines & Systems；Microelectronics & Applications",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Smitha-K-G",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Sourav Saha Bhowmick",
+      "role": "Associate Professor",
+      "direction": "Art, Design and Media；Biomedical Sciences & Life Sciences；计算机科学与工程；Sociology",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Sourav-Saha-Bhowmick",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Stefano V. Albrecht",
+      "role": "Associate Professor",
+      "direction": "人工智能与增强智能；计算智能；Control and Systems Engineering；机器人与智能系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Stefano-V-Albrecht",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Sun Aixin",
+      "role": "Associate Professor",
+      "direction": "计算智能；信息科学与系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Sun-Aixin",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Yoonchang Sung",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；机器人与智能系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Yoonchang-Sung",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Chee Wei Tan",
+      "role": "Associate Professor",
+      "direction": "人工智能与增强智能；信息科学与系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Chee-Wei-Tan",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Tan Rui",
+      "role": "Professor",
+      "direction": "计算机网络与通信；计算机科学与工程；Energy；Info-Communication Technology；Internet & Communications",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Tan-Rui",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Tan Yong Kiam",
+      "role": "Nanyang Assistant Professor",
+      "direction": "计算智能；数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Tan-Yong-Kiam",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Tang Xueyan",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；并行与分布式计算",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Tang-Xueyan",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Tao Dacheng",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；生物医学信息学与数据科学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Tao-Dacheng",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Tay Kian Boon",
+      "role": "Senior Lecturer",
+      "direction": "计算机科学与工程；数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Tay-Kian-Boon",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Jayne Thompson",
+      "role": "Associate Professor",
+      "direction": "信息科学与系统；数学；Physics",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Jayne-Thompson",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Timothy van Bremen",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；信息科学与系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Timothy-van-Bremen",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Vidya Sudarshan",
+      "role": "Lecturer",
+      "direction": "人工智能与增强智能",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Vidya-Sudarshan",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Vun Chan Hua, Nicholas",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程；计算机硬件与体系结构；Electrical and Electronic Engineering；Info-Communication Technology；Internet & Communications",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Vun-Chan-Hua-Nicholas",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Qichen Wang",
+      "role": "Assistant Professor",
+      "direction": "信息科学与系统；并行与分布式计算",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Qichen-Wang",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Djordje Zikelic",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；信息科学与系统；数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Djordje-Zikelic",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Yu Cheng",
+      "role": "Associate Professor",
+      "direction": "",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Yu-Cheng",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Vinay Mysore Sachidananda",
+      "role": "Senior Lecturer",
+      "direction": "网络安全与数字取证；Education and Pedagogy；信息科学与系统；数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Vinay-Mysore-Sachidananda",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Penghui Li",
+      "role": "Assistant Professor",
+      "direction": "网络安全与数字取证；信息科学与系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Penghui-Li",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Arne Leitert",
+      "role": "Senior Lecturer",
+      "direction": "",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Arne-Leitert",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Jordan Boyd-Graber Ying",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；计算智能；语言学与多语研究；人机交互",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Jordan-Boyd-Graber-Ying",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Tiantian Gong",
+      "role": "Assistant Professor",
+      "direction": "网络安全与数字取证；数学",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Tiantian-Gong",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Wang Wenya",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Wang-Wenya",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Xiaofeng Wang",
+      "role": "Professor",
+      "direction": "计算智能；网络安全与数字取证",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Wang-Xiaofeng",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Wang Yong",
+      "role": "Assistant Professor",
+      "direction": "计算机图形学与交互计算",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Wang-Yong",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Conrad Watt",
+      "role": "Nanyang Assistant Professor",
+      "direction": "信息科学与系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Conrad-Watt",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Wei Dong",
+      "role": "Nanyang Assistant Professor",
+      "direction": "网络安全与数字取证；信息科学与系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Wei-Dong",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Wen Yonggang",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；信息科学与系统；Optimising Water and Energy Systems",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Wen-Yonggang",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Yeo Chai Kiat",
+      "role": "Associate Professor",
+      "direction": "人工智能与增强智能；计算智能；计算机网络与通信；计算机视觉与感知；信息科学与系统；机器人与智能系统",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Yeo-Chai-Kiat",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Jaehong Yoon",
+      "role": "Assistant Professor",
+      "direction": "人工智能与增强智能；计算机视觉与感知",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Jaehong-Yoon",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Yu Han",
+      "role": "Associate Professor",
+      "direction": "人工智能与增强智能；计算智能；计算机图形学与交互计算；信息科学与系统；并行与分布式计算",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Yu-Han",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Zheng Jianmin",
+      "role": "Professor",
+      "direction": "Art, Design and Media；计算机科学与工程；交互式数字媒体；数学；Mechanical & Manufacturing Engineering",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Zheng-Jianmin",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Zhang Jie",
+      "role": "Professor",
+      "direction": "人工智能与增强智能；计算智能",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Zhang-Jie",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Jiehuang Zhang",
+      "role": "Lecturer",
+      "direction": "人工智能与增强智能；计算智能；计算机视觉与感知；计算机硬件与体系结构；Education and Pedagogy；Educational Management and Leadership；Entrepreneurship and Innovation；人机交互；数学；Mental Health",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Jiehuang-Zhang",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Zhang Mengmi",
+      "role": "Nanyang Assistant Professor",
+      "direction": "人工智能与增强智能",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Zhang-Mengmi",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Zhang Tianwei",
+      "role": "Associate Professor",
+      "direction": "计算机科学与工程",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Zhang-Tianwei",
+      "source_group": "计算与数据科学学院师资目录"
+    },
+    {
+      "name": "Chuanxia Zheng",
+      "role": "Nanyang Assistant Professor",
+      "direction": "人工智能与增强智能",
+      "profile_url": "https://dr.ntu.edu.sg/entities/person/Chuanxia-Zheng",
+      "source_group": "计算与数据科学学院师资目录"
+    }
+  ]
+}

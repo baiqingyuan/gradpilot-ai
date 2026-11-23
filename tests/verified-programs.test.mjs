@@ -93,6 +93,7 @@ test('manual review evidence links to the programme sources and names its field 
      `https://www.must.edu.mo/images/pdf/${degree}FT_${residence}_cn.pdf`)),
    ])supportingSources.add(url);
   }
+  if(p.id==='ntu-msc-blockchain-2027')supportingSources.add('https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide');
   if(p.school==='Macao Polytechnic University'){
    for(const url of [
     'https://www.mpu.edu.mo/admission_local/en/fees_scholarships_grants.html',
@@ -154,7 +155,7 @@ test('Edinburgh keeps tuition unresolved and distinguishes application deadline 
  const p=programs.find(p=>p.id==='edinburgh-ai-fulltime-2027');assert.equal(p.school,'University of Edinburgh');assert.equal(p.deadline,'2027-03-30');assert.match(p.intake,/2027年9月13日.*一年全日制/);assert.match(p.deadline_note,/28天/);assert.match(p.requirements,/不能将补件时限当成延长截止/);assert.match(p.cost,/学费金额待核实/);assert.match(p.cost,/申请费为零/);assert.match(p.cost,/£1,500.*抵扣学费/);assert.match(p.cost_url,/year=2027/);
 });
 
-test('HKUST fees and rounds match their study modes and NTU leaves the intake deadline unconfirmed',()=>{
+test('HKUST fees and rounds match their study modes and NTU keeps CCDS timelines distinct',()=>{
  const entries=programs.filter(p=>p.id.startsWith('hkust-msc-'));
  assert.equal(entries.length,3);
  for(const p of entries){
@@ -166,7 +167,7 @@ test('HKUST fees and rounds match their study modes and NTU leaves the intake de
  }
  assert.match(entries.find(p=>p.id.includes('-bdt-')).cost,/全日制 HK\$350,000、非全日制 HK\$290,000/);
  const ntu=programs.find(p=>p.id==='ntu-msc-ai-ay2027');
- assert.equal(ntu.deadline,null);
+ assert.equal(ntu.deadline,'2027-03-31');
  assert.match(ntu.cost,/S\$65,748\.80.*GST/);
  assert.match(ntu.cost,/押金，金额抵扣首期账单/);
 });
@@ -370,4 +371,26 @@ test('MPU keeps doctoral and masters intake dates, fee categories and route-spec
  }
  assert.match(school.find(p=>p.id==='mpu-phd-cat-2027').requirements,/英文研究计划书/);
  assert.match(school.find(p=>p.id==='mpu-msc-fda-2027').requirements,/学科门类或专业/);
+});
+
+test('NTU keeps its research calendar, coursework variants and conflicting blockchain deadlines visible',()=>{
+ const ntu=programs.filter(row=>row.school==='Nanyang Technological University');
+ assert.equal(ntu.length,9);
+ for(const key of ['ntu-meng-computing-2027','ntu-phd-computing-2027']){
+  const p=ntu.find(x=>x.id===key);
+  assert.equal(p.deadline,'2027-01-31');
+  assert.match(p.intake,/研究型/);
+  assert.match(p.cost,/学费.*待确认/);
+ }
+ const ai=ntu.find(x=>x.id==='ntu-mcomp-applied-ai-2027');
+ assert.deepEqual(ai.study_modes,['全日制']);
+ assert.match(ai.cost,/68,016\.00/);
+ assert.match(ai.deadline_note,/11 月批次.*05-31/);
+ const cyber=ntu.filter(x=>x.name.startsWith('网络安全理学硕士'));
+ assert.equal(cyber.length,2);
+ assert.notEqual(cyber[0].cost,cyber[1].cost);
+ const chain=ntu.find(x=>x.id==='ntu-msc-blockchain-2027');
+ assert.equal(chain.deadline,'2027-02-26');
+ assert.match(chain.deadline_note,/3 月 31 日.*差异/);
+ assert.match(chain.cost,/未标入学年份/);
 });

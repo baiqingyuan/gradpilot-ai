@@ -1,6 +1,7 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
 export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
 export const facultyDirectories:FacultyDirectory[]=[
+ {school:'Nanyang Technological University',title:'南洋理工大学 · 计算与数据科学学院师资',url:'https://www.ntu.edu.sg/computing/our-faculty/faculty-at-ccds',checked:'2026-11-23',scope:'初始快照 121 位学术人员，118 位有方向。覆盖计算与数据科学学院目录，研究主题来自官方关键词及明确列出的个人研究兴趣。'},
  {school:'Macao Polytechnic University',title:'澳门理工大学 · 应用科学学院学术人员',url:'https://fca.mpu.edu.mo/zh-hant/about/academic-staff',checked:'2026-11-19',scope:'初始快照 60 位学术人员，其中 34 位有方向。收录应用科学学院公开学术人员，合并同一人的多个职务，研究主题来自该院研究组成员表。'},
  {school:'City University of Macau',title:'澳门城市大学 · 数据科学学院师资队伍',url:'https://fds.cityu.edu.mo/members',checked:'2026-11-19',scope:'收录数据科学学院中文官网的全部七页名录。部分教师研究主题取自固定个人页的研究方向栏目。'},
  {school:'Macau University of Science and Technology',title:'澳门科技大学 · 教研团队',url:'https://fie.must.edu.mo/person/id-1444.html?locale=zh_CN',checked:'2026-11-19',scope:'覆盖计算机科学与工程学院教研团队，研究方向来自指定教师的官网个人页。'},

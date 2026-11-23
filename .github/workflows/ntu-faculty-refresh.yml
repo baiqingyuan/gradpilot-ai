@@ -1,0 +1,29 @@
+name: NTU Singapore CCDS faculty refresh
+on:
+  workflow_dispatch:
+  schedule:
+    # Weekly Sunday 12:34 Beijing time; Actions can run late.
+    - cron: '34 4 * * 0'
+permissions:
+  contents: read
+concurrency:
+  group: ntu-faculty-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SUPABASE_URL: ${{ secrets.MONITOR_SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.MONITOR_SUPABASE_SECRET_KEY }}
+      ENABLE_SUPERVISOR_REFRESH: ${{ vars.ENABLE_SUPERVISOR_REFRESH }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Refresh NTU Singapore faculty if configured
+        shell: bash
+        run: |
+          if [[ "$ENABLE_SUPERVISOR_REFRESH" == true && -n "$SUPABASE_URL" && -n "$SUPABASE_SECRET_KEY" ]]; then
+            python3 service/ntu_faculty.py
+          else
+            echo 'Faculty refresh is not enabled; no requests were made.'
+          fi

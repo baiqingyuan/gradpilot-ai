@@ -1919,5 +1919,146 @@
       "https://www.mpu.edu.mo/admission_overseas/zh/fees_scholarships.html",
       "https://fcg.mpu.edu.mo/zh-hant/study/master-degree-programmes/master-of-science-in-finance-with-data-analytics"
     ]
+  },
+  {
+    "program_id": "ntu-msc-ai-ay2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对 8 月入学的学历、申请日期、项目学费及适用口径。",
+    "source_urls": [
+      "https://www.ntu.edu.sg/spms/admissions/grad/detail/master-of-science-in-artificial-intelligence",
+      "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide"
+    ]
+  },
+  {
+    "program_id": "ntu-msc-data-science-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对 8 月入学的学历、申请日期、项目学费及适用口径。",
+    "source_urls": [
+      "https://www.ntu.edu.sg/computing/admissions/graduate-programmes/detail/master-of-science-in-data-science-(msds)",
+      "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide"
+    ]
+  },
+  {
+    "program_id": "ntu-msc-applied-cybersecurity-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对 8 月入学的学历、申请日期、项目学费及适用口径。",
+    "source_urls": [
+      "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-cybersecurity-(applied-cybersecurity"
+    ]
+  },
+  {
+    "program_id": "ntu-mcomp-applied-ai-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对 8 月入学的学历、申请日期、项目学费及适用口径。",
+    "source_urls": [
+      "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-computing-in-applied-ai-mcaai",
+      "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide"
+    ]
+  },
+  {
+    "program_id": "ntu-msc-applied-cryptography-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对 8 月入学的学历、申请日期、项目学费及适用口径。",
+    "source_urls": [
+      "https://www.ntu.edu.sg/spms/about-us/mathematics/grad/msc-in-cybersecurity-applied-cryptography"
+    ]
+  },
+  {
+    "program_id": "ntu-msc-analytics-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "核对 8 月入学的学历、申请日期、项目学费及适用口径。",
+    "source_urls": [
+      "https://www.ntu.edu.sg/spms/about-us/mathematics/grad/msc-in-analytics"
+    ]
+  },
+  {
+    "program_id": "ntu-msc-blockchain-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "并列公告冲突与不同来源的申请费，按项目页较早日期提醒。",
+    "source_urls": [
+      "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-blockchain",
+      "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide"
+    ]
+  },
+  {
+    "program_id": "ntu-meng-computing-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "研究型校级申请时间与学院资料，2027/28 学费待核实。",
+    "source_urls": [
+      "https://www.ntu.edu.sg/admissions/graduate/programme/ccds-master-of-engineering",
+      "https://www.ntu.edu.sg/admissions/graduate/radmissionguide"
+    ]
+  },
+  {
+    "program_id": "ntu-phd-computing-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "intake",
+      "deadline",
+      "requirements",
+      "cost",
+      "study_modes"
+    ],
+    "summary": "研究型校级申请时间与学院资料，2027/28 学费待核实。",
+    "source_urls": [
+      "https://www.ntu.edu.sg/admissions/graduate/programme/ccds-phd-computing-datascience",
+      "https://www.ntu.edu.sg/admissions/graduate/radmissionguide"
+    ]
   }
 ]

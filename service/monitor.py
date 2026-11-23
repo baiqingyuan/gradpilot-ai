@@ -236,9 +236,27 @@ MPU_ADMISSIONS = (
  ('mpu-overseas-fees', '澳门理工大学香港、台湾及其他外地学费', 'admission_overseas/zh/fees_scholarships.html', '費用與獎學金', '其他外地學生'),
 )
 MPU_MARKERS = {key: (heading, detail) for key, _, _, heading, detail in MPU_ADMISSIONS}
+NTU_SOURCES = (
+ ('ntu-ai', '南洋理工大学 人工智能理学硕士（MSAI）', 'https://www.ntu.edu.sg/spms/admissions/grad/detail/master-of-science-in-artificial-intelligence', 'Master of Science in Artificial Intelligence (MSAI) | School of Physical and Mathematical Sciences | NTU Singapore'),
+ ('ntu-ds', '南洋理工大学 数据科学理学硕士（MSDS）', 'https://www.ntu.edu.sg/computing/admissions/graduate-programmes/detail/master-of-science-in-data-science-(msds)', 'Master of Science in Data Science (MSDS) | College of Computing and Data Science | NTU Singapore'),
+ ('ntu-cyber', '南洋理工大学 网络安全理学硕士（应用网络安全）', 'https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-cybersecurity-(applied-cybersecurity', 'Master of Science in Cybersecurity (Applied Cybersecurity) | NTU Singapore'),
+ ('ntu-applied-ai', '南洋理工大学 应用人工智能计算硕士（MCAAI）', 'https://www.ntu.edu.sg/admissions/graduate/programme/master-of-computing-in-applied-ai-mcaai', 'Master of Computing In Applied AI (MCAAI) | NTU Singapore'),
+ ('ntu-crypto', '南洋理工大学 网络安全理学硕士（应用密码学）', 'https://www.ntu.edu.sg/spms/about-us/mathematics/grad/msc-in-cybersecurity-applied-cryptography', 'MSc in Cybersecurity (Applied Cryptography) | School of Physical and Mathematical Sciences | NTU Singapore'),
+ ('ntu-analytics', '南洋理工大学 分析学理学硕士（MSc in Analytics）', 'https://www.ntu.edu.sg/spms/about-us/mathematics/grad/msc-in-analytics', 'MSc in Analytics | School of Physical and Mathematical Sciences | NTU Singapore'),
+ ('ntu-blockchain', '南洋理工大学 区块链理学硕士', 'https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-blockchain', 'Master of Science in Blockchain | School of Physical and Mathematical Sciences | NTU Singapore'),
+ ('ntu-meng', '南洋理工大学 计算与数据科学工程硕士（MEng，研究型）', 'https://www.ntu.edu.sg/admissions/graduate/programme/ccds-master-of-engineering', 'Master of Engineering (by Research) | Computing and Data Science | NTU Singapore'),
+ ('ntu-phd', '南洋理工大学 计算与数据科学博士（PhD）', 'https://www.ntu.edu.sg/admissions/graduate/programme/ccds-phd-computing-datascience', 'Doctor of Philosophy | Computing and Data Science | NTU Singapore'),
+ ('ntu-coursework', '南洋理工大学 授课型申请指南', 'https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide', 'Coursework Programmes Admission Guide | NTU Singapore'),
+ ('ntu-research', '南洋理工大学 研究型申请指南', 'https://www.ntu.edu.sg/admissions/graduate/radmissionguide', 'Research Programmes Admission Guide | NTU Singapore'),
+)
 SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES, **EDUHK_TITLES,
                  **UM_TITLES, **MUST_TITLES, **CITYUM_TITLES,
-                 **dict.fromkeys(MPU_MARKERS, 'Macao Polytechnic University')}
+                 **dict.fromkeys(MPU_MARKERS, 'Macao Polytechnic University'),
+                 **{key: title for key, _, _, title in NTU_SOURCES}}
+
+def ntu_sources(day):
+ key,name,url,_=NTU_SOURCES[day.toordinal()%len(NTU_SOURCES)]
+ return ((key,name,url),)
 
 def mpu_sources(day):
  key,name,path,_,_=MPU_ADMISSIONS[day.toordinal()%len(MPU_ADMISSIONS)]
@@ -367,7 +385,7 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today) + mpu_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today) + mpu_sources(today) + ntu_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None
