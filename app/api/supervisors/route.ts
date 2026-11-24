@@ -1,3 +1,4 @@
+import sydneyFaculty from '@/data/sydney-cs-faculty.json';
 import unimelbFaculty from '@/data/unimelb-cis-faculty.json';
 import sutdFaculty from '@/data/sutd-istd-faculty.json';
 import smuFaculty from '@/data/smu-scis-faculty.json';
@@ -68,6 +69,7 @@ import sduFyjy from '@/data/sdu-cs-fyjy.json';
 export const dynamic='force-dynamic';
 type Snapshot=SourceSnapshot;
 const specs:Record<string,{school:string;department:string;major:string;kind:'supervisor'|'faculty';reviewed?:true}>={
+ 'sydney-cs-faculty':{school:'University of Sydney',department:'计算机学院',major:'',kind:'faculty',reviewed:true},
  'unimelb-cis-faculty':{school:'University of Melbourne',department:'计算与信息系统学院',major:'',kind:'faculty',reviewed:true},
  'sutd-istd-faculty':{school:'Singapore University of Technology and Design',department:'信息系统技术与设计学部',major:'',kind:'faculty'},
  'smu-scis-faculty':{school:'Singapore Management University',department:'计算与信息系统学院',major:'',kind:'faculty'},
@@ -127,7 +129,7 @@ const specs:Record<string,{school:string;department:string;major:string;kind:'su
  'buaa-cs-faculty-v2':{school:'北京航空航天大学',department:'计算机学院',major:'',kind:'faculty'},
  'cambridge-cs-faculty':{school:'University of Cambridge',department:'Department of Computer Science and Technology',major:'',kind:'faculty'},
 };
-const reviewedSeeds=[unimelbFaculty,eduhkFaculty,umPhdSupervisors];
+const reviewedSeeds=[sydneyFaculty,unimelbFaculty,eduhkFaculty,umPhdSupervisors];
 const seeds=[sutdFaculty,smuFaculty,nusFaculty,ntuFaculty,mpuFaculty,cityuMacauFaculty,mustFaculty,mustSupervisors,umCscSeed,umAiSeed,lingnanSeed,polyuCompSeed,polyuDsaiSeed,cityCsSeed,cityDsSeed,cuhkSeed,hkuCsSeed,hkuAiSeed,hkustSeed,sustechSeed,npu1515Seed,npu1519Seed,npu1523Seed,npu1527Seed,npu1685Seed,npu1533Seed,bitDoctorSeed,bitMasterSeed,csuSeed,xjtuSeed,whuSeed,dlutSeed,seuSeed,jluSeed,xmuJs,xmuFjs,xmuZljs,sduJs,sduFjs,sduZljs,sduYjy,sduFyjy,hustSeed,nankaiAssociateSeed,nankaiSeed,ecnuSeed,hit0Seed,hit1Seed,hit2Seed,hit3Seed,hit4Seed,shuSeed,scuSeed,ustcSeed,ustcAssociateSeed,njuSeed,njuAssociateSeed,oxfordSeed,buaaSeed,cambridgeSeed];
 const expectedSources:Record<string,string>={...Object.fromEntries(seeds.map(s=>[s.source_key,s.source_url])),'pku-cs-supervisors':'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm'};
 function toRecords(snapshots:Snapshot[]){return snapshots.flatMap(snapshot=>{

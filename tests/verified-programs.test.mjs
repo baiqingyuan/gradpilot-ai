@@ -115,6 +115,7 @@ test('manual review evidence links to the programme sources and names its field 
    ])supportingSources.add(url);
   }
   if(p.id.startsWith('sutd-meng-'))supportingSources.add('https://www.sutd.edu.sg/programme-listing/master-of-engineering-research/');
+  if(p.school==='University of Sydney')supportingSources.add('https://www.sydney.edu.au/study/applying/how-to-apply/postgraduate-research.html');
   if(p.school==='University of Melbourne'){
    const course=p.requirements_url.replace('entry-requirements/','');
    for(const url of [
@@ -499,4 +500,20 @@ test('SUTD distinguishes current, closed, transitional, and residency-restricted
  assert.equal(closed.deadline,null);
  assert.match(closed.deadline_note,/停止招收新申请并并入设计创新工程硕士/);
  assert.equal(get('meng-innovation-overview').deadline,null);
+});
+test('Sydney distinguishes university-wide dates, indicative fees and research scholarships',async()=>{
+ const rows=programs.filter(p=>p.school==='University of Sydney');assert.equal(rows.length,7);
+ assert.ok(rows.every(p=>p.deadline===null&&!p.is_demo&&p.verified_at==='2026-11-23'));
+ const standard=rows.find(p=>p.id==='sydney-mcs-overview');
+ const advanced=rows.find(p=>p.id==='sydney-mcs-advanced-2027');
+ assert.equal(standard.requirements_url,advanced.requirements_url);
+ assert.match(standard.cost,/60,800–64,800.*参考区间.*待核实/);
+ assert.match(standard.deadline_note,/2026.*12.*1/);
+ for(const research of rows.filter(p=>/sydney-(mphil|phd)/.test(p.id))){
+  assert.match(research.deadline_note,/RTP.*2026.*12.*18/);
+  assert.match(research.cost,/61,300.*参考费率/);
+ }
+ const faculty=JSON.parse(await readFile('data/sydney-cs-faculty.json','utf8'));
+ assert.equal(faculty.entries.length,19);
+ assert.ok(faculty.entries.every(person=>new URL(person.profile_url).hostname==='profiles.sydney.edu.au'));
 });

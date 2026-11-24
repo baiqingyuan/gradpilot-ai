@@ -2747,5 +2747,119 @@
       "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-philosophy-engineering-and-it/fees/",
       "https://cis.unimelb.edu.au/study/research"
     ]
+  },
+  {
+    "program_id": "sydney-mcs-overview",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "项目与 2027 年手册",
+      "入学要求",
+      "校级国际生申请日期说明",
+      "国际生学费口径"
+    ],
+    "summary": "校级国际生常规截止：2027 年第 1 学期为 2026-12-01，第 2 学期为 2027-05-29。个别项目或批次可能不同，请以项目页及申请系统为准。 2027 年国际生工程与计算机类授课型：AUD $60,800–64,800／全日制学年（校方学科参考区间；具体项目学费待核实，并非总学费）。",
+    "source_urls": [
+      "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/computer-science/course-resolutions.html",
+      "https://www.sydney.edu.au/study/applying/application-dates.html",
+      "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html"
+    ]
+  },
+  {
+    "program_id": "sydney-mcs-advanced-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "项目与 2027 年手册",
+      "入学要求",
+      "校级国际生申请日期说明",
+      "国际生学费口径"
+    ],
+    "summary": "校级国际生常规截止：2027 年第 1 学期为 2026-12-01，第 2 学期为 2027-05-29。个别项目或批次可能不同，请以项目页及申请系统为准。 2027 年国际生工程与计算机类授课型：AUD $60,800–64,800／全日制学年（校方学科参考区间；具体项目学费待核实，并非总学费）。",
+    "source_urls": [
+      "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/computer-science/course-resolutions.html",
+      "https://www.sydney.edu.au/study/applying/application-dates.html",
+      "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html"
+    ]
+  },
+  {
+    "program_id": "sydney-cyber-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "项目与 2027 年手册",
+      "入学要求",
+      "校级国际生申请日期说明",
+      "国际生学费口径"
+    ],
+    "summary": "校级国际生常规截止：2027 年第 1 学期为 2026-12-01，第 2 学期为 2027-05-29。个别项目或批次可能不同，请以项目页及申请系统为准。 2027 年国际生工程与计算机类授课型：AUD $60,800–64,800／全日制学年（校方学科参考区间；具体项目学费待核实，并非总学费）。",
+    "source_urls": [
+      "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/cybersecurity/course-resolutions.html",
+      "https://www.sydney.edu.au/study/applying/application-dates.html",
+      "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html"
+    ]
+  },
+  {
+    "program_id": "sydney-mds-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "项目与 2027 年手册",
+      "入学要求",
+      "校级国际生申请日期说明",
+      "国际生学费口径"
+    ],
+    "summary": "校级国际生常规截止：2027 年第 1 学期为 2026-12-01，第 2 学期为 2027-05-29。个别项目或批次可能不同，请以项目页及申请系统为准。 2027 年国际生工程与计算机类授课型：AUD $60,800–64,800／全日制学年（校方学科参考区间；具体项目学费待核实，并非总学费）。",
+    "source_urls": [
+      "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/data-science/course-resolutions.html",
+      "https://www.sydney.edu.au/study/applying/application-dates.html",
+      "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html"
+    ]
+  },
+  {
+    "program_id": "sydney-digital-health-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "项目与 2027 年手册",
+      "入学要求",
+      "校级国际生申请日期说明",
+      "国际生学费口径"
+    ],
+    "summary": "校级日期仅供参考；本项目 2027 年国际生开放批次及适用截止日期待核实。 项目适用的 2027 年国际生学费待核实，请向学校确认。",
+    "source_urls": [
+      "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/digital-health-data-science/course-resolutions.html",
+      "https://www.sydney.edu.au/study/applying/application-dates.html",
+      "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html"
+    ]
+  },
+  {
+    "program_id": "sydney-mphil-eng-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "项目",
+      "研究型入学条件",
+      "国际生 RTP 轮次",
+      "国际生学费口径"
+    ],
+    "summary": "研究学位可全年提交申请，具体入学批次向导师和学院确认。2027 年国际生 RTP 第 3／4 研究期奖学金提交截止 2026-12-18；这是奖学金轮次日期。 2027 年国际生工程与计算机类研究型：AUD $61,300／全日制学年（校方学科参考费率；以录取通知为准，并非总学费）。",
+    "source_urls": [
+      "https://www.sydney.edu.au/courses/courses/pr/master-of-philosophy-engineering.html",
+      "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+      "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html",
+      "https://www.sydney.edu.au/study/applying/how-to-apply/postgraduate-research.html"
+    ]
+  },
+  {
+    "program_id": "sydney-phd-eng-2027",
+    "reviewed_at": "2026-11-23",
+    "checked_fields": [
+      "项目",
+      "研究型入学条件",
+      "国际生 RTP 轮次",
+      "国际生学费口径"
+    ],
+    "summary": "研究学位可全年提交申请，具体入学批次向导师和学院确认。2027 年国际生 RTP 第 3／4 研究期奖学金提交截止 2026-12-18；这是奖学金轮次日期。 2027 年国际生工程与计算机类研究型：AUD $61,300／全日制学年（校方学科参考费率；以录取通知为准，并非总学费）。",
+    "source_urls": [
+      "https://www.sydney.edu.au/courses/courses/pr/doctor-of-philosophy-engineering.html",
+      "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+      "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html",
+      "https://www.sydney.edu.au/study/applying/how-to-apply/postgraduate-research.html"
+    ]
   }
 ]

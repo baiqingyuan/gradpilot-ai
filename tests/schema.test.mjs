@@ -22,3 +22,11 @@ test('v3 exposes only fixed public status for existing and recommendation source
  assert.doesNotMatch(s,/select\s+\*|m\.digest|m\.detail|grant\s+select\s+on\s+(?:table\s+)?public\.monitor_checks/i);
  for(const key of ['bnu-2027-index','nju-masters-catalog','sdu-recommend-2027','ustb-recommend-2027','gzhu-recommend-2027','ncepu-recommend-2027','swu-recommend-2027'])assert.ok(s.includes(`'${key}'`));
 });
+test('v4 retains v3 metadata and only adds the Sydney source allowlist',()=>{
+ const s=readFileSync('supabase/migrations/202611230010_sydney_source_status.sql','utf8');
+ assert.match(s,/security definer set search_path = ''/i);
+ assert.match(s,/from public\.public_source_status_v3\(\) as prior/);
+ assert.match(s,/grant execute on function public\.public_source_status_v4\(\) to anon,authenticated/i);
+ assert.doesNotMatch(s,/select\s+\*|m\.digest|m\.detail|grant\s+select\s+on\s+(?:table\s+)?public\.monitor_checks/i);
+ assert.deepEqual(s.match(/'sydney-[a-z-]+'/g).sort(),['application-dates','cyber-rules','fee-guide','health-data-rules','mcs-rules','mds-rules','rtp'].map(key=>`'sydney-${key}'`));
+});

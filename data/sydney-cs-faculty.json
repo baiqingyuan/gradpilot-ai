@@ -1,0 +1,140 @@
+{
+  "source_key": "sydney-cs-faculty",
+  "source_url": "https://profiles.sydney.edu.au/groups/177744/experts",
+  "retrieved_at": "2026-11-23",
+  "entries": [
+    {
+      "name": "Ali Anaissi",
+      "role": "Lecturer in Computer Sciences (Education Focused)",
+      "direction": "数据挖掘；机器学习；人工智能",
+      "profile_url": "https://profiles.sydney.edu.au/ali.anaissi",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Wei Bao",
+      "role": "Associate Professor in Networks and Security",
+      "direction": "移动计算；计算机网络；分布式系统；云计算",
+      "profile_url": "https://profiles.sydney.edu.au/wei.bao",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Athman Bouguettaya",
+      "role": "Professor",
+      "direction": "服务计算；分布式系统；物联网",
+      "profile_url": "https://profiles.sydney.edu.au/athman.bouguettaya",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Weidong Cai",
+      "role": "Associate Professor",
+      "direction": "计算机视觉；图像处理；深度学习",
+      "profile_url": "https://profiles.sydney.edu.au/tom.cai",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Clement Canonne",
+      "role": "Senior Lecturer",
+      "direction": "数据结构与算法；数据隐私；量子计算",
+      "profile_url": "https://profiles.sydney.edu.au/clement.canonne",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Lijun Chang",
+      "role": "Associate Professor in Information Systems",
+      "direction": "图数据；数据库系统；分布式计算",
+      "profile_url": "https://profiles.sydney.edu.au/lijun.chang",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Alan Fekete",
+      "role": "Professor Enterprise Software",
+      "direction": "数据库系统；可靠系统；云计算；编程语言",
+      "profile_url": "https://profiles.sydney.edu.au/alan.fekete",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Katy Gero",
+      "role": "Lecturer",
+      "direction": "人机交互；语言模型；人工智能伦理",
+      "profile_url": "https://profiles.sydney.edu.au/katy.gero",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Rahul Gopinath",
+      "role": "Lecturer",
+      "direction": "软件工程；网络安全；程序分析",
+      "profile_url": "https://profiles.sydney.edu.au/rahul.gopinath",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Vincent Gramoli",
+      "role": "Professor",
+      "direction": "分布式计算；网络安全；区块链",
+      "profile_url": "https://profiles.sydney.edu.au/vincent.gramoli",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Joachim Gudmundsson",
+      "role": "Professor of Algorithms",
+      "direction": "算法；计算理论；信息可视化",
+      "profile_url": "https://profiles.sydney.edu.au/joachim.gudmundsson",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Seokhee Hong",
+      "role": "Professor",
+      "direction": "数据结构与算法；数据科学",
+      "profile_url": "https://profiles.sydney.edu.au/seokhee.hong",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Mafruha Hossain",
+      "role": "Lecturer in Computer Science (Education Focused)",
+      "direction": "计算教育；人工智能；图像处理",
+      "profile_url": "https://profiles.sydney.edu.au/mowrin.hossain",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Anastasia Isychev",
+      "role": "Lecturer in Computer Science",
+      "direction": "软件形式化方法；软件验证与测试",
+      "profile_url": "https://profiles.sydney.edu.au/anastasia.isychev",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Judy Kay",
+      "role": "Professor of Computer Science",
+      "direction": "人机交互；学习分析；教育技术",
+      "profile_url": "https://profiles.sydney.edu.au/judy.kay",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Jinman Kim",
+      "role": "ARC Industry Fellow",
+      "direction": "计算机视觉；图像处理；深度学习；对抗机器学习",
+      "profile_url": "https://profiles.sydney.edu.au/jinman.kim",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Josiah Poon",
+      "role": "Associate Professor",
+      "direction": "机器学习；自然语言处理；大语言模型偏差评估",
+      "profile_url": "https://profiles.sydney.edu.au/josiah.poon",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Suranga Seneviratne",
+      "role": "Associate Professor in Security",
+      "direction": "移动系统安全与隐私；网络安全；对抗机器学习",
+      "profile_url": "https://profiles.sydney.edu.au/suranga.seneviratne",
+      "source_group": "School of Computer Science"
+    },
+    {
+      "name": "Jiangshan Yu",
+      "role": "Associate Professor",
+      "direction": "网络安全与隐私；密码学；分布式系统；区块链",
+      "profile_url": "https://profiles.sydney.edu.au/jiangshan.yu",
+      "source_group": "School of Computer Science"
+    }
+  ]
+}

@@ -11,6 +11,7 @@ import sys
 import time
 from datetime import datetime,timezone
 from html import unescape
+from html.parser import HTMLParser
 from urllib import error, parse, request, robotparser
 try:
  from service.discovery import extract_candidates
@@ -315,8 +316,59 @@ SUTD_SOURCES = (
  ('sutd-mibd-fees', '新加坡科技设计大学 设计创新工程硕士费用', 'https://www.sutd.edu.sg/programme-listing/mibd/application-and-financing/financing/', 'Financing - Singapore University of Technology and Design (SUTD)', 'Master of Engineering (Innovation by Design)'),
 )
 SUTD_PROGRAMMES = {key: programme for key, _, _, _, programme in SUTD_SOURCES}
+# Rotate two pages per day; all seven are checked each four-day window.
+SYDNEY = 'https://www.sydney.edu.au'
+SYDNEY_RULES = '/handbooks/2027/engineering/postgraduate/coursework/computer-science/'
+SYDNEY_SOURCES = (
+ ('sydney-application-dates','悉尼大学国际生授课型申请日历','/study/applying/application-dates.html','Application and semester dates',('Semester 1','Application closing date')),
+ ('sydney-fee-guide','悉尼大学国际生学费指南','/study/fees-and-loans/international-student-tuition-fees.html','International student tuition fees',('Postgraduate coursework','Postgraduate research')),
+ *((key,'悉尼大学 '+title+' 课程规则',SYDNEY_RULES+slug+'/course-resolutions.html','Course resolutions - '+title,('Admission to candidature','Requirements for award')) for key,slug,title in (
+  ('sydney-mcs-rules','computer-science','Master of Computer Science'),
+  ('sydney-cyber-rules','cybersecurity','Master of Cybersecurity'),
+  ('sydney-mds-rules','data-science','Master of Data Science'),
+  ('sydney-health-data-rules','digital-health-data-science','Master of Digital Health and Data Science'),
+ )),
+ ('sydney-rtp','悉尼大学国际生 RTP 奖学金轮次','/scholarships/australian-government-research-training-program/rtp-international.html','RTP scholarships – International',('Submission deadline','Application and award timeline')),
+)
+SYDNEY_MARKERS = {key: markers for key, _, _, _, markers in SYDNEY_SOURCES}
+
+class SydneyBody(HTMLParser):
+ """Read Sydney's rich text blocks and keep boundaries between table cells."""
+ def __init__(self):
+  super().__init__(convert_charrefs=True)
+  self.depth=0
+  self.root=None
+  self.skip=None
+  self.blocks=[]
+  self.parts=[]
+ def handle_starttag(self,tag,attrs):
+  if tag=='div':
+   self.depth+=1
+   if self.root is None and 'cmp-text' in (dict(attrs).get('class') or '').split():self.root=self.depth
+  if self.root is not None:
+   if tag in ('script','style'):self.skip=tag
+   if tag in ('br','h1','h2','h3','h4','p','li','td','th'):self.parts.append(' ')
+ def handle_endtag(self,tag):
+  if tag==self.skip:self.skip=None
+  if self.root is not None and tag in ('h1','h2','h3','h4','p','li','td','th'):self.parts.append(' ')
+  if tag=='div':
+   if self.depth==self.root:
+    self.blocks.append(' '.join(''.join(self.parts).split()))
+    self.parts=[]
+    self.root=None
+   self.depth-=1
+ def handle_data(self,data):
+  if self.root is not None and not self.skip:self.parts.append(data)
+
+
+def sydney_sources(day):
+ start=2*day.toordinal()
+ return tuple((key,name,SYDNEY+path) for key,name,path,_,_ in
+              (SYDNEY_SOURCES[(start+i)%len(SYDNEY_SOURCES)] for i in range(2)))
+
 SOURCE_TITLES = {**CITYU_TITLES, **POLYU_TITLES, **HKBU_TITLES, **LINGNAN_TITLES, **EDUHK_TITLES,
                  **UM_TITLES, **MUST_TITLES, **CITYUM_TITLES,
+                 **{key: title+' - The University of Sydney' for key, _, _, title, _ in SYDNEY_SOURCES},
                  **dict.fromkeys(MPU_MARKERS, 'Macao Polytechnic University'),
                  **{key: title for key, _, _, title in NTU_SOURCES},
                  **{key: title for key, _, _, title, _ in NUS_SOURCES+SMU_SOURCES+SUTD_SOURCES}}
@@ -439,6 +491,14 @@ def source_digest(key,body):
  if key=='hkbu-tpg-offers':
   return content_hash(json.dumps(parse_offers(body),sort_keys=True).encode())
  validate_source_page(key,body)
+ if key in SYDNEY_MARKERS:
+  parser=SydneyBody()
+  parser.feed(body.decode('utf-8'))
+  parser.close()
+  text=' '.join(parser.blocks)
+  if parser.root is not None or not all(marker.casefold() in text.casefold() for marker in SYDNEY_MARKERS[key]):
+   raise ValueError('Sydney official page sections did not match')
+  return content_hash(text.encode())
  return content_hash(body)
 
 def classify(digest, previous):
@@ -477,7 +537,7 @@ def run():
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
  base=database_url(); failures=0
  today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today) + mpu_sources(today) + ntu_sources(today) + nus_sources(today) + smu_sources(today) + sutd_sources(today):
+ for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today) + mpu_sources(today) + ntu_sources(today) + nus_sources(today) + smu_sources(today) + sutd_sources(today) + sydney_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None

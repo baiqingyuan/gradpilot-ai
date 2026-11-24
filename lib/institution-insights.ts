@@ -1,6 +1,29 @@
 type Entry={title:string;url:string;checked:string};
 const checked='2026-11-06';
 const sources:Record<string,Entry[]>={
+ 'University of Sydney':[
+  {"title": "计算机学院 · 官方主页", "url": "https://www.sydney.edu.au/engineering/schools/school-of-computer-science.html", "checked": "2026-11-23"},
+  {"title": "计算机学院 · 官方师资目录", "url": "https://profiles.sydney.edu.au/groups/177744/experts", "checked": "2026-11-23"},
+  {"title": "工学院 · 研究生科研与博士", "url": "https://www.sydney.edu.au/engineering/study/postgraduate-research.html", "checked": "2026-11-23"},
+  {"title": "研究学位 · 申请及联系导师", "url": "https://www.sydney.edu.au/study/applying/how-to-apply/postgraduate-research.html", "checked": "2026-11-23"},
+  {"title": "国际生 · 申请截止时间", "url": "https://www.sydney.edu.au/study/applying/application-dates.html", "checked": "2026-11-23"},
+  {"title": "国际生 · 2027 年学科学费参考", "url": "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html", "checked": "2026-11-23"},
+  {"title": "国际生 · RTP 奖学金轮次", "url": "https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html", "checked": "2026-11-23"},
+  {"title": "计算机科学硕士 · 2027 年专向与课程表", "url": "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/computer-science/unit-of-study-table.html", "checked": "2026-11-23"},
+  {"title": "数据科学硕士（线上） · 暂停接收新申请说明", "url": "https://postgradonline.sydney.edu.au/online-master-data-science/", "checked": "2026-11-23"},
+  {"title": "Master of Computer Science · 项目页面", "url": "https://www.sydney.edu.au/courses/courses/pc/master-of-computer-science.html", "checked": "2026-11-23"},
+  {"title": "Master of Computer Science · 2027 年入学规则", "url": "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/computer-science/course-resolutions.html", "checked": "2026-11-23"},
+  {"title": "Master of Computer Science (advanced entry) · 项目页面", "url": "https://www.sydney.edu.au/courses/courses/pc/master-of-computer-science-advanced-entry.html", "checked": "2026-11-23"},
+  {"title": "Master of Computer Science (advanced entry) · 2027 年入学规则", "url": "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/computer-science/course-resolutions.html", "checked": "2026-11-23"},
+  {"title": "Master of Cybersecurity · 项目页面", "url": "https://www.sydney.edu.au/courses/courses/pc/master-of-cybersecurity.html", "checked": "2026-11-23"},
+  {"title": "Master of Cybersecurity · 2027 年入学规则", "url": "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/cybersecurity/course-resolutions.html", "checked": "2026-11-23"},
+  {"title": "Master of Data Science · 项目页面", "url": "https://www.sydney.edu.au/courses/courses/pc/master-of-data-science.html", "checked": "2026-11-23"},
+  {"title": "Master of Data Science · 2027 年入学规则", "url": "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/data-science/course-resolutions.html", "checked": "2026-11-23"},
+  {"title": "Master of Digital Health and Data Science · 项目页面", "url": "https://www.sydney.edu.au/courses/courses/pc/master-of-digital-health-and-data-science.html", "checked": "2026-11-23"},
+  {"title": "Master of Digital Health and Data Science · 2027 年入学规则", "url": "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/digital-health-data-science/course-resolutions.html", "checked": "2026-11-23"},
+  {"title": "Master of Philosophy (Engineering) · 计算机科学研究方向 · 学位页面", "url": "https://www.sydney.edu.au/courses/courses/pr/master-of-philosophy-engineering.html", "checked": "2026-11-23"},
+  {"title": "Doctor of Philosophy (Engineering) · 计算机科学研究方向 · 学位页面", "url": "https://www.sydney.edu.au/courses/courses/pr/doctor-of-philosophy-engineering.html", "checked": "2026-11-23"},
+ ],
  'University of Melbourne':[
   {"title": "计算与信息系统学院 · 授课型项目", "url": "https://cis.unimelb.edu.au/study/graduate-programs/graduate", "checked": "2026-11-23"},
   {"title": "计算与信息系统学院 · 研究型项目及联系导师", "url": "https://cis.unimelb.edu.au/study/research", "checked": "2026-11-23"},

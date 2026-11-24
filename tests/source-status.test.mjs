@@ -52,3 +52,14 @@ test('weekly recommendation notices distinguish missing, changed and overdue che
  assert.equal(exports.monitoredKeys('sdu-cs-recommend-2027-081200')[0],'sdu-recommend-2027');
  assert.equal(exports.sanitizeSourceRows([{...notice,digest:'private'}])[0].digest,undefined);
 });
+test('Sydney displays missing baselines and respects the four-day source rotation',()=>{
+ const id='sydney-cyber-2027';const keys=Array.from(exports.monitoredKeys(id));
+ assert.deepEqual(keys,['sydney-application-dates','sydney-fee-guide','sydney-cyber-rules']);
+ const sources=keys.map(source_key=>({...row,source_key,last_checked:'2026-11-07T06:00:00Z',last_changed:null}));
+ const describe=(sources)=>exports.describeSourceStatus(id,'2026-11-05',{status:'ready',sources},now);
+ assert.match(describe(sources),/未发现新变化/);
+ assert.match(describe(sources.slice(0,-1)),/尚无检测记录/);
+ assert.match(describe([{...sources[0],last_status:'baseline'},...sources.slice(1)]),/刚建立检测基线/);
+ assert.match(describe([{...sources[0],last_checked:'2026-11-04T06:00:00Z'},...sources.slice(1)]),/超过计划检查周期/);
+ assert.deepEqual(Array.from(exports.monitoredKeys('sydney-phd-eng-2027')),['sydney-rtp','sydney-fee-guide']);
+});

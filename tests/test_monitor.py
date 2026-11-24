@@ -25,7 +25,7 @@ def only_monitor_sources(monitor, sources):
  with ExitStack() as stack:
   stack.enter_context(patch.object(monitor,'SOURCES',sources))
   for provider in ('bnu','recommendation','hku','cuhk','cityu','polyu','hkbu','lingnan','eduhk',
-                   'um','must','cityum','mpu','ntu','nus','smu','sutd'):
+                   'um','must','cityum','mpu','ntu','nus','smu','sutd','sydney'):
    stack.enter_context(patch.object(monitor,provider+'_sources',return_value=()))
   yield
 
@@ -255,3 +255,23 @@ class SutdMonitorTests(unittest.TestCase):
    monitor.validate_source_page(key,(html+f'<h1>{escape(heading)}</h1>').encode())
    with self.assertRaises(ValueError):
     monitor.validate_source_page(key,(html+'<h1>Another programme</h1>').encode())
+
+class SydneyMonitorTests(unittest.TestCase):
+ def test_four_day_window_contains_all_official_sources(self):
+  from datetime import date,timedelta
+  from service import monitor
+  days=[monitor.sydney_sources(date(2026,11,23)+timedelta(days=i)) for i in range(4)]
+  self.assertTrue(all(len(day)==2 for day in days))
+  self.assertEqual({key for day in days for key,_,_ in day},set(monitor.SYDNEY_MARKERS))
+
+ def test_tracks_dates_in_rich_text_but_ignores_scripts_and_rejects_missing_sections(self):
+  from service import monitor
+  key='sydney-application-dates'
+  title=monitor.SOURCE_TITLES[key]
+  def payload(deadline='1 December',script='tracking A',heading='Application closing date'):
+   return f'<title>{title}</title><div class="cmp-text"><script>{script}</script><table><tr><th>{heading}</th><td>Semester 1</td><td>{deadline}</td></tr></table></div>'.encode()
+  digest=monitor.source_digest(key,payload())
+  self.assertEqual(digest,monitor.source_digest(key,payload(script='tracking B')))
+  self.assertNotEqual(digest,monitor.source_digest(key,payload(deadline='8 December')))
+  with self.assertRaises(ValueError):monitor.source_digest(key,payload(heading='Verify you are a human'))
+  with self.assertRaises(ValueError):monitor.source_digest(key,payload()[:-6])
