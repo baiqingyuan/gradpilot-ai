@@ -76,10 +76,28 @@ const schoolChineseAliases:Record<string,string>={
  'National University of Singapore':'新加坡国立大学 新国大 NUS',
 };
 const normalizedSchoolName=(name:string)=>name.toLocaleLowerCase().replace(/\s+/g,'');
+const aliasNameKeys=new Set(Object.keys(schoolChineseAliases).map(normalizedSchoolName));
+/** "The University of X" and "University of X" are one school when both names are vetted. */
+function canonicalSchoolKey(name:string){
+ const bare=normalizedSchoolName(name.replace(/^\s*the\s+/i,''));
+ return bare!==normalizedSchoolName(name)&&aliasNameKeys.has(bare)?bare:normalizedSchoolName(name);
+}
 const schoolNameKeys=new Map<string,string>();
 for(const [name,aliases] of Object.entries(schoolChineseAliases)){
- const key=normalizedSchoolName(name);schoolNameKeys.set(key,key);
- for(const alias of aliases.match(/[\u4e00-\u9fff·]+/g)||[])schoolNameKeys.set(normalizedSchoolName(alias),key);
+ const canonical=canonicalSchoolKey(name);
+ schoolNameKeys.set(normalizedSchoolName(name),canonical);
+ const bare=normalizedSchoolName(name.replace(/^\s*the\s+/i,''));
+ if(!schoolNameKeys.has(bare))schoolNameKeys.set(bare,canonical);
+ for(const alias of aliases.match(/[\u4e00-\u9fff·]+/g)||[]){
+  const aliasKey=normalizedSchoolName(alias);
+  const existing=schoolNameKeys.get(aliasKey);
+  if(!existing||existing===canonical)schoolNameKeys.set(aliasKey,canonical);
+ }
+}
+function listedEnglishNames(name:string){
+ const bare=name.replace(/^\s*the\s+/i,'').trim();
+ if(bare&&bare!==name)return [bare];
+ return schoolChineseAliases[`The ${name}`]?[`The ${name}`]:[];
 }
 export function schoolNameKey(name:string){
  const key=normalizedSchoolName(name);return schoolNameKeys.get(key)||key;
@@ -89,9 +107,9 @@ export function sameSchoolName(a:string,b:string){
  const left=schoolNameKey(a),right=schoolNameKey(b);
  return !!left&&left===right;
 }
-export function schoolSearchTerms(name:string,aliases:string[]=[]){return [name,...aliases,schoolChineseAliases[name]||''].filter(Boolean)}
+export function schoolSearchTerms(name:string,aliases:string[]=[]){return [name,...listedEnglishNames(name),...aliases,schoolChineseAliases[name]||''].filter(Boolean)}
 export function schoolChineseName(school:string){return schoolChineseAliases[school]||''}
-export function programSearchText(p:Program){return [p.school,schoolChineseName(p.school),programText(p)].join(' ')}
+export function programSearchText(p:Program){return [p.school,...listedEnglishNames(p.school),schoolChineseName(p.school),programText(p)].join(' ')}
 /** Verification age is a warning, not a claim that the source has changed. */
 export function verificationMayBeStale(verifiedAt:string|null|undefined,now=Date.now()):boolean{
  if(!verifiedAt)return false;

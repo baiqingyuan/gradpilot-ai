@@ -40,10 +40,24 @@ class MonitorRunTests(unittest.TestCase):
    if url.endswith('/broken'): raise OSError('offline')
    return b'new page'
   sources=(('ok','A','https://x.example/ok'),('blocked','B','https://x.example/blocked'),('broken','C','https://x.example/broken'))
-  with only_monitor_sources(monitor,sources), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'allowed',side_effect=lambda u:not u.endswith('/blocked')), patch.object(monitor,'fetch',side_effect=fetch_page), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key'}):
+  with only_monitor_sources(monitor,sources), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'allowed',side_effect=lambda u, rules_cache=None:not u.endswith('/blocked')), patch.object(monitor,'fetch',side_effect=fetch_page), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key'}):
    self.assertEqual(monitor.run(),1)
   self.assertEqual([r['status'] for r in records],['changed','blocked','error'])
   self.assertIsNone(records[1]['digest']); self.assertIsNone(records[2]['digest'])
+
+ def test_run_fetches_each_hosts_robots_policy_once(self):
+  from service import monitor
+  fetched=[]
+  def fetch_page(url,limit=monitor.MAX_BYTES):
+   fetched.append(url)
+   if url.endswith('/robots.txt'): return b'User-agent: *\nAllow: /\n'
+   return b'page'
+  def db(base,key,path,method='GET',data=None):
+   if method=='GET': return None
+  sources=(('one','A','https://uni.example/a'),('two','B','https://uni.example/b'))
+  with only_monitor_sources(monitor,sources), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'fetch',side_effect=fetch_page), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key'}):
+   self.assertEqual(monitor.run(),0)
+  self.assertEqual([url for url in fetched if url.endswith('/robots.txt')],['https://uni.example/robots.txt'])
 
 class DiscoveryTests(unittest.TestCase):
  def test_candidates_stay_on_source_domain_and_are_not_invented(self):
