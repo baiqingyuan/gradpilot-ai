@@ -48,6 +48,13 @@ test('Chinese school names work for discovery and profile ordering without mergi
  const {schoolSearchTerms,sameSchoolName}=await load('lib/program.ts');
  assert.ok(schoolSearchTerms('University of Edinburgh',[]).some(s=>s.includes('爱丁堡')));
  assert.equal(sameSchoolName('爱丁堡大学','University of Edinburgh'),true);
+ assert.equal(sameSchoolName('墨尔本大学','University of Melbourne'),true);
+ assert.equal(sameSchoolName('墨尔本大学','The University of Melbourne'),true);
+ assert.equal(sameSchoolName('The University of Melbourne','University of Melbourne'),true);
+ assert.equal(sameSchoolName('悉尼大学','University of Sydney'),true);
+ assert.equal(sameSchoolName('悉尼大学','The University of Sydney'),true);
+ assert.equal(sameSchoolName('墨尔本大学','University of Sydney'),false);
+ assert.equal(sameSchoolName('得克萨斯大学奥斯汀分校','University of Texas at Austin'),true);
  assert.equal(sameSchoolName('帝国理工','Imperial College London'),true);
  assert.equal(sameSchoolName('爱丁堡大学','Edinburgh Napier University'),false);
  assert.equal(sameSchoolName('Imperial College London','Imperial Valley College'),false);

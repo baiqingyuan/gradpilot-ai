@@ -535,13 +535,13 @@ def database_call(base,key,path,method='GET',data=None,ignore_duplicates=False,m
 def run():
  key=os.environ.get('SUPABASE_SECRET_KEY','').strip()
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
- base=database_url(); failures=0
+ base=database_url(); failures=0; rules_cache={}
  today=datetime.now(timezone.utc).date()
  for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today) + mpu_sources(today) + ntu_sources(today) + nus_sources(today) + smu_sources(today) + sutd_sources(today) + sydney_sources(today):
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None
-   if not allowed(url): status,digest,detail='blocked',None,'robots.txt 不允许访问或不可验证'
+   if not allowed(url,rules_cache): status,digest,detail='blocked',None,'robots.txt 不允许访问或不可验证'
    else:
     body=fetch(url,SOURCE_BYTE_LIMITS[source_key]) if source_key in SOURCE_BYTE_LIMITS else fetch(url)
     digest=source_digest(source_key,body);status=classify(digest,previous);detail=None
