@@ -41,6 +41,21 @@ test('faculty directory sources are distinct official HTTPS links with explicit 
  assert.ok(facultyDirectories.length>=10);assert.equal(new Set(facultyDirectories.map(x=>x.url)).size,facultyDirectories.length);
  for(const d of facultyDirectories){assert.equal(new URL(d.url).protocol,'https:');assert.ok(d.school&&d.title&&d.scope);assert.match(d.checked,/^\d{4}-\d{2}-\d{2}$/)}
  assert.equal(directoriesFor('不存在的大学').length,0);
+ const {directoryStatusLabel}=await load('lib/faculty-directories.ts');
+ for(const school of ['北京邮电大学','重庆大学','中山大学','电子科技大学','西安电子科技大学','Carnegie Mellon University']){
+  const rows=directoriesFor(school);
+  assert.ok(rows.some(d=>d.listing==='entry-only'),school);
+  assert.equal(directoryStatusLabel(rows.find(d=>d.listing==='entry-only')),'只有目录入口 / 待核实');
+ }
+ const cambridge=directoriesFor('University of Cambridge');
+ assert.equal(cambridge.length,1);
+ assert.equal(cambridge[0].gap,'no-programme');
+ assert.equal(directoryStatusLabel(cambridge[0]),'有教师目录，尚无招生项目');
+ const ustc=facultyDirectories.find(d=>d.url.includes('listm1.htm'));
+ assert.ok(ustc);
+ assert.match(ustc.scope,/list\.psp/);
+ assert.match(ustc.scope,/待核实/);
+ assert.equal(ustc.listing,undefined);
 });
 
 

@@ -1,41 +1,187 @@
 # 数据与采集规范
 
-## 来源与覆盖
+这份文档说明网站的数据从哪里来、每所学校接到哪一份快照和脚本、哪些学校只有目录入口，以及以后怎样新增或更新。规范边界与原来一致：不推断录取概率，没写明的字段标为待核实，不绕过访问限制。
 
-| 资料 | 当前数据入口 | 说明 |
+## 数据分四层
+
+| 资料 | 放在哪里 | 页面怎么用 |
 | --- | --- | --- |
-| 院校目录 | `public/data/`、`scripts/assemble-catalog.mjs` | 中国内地教育部本科院校名单及 ROR 教育类机构快照；机构目录不证明研究生招生资格 |
-| 项目资料 | `data/verified-programs.json`、各校招生目录 JSON、`app/api/programs/route.ts` | 人工核验资料与目录提取；数据库发布资料按接口规则合并 |
-| 自动师资 | `data/*faculty*.json` 等目录快照、`app/api/supervisors/route.ts` | 仅允许已配置来源，从有效数据库版本与随站快照中选取 |
-| 人工研究者资料 | `lib/people.ts`、随站发布的人工核验目录 | 记录官网来源与核验日期，适用批次按来源标注 |
-| 来源清单 | `lib/coverage.ts`、`lib/faculty-directories.ts` | 标明范围、入口及更新方式 |
-| 复核记录 | `data/source-reviews.json` | 记录已核对字段、时间和对应官网 |
+| 院校目录 | `public/data/`，由 `scripts/assemble-catalog.mjs` 打包 | 院校搜索。目录只说明这所机构在名单里，不证明它有研究生招生资格 |
+| 项目 | `data/verified-programs.json`，以及北师大、南大、上交、哈工大的目录 JSON；接口在 `app/api/programs/route.ts` | 项目探索。人工核验项目和官网目录提取项目分开标注 |
+| 师资快照 | `data/` 里带来源地址和采集时间的 JSON；接口在 `app/api/supervisors/route.ts` | 导师页和院校详情。数据库里有通过校验的更新时用数据库，否则用随站快照 |
+| 人工入口 | `lib/faculty-directories.ts`、`lib/institution-insights.ts`、`lib/people.ts`、`lib/radar.ts`、`app/api/official-lookup/route.ts` | 官网链接、少量人工核验教师、信息雷达。链接不是已经采集完成的名单 |
 
-院校目录使用教育部 2026 年普通高校名单及历史 985／211 参考资料，海外目录使用 ROR v2.15 教育类机构数据。ROR 数据按 CC0 提供，可能包含院系等非独立大学机构。原始来源及版本说明见目录生成脚本与页面来源链接。
+来源说明的总表在 `lib/coverage.ts`。复核记录在 `data/source-reviews.json`，只说明当时核对过哪些字段。
 
-前台聚焦计算机、人工智能、网络安全、大模型和相关交叉领域；关键词筛选可能遗漏名称不明确的相关项目。完整原始招生快照保留在仓库中，展示数量不等于原始条目数。
+院校目录使用教育部 2026 年普通高校名单，以及历史 985／211 参考资料。海外目录使用 ROR v2.15 教育类机构数据。ROR 按 CC0 提供，里面可能有院系等非独立大学机构。原始来源和版本写在目录生成脚本和页面来源链接里。
 
-院校搜索的覆盖筛选按当前能加载的项目及师资资料统计。院校名称优先精确匹配，能够唯一识别的别名也可匹配。详情区分人工核验项目、官网目录提取项目及其他已发布项目。师资按目录记录计数，包含跨目录重复的可能。项目或师资读取失败时，相应覆盖显示待确认。
+前台聚焦计算机、人工智能、网络安全、大模型和相关交叉领域。用关键词筛选时，名称里看不出关联的项目可能被漏掉。仓库里保留完整的原始招生快照，页面上的条数可以少于原始条目数。
 
-## 新增或更新来源
+院校搜索的覆盖筛选按当前能加载的项目和师资统计。校名优先精确匹配；能够唯一识别的别名也可以匹配。同一别名被多所学校共用时，不把记录归到其中任何一所。详情区分人工核验项目、官网目录提取项目和其他已发布项目。师资按目录记录计数，同一个人可能出现在多个目录里。项目或师资读失败时，覆盖状态显示待确认。
 
-1. 确认学校官网、院系、适用年份及资料类型；区分本科、硕士、博士，区分推免与统考。
-2. 检查 robots 与访问条件，使用固定 HTTPS 地址、受限响应大小和请求间隔；不绕过验证失败或访问限制。
-3. 逐站适配页面，核对分页、总数、姓名、研究方向及官网链接；格式异常时停止发布。
-4. 未明确写出的费用、截止时间、方向及招生名额标为待核实，不推断录取概率。简介摘要不作研究方向；职称与导师身份保留官网标注，不能据此推断当年招生。
-5. 为新解析规则补充边界测试，生成带来源和采集时间的快照，更新覆盖清单和对应工作流。
-6. 验证本地构建、接口与必要页面交互；发布后核对线上结果。自动任务另行检查实际运行证据。
+## 规范边界
 
-采集字段以公开学术资料为限。现有教师适配器不保存目录中的邮箱、电话等联系信息。教师名录、职称分类和研究方向均不等同于当年导师资格或招生名额。 科研方向仅提取明确标注的科学内容段落，含链接或联系信息的段落不作为方向；官网筛选属性中已发现的职称或系名异常须保留待核实说明，不自动推测修正。
+新增或更新来源时遵守下面这些边界。
+
+1. 先确认学校官网、院系、适用年份和资料类型。本科、硕士、博士要分开，推免和统考要分开。
+2. 检查 robots 和访问条件。使用固定 HTTPS 地址、限制响应大小，并保留请求间隔。验证失败或遇到访问限制时停止，不绕过。
+3. 逐站适配页面。核对分页、总数、姓名、研究方向和官网链接。格式异常时停止发布。
+4. 官网没有写明的费用、截止时间、方向和招生名额标为待核实。不推断录取概率。简介摘要不作研究方向。职称和导师身份保留官网原文，不能据此推断当年招生。
+5. 新的解析规则要有边界测试。快照写上来源和采集时间，并更新 `lib/coverage.ts` 和对应工作流。
+6. 发布前在本地验证构建、接口和必要的页面交互。自动任务是否真的跑过，要看任务日志和数据库记录，不看计划时间。
+
+采集字段只保留公开学术资料。现有教师适配器不保存目录中的邮箱、电话等联系信息。教师名录、职称分类和研究方向都不等于当年的导师资格或招生名额。科研方向只提取明确标注的科学内容；带链接或联系信息的段落不作为方向。官网筛选属性里已经发现的职称或系名异常，保留待核实说明，不自动改写。
+
+## 命名和检索
+
+海外校名的中文名和简称写在 `lib/program.ts` 的 `schoolChineseAliases` 里。规范中文名放在最前面。
+
+- 项目卡片、项目详情和院校页只显示这段规范中文名，例如「墨尔本大学」。
+- 搜索仍使用整串别名。搜「墨大」或「UniMelb」仍然能找到墨尔本大学。
+- 导师页的学校筛选也显示规范中文名，筛选项的值仍是原来的校名，避免把两所学校并成一所。
+
+「The University of X」和「University of X」只在两边都已经列入这张表时才视为同一所学校。没列入的学校保持原名，不自动翻译。
+
+## 招生目录快照
+
+这些文件是官网目录的静态提取，不是实时名单。
+
+| 学校 | 快照 | 解析脚本 | 内容 |
+| --- | --- | --- | --- |
+| 北京师范大学 | `data/bnu-masters-2027.json` | `scripts/parse_bnu_2027.py` | 2027 年硕士专业目录 |
+| 南京大学 | `data/nju-masters-2027.json` | `scripts/parse_nju_admissions.py` | 2027 年硕士专业 |
+| 上海交通大学 | `data/sjtu-masters-2027-recommend.json` | `scripts/parse_sjtu_recommend.py` | 2027 年校本部推免目录，不代表统考资格 |
+| 哈尔滨工业大学 | `data/hit-masters-2027-exam.json` | `scripts/parse_hit_admissions.py` | 2027 年统考目录，不代表推免资格 |
+
+其余已核验项目在 `data/verified-programs.json`，由人工维护。首页官网查询不读取这个文件。
+
+院校总目录由这几个脚本生成，再由 `scripts/assemble-catalog.mjs` 打进 `public/data/`：
+
+- `scripts/build_moe_catalog.py`：内地本科院校名单
+- `scripts/build_catalog.py`：ROR 教育类机构
+- `scripts/localize_catalog.mjs`：给目录补中文名
+
+## 已接入的师资
+
+下表是随站快照、采集脚本和工作流的对应关系。快照日期是文件里的 `retrieved_at`，不是本次文档编写时重新采集的时间。工作流是否最近成功，要看 GitHub Actions 和数据库，不看这张表。
+
+人工核验的快照在接口里标记为 reviewed，复核提醒按 45 天计算。其余自动快照按 8 天计算。
+
+| 学校 | 快照 | 脚本 | 工作流 | 备注 |
+| --- | --- | --- | --- | --- |
+| 悉尼大学 | `data/sydney-cs-faculty.json` | 无自动师资脚本 | 招生页在 `official-monitor.yml` | 人工核验子集，2026-11-23 |
+| 墨尔本大学 | `data/unimelb-cis-faculty.json` | 无自动师资脚本 | 无师资刷新 | 人工核验子集，2026-11-23 |
+| 新加坡科技设计大学 | `data/sutd-istd-faculty.json` | `service/sutd_faculty.py` | `sutd-faculty-refresh.yml` | 2026-11-23 |
+| 新加坡管理大学 | `data/smu-scis-faculty.json` | `service/smu_faculty.py` | `smu-faculty-refresh.yml` | 2026-11-23 |
+| 新加坡国立大学 | `data/nus-computing-faculty.json` | `service/nus_faculty.py` | `nus-faculty-refresh.yml` | 2026-11-23 |
+| 南洋理工大学 | `data/ntu-ccds-faculty.json` | `service/ntu_faculty.py` | `ntu-faculty-refresh.yml` | 2026-11-23 |
+| 澳门理工大学 | `data/mpu-fas-faculty.json` | `service/mpu_faculty.py` | `mpu-faculty-refresh.yml` | 2026-11-19 |
+| 澳门城市大学 | `data/cityum-fds-faculty.json` | `service/cityu_macau_faculty.py` | `cityu-macau-faculty-refresh.yml` | 2026-11-19 |
+| 澳门科技大学 | `data/must-cse-faculty.json`、`data/must-cse-supervisors.json` | `service/must_faculty.py` | `must-faculty-refresh.yml` | 教研团队和学位导师分开。工程科学系那一页没有单独快照 |
+| 澳门大学 | `data/um-csc-faculty.json`、`data/um-aix-faculty.json`、`data/um-cs-phd-supervisors.json` | `service/macau_faculty.py` | `macau-faculty-refresh.yml` | 博士潜在导师表是人工核验 |
+| 香港教育大学 | `data/eduhk-mit-faculty.json` | 无自动师资脚本 | 无师资刷新 | 人工核验，2026-11-19 |
+| 岭南大学 | `data/lingnan-sds-faculty.json` | `service/lingnan_faculty.py` | `lingnan-faculty-refresh.yml` | 2026-11-19 |
+| 香港理工大学 | `data/polyu-comp-faculty.json`、`data/polyu-dsai-faculty.json` | `service/polyu_faculty.py` | `polyu-faculty-refresh.yml` | 两个学系 |
+| 香港城市大学 | `data/cityu-cs-faculty.json`、`data/cityu-ds-faculty.json` | `service/cityu_faculty.py` | `cityu-faculty-refresh.yml` | 两个学系 |
+| 香港中文大学 | `data/cuhk-cse-faculty.json` | `service/cuhk_faculty.py` | `cuhk-faculty-refresh.yml` | 2026-11-18 |
+| 香港大学 | `data/hku-cds-cs.json`、`data/hku-cds-ai.json` | `service/hku_faculty.py` | `hku-faculty-refresh.yml` | 计算机科学、人工智能与数据科学两个学部 |
+| 香港科技大学 | `data/hkust-cse-regular.json` | `service/hkust_faculty.py` | `hkust-faculty-refresh.yml` | 只含 Regular 栏目 |
+| 南方科技大学 | `data/sustech-cse-full-time.json` | `service/sustech_faculty.py` | `sustech-faculty-refresh.yml` | 2026-11-15 |
+| 西北工业大学 | `data/npu-1515-faculty.json` 等六个系所文件 | `service/npu_faculty.py` | `npu-faculty-refresh.yml` | 按官网树编号分文件 |
+| 北京理工大学 | `data/bit-cs-doctors.json`、`data/bit-cs-masters.json` | `service/bit_faculty.py` | `bit-faculty-refresh.yml` | 博导栏目和硕导栏目分开 |
+| 中南大学 | `data/csu-computing-directory.json` | `service/csu_faculty.py` | `csu-faculty-refresh.yml` | 研究方向待核实 |
+| 西安交通大学 | `data/xjtu-cs-homepages.json` | `service/xjtu_faculty.py` | `xjtu-faculty-refresh.yml` | 2026-11-15 |
+| 武汉大学 | `data/whu-cs-faculty.json` | `service/whu_faculty.py` | `whu-faculty-refresh.yml` | 2026-11-15 |
+| 大连理工大学 | `data/dlut-cs-roster.json` | `service/dlut_faculty.py` | `dlut-faculty-refresh.yml` | 2026-11-13 |
+| 东南大学 | `data/seu-faculty-by-research.json` | `service/seu_faculty.py` | `seu-faculty-refresh.yml` | 2026-11-13 |
+| 吉林大学 | `data/jlu-cs-tenure-track.json` | `service/jlu_faculty.py` | `jlu-faculty-refresh.yml` | 只含准聘长聘栏目 |
+| 厦门大学 | `data/xmu-cs-js.json`、`xmu-cs-fjs.json`、`xmu-cs-zljs.json` | `service/xmu_faculty.py` | `xmu-faculty-refresh.yml` | 按职称分文件 |
+| 山东大学 | `data/sdu-cs-js.json` 等五个职称文件 | `service/sdu_faculty.py` | `sdu-faculty-refresh.yml` | 2026-11-10 |
+| 华中科技大学 | `data/hust-cs-highlights.json` | `service/hust_faculty.py` | `hust-highlights-refresh.yml` | 只含首页学者风采 |
+| 北京航空航天大学 | `data/buaa-cs-faculty.json` | `service/buaa_faculty.py` | `buaa-faculty-refresh.yml` | 2026-11-10 |
+| 南开大学 | `data/nankai-cs-professors.json`、`data/nankai-cs-associate.json` | `service/nankai_faculty.py` | `nankai-faculty-refresh.yml`、`nankai-associate-refresh.yml` | 教授和副教授分开 |
+| 华东师范大学 | `data/ecnu-cs-faculty.json` | `service/ecnu_faculty.py` | `ecnu-faculty-refresh.yml` | 2026-11-10 |
+| 哈尔滨工业大学 | `data/hit-cs-faculty.json`、`hit-software-faculty.json`、`hit-cyber-faculty.json`、`hit-ai-faculty.json`、`hit-lab-faculty.json` | `service/hit_faculty.py` | `hit-faculty-refresh.yml` | 前台加载这五个单位。`data/hit-editor-faculty.json` 在仓库里，聚焦视图不展示编辑部，接口没有加载它 |
+| 上海大学 | `data/shu-cs-faculty.json` | `service/shu_faculty.py` | `shu-faculty-refresh.yml` | 2026-11-10 |
+| 四川大学 | `data/scu-ai-faculty.json` | `service/scu_faculty.py` | `scu-faculty-refresh.yml` | 只含人工智能学院教授栏目。`lib/people.ts` 另有少量人工记录 |
+| 南京大学 | `data/nju-cs-professors.json`、`data/nju-cs-associate-list.json` | `service/nju_faculty.py` | `nju-faculty-refresh.yml`、`nju-associate-refresh.yml` | 师资队伍总入口没有单独快照，见下表 |
+| 中国科学技术大学 | `data/ustc-cs-professors.json`、`data/ustc-cs-associate-professors.json` | `service/ustc_faculty.py` | `ustc-faculty-refresh.yml`、`ustc-associate-refresh.yml` | 教授地址见下一节 |
+| 牛津大学 | `data/oxford-cs-faculty.json` | `service/oxford_faculty.py` | `oxford-faculty-refresh.yml` | 2026-11-07。另有高级计算机科学硕士的人工项目 |
+| 剑桥大学 | `data/cambridge-cs-faculty.json` | `service/cambridge_faculty.py` | `cambridge-faculty-refresh.yml` | 有教师目录，尚无招生项目 |
+| 北京大学 | 随站没有快照 | `service/mentor_catalog.py` | `mentor-refresh.yml` | 只有数据库里通过校验的更新才会出现名单。`lib/people.ts` 另有少量人工记录 |
+
+## 只有目录入口 / 待核实
+
+这些链接出现在导师页和院校详情里，并标成「只有目录入口 / 待核实」。没有对应的自动名单。访问被拒绝或出现验证页时，保持这个状态，不绕过限制，也不补写教师姓名。
+
+| 学校 | 入口 | 上次检查 | 原因 | 项目那边有什么 |
+| --- | --- | --- | --- | --- |
+| 北京邮电大学 | `https://scs.bupt.edu.cn/` | 2026-11-15 | 采集环境返回 HTTP 412 | 没有已收录项目 |
+| 重庆大学 | `https://cs.cqu.edu.cn/szdw/bdsd.htm` | 2026-11-15 | 采集环境返回 HTTP 412 | 没有已收录项目 |
+| 中山大学 | `https://cse.sysu.edu.cn/faculty` | 2026-11-15 | 访问规则检查返回 HTTP 403 | 已有计算机学院推免项目，师资名单未接入 |
+| 电子科技大学 | `https://www.scse.uestc.edu.cn/` | 2026-11-15 | 采集环境返回验证页 | 研招目录和通知栏目另有入口，教师名单未接入 |
+| 西安电子科技大学 | `https://cs.xidian.edu.cn/szdw/dsjs.htm` | 2026-11-13 | 采集环境无法验证访问规则 | 没有已收录项目 |
+| 卡内基梅隆大学 | `https://csd.cs.cmu.edu/people/research-tenure-faculty` | 2026-11-13 | 采集环境无法核对访问规则 | 计算机科学硕士仍是人工核验项目；教师名单未接入 |
+| 香港浸会大学 | `https://scholars.hkbu.edu.hk/en/organisations/department-of-computer-science/persons/` | 2026-11-19 | 自动请求没有得到有效目录 | 已有项目。站内部分个人资料是人工核验，不是完整名单 |
+| 清华大学 | `https://www.cs.tsinghua.edu.cn/szzk/jzgml.htm` | 2026-11-07 | 页面标注 2020 年更新，未接入自动名单 | 推免栏目在信息雷达里，教师名单未采集 |
+| 浙江大学 | 计算机学院 2026 年 1 月导师信息表 PDF | 2026-11-10 | 只保留 PDF 入口，未提取名单 | 没有随站教师快照 |
+| 上海交通大学 | `https://www.cs.sjtu.edu.cn/jiaoshiml` | 2026-11-07 | 只保留教师目录入口 | 2027 年推免专业目录另有快照 |
+| 复旦大学 | `https://cs.fudan.edu.cn/50021/list.htm` | 2026-11-07 | 官网标注为存档，未接入自动名单 | 没有随站教师快照 |
+| 南京大学 | `https://cs.nju.edu.cn/1651/listm.htm` | 2026-11-07 | 这个总入口没有单独快照 | 教授目录和副教授栏目已有快照 |
+| 澳门科技大学 | 工程科学系学位导师页 | 2026-11-19 | 这一页没有单独快照 | 学院教研团队和学位导师已有快照 |
+
+## 中国科大教授目录的两个地址
+
+前台目录入口写的是 `https://cs.ustc.edu.cn/js_23235/listm1.htm`。
+
+采集脚本 `service/ustc_faculty.py`、覆盖清单和快照 `data/ustc-cs-professors.json` 用的是 `https://cs.ustc.edu.cn/js_23235/list.psp`。快照采集时间是 2026-11-07，共 32 条。
+
+这两个地址还没有在线核对。页面上标为待核实。在有人打开官网确认它们是否为同一目录之前，不改采集地址，也不把 `listm1.htm` 写成已经核对过的名单来源。副教授目录 `https://cs.ustc.edu.cn/fjs_23239/list.htm` 与脚本、快照一致。
+
+## 有教师目录、尚无招生项目
+
+剑桥大学计算机系教师目录已接入：`data/cambridge-cs-faculty.json`，61 条，采集于 2026-11-10，含官网标注的荣休人员。脚本是 `service/cambridge_faculty.py`，工作流是 `cambridge-faculty-refresh.yml`。
+
+`data/verified-programs.json` 和院校官网入口里都没有剑桥的招生项目。导师页把这条目录标成「有教师目录，尚无招生项目」。首页官网查询也搜不到剑桥项目。不要补一条未经官网核对的课程。
+
+## 官网查询只有三条人工入口
+
+`app/api/official-lookup/route.ts` 只包含三条链接，核验日期都写的是 2026-11-06：
+
+| 编号 | 学校 | 项目 | 链接 |
+| --- | --- | --- | --- |
+| `oxford-acs` | 牛津大学 | MSc in Advanced Computer Science | `https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science` |
+| `cmu-mscs` | 卡内基梅隆大学 | Master of Science in Computer Science | `https://csd.cs.cmu.edu/academics/masters/admissions` |
+| `nus-mcomp` | 新加坡国立大学 | Master of Computing (General Track) | `https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/` |
+
+点击查询不会访问这些官网。其他学校的已核验项目在「项目探索」里，不在这个搜索框里。要把一条新链接放进这个框，需要单独人工打开官网，并写下核验日期；不能从旧快照推断。
 
 ## 更新与时效
 
-- 页面变化检测仅提供复核线索；导航、脚本或其他无关变化也可能触发提示。
-- 项目关键字段的变更须核验后更新资料；复核记录只能说明所列字段的核对结果。
-- 教师快照遇到来源、格式、时间或数量异常时，前台保留其他有效版本并提示；这些检查不能保证没有遗漏。
-- “已加载师资来源与时效”反映当前选用的数据，区分网站快照、数据库快照及人工核验目录；不证明最近的定时任务成功。
-- 自动教师资料超过 8 天、人工教师资料超过 45 天会显示复核提醒；这描述资料年龄，不证明官网已发生变化。
+- 页面变化检测只提供复核线索。导航、脚本或其他无关变化也可能触发提示。
+- 项目关键字段变更后，要核验再改资料。复核记录只说明所列字段的核对结果。
+- 教师快照的来源、格式、时间或数量异常时，前台保留其他有效版本并提示。这些检查不能保证没有遗漏。
+- 「已加载师资来源与时效」反映的是当前选用的数据，并区分网站快照、数据库快照和人工核验目录。它不证明最近的定时任务成功。
+- 自动教师资料超过 8 天、人工教师资料超过 45 天会显示复核提醒。这描述的是资料年龄，不证明官网已经发生变化。
+- 2026 年 11 月的自动快照会触发 8 天提醒。人工核验是否触发 45 天提醒，取决于该条记录自己的核验日期。这次整理没有重新采集这些快照。
 
-悉尼大学的授课型校级申请日历、学院费用区间与研究型 RTP 奖学金轮次分别标注。7 个官网来源按每天 2 个轮查，比较正文变化；师资为人工核验子集。
+悉尼大学的授课型校级申请日历、学院费用区间和研究型 RTP 奖学金轮次分别标注。7 个官网来源按每天 2 个轮查，比较正文变化；师资是人工核验子集。
 
-当前覆盖仍不完整。新增学校与修复来源时更新上述结构化清单，不再向 README 逐次追加开发日志。
+## 怎样新增一所学校
+
+1. 写下学校官网、院系、学位、推免或统考，以及适用年份。
+2. 检查 robots 和访问结果。如果返回 403、412 或验证页，只在 `lib/faculty-directories.ts` 增加一条 `listing: 'entry-only'` 的入口，在 `lib/coverage.ts` 写明原因，并更新上面的「只有目录入口」表。不要写采集脚本，不要填教师姓名。
+3. 如果页面可以正常采集，再增加 `service/` 脚本、`tests/test_*.py`、`data/` 快照、`.github/workflows/` 工作流，以及 `app/api/supervisors/route.ts` 里的来源配置。快照必须带 `source_url` 和 `retrieved_at`。
+4. 招生项目放进 `data/verified-programs.json`，或为整本目录单独写解析脚本和快照。官网没写的字段留空或标待核实。
+5. 需要中文检索时，把规范中文名放在 `schoolChineseAliases` 的最前面，简称接在后面。不要为了页面好看删掉简称，搜索依赖整串文字。
+6. 跑文末的本地检查。发布后核对线上结果。定时任务要另外看实际运行记录。
+
+## 怎样更新一份已有数据
+
+1. 找到上表里的脚本、快照和工作流，只改这一所学校。
+2. 重新采集或人工核对后，一起改快照时间、`lib/coverage.ts` 的日期和 `lib/faculty-directories.ts` 的 `checked`。三处日期不要各写各的。
+3. 页面结构变了就停止发布。先让测试在新页面上失败，再改解析。不要用猜测补上缺失字段。
+4. 目录入口和脚本地址不一致时，两处都保留，并标待核实。中国科大教授目录目前就是这样，不要直接改掉 `list.psp`。
+5. 不把密钥写进快照、脚本或文档。
+
+当前覆盖仍不完整。新增学校和修复来源时更新本文件的表格，不要把过程记进 README。

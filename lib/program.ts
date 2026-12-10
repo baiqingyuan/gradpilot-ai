@@ -109,6 +109,10 @@ export function sameSchoolName(a:string,b:string){
 }
 export function schoolSearchTerms(name:string,aliases:string[]=[]){return [name,...listedEnglishNames(name),...aliases,schoolChineseAliases[name]||''].filter(Boolean)}
 export function schoolChineseName(school:string){return schoolChineseAliases[school]||''}
+/** Visible Chinese name. The full alias string stays in search via schoolChineseName. */
+export function schoolDisplayName(school:string){
+ return (schoolChineseAliases[school]||'').match(/[\u4e00-\u9fff·]+/)?.[0]||'';
+}
 export function programSearchText(p:Program){return [p.school,...listedEnglishNames(p.school),schoolChineseName(p.school),programText(p)].join(' ')}
 /** Verification age is a warning, not a claim that the source has changed. */
 export function verificationMayBeStale(verifiedAt:string|null|undefined,now=Date.now()):boolean{
