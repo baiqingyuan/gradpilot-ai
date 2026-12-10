@@ -17,6 +17,17 @@ test('verified overseas schools are searchable by Chinese aliases',()=>{
   assert.ok(exports.programSearchText({school,name:'MS',direction:''}).includes(alias));
  }
 });
+test('cards show the canonical Chinese name while search keeps shorter aliases',()=>{
+ assert.equal(exports.schoolDisplayName('University of Melbourne'),'墨尔本大学');
+ assert.equal(exports.schoolDisplayName('The University of Melbourne'),'墨尔本大学');
+ assert.equal(exports.schoolDisplayName('National University of Singapore'),'新加坡国立大学');
+ assert.equal(exports.schoolDisplayName('未知大学'),'');
+ const text=exports.programSearchText({school:'University of Melbourne',name:'MCS',direction:''});
+ assert.ok(text.includes('墨尔本大学'));
+ assert.ok(text.includes('墨大'));
+ assert.ok(text.includes('UniMelb'));
+ assert.equal(exports.schoolChineseName('University of Melbourne').includes('UniMelb'),true);
+});
 test('verification age warning does not infer a change',()=>{
  const now=Date.parse('2027-01-15T00:00:00Z');
  assert.equal(exports.verificationMayBeStale('2026-11-10',now),true);

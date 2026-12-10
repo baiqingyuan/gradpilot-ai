@@ -1,5 +1,12 @@
 /** Official faculty entry points; links are not a verified supervisor or admissions list. */
-export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string};
+export type FacultyDirectory={school:string;title:string;url:string;checked:string;scope:string;listing?:'entry-only';gap?:'no-programme'};
+export const directoryOnlyLabel='只有目录入口 / 待核实';
+export const facultyWithoutProgrammeLabel='有教师目录，尚无招生项目';
+export function directoryStatusLabel(directory:Pick<FacultyDirectory,'listing'|'gap'>){
+ if(directory.listing==='entry-only')return directoryOnlyLabel;
+ if(directory.gap==='no-programme')return facultyWithoutProgrammeLabel;
+ return '';
+}
 export const facultyDirectories:FacultyDirectory[]=[
  {school:'University of Sydney',title:'计算机学院学术人员',url:'https://profiles.sydney.edu.au/groups/177744/experts',checked:'2026-11-23',scope:'19 位人工核验记录，覆盖部分公开档案；未核对全院名录或当年招生状态。'},
  {school:'University of Melbourne',title:'计算与信息系统学院学术人员',url:'https://cis.unimelb.edu.au/people/academic',checked:'2026-11-23',scope:'34 位人工核验记录，方向来自校方个人档案和研究分组。覆盖学院名录的一部分，具体指导资格与名额请联系院系。'},
@@ -11,13 +18,13 @@ export const facultyDirectories:FacultyDirectory[]=[
  {school:'City University of Macau',title:'澳门城市大学 · 数据科学学院师资队伍',url:'https://fds.cityu.edu.mo/members',checked:'2026-11-19',scope:'收录数据科学学院中文官网的全部七页名录。部分教师研究主题取自固定个人页的研究方向栏目。'},
  {school:'Macau University of Science and Technology',title:'澳门科技大学 · 教研团队',url:'https://fie.must.edu.mo/person/id-1444.html?locale=zh_CN',checked:'2026-11-19',scope:'覆盖计算机科学与工程学院教研团队，研究方向来自指定教师的官网个人页。'},
  {school:'Macau University of Science and Technology',title:'澳门科技大学 · 硕士及博士学位导师',url:'https://fie.must.edu.mo/person/id-1447.html?locale=zh_CN',checked:'2026-11-19',scope:'官网星号标注博士指导资格，招生情况须向院系核实。部分研究方向附自同院系个人页。'},
- {school:'Macau University of Science and Technology',title:'澳门科技大学 · 工程科学系学位导师',url:'https://fie.must.edu.mo/person/id-850.html?locale=zh_CN',checked:'2026-11-19',scope:'官方入口，涵盖智能科学与系统等课程的院系导师。'},
+ {school:'Macau University of Science and Technology',title:'澳门科技大学 · 工程科学系学位导师',url:'https://fie.must.edu.mo/person/id-850.html?locale=zh_CN',checked:'2026-11-19',scope:'官方入口，涵盖智能科学与系统等课程的院系导师。本页没有单独的随站名单。',listing:'entry-only'},
  {school:'University of Macau',title:'澳门大学 · 计算机科学系',url:'https://fic.um.edu.mo/csc/acadstaff/',checked:'2026-11-19',scope:'收录教师名录的职称分组及个人研究兴趣关键词，含官网列出的荣休教师。'},
  {school:'University of Macau',title:'澳门大学 · 人工智能系',url:'https://fic.um.edu.mo/aix/acadstaff/',checked:'2026-11-19',scope:'收录教师名录的职称分组及个人研究兴趣关键词，部分与计算机科学系交叉。'},
  {school:'University of Macau',title:'澳门大学 · 计算机科学博士潜在导师',url:'https://grs.um.edu.mo/wp-content/uploads/PhD_admission_requirements__specializations_2728.pdf#page=7',checked:'2026-11-19',scope:'来自研究生院 2027/28 第一学期表第 7 页，研究主题补充自可匹配的院系名录。'},
  {school:'Education University of Hong Kong',title:'香港教育大学 · 数学与资讯科技学系',url:'https://www.eduhk.hk/mit/en/people/',checked:'2026-11-19',scope:'收录官网系主任、副系主任、教授及讲师等栏目，研究方向来自院系或学校公布的个人资料。'},
  {school:'Lingnan University',title:'岭南大学 · 数据科学学院教师名录',url:'https://www.ln.edu.hk/sds/the-school-management-board/people',checked:'2026-11-19',scope:'收录学院管理、杰出教授和学术人员栏目；部分研究方向来自研究生院公布的个人研究兴趣。'},
- {school:'Hong Kong Baptist University',title:'香港浸会大学 · 学者平台计算机系目录',url:'https://scholars.hkbu.edu.hk/en/organisations/department-of-computer-science/persons/',checked:'2026-11-19',scope:'提供官网入口。自动请求未获有效目录；站内部分个人资料由人工核验。招生须向院系确认。'},
+ {school:'Hong Kong Baptist University',title:'香港浸会大学 · 学者平台计算机系目录',url:'https://scholars.hkbu.edu.hk/en/organisations/department-of-computer-science/persons/',checked:'2026-11-19',scope:'提供官网入口。自动请求未获有效目录；站内部分个人资料由人工核验。招生须向院系确认。',listing:'entry-only'},
  {school:'Hong Kong Polytechnic University',title:'香港理工大学 · 计算机系',url:'https://www.polyu.edu.hk/comp/people/academic-staff/',checked:'2026-11-18',scope:'收录官网教师名录，研究方向仅标示官网明确关联的研究组或研究领域。'},
  {school:'Hong Kong Polytechnic University',title:'香港理工大学 · 数据科学及人工智能系',url:'https://www.polyu.edu.hk/dsai/people/academic-staff/',checked:'2026-11-18',scope:'收录官网教师名录，研究方向仅标示官网明确关联的研究组或研究领域。'},
  {school:'City University of Hong Kong',title:'香港城市大学 · 计算机科学系 Academic Staff',url:'https://www.cs.cityu.edu.hk/en/people/academic-staff',checked:'2026-11-18',scope:'保留学系官网教师职称及公开研究兴趣，招生状态请向院系核实。'},
@@ -35,39 +42,39 @@ export const facultyDirectories:FacultyDirectory[]=[
  {school:'西北工业大学',title:'计算机学院 · 高性能中心',url:'https://jsj.nwpu.edu.cn/snew/szdwlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1533',checked:'2026-11-15',scope:'按官网院系分页收录；空白研究方向不推断，部分个人链接回退目录；可包含跨单位重复，招生情况须另查'},
  {school:'北京理工大学',title:'计算机学院博士生导师栏目',url:'https://cs.bit.edu.cn/szdw/jsml/bssds/index.htm',checked:'2026-11-15',scope:'身份按官网栏目分类；科研方向提取个人页明确标注的科学段落，不包含联系与链接段落；不代表当年招生名单'},
  {school:'北京理工大学',title:'计算机学院硕士生导师栏目',url:'https://cs.bit.edu.cn/szdw/jsml/sssds/index.htm',checked:'2026-11-15',scope:'身份按官网栏目分类；科研方向提取个人页明确标注的科学段落，不包含联系与链接段落；不代表当年招生名单'},
- {school:'北京邮电大学',title:'计算机学院官网（当前采集受限）',url:'https://scs.bupt.edu.cn/',checked:'2026-11-15',scope:'当前采集环境返回 HTTP 412；仅提供官网入口，未接入自动教师名单'},
- {school:'重庆大学',title:'计算机学院博导硕导栏目（当前采集受限）',url:'https://cs.cqu.edu.cn/szdw/bdsd.htm',checked:'2026-11-15',scope:'当前采集环境返回 HTTP 412；仅提供目录入口，未接入自动名单'},
- {school:'中山大学',title:'计算机学院师资目录（自动采集待接入）',url:'https://cse.sysu.edu.cn/faculty',checked:'2026-11-15',scope:'访问规则检查返回 HTTP 403，未自动采集；不影响已有招生项目资料'},
+ {school:'北京邮电大学',title:'计算机学院官网（当前采集受限）',url:'https://scs.bupt.edu.cn/',checked:'2026-11-15',scope:'当前采集环境返回 HTTP 412；仅提供官网入口，未接入自动教师名单',listing:'entry-only'},
+ {school:'重庆大学',title:'计算机学院博导硕导栏目（当前采集受限）',url:'https://cs.cqu.edu.cn/szdw/bdsd.htm',checked:'2026-11-15',scope:'当前采集环境返回 HTTP 412；仅提供目录入口，未接入自动名单',listing:'entry-only'},
+ {school:'中山大学',title:'计算机学院师资目录（自动采集待接入）',url:'https://cse.sysu.edu.cn/faculty',checked:'2026-11-15',scope:'访问规则检查返回 HTTP 403，未自动采集；不影响已有招生项目资料',listing:'entry-only'},
  {school:'中南大学',title:'计算机学院教师目录（教学科研相关单位）',url:'https://cse.csu.edu.cn/szdw/jsml.htm',checked:'2026-11-15',scope:'排除行政办公室和单位未标注记录；研究方向待核实，身份按官网筛选属性标注，职称与系名有已注明的源数据异常'},
- {school:'电子科技大学',title:'计算机科学与工程学院官网（师资入口待核实）',url:'https://www.scse.uestc.edu.cn/',checked:'2026-11-15',scope:'当前采集环境返回验证页面；仅保留学院官网入口，尚未接入自动教师名单'},
+ {school:'电子科技大学',title:'计算机科学与工程学院官网（师资入口待核实）',url:'https://www.scse.uestc.edu.cn/',checked:'2026-11-15',scope:'当前采集环境返回验证页面；仅保留学院官网入口，尚未接入自动教师名单',listing:'entry-only'},
  {school:'武汉大学',title:'计算机学院专任教师目录',url:'https://cs.whu.edu.cn/szdw/zrjs.htm',checked:'2026-11-15',scope:'四个单位分组，含公共课教学中心与官网标注跨院人员；职称名录不等于导师资格或招生名单'},
  {school:'大连理工大学',title:'计算机学院教师名录',url:'https://cs.dlut.edu.cn/szdw/jsml.htm',checked:'2026-11-13',scope:'按研究所列出姓名；个人主页、研究方向及招生情况待核实'},
- {school:'西安电子科技大学',title:'计算机学院导师介绍',url:'https://cs.xidian.edu.cn/szdw/dsjs.htm',checked:'2026-11-13',scope:'仅提供官网入口；当前采集环境无法验证访问规则，未接入自动名单'},
+ {school:'西安电子科技大学',title:'计算机学院导师介绍',url:'https://cs.xidian.edu.cn/szdw/dsjs.htm',checked:'2026-11-13',scope:'仅提供官网入口；当前采集环境无法验证访问规则，未接入自动名单',listing:'entry-only'},
  {school:'东南大学',title:'计算机相关学院教师按研究方向目录',url:'https://cse.seu.edu.cn/49356/list.htm',checked:'2026-11-13',scope:'官网六个研究方向分组；联合名录不代表个人详细研究领域或当年招生情况'},
  {school:'吉林大学',title:'计算机学院准聘长聘教师',url:'https://ccst.jlu.edu.cn/szdw/zpzpjs.htm',checked:'2026-11-13',scope:'仅该职称栏目，两页；不等于学院完整师资或当前招生名单'},
  ...[['js','教授'],['fjs','副教授'],['zljs','助理教授']].map(([path,title])=>({school:'厦门大学',title:`计算机系${title}目录`,url:`https://cs.xmu.edu.cn/szll/${path}.htm`,checked:'2026-11-13',scope:'职称分类名录，不等于当年招生名单'})),
- {school:'Carnegie Mellon University',title:'计算机系 Research & Tenure Faculty',url:'https://csd.cs.cmu.edu/people/research-tenure-faculty',checked:'2026-11-13',scope:'仅提供官网入口；采集环境无法核对访问规则，未接入自动目录'},
+ {school:'Carnegie Mellon University',title:'计算机系 Research & Tenure Faculty',url:'https://csd.cs.cmu.edu/people/research-tenure-faculty',checked:'2026-11-13',scope:'仅提供官网入口；采集环境无法核对访问规则，未接入自动目录',listing:'entry-only'},
  ...[['js','教授'],['fjs','副教授'],['zljs','助理教授'],['yjy','研究员'],['fyjy','副研究员']].map(([path,title])=>({school:'山东大学',title:`计算机学院${title}名录`,url:`https://www.cs.sdu.edu.cn/szdw1/${path}.htm`,checked:'2026-11-10',scope:'官网按职称分类，招生资格和当年名额须核实'})),
  {school:'华中科技大学',title:'计算机学院首页学者风采',url:'https://cs.hust.edu.cn/',checked:'2026-11-10',scope:'首页展示的部分教授，不代表完整师资或当年招生名单'},
- {school:'北京大学',title:'计算机学院导师信息',url:'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm',checked:'2026-11-07',scope:'计算机学院导师名单，具体周期须核实'},
- {school:'清华大学',title:'计算机系教师名录',url:'https://www.cs.tsinghua.edu.cn/szzk/jzgml.htm',checked:'2026-11-07',scope:'页面标注 2020 年更新，需核实时效'},
+ {school:'北京大学',title:'计算机学院导师信息',url:'https://cs.pku.edu.cn/zsxx/yjszs/dsxx.htm',checked:'2026-11-07',scope:'计算机学院导师名单，具体周期须核实。随站没有名单快照；只有数据库里通过校验的更新才会显示名单。'},
+ {school:'清华大学',title:'计算机系教师名录',url:'https://www.cs.tsinghua.edu.cn/szzk/jzgml.htm',checked:'2026-11-07',scope:'页面标注 2020 年更新，需核实时效。未接入自动名单。',listing:'entry-only'},
  {school:'北京航空航天大学',title:'计算机学院全体教师目录',url:'https://scse.buaa.edu.cn/szdw/qtjs.htm',checked:'2026-11-10',scope:'含不同职级，部分学院页面链接缺失'},
  {school:'南开大学',title:'计算机学院副教授与副研究员',url:'https://cc.nankai.edu.cn/fjswfyjy/list.htm',checked:'2026-11-10',scope:'官网副教授与副研究员目录；不等于当年招生名单'},
  {school:'南开大学',title:'计算机学院教授与研究员',url:'https://cc.nankai.edu.cn/13250/list.htm',checked:'2026-11-10',scope:'官网教授与研究员目录；不等于当年招生名单'},
  {school:'华东师范大学',title:'计算机科学与技术学院教师名录',url:'https://cs.ecnu.edu.cn/jzgml/list.htm',checked:'2026-11-10',scope:'含官网标注兼职教师；招生资格需核实'},
- {school:'浙江大学',title:'计算机学院研究生导师信息表（2026 年 1 月）',url:'https://www.cs.zju.edu.cn/_upload/article/files/d4/45/e46a2ca6469693738d84d1fffc3f/642ea7c2-932e-4023-b1bb-ce1618ee6c27.pdf',checked:'2026-11-10',scope:'仅提供 2026 年 1 月官方名单入口；导师资格和当前招生情况须核实'},
+ {school:'浙江大学',title:'计算机学院研究生导师信息表（2026 年 1 月）',url:'https://www.cs.zju.edu.cn/_upload/article/files/d4/45/e46a2ca6469693738d84d1fffc3f/642ea7c2-932e-4023-b1bb-ce1618ee6c27.pdf',checked:'2026-11-10',scope:'仅提供 2026 年 1 月官方名单入口；导师资格和当前招生情况须核实',listing:'entry-only'},
  {school:'上海大学',title:'计算机工程与科学学院教师名录',url:'https://cs.shu.edu.cn/szdw/jsml.htm',checked:'2026-11-10',scope:'含教授、副教授、讲师及实验系列，不代表招生资格'},
- {school:'上海交通大学',title:'计算机学院教师名录',url:'https://www.cs.sjtu.edu.cn/jiaoshiml',checked:'2026-11-07',scope:'计算机学院教师目录'},
- {school:'复旦大学',title:'教师名录（存档）',url:'https://cs.fudan.edu.cn/50021/list.htm',checked:'2026-11-07',scope:'官网标注为存档，需核实时效'},
- {school:'南京大学',title:'计算机学院师资队伍',url:'https://cs.nju.edu.cn/1651/listm.htm',checked:'2026-11-07',scope:'计算机学院师资目录'},
+ {school:'上海交通大学',title:'计算机学院教师名录',url:'https://www.cs.sjtu.edu.cn/jiaoshiml',checked:'2026-11-07',scope:'只有目录入口，未采集教师名单。推免专业目录另有快照。',listing:'entry-only'},
+ {school:'复旦大学',title:'教师名录（存档）',url:'https://cs.fudan.edu.cn/50021/list.htm',checked:'2026-11-07',scope:'官网标注为存档，需核实时效。未接入自动名单。',listing:'entry-only'},
+ {school:'南京大学',title:'计算机学院师资队伍',url:'https://cs.nju.edu.cn/1651/listm.htm',checked:'2026-11-07',scope:'本链接没有单独的随站名单。教授目录与副教授栏目另有快照。',listing:'entry-only'},
  {school:'南京大学',title:'计算机学院教授目录',url:'https://cs.nju.edu.cn/2639/listm.htm',checked:'2026-11-07',scope:'仅教授名录，研究方向需查看个人官网'},
  {school:'南京大学',title:'计算机学院副教授栏目',url:'https://cs.nju.edu.cn/2640/listm.htm',checked:'2026-11-07',scope:'栏目含高级讲师，研究方向需查看个人官网'},
- {school:'中国科学技术大学',title:'计算机学院教授目录',url:'https://cs.ustc.edu.cn/js_23235/listm1.htm',checked:'2026-11-07',scope:'仅教授目录，非全部师资'},
+ {school:'中国科学技术大学',title:'计算机学院教授目录',url:'https://cs.ustc.edu.cn/js_23235/listm1.htm',checked:'2026-11-07',scope:'仅教授目录，非全部师资。页面入口是 listm1.htm，采集脚本和随站快照用的是 list.psp。两处地址尚未在线核对，待核实，不替换采集地址。'},
  {school:'中国科学技术大学',title:'计算机学院副教授目录',url:'https://cs.ustc.edu.cn/fjs_23239/list.htm',checked:'2026-11-07',scope:'仅副教授目录，非全部师资'},
  {school:'哈尔滨工业大学',title:'计算学部教师名录',url:'https://cs.hit.edu.cn/jsml/list.htm',checked:'2026-11-10',scope:'计算学部不同单位教师目录，包含实验中心与编辑部'},
  {school:'西安交通大学',title:'学校教师主页门户 · 计算机学院',url:'https://faculty.xjtu.edu.cn/units_teacher.jsp?id=1025&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1021',checked:'2026-11-15',scope:'仅学校门户已发布的计算机学院记录；1 条空链接回退目录，截断简介不作研究方向，招生情况须另查'},
  {school:'四川大学',title:'人工智能学院教授名录',url:'https://ai.scu.edu.cn/szdw1/js_j_.htm',checked:'2026-11-07',scope:'仅人工智能学院教授名录，非全部师资'},
  {school:'University of Oxford',title:'计算机系教师名录',url:'https://www.cs.ox.ac.uk/people/faculty.html',checked:'2026-11-07',scope:'计算机系教师目录'},
- {school:'University of Cambridge',title:'计算机系教师名录',url:'https://www.cst.cam.ac.uk/people/directory/faculty',checked:'2026-11-10',scope:'计算机系教师目录，包含官网标注荣休人员'},
+ {school:'University of Cambridge',title:'计算机系教师名录',url:'https://www.cst.cam.ac.uk/people/directory/faculty',checked:'2026-11-10',scope:'计算机系教师目录，包含官网标注荣休人员。尚无对应招生项目。',gap:'no-programme'},
 ];
 export function directoriesFor(school:string){return facultyDirectories.filter(x=>x.school===school)}
