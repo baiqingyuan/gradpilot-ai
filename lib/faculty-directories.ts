@@ -70,7 +70,7 @@ export const facultyDirectories:FacultyDirectory[]=[
  {school:'南京大学',title:'计算机学院教授目录',url:'https://cs.nju.edu.cn/2639/listm.htm',checked:'2026-11-07',scope:'仅教授名录，研究方向需查看个人官网'},
  {school:'南京大学',title:'计算机学院副教授栏目',url:'https://cs.nju.edu.cn/2640/listm.htm',checked:'2026-11-07',scope:'栏目含高级讲师，研究方向需查看个人官网'},
  {school:'中国科学技术大学',title:'计算机学院教授目录',url:'https://cs.ustc.edu.cn/js_23235/listm1.htm',checked:'2026-12-14',scope:'仅教授目录，非全部师资。2026-12-14 核对：listm1.htm 是手机版，采集脚本和快照用的 list.psp 是同一栏目的桌面版，32 名人员标识一致。采集地址仍用 list.psp。快照仍是 2026-11-07，因为现场名单与快照一致，没有重写。'},
- {school:'中国科学技术大学',title:'计算机学院副教授目录',url:'https://cs.ustc.edu.cn/fjs_23239/list.htm',checked:'2026-11-07',scope:'仅副教授目录，非全部师资'},
+ {school:'中国科学技术大学',title:'计算机学院副教授目录',url:'https://cs.ustc.edu.cn/fjs_23239/list.htm',checked:'2026-12-14',scope:'仅副教授目录，非全部师资。2026-12-14 重新打开 list.htm 与 list2.htm，共 36 人，姓名、主页和研究方向与 2026-11-07 的快照一致，因此没有重写快照，采集时间仍是 2026-11-07。'},
  {school:'哈尔滨工业大学',title:'计算学部教师名录',url:'https://cs.hit.edu.cn/jsml/list.htm',checked:'2026-11-10',scope:'计算学部不同单位教师目录，包含实验中心与编辑部'},
  {school:'西安交通大学',title:'学校教师主页门户 · 计算机学院',url:'https://faculty.xjtu.edu.cn/units_teacher.jsp?id=1025&lang=zh_CN&st=0&urltype=tsites.CollegeTeacherList&wbtreeid=1021',checked:'2026-11-15',scope:'仅学校门户已发布的计算机学院记录；1 条空链接回退目录，截断简介不作研究方向，招生情况须另查'},
  {school:'四川大学',title:'人工智能学院教授名录',url:'https://ai.scu.edu.cn/szdw1/js_j_.htm',checked:'2026-11-07',scope:'仅人工智能学院教授名录，非全部师资'},

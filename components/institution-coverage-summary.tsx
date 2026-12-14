@@ -13,8 +13,8 @@ export function CoverageCardSummary({row,programmesReady,facultyReady}:{
   const programmes=row?.programmes.length??0;
   const faculty=row?.facultyRecords??0;
   const manual=row?.manualResearchers??0;
-  return <div className="mt-4 space-y-1 border-t border-white/10 pt-3">
-    <span className="text-xs font-semibold text-lime-200">
+  return <div className="mt-4 space-y-1 border-t pt-3">
+    <span className="coverage-kind">
       {complete?coverageLabels[coverageKind(row)]:'覆盖状态待确认'}
     </span>
     <p>{programmesReady?`项目 ${programmes} 个`:'项目状态待确认'} · {facultyReady?`师资名录 ${faculty} 条`:'师资名录状态待确认'}</p>
