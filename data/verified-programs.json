@@ -43,21 +43,21 @@
     "region": "海外",
     "direction": "计算机科学",
     "degree": "硕士",
-    "requirements": "官网另列提前申请截止：2026年11月18日15:00 EST；最终申请截止为2026年12月9日15:00 EST。GRE 为强烈建议提交；不提交时须按官网要求说明，具体材料及例外请核对原文。",
-    "cost": "2027年秋季学费待核实；官网申请费每项目提前申请 US$80，2026年11月18日之后 US$100，减免政策请查官网。",
+    "requirements": "只在秋季入学，不能春季入学。GSCS 研究生申请已于 2026年12月9日美国东部时间 15:00 关闭，并将于 2027 年秋季重新开放，对应 2028 年秋季入学。提前申请费每项目 US$80，2026年11月18日之后每项目 US$100。GRE 为强烈建议提交；不提交时须按官网要求说明，具体材料及例外请核对原文。",
+    "cost": "学费金额待核实；官网申请费每项目提前申请 US$80，2026年11月18日之后 US$100，减免政策请查官网。",
     "is_demo": false,
     "deadline": "2026-12-09",
-    "deadline_note": "美国东部标准时间（EST）15:00",
+    "deadline_note": "美国东部时间（EST）15:00。页面写明申请已于该时点关闭，并将于 2027 年秋季重新开放，对应 2028 年秋季入学。已关闭的一轮未在该段写明入学年份。",
     "deadline_url": "https://csd.cs.cmu.edu/academics/masters/admissions",
     "cost_url": null,
-    "verified_at": "2026-11-13T09:38:27.748210+00:00",
-    "intake": "秋季入学（官网未在该页面写明入学年份）",
+    "verified_at": "2026-12-14",
+    "intake": "秋季入学，不能春季入学。已关闭的一轮未在该段写明入学年份；下一轮对应 2028 年秋季入学。",
     "source_kind": "official_checked",
     "key_dates": [
       {
-        "label": "提前申请",
+        "label": "提前申请费截止",
         "date": "2026-11-18",
-        "note": "美国东部标准时间 EST 15:00。"
+        "note": "此日之后每项目申请费为 US$100。页面未写具体钟点。"
       },
       {
         "label": "最终申请",
@@ -7124,5 +7124,106 @@
     "intake": "2027 年研究期；入学时间按导师及学院确认",
     "source_kind": "official_checked",
     "requirements_url": "https://www.sydney.edu.au/courses/courses/pr/doctor-of-philosophy-engineering.html"
+  },
+  {
+    "id": "cambridge-mphil-acs-2027",
+    "school": "University of Cambridge",
+    "name": "MPhil in Advanced Computer Science",
+    "region": "海外",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "面向已有计算机或同等专业第一学位、并熟悉基本概念与实践的申请者，用来准备博士阶段研究；不是转换课程。要求计算机科学一级荣誉学位或同等学历；工程、科学或数学的同等学历需能证明有充分相关准备。该项目学术要求高于剑桥大学最低线。另要求 A-Level 程度数学或同等水平，以及编程经验。课程代码 CSM3。",
+    "cost": "学费金额本页未列出，待核实。页面写明有申请费，金额待核实。",
+    "is_demo": false,
+    "deadline": "2027-02-25",
+    "deadline_note": "2027年10月入学的申请在此日关闭，页面未写关闭钟点。大学及 Cambridge Trust 资助须在 2026年12月8日格林尼治时间 23:59 前提交。",
+    "deadline_url": "https://www.cst.cam.ac.uk/admissions/acs/",
+    "cost_url": null,
+    "verified_at": "2026-12-14",
+    "intake": "2027年10月入学。九个月课程，约 10 月初开始，6 月 30 日结束。2028年10月入学的申请于 2027年9月8日开放、2028年2月25日关闭。",
+    "source_kind": "official_checked",
+    "requirements_url": "https://www.cst.cam.ac.uk/admissions/acs/",
+    "key_dates": [
+      {
+        "label": "2027年10月入学申请开放",
+        "date": "2026-09-09",
+        "note": "名额有限。"
+      },
+      {
+        "label": "美国 Gates Cambridge 考虑批次",
+        "date": "2026-10-15",
+        "note": "申请 Gates Cambridge Trust（美国）奖学金的美国申请者。"
+      },
+      {
+        "label": "大学及 Cambridge Trust 资助",
+        "date": "2026-12-08",
+        "note": "格林尼治时间 23:59。"
+      },
+      {
+        "label": "2027年10月入学申请关闭",
+        "date": "2027-02-25",
+        "note": "页面未写关闭钟点。"
+      },
+      {
+        "label": "2028年10月入学申请开放",
+        "date": "2027-09-08",
+        "note": "名额有限。"
+      },
+      {
+        "label": "2028年10月入学申请关闭",
+        "date": "2028-02-25",
+        "note": "页面未写关闭钟点。"
+      }
+    ]
+  },
+  {
+    "id": "cambridge-phd-cs",
+    "school": "University of Cambridge",
+    "name": "PhD in Computer Science",
+    "region": "海外",
+    "direction": "计算机科学",
+    "degree": "博士",
+    "requirements": "计算机系的主要研究学位。课题由学生与系里商定，由一名教职员指导。通常先录取为计算机科学研究生学习证书（CPGS）的试用阶段。申请前应与潜在导师讨论课题，并在研究摘要中说明对方同意审阅申请。完整申请包含推荐信、成绩单、学位证明和研究计划。",
+    "cost": "费用金额本页未列出，待核实。页面指向另一份费用页，本次未打开该页。",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_note": "没有单一截止日期。2027年1月入学申请正在开放；若参加该批次资助评审，完整申请须在 2026年10月4日格林尼治时间 23:59 前提交。表格写 2026年9月开放 2027–28 学年申请，没有具体日期。",
+    "deadline_url": "https://www.cst.cam.ac.uk/admissions/phd/",
+    "cost_url": null,
+    "verified_at": "2026-12-14",
+    "intake": "全日制三至四年，或非全日制五至七年。表格把 2027年10月1日标为入学，不是申请截止。",
+    "source_kind": "official_checked",
+    "requirements_url": "https://www.cst.cam.ac.uk/admissions/phd/",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "key_dates": [
+      {
+        "label": "2027年1月入学资助评审",
+        "date": "2026-10-04",
+        "note": "完整申请须在格林尼治时间 23:59 前提交。"
+      },
+      {
+        "label": "Gates Cambridge（美国境内美国公民）",
+        "date": "2026-10-14",
+        "note": "申请时居住在美国的美国公民。"
+      },
+      {
+        "label": "Gates Cambridge 及其他 Cambridge Trusts",
+        "date": "2026-12-08",
+        "note": "其他国家地区，以及当时在美国以外学习或工作的美国申请者。同日也是 Home fees 学生申请系内奖项的截止。"
+      },
+      {
+        "label": "海外政府全额奖学金最终截止",
+        "date": "2027-05-13",
+        "note": "已获得海外政府全额奖学金的申请者。"
+      },
+      {
+        "label": "表格所列入学",
+        "date": "2027-10-01",
+        "note": "这是入学日期，不是申请截止。"
+      }
+    ]
   }
 ]

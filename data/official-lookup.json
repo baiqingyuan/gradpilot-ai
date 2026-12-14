@@ -1,0 +1,258 @@
+[
+  {
+    "id": "oxford-acs",
+    "school": "University of Oxford（牛津大学）",
+    "program": "MSc in Advanced Computer Science",
+    "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science",
+    "terms": "oxford 牛津 大学 advanced computer science 高级计算机 科学 计算机 硕士",
+    "verifiedAt": "2026-11-06"
+  },
+  {
+    "id": "cmu-mscs",
+    "school": "Carnegie Mellon University（卡内基梅隆大学）",
+    "program": "Master of Science in Computer Science",
+    "url": "https://csd.cs.cmu.edu/academics/masters/admissions",
+    "terms": "carnegie mellon cmu 卡内基 梅隆 大学 computer science 计算机 科学 硕士 mscs",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "nus-mcomp",
+    "school": "National University of Singapore（新加坡国立大学）",
+    "program": "Master of Computing (General Track)",
+    "url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/",
+    "terms": "national university of singapore nus 新加坡 国立 大学 computing 计算机 计算 硕士 mcomp",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "cambridge-mphil-acs",
+    "school": "University of Cambridge（剑桥大学）",
+    "program": "MPhil in Advanced Computer Science",
+    "url": "https://www.cst.cam.ac.uk/admissions/acs/",
+    "terms": "cambridge 剑桥 大学 mphil advanced computer science acs 高级计算机 科学 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "cambridge-phd-cs",
+    "school": "University of Cambridge（剑桥大学）",
+    "program": "PhD in Computer Science",
+    "url": "https://www.cst.cam.ac.uk/admissions/phd/",
+    "terms": "cambridge 剑桥 大学 phd computer science 计算机 科学 博士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "sydney-mcs",
+    "school": "University of Sydney（悉尼大学）",
+    "program": "Master of Computer Science",
+    "url": "https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/computer-science/computer-science/course-resolutions.html",
+    "terms": "sydney 悉尼 大学 master of computer science 计算机 科学 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "unsw-mit",
+    "school": "University of New South Wales（新南威尔士大学）",
+    "program": "Master of Information Technology",
+    "url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International",
+    "terms": "unsw new south wales 新南威尔士 大学 information technology 信息技术 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "ucl-ml",
+    "school": "University College London（伦敦大学学院）",
+    "program": "Machine Learning MSc",
+    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/machine-learning-msc",
+    "terms": "ucl university college london 伦敦大学学院 机器学习 machine learning msc 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "toronto-mscac",
+    "school": "University of Toronto（多伦多大学）",
+    "program": "MScAC",
+    "url": "https://mscac.utoronto.ca/apply/",
+    "terms": "toronto 多伦多 大学 mscac applied computing 应用计算 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "manchester-acs",
+    "school": "University of Manchester（曼彻斯特大学）",
+    "program": "MSc Advanced Computer Science",
+    "url": "https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/",
+    "terms": "manchester 曼彻斯特 曼大 大学 advanced computer science 高级计算机 科学 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "bristol-hcai",
+    "school": "University of Bristol（布里斯托大学）",
+    "program": "MSc Human-Centred Artificial Intelligence (Conversion)",
+    "url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-human-centred-artificial-intelligence-conversion/",
+    "terms": "bristol 布里斯托 大学 human-centred artificial intelligence 人工智能 硕士 conversion",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "imperial-aiml",
+    "school": "Imperial College London（帝国理工学院）",
+    "program": "Computing (Artificial Intelligence and Machine Learning) MSc",
+    "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing-artificial-intelligence-msc/",
+    "terms": "imperial 帝国理工 学院 computing artificial intelligence machine learning 人工智能 机器学习 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "edinburgh-ai",
+    "school": "University of Edinburgh（爱丁堡大学）",
+    "program": "Artificial Intelligence MSc",
+    "url": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+    "terms": "edinburgh 爱丁堡 大学 artificial intelligence 人工智能 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "cornell-masters-cs",
+    "school": "Cornell University（康奈尔大学）",
+    "program": "Master's in Computer Science",
+    "url": "https://www.cs.cornell.edu/masters-engineering-computer-science",
+    "terms": "cornell 康奈尔 大学 master computer science 计算机 科学 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "hkust-msc-ai",
+    "school": "Hong Kong University of Science and Technology（香港科技大学）",
+    "program": "Master of Science Program in Artificial Intelligence",
+    "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ai",
+    "terms": "hkust 香港科技大学 港科大 artificial intelligence 人工智能 理学硕士 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "ntu-msai",
+    "school": "Nanyang Technological University（南洋理工大学）",
+    "program": "Master of Science in Artificial Intelligence (MSAI)",
+    "url": "https://www.ntu.edu.sg/spms/admissions/grad/detail/master-of-science-in-artificial-intelligence",
+    "terms": "ntu 南洋理工 大学 artificial intelligence msai 人工智能 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "hku-msc-cs",
+    "school": "University of Hong Kong（香港大学）",
+    "program": "MSc in Computer Science",
+    "url": "https://master.cds.hku.hk/msccs/about/msc-in-computer-science-application-procedure-2027-28/",
+    "terms": "hku 香港大学 港大 computer science 计算机 科学 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "cuhk-msc-cs",
+    "school": "Chinese University of Hong Kong（香港中文大学）",
+    "program": "MSc in Computer Science",
+    "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-computer-science",
+    "terms": "cuhk 香港中文大学 中大 computer science 计算机 科学 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "cityuhk-msc-cs",
+    "school": "City University of Hong Kong（香港城市大学）",
+    "program": "Master of Science in Computer Science",
+    "url": "https://www.cs.cityu.edu.hk/academic-programmes/msc-computer-science/admissions",
+    "terms": "cityu 香港城市大学 城大 computer science 计算机 科学 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "polyu-msc-it",
+    "school": "Hong Kong Polytechnic University（香港理工大学）",
+    "program": "Master of Science in Information Technology",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/61030-fit-pit",
+    "terms": "polyu 香港理工大学 理大 information technology 资讯科技 信息技术 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "hkbu-msc-daai",
+    "school": "Hong Kong Baptist University（香港浸会大学）",
+    "program": "Master of Science (MSc) in Data Analytics and Artificial Intelligence",
+    "url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-data-analytics-and-artificial-intelligence",
+    "terms": "hkbu 香港浸会大学 浸会 data analytics artificial intelligence 数据分析 人工智能 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "lingnan-dais",
+    "school": "Lingnan University（岭南大学）",
+    "program": "Doctor of Artificial Intelligence Studies (DAIS)",
+    "url": "https://www.ln.edu.hk/sds/dai/dais/application-admission/admission-requirements",
+    "terms": "lingnan 岭南大学 artificial intelligence dais 人工智能 博士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "um-msc-cs",
+    "school": "University of Macau（澳门大学）",
+    "program": "Master of Science in Computer Science",
+    "url": "https://fic.um.edu.mo/programmes/msc_computer_science/",
+    "terms": "macau 澳门大学 澳大 computer science 计算机 科学 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "must-msc-it",
+    "school": "Macau University of Science and Technology（澳门科技大学）",
+    "program": "理学硕士（资讯科技）",
+    "url": "https://fie.must.edu.mo/id-1439/program/view/id-210.html?locale=zh_CN",
+    "terms": "must 澳门科技大学 澳科大 资讯科技 信息技术 理学硕士 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "cityum-msc-ds",
+    "school": "City University of Macau（澳门城市大学）",
+    "program": "数据科学硕士",
+    "url": "https://fds.cityu.edu.mo/MastersProgramme",
+    "terms": "澳门城市大学 澳城大 数据科学 數據科學 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "sutd-mtd-ai",
+    "school": "Singapore University of Technology and Design（新加坡科技设计大学）",
+    "program": "Master of Science in Technology and Design (Artificial Intelligence)",
+    "url": "https://www.sutd.edu.sg/programme-listing/mtd-artificial-intelligence/application/",
+    "terms": "sutd 新加坡科技设计大学 artificial intelligence 人工智能 技术与设计 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "dlut-recommend-2027",
+    "school": "大连理工大学",
+    "program": "计算机科学与技术学院2027年接收推荐免试攻读硕士（博士）学位研究生章程",
+    "url": "https://cs.dlut.edu.cn/info/1256/6480.htm",
+    "terms": "大连理工大学 大工 推免 硕士 博士 章程",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "hainanu-recommend-2027",
+    "school": "海南大学",
+    "program": "欢迎推荐免试研究生报考2027年海南大学网络安全与密码学部硕士研究生",
+    "url": "https://scs.hainanu.edu.cn/info/1017/8392.htm",
+    "terms": "海南大学 海大 推免 网络安全 密码 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "sdu-recommend-2027",
+    "school": "山东大学",
+    "program": "山东大学计算机科学与技术学院2027年接收推荐免试硕士研究生和本科直博生预报名通知",
+    "url": "https://www.cs.sdu.edu.cn/info/1068/6891.htm",
+    "terms": "山东大学 山大 推免 硕士 直博 预报名",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "ustb-recommend-2027",
+    "school": "北京科技大学",
+    "program": "计算机与通信工程学院2027年接收推荐免试硕士研究生（含直博生）预报名的通知",
+    "url": "https://scce.ustb.edu.cn/info/1111/3831.htm",
+    "terms": "北京科技大学 北科大 推免 硕士 直博 预报名",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "swu-recommend-2027",
+    "school": "西南大学",
+    "program": "计算机与信息科学学院 软件学院2027年接收推荐免试硕士研究生复试录取工作细则",
+    "url": "https://cis.swu.edu.cn/info/1145/5999.htm",
+    "terms": "西南大学 西大 推免 硕士 复试",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "tju-recommend-2027",
+    "school": "天津大学",
+    "program": "天津大学计算机科学与技术学院2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生和直接攻读博士学位研究生招生录取工作办法",
+    "url": "https://cs.tju.edu.cn/info/1171/6261.htm",
+    "terms": "天津大学 天大 推免 硕士 直博",
+    "verifiedAt": "2026-12-14"
+  }
+]

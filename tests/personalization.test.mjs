@@ -49,12 +49,15 @@ test('faculty directory sources are distinct official HTTPS links with explicit 
  }
  const cambridge=directoriesFor('University of Cambridge');
  assert.equal(cambridge.length,1);
- assert.equal(cambridge[0].gap,'no-programme');
- assert.equal(directoryStatusLabel(cambridge[0]),'有教师目录，尚无招生项目');
+ assert.equal(cambridge[0].gap,undefined);
+ assert.equal(directoryStatusLabel(cambridge[0]),'');
+ assert.match(cambridge[0].scope,/MPhil in Advanced Computer Science/);
  const ustc=facultyDirectories.find(d=>d.url.includes('listm1.htm'));
  assert.ok(ustc);
  assert.match(ustc.scope,/list\.psp/);
- assert.match(ustc.scope,/待核实/);
+ assert.match(ustc.scope,/2026-12-14/);
+ assert.doesNotMatch(ustc.scope,/待核实/);
+ assert.equal(ustc.checked,'2026-12-14');
  assert.equal(ustc.listing,undefined);
 });
 

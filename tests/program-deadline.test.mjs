@@ -63,5 +63,6 @@ test('program-level study modes are used without inventing direction rows',()=>{
  assert.equal(exports.matchesProgramFilters(p,'机器学习','非全日制'),false);
  assert.equal(exports.matchesProgramFilters(p,'全部','未标注'),false);
  assert.equal(exports.programCountry({school:'University College London'}),'英国');
+ assert.equal(exports.programCountry({school:'University of Cambridge'}),'英国');
  assert.equal(exports.programCountry({school:'University of Toronto'}),'加拿大');
 });

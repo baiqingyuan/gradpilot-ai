@@ -4,17 +4,22 @@ import {readFile} from 'node:fs/promises';
 import vm from 'node:vm';
 import ts from 'typescript';
 const source=await readFile(new URL('../app/api/official-lookup/route.ts',import.meta.url),'utf8');
+const links=JSON.parse(await readFile(new URL('../data/official-lookup.json',import.meta.url),'utf8'));
 const js=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
-function setup(){const exports={};const context={exports,require:(name)=>{assert.equal(name,'next/server');return {NextResponse:{json:(data,opts={})=>({data,...opts})}}},URL};vm.runInNewContext(js,context);return exports.GET}
+function setup(){const exports={};const context={exports,require:(name)=>{if(name==='@/data/official-lookup.json')return {default:links};assert.equal(name,'next/server');return {NextResponse:{json:(data,opts={})=>({data,...opts})}}},URL};vm.runInNewContext(js,context);return exports.GET}
 test('finds verified sources without fetching external content',async()=>{
  const get=setup();const result=await get(new Request('https://example.com/api?q='+encodeURIComponent('牛津')));
  assert.equal(result.data.results[0].id,'oxford-acs');assert.equal(result.data.results[0].verifiedAt,'2026-11-06');assert.match(result.headers['Cache-Control'],/s-maxage/);
- const cmu=await get(new Request('https://example.com/api?q=cmu'));assert.equal(cmu.data.results[0].id,'cmu-mscs');
+ const cmu=await get(new Request('https://example.com/api?q=cmu'));assert.equal(cmu.data.results[0].id,'cmu-mscs');assert.equal(cmu.data.results[0].verifiedAt,'2026-12-14');
  const unsupported=await get(new Request('https://example.com/api?q='+encodeURIComponent('牛津法律')));assert.equal(unsupported.data.status,'unsupported');
  for(const [q,id] of [['牛津大学','oxford-acs'],['卡内基梅隆大学','cmu-mscs'],['新加坡国立大学','nus-mcomp'],['University of Oxford','oxford-acs']]){
   const named=await get(new Request('https://example.com/api?q='+encodeURIComponent(q)));
   assert.equal(named.data.results.length,1,q);assert.equal(named.data.results[0].id,id);
  }
+ const cambridge=await get(new Request('https://example.com/api?q='+encodeURIComponent('剑桥')));
+ assert.deepEqual(cambridge.data.results.map(r=>r.id),['cambridge-mphil-acs','cambridge-phd-cs']);
+ assert.ok(cambridge.data.results.every(r=>r.verifiedAt==='2026-12-14'&&r.url.startsWith('https://www.cst.cam.ac.uk/')));
+ assert.ok(links.every(s=>s.id&&s.school&&s.program&&s.url.startsWith('https://')&&/^\d{4}-\d{2}-\d{2}$/.test(s.verifiedAt)));
 });
 test('rejects empty or excessive queries',async()=>{
  const get=setup();for(const q of ['a','x'.repeat(101)])assert.equal((await get(new Request('https://example.com/api?q='+q))).status,400);

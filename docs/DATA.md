@@ -53,7 +53,7 @@
 | 上海交通大学 | `data/sjtu-masters-2027-recommend.json` | `scripts/parse_sjtu_recommend.py` | 2027 年校本部推免目录，不代表统考资格 |
 | 哈尔滨工业大学 | `data/hit-masters-2027-exam.json` | `scripts/parse_hit_admissions.py` | 2027 年统考目录，不代表推免资格 |
 
-其余已核验项目在 `data/verified-programs.json`，由人工维护。首页官网查询不读取这个文件。
+其余已核验项目在 `data/verified-programs.json`，由人工维护。首页官网查询不读取这个文件，它用单独的 `data/official-lookup.json`。
 
 院校总目录由这几个脚本生成，再由 `scripts/assemble-catalog.mjs` 打进 `public/data/`：
 
@@ -107,7 +107,7 @@
 | 南京大学 | `data/nju-cs-professors.json`、`data/nju-cs-associate-list.json` | `service/nju_faculty.py` | `nju-faculty-refresh.yml`、`nju-associate-refresh.yml` | 师资队伍总入口没有单独快照，见下表 |
 | 中国科学技术大学 | `data/ustc-cs-professors.json`、`data/ustc-cs-associate-professors.json` | `service/ustc_faculty.py` | `ustc-faculty-refresh.yml`、`ustc-associate-refresh.yml` | 教授地址见下一节 |
 | 牛津大学 | `data/oxford-cs-faculty.json` | `service/oxford_faculty.py` | `oxford-faculty-refresh.yml` | 2026-11-07。另有高级计算机科学硕士的人工项目 |
-| 剑桥大学 | `data/cambridge-cs-faculty.json` | `service/cambridge_faculty.py` | `cambridge-faculty-refresh.yml` | 有教师目录，尚无招生项目 |
+| 剑桥大学 | `data/cambridge-cs-faculty.json` | `service/cambridge_faculty.py` | `cambridge-faculty-refresh.yml` | 有教师目录。2026-12-14 另核对了 MPhil 与 PhD 招生页 |
 | 北京大学 | 随站没有快照 | `service/mentor_catalog.py` | `mentor-refresh.yml` | 只有数据库里通过校验的更新才会出现名单。`lib/people.ts` 另有少量人工记录 |
 
 ## 只有目录入口 / 待核实
@@ -116,11 +116,11 @@
 
 | 学校 | 入口 | 上次检查 | 原因 | 项目那边有什么 |
 | --- | --- | --- | --- | --- |
-| 北京邮电大学 | `https://scs.bupt.edu.cn/` | 2026-11-15 | 采集环境返回 HTTP 412 | 没有已收录项目 |
-| 重庆大学 | `https://cs.cqu.edu.cn/szdw/bdsd.htm` | 2026-11-15 | 采集环境返回 HTTP 412 | 没有已收录项目 |
-| 中山大学 | `https://cse.sysu.edu.cn/faculty` | 2026-11-15 | 访问规则检查返回 HTTP 403 | 已有计算机学院推免项目，师资名单未接入 |
-| 电子科技大学 | `https://www.scse.uestc.edu.cn/` | 2026-11-15 | 采集环境返回验证页 | 研招目录和通知栏目另有入口，教师名单未接入 |
-| 西安电子科技大学 | `https://cs.xidian.edu.cn/szdw/dsjs.htm` | 2026-11-13 | 采集环境无法验证访问规则 | 没有已收录项目 |
+| 北京邮电大学 | `https://scs.bupt.edu.cn/` | 2026-12-14 | 再次访问仍返回 HTTP 412 | 没有已收录项目 |
+| 重庆大学 | `https://cs.cqu.edu.cn/szdw/bdsd.htm` | 2026-12-14 | 再次访问仍返回 HTTP 412 | 没有已收录项目 |
+| 中山大学 | `https://cse.sysu.edu.cn/faculty` | 2026-12-14 | 访问规则文件返回 HTTP 403，未继续请求师资页 | 已有计算机学院推免项目，师资名单未接入 |
+| 电子科技大学 | `https://www.scse.uestc.edu.cn/` | 2026-12-14 | 返回 HTTP 202，正文是脚本验证页，未绕过 | 研招目录和通知栏目另有入口，教师名单未接入 |
+| 西安电子科技大学 | `https://cs.xidian.edu.cn/szdw/dsjs.htm` | 2026-12-14 | 读取访问规则时连接被关闭，未继续请求师资页 | 没有已收录项目 |
 | 卡内基梅隆大学 | `https://csd.cs.cmu.edu/people/research-tenure-faculty` | 2026-11-13 | 采集环境无法核对访问规则 | 计算机科学硕士仍是人工核验项目；教师名单未接入 |
 | 香港浸会大学 | `https://scholars.hkbu.edu.hk/en/organisations/department-of-computer-science/persons/` | 2026-11-19 | 自动请求没有得到有效目录 | 已有项目。站内部分个人资料是人工核验，不是完整名单 |
 | 清华大学 | `https://www.cs.tsinghua.edu.cn/szzk/jzgml.htm` | 2026-11-07 | 页面标注 2020 年更新，未接入自动名单 | 推免栏目在信息雷达里，教师名单未采集 |
@@ -132,29 +132,39 @@
 
 ## 中国科大教授目录的两个地址
 
-前台目录入口写的是 `https://cs.ustc.edu.cn/js_23235/listm1.htm`。
+2026-12-14 打开了官网，并先看了 robots.txt。两个地址是同一「教授」栏目（栏目号 23235），标题都是「教授」，32 个人员标识和顺序一致：
 
-采集脚本 `service/ustc_faculty.py`、覆盖清单和快照 `data/ustc-cs-professors.json` 用的是 `https://cs.ustc.edu.cn/js_23235/list.psp`。快照采集时间是 2026-11-07，共 32 条。
+| 地址 | 页面 | 分页 |
+| --- | --- | --- |
+| `https://cs.ustc.edu.cn/js_23235/listm1.htm` | 前台用的手机版 | 每页 14 人，共 3 页：`listm1.htm`、`listm2.htm`、`listm3.htm` |
+| `https://cs.ustc.edu.cn/js_23235/list.psp` | 采集脚本和快照用的桌面版。`list.htm` 的第一页与它相同 | 加上 `list2.htm` 共 2 页、32 人 |
 
-这两个地址还没有在线核对。页面上标为待核实。在有人打开官网确认它们是否为同一目录之前，不改采集地址，也不把 `listm1.htm` 写成已经核对过的名单来源。副教授目录 `https://cs.ustc.edu.cn/fjs_23239/list.htm` 与脚本、快照一致。
+采集地址仍用 `list.psp`，不改成 `listm1.htm`。现场名单与 `data/ustc-cs-professors.json`（2026-11-07）一致，所以没有重写快照，也没有改采集时间。覆盖清单的日期仍是快照日期 2026-11-07。前台「入口检查」改为 2026-12-14，只表示这次核对了两个地址。
 
-## 有教师目录、尚无招生项目
+副教授目录 `https://cs.ustc.edu.cn/fjs_23239/list.htm` 这次没有重新打开。
 
-剑桥大学计算机系教师目录已接入：`data/cambridge-cs-faculty.json`，61 条，采集于 2026-11-10，含官网标注的荣休人员。脚本是 `service/cambridge_faculty.py`，工作流是 `cambridge-faculty-refresh.yml`。
+## 剑桥大学招生项目
 
-`data/verified-programs.json` 和院校官网入口里都没有剑桥的招生项目。导师页把这条目录标成「有教师目录，尚无招生项目」。首页官网查询也搜不到剑桥项目。不要补一条未经官网核对的课程。
+教师目录仍是 `data/cambridge-cs-faculty.json`，61 条，采集于 2026-11-10，含官网标注的荣休人员。这次没有重写这份快照。
 
-## 官网查询只有三条人工入口
+2026-12-14 从计算机系首页 `https://www.cst.cam.ac.uk/` 进入招生栏目，并打开了下面两页。课程名称和学位按页面标题和正文记录。这两页没有写出学费金额，标为待核实。
 
-`app/api/official-lookup/route.ts` 只包含三条链接，核验日期都写的是 2026-11-06：
-
-| 编号 | 学校 | 项目 | 链接 |
+| 项目 | 学位 | 链接 | 核验 |
 | --- | --- | --- | --- |
-| `oxford-acs` | 牛津大学 | MSc in Advanced Computer Science | `https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science` |
-| `cmu-mscs` | 卡内基梅隆大学 | Master of Science in Computer Science | `https://csd.cs.cmu.edu/academics/masters/admissions` |
-| `nus-mcomp` | 新加坡国立大学 | Master of Computing (General Track) | `https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/` |
+| MPhil in Advanced Computer Science | 硕士 | `https://www.cst.cam.ac.uk/admissions/acs/` | 2026-12-14 |
+| PhD in Computer Science | 博士 | `https://www.cst.cam.ac.uk/admissions/phd/` | 2026-12-14 |
 
-点击查询不会访问这些官网。其他学校的已核验项目在「项目探索」里，不在这个搜索框里。要把一条新链接放进这个框，需要单独人工打开官网，并写下核验日期；不能从旧快照推断。
+导师页不再标「有教师目录，尚无招生项目」。
+
+## 官网查询
+
+首页查询读取 `data/official-lookup.json`，接口在 `app/api/official-lookup/route.ts`。点击查询不会访问官网。要追加一条，先打开官网，确认课程名称、学位和链接，再在这个 JSON 里加一行，并写下 `verifiedAt`。不能从旧快照推断。
+
+牛津大学那条仍是 2026-11-06：这次 `robots.txt` 返回 HTTP 403，没有打开课程页。卡内基梅隆和新加坡国立的申请页在 2026-12-14 重新打开过。卡内基梅隆页面写明计算机科学硕士申请已于 2026-12-09 美国东部时间 15:00 关闭，并将于 2027 年秋季重新开放，对应 2028 年秋季入学；已关闭的一轮没有写明入学年份。其余新增链接都是 2026-12-14 打开后写入的，完整列表以 JSON 为准。
+
+下面这些页面当时能打开，但没有放进查询：斯坦福大学的研究生申请截止日期页、普渡大学的申请步骤页、伊利诺伊大学厄巴纳香槟分校的申请截止日期页、加利福尼亚大学洛杉矶分校的研究生申请要求页、得克萨斯大学奥斯汀分校的研究生申请页，标题都没有写明单一学位名称。新加坡管理大学的返回页没有可读标题。墨尔本大学、莫纳什大学和中山大学招生页的访问规则文件返回 HTTP 403。香港教育大学的 TLS 握手失败。北京交通大学的证书校验失败。
+
+康奈尔大学放进查询的是页面标题「Master's in Computer Science」，链接是 `https://www.cs.cornell.edu/masters-engineering-computer-science`。多伦多大学放进查询的是页面标题里的 MScAC。
 
 ## 更新与时效
 
@@ -163,7 +173,7 @@
 - 教师快照的来源、格式、时间或数量异常时，前台保留其他有效版本并提示。这些检查不能保证没有遗漏。
 - 「已加载师资来源与时效」反映的是当前选用的数据，并区分网站快照、数据库快照和人工核验目录。它不证明最近的定时任务成功。
 - 自动教师资料超过 8 天、人工教师资料超过 45 天会显示复核提醒。这描述的是资料年龄，不证明官网已经发生变化。
-- 2026 年 11 月的自动快照会触发 8 天提醒。人工核验是否触发 45 天提醒，取决于该条记录自己的核验日期。这次整理没有重新采集这些快照。
+- 2026 年 11 月的自动快照会触发 8 天提醒。人工核验是否触发 45 天提醒，取决于该条记录自己的核验日期。2026-12-14 这次没有重写师资快照。中国科大教授名单与 2026-11-07 的快照一致，所以采集时间保持不变。
 
 悉尼大学的授课型校级申请日历、学院费用区间和研究型 RTP 奖学金轮次分别标注。7 个官网来源按每天 2 个轮查，比较正文变化；师资是人工核验子集。
 
@@ -181,7 +191,7 @@
 1. 找到上表里的脚本、快照和工作流，只改这一所学校。
 2. 重新采集或人工核对后，一起改快照时间、`lib/coverage.ts` 的日期和 `lib/faculty-directories.ts` 的 `checked`。三处日期不要各写各的。
 3. 页面结构变了就停止发布。先让测试在新页面上失败，再改解析。不要用猜测补上缺失字段。
-4. 目录入口和脚本地址不一致时，两处都保留，并标待核实。中国科大教授目录目前就是这样，不要直接改掉 `list.psp`。
+4. 目录入口和脚本地址不一致时，两处都保留，并标待核实，直到打开官网确认。中国科大教授目录已在 2026-12-14 确认是同一栏目的手机版和桌面版，采集地址仍用 `list.psp`。
 5. 不把密钥写进快照、脚本或文档。
 
 当前覆盖仍不完整。新增学校和修复来源时更新本文件的表格，不要把过程记进 README。
