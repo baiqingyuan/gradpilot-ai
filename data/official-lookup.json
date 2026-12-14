@@ -254,5 +254,133 @@
     "url": "https://cs.tju.edu.cn/info/1171/6261.htm",
     "terms": "天津大学 天大 推免 硕士 直博",
     "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "nankai-recommend-notice-2027",
+    "school": "南开大学",
+    "program": "【2027推免】南开大学计算机学院、密码与网络空间安全学院2027年接收优秀应届本科毕业生免试攻读研究生预报名的通知",
+    "url": "https://cc.nankai.edu.cn/2026/0709/c13297a600172/page.htm",
+    "terms": "南开大学 南开 计算机学院 密码 推免 硕士 预报名",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "gzhu-recommend-2027",
+    "school": "广州大学",
+    "program": "广州大学计算机科学与网络工程学院2027年接收推荐免试攻读硕士研究生工作的实施细则",
+    "url": "https://jsj.gzhu.edu.cn/info/1252/6643.htm",
+    "terms": "广州大学 广大 计算机 推免 硕士 实施细则",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "ncepu-recommend-2027",
+    "school": "华北电力大学",
+    "program": "控制与计算机工程学院接收2027年推荐免试研究生办法",
+    "url": "https://cce.ncepu.edu.cn/yjspy/zsxx1/c56b69f16b674eae8dd18c86ffbef384.htm",
+    "terms": "华北电力大学 华电 控制与计算机 推免 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "bnu-masters-catalog-2027",
+    "school": "北京师范大学",
+    "program": "2027年北京师范大学硕士研究生招生专业目录",
+    "url": "https://yz.bnu.edu.cn/content/zyml/2027/ssyx.html",
+    "terms": "北京师范大学 北师大 2027 硕士 招生专业目录",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "nju-masters-catalog-2027",
+    "school": "南京大学",
+    "program": "南京大学2027年硕士研究生招生目录",
+    "url": "https://yzb.nju.edu.cn/e7/17/c47862a845591/page.htm",
+    "terms": "南京大学 南大 2027 硕士 招生目录",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "hit-masters-catalog-2027",
+    "school": "哈尔滨工业大学",
+    "program": "2027年统考硕士研究生招生目录",
+    "url": "https://yzb.hit.edu.cn/2026/0924/c22272a401989/page.htm",
+    "terms": "哈尔滨工业大学 哈工大 2027 统考 硕士 招生目录",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "sjtu-recommend-catalog-2027",
+    "school": "上海交通大学",
+    "program": "上海交通大学2027年硕士推免招生专业目录(校本部)",
+    "url": "https://yzb.sjtu.edu.cn/post/3773",
+    "terms": "上海交通大学 上交 2027 推免 硕士 专业目录 校本部",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "smu-msc-computing",
+    "school": "Singapore Management University（新加坡管理大学）",
+    "program": "Master of Science in Computing",
+    "url": "https://computing.smu.edu.sg/mscomputing",
+    "terms": "singapore management university smu 新加坡管理大学 新管大 master of science in computing 计算 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "uiuc-ms-program",
+    "school": "University of Illinois Urbana-Champaign（伊利诺伊大学厄巴纳香槟分校）",
+    "program": "M.S. Program",
+    "url": "https://siebelschool.illinois.edu/academics/graduate/ms-program",
+    "terms": "university of illinois urbana champaign uiuc siebel 伊利诺伊 厄巴纳 香槟 m.s. program 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "uiuc-mcs-urbana",
+    "school": "University of Illinois Urbana-Champaign（伊利诺伊大学厄巴纳香槟分校）",
+    "program": "Master of Computer Science in Urbana-Champaign",
+    "url": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs/campus-master-computer-science",
+    "terms": "university of illinois urbana champaign uiuc siebel 伊利诺伊 厄巴纳 香槟 master of computer science mcs urbana 计算机 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "mpu-phd-computer-application",
+    "school": "Macao Polytechnic University（澳门理工大学）",
+    "program": "计算机应用技术博士学位课程",
+    "url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+    "terms": "macao polytechnic university mpu 澳门理工大学 澳理工 计算机应用技术 博士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "mpu-phd-ai-drug",
+    "school": "Macao Polytechnic University（澳门理工大学）",
+    "program": "人工智能药物发现博士学位课程",
+    "url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+    "terms": "macao polytechnic university mpu 澳门理工大学 澳理工 人工智能药物发现 博士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "mpu-phd-edtech",
+    "school": "Macao Polytechnic University（澳门理工大学）",
+    "program": "教育技术与创新博士学位课程",
+    "url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+    "terms": "macao polytechnic university mpu 澳门理工大学 澳理工 教育技术 博士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "mpu-phd-ai-care",
+    "school": "Macao Polytechnic University（澳门理工大学）",
+    "program": "人工智能智慧康养博士学位课程",
+    "url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+    "terms": "macao polytechnic university mpu 澳门理工大学 澳理工 人工智能智慧康养 博士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "mpu-msc-big-data-iot",
+    "school": "Macao Polytechnic University（澳门理工大学）",
+    "program": "大数据与物联网硕士学位课程",
+    "url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+    "terms": "macao polytechnic university mpu 澳门理工大学 澳理工 大数据 物联网 硕士",
+    "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "mpu-msc-ambient-intelligence",
+    "school": "Macao Polytechnic University（澳门理工大学）",
+    "program": "环境智能硕士学位课程",
+    "url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
+    "terms": "macao polytechnic university mpu 澳门理工大学 澳理工 环境智能 硕士",
+    "verifiedAt": "2026-12-14"
   }
 ]

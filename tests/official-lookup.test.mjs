@@ -18,6 +18,10 @@ test('finds verified sources without fetching external content',async()=>{
  }
  const cambridge=await get(new Request('https://example.com/api?q='+encodeURIComponent('剑桥')));
  assert.deepEqual(cambridge.data.results.map(r=>r.id),['cambridge-mphil-acs','cambridge-phd-cs']);
+ const nankai=await get(new Request('https://example.com/api?q='+encodeURIComponent('南开')));
+ assert.equal(nankai.data.results.length,1);assert.equal(nankai.data.results[0].id,'nankai-recommend-notice-2027');assert.equal(nankai.data.results[0].verifiedAt,'2026-12-14');
+ const uiuc=await get(new Request('https://example.com/api?q='+encodeURIComponent('伊利诺伊')));
+ assert.deepEqual(uiuc.data.results.map(r=>r.id),['uiuc-ms-program','uiuc-mcs-urbana']);
  assert.ok(cambridge.data.results.every(r=>r.verifiedAt==='2026-12-14'&&r.url.startsWith('https://www.cst.cam.ac.uk/')));
  assert.ok(links.every(s=>s.id&&s.school&&s.program&&s.url.startsWith('https://')&&/^\d{4}-\d{2}-\d{2}$/.test(s.verifiedAt)));
 });
