@@ -154,8 +154,8 @@ test('manual review evidence links to the programme sources and names its field 
   }
  }
  const cmu=programs.find(p=>p.id==='cmu-mscs-fall2027');
- assert.match(cmu.requirements,/2026年11月18日15:00 EST/);assert.match(cmu.requirements,/GRE 为强烈建议/);
- assert.match(cmu.cost,/US\$80.*11月18日之后 US\$100/);assert.match(cmu.cost,/学费待核实/);
+ assert.match(cmu.requirements,/2026年12月9日美国东部时间 15:00/);assert.match(cmu.requirements,/2028 年秋季入学/);assert.match(cmu.requirements,/GRE 为强烈建议/);
+ assert.match(cmu.cost,/US\$80.*11月18日之后 US\$100/);assert.match(cmu.cost,/学费金额待核实/);
 });
 test('new US records distinguish dated intakes and unversioned recurring deadlines',()=>{
  const purdue=programs.find(p=>p.id==='purdue-mscs-fall2027');assert.equal(purdue.deadline,'2026-12-01');assert.match(purdue.intake,/2027年秋季.*West Lafayette/);
@@ -516,4 +516,22 @@ test('Sydney distinguishes university-wide dates, indicative fees and research s
  const faculty=JSON.parse(await readFile('data/sydney-cs-faculty.json','utf8'));
  assert.equal(faculty.entries.length,19);
  assert.ok(faculty.entries.every(person=>new URL(person.profile_url).hostname==='profiles.sydney.edu.au'));
+});
+test('Cambridge programmes use only dates and degree names read from the department pages',()=>{
+ const mphil=programs.find(p=>p.id==='cambridge-mphil-acs-2027');
+ const phd=programs.find(p=>p.id==='cambridge-phd-cs');
+ assert.equal(mphil.school,'University of Cambridge');
+ assert.equal(mphil.degree,'硕士');
+ assert.equal(mphil.deadline,'2027-02-25');
+ assert.equal(mphil.verified_at,'2026-12-14');
+ assert.match(mphil.cost,/待核实/);
+ assert.match(mphil.requirements,/CSM3/);
+ assert.equal(mphil.deadline_url,'https://www.cst.cam.ac.uk/admissions/acs/');
+ assert.deepEqual(mphil.key_dates.map(d=>d.date),['2026-09-09','2026-10-15','2026-12-08','2027-02-25','2027-09-08','2028-02-25']);
+ assert.equal(phd.degree,'博士');
+ assert.equal(phd.deadline,null);
+ assert.deepEqual(phd.study_modes,['全日制','非全日制']);
+ assert.equal(phd.deadline_url,'https://www.cst.cam.ac.uk/admissions/phd/');
+ assert.match(phd.cost,/待核实/);
+ assert.equal(phd.verified_at,'2026-12-14');
 });
