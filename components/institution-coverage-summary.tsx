@@ -4,22 +4,12 @@ import {facultyFreshnessWarning} from '@/lib/faculty-freshness';
 const dateFormat=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'});
 const campusDate=(date:string)=>dateFormat.format(new Date(date));
 
-export function CoverageCardSummary({row,programmesReady,facultyReady}:{
-  row:InstitutionCoverage|undefined;
-  programmesReady:boolean;
-  facultyReady:boolean;
-}){
-  const complete=programmesReady&&facultyReady;
-  const programmes=row?.programmes.length??0;
-  const faculty=row?.facultyRecords??0;
-  const manual=row?.manualResearchers??0;
-  return <div className="mt-4 space-y-1 border-t pt-3">
-    <span className="coverage-kind">
-      {complete?coverageLabels[coverageKind(row)]:'覆盖状态待确认'}
-    </span>
-    <p>{programmesReady?`项目 ${programmes} 个`:'项目状态待确认'} · {facultyReady?`师资名录 ${faculty} 条`:'师资名录状态待确认'}</p>
-    {!!manual&&<p>另有人工整理的师资资料</p>}
-  </div>;
+export function coverageBrief(row:InstitutionCoverage|undefined,programmesReady:boolean,facultyReady:boolean){
+ const complete=programmesReady&&facultyReady;
+ const programmes=row?.programmes.length??0;
+ const faculty=row?.facultyRecords??0;
+ const manual=row?.manualResearchers??0;
+ return `${complete?coverageLabels[coverageKind(row)]:'覆盖状态待确认'} · ${programmesReady?`项目 ${programmes} 个`:'项目待确认'} · ${facultyReady?`师资名录 ${faculty} 条`:'师资待确认'}${manual?' · 另有人工整理':''}`;
 }
 
 export function CoverageDetailSummary({row,programmesReady,facultyReady,facultyLoading}:{
@@ -30,7 +20,7 @@ export function CoverageDetailSummary({row,programmesReady,facultyReady,facultyL
 }){
   const otherProgrammes=row?row.programmes.length-row.verifiedProgrammes-row.catalogueProgrammes:0;
   const olderFaculty=row?.faculty.filter(s=>facultyFreshnessWarning(s.retrievedAt,s.origin!=='reviewed')).length??0;
-  return <section className="card detail-wide">
+  return <section>
     <h2>资料覆盖与时效</h2>
     <dl className="fact-list">
       <div>

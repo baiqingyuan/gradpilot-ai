@@ -23,22 +23,24 @@ export function mergeSupervisors(automatic:Person[]):Person[]{
  return [...automatic,...mentors.filter(m=>!added.has(m.school+'|'+m.name)).map(m=>({...m,major:'',listings:[],automatic:false,kind:'manual' as const}))];
 }
 // Shares one request between the school detail and mentor page within a browser session.
-let pending:Promise<{status:string;people:Person[];warningSchools:string[];coverage:FacultyCoverage[]}>|null=null;
-let cached:{status:string;people:Person[];warningSchools:string[];coverage:FacultyCoverage[]}|null=null;
+type SupervisorLoad={status:string;database:string;people:Person[];warningSchools:string[];coverage:FacultyCoverage[]};
+let pending:Promise<SupervisorLoad>|null=null;
+let cached:SupervisorLoad|null=null;
 let expiresAt=0;
-export function loadSupervisors():Promise<{status:string;people:Person[];warningSchools:string[];coverage:FacultyCoverage[]}>{
+const databaseOf=(value:unknown)=>value==='connected'||value==='unconfigured'||value==='unreachable'?value:'';
+export function loadSupervisors():Promise<SupervisorLoad>{
  if(cached&&Date.now()<expiresAt)return Promise.resolve(cached);
- if(!pending)pending=fetch('/api/supervisors').then(async r=>{if(!r.ok)throw Error();const data=await r.json();if(!Array.isArray(data.records))throw Error();const warningSchools=Array.isArray(data.warningSchools)?data.warningSchools.filter((x:unknown):x is string=>typeof x==='string'&&x.length<=100).slice(0,30):[];const result={status:data.status,people:groupSupervisors(data.records),warningSchools,coverage:Array.isArray(data.coverage)?data.coverage as FacultyCoverage[]:[]};cached=result;expiresAt=Date.now()+300000;return result}).finally(()=>{pending=null});
+ if(!pending)pending=fetch('/api/supervisors').then(async r=>{if(!r.ok)throw Error();const data=await r.json();if(!Array.isArray(data.records))throw Error();const warningSchools=Array.isArray(data.warningSchools)?data.warningSchools.filter((x:unknown):x is string=>typeof x==='string'&&x.length<=100).slice(0,30):[];const result={status:data.status,database:databaseOf(data.database),people:groupSupervisors(data.records),warningSchools,coverage:Array.isArray(data.coverage)?data.coverage as FacultyCoverage[]:[]};cached=result;expiresAt=Date.now()+300000;return result}).finally(()=>{pending=null});
  return pending;
 }
 
-type CoverageResult={status:'connected'|'partial';coverage:FacultyCoverage[]};
+type CoverageResult={status:'connected'|'partial';database:string;coverage:FacultyCoverage[]};
 let pendingCoverage:Promise<CoverageResult>|null=null;
 
 /** The institution list loads directory totals without downloading individual records. */
 export function loadSupervisorCoverage():Promise<CoverageResult>{
  if(cached&&Date.now()<expiresAt&&(cached.status==='connected'||cached.status==='partial')){
-  return Promise.resolve({status:cached.status,coverage:cached.coverage});
+  return Promise.resolve({status:cached.status as 'connected'|'partial',database:cached.database,coverage:cached.coverage});
  }
  if(!pendingCoverage){
   pendingCoverage=fetch('/api/supervisors?view=coverage').then(async response=>{
@@ -48,7 +50,7 @@ export function loadSupervisorCoverage():Promise<CoverageResult>{
    if((status!=='connected'&&status!=='partial')||!Array.isArray(data.coverage)){
     throw Error('invalid faculty directory coverage');
    }
-   return {status,coverage:data.coverage};
+   return {status,database:databaseOf(data.database),coverage:data.coverage};
   }).finally(()=>{pendingCoverage=null});
  }
  return pendingCoverage;
