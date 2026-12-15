@@ -136,10 +136,11 @@ function toRecords(snapshots:Snapshot[]){return snapshots.flatMap(snapshot=>{
  const spec=specs[snapshot.source_key];if(!spec||!Array.isArray(snapshot.entries))return [];
  return snapshot.entries.map(x=>({name:x.name,...spec,direction:x.direction,source_group:x.source_group||'',listed_role:x.role,profile_url:x.profile_url,source_url:snapshot.source_url,retrieved_at:snapshot.retrieved_at}));
 })}
-function supervisorResponse(status:'connected'|'partial',snapshots:Snapshot[],rejected:string[],coverageOnly:boolean){
+function supervisorResponse(status:'connected'|'partial',database:'connected'|'unconfigured'|'unreachable',snapshots:Snapshot[],rejected:string[],coverageOnly:boolean){
  const published=[...reviewedSeeds,...snapshots];
  const data={
   status,
+  database,
   coverage:facultyCoverage(published,seeds,specs,rejected),
   warningSchools:[...new Set(rejected.map(key=>specs[key]?.school).filter(Boolean))],
  };
@@ -149,7 +150,7 @@ function supervisorResponse(status:'connected'|'partial',snapshots:Snapshot[],re
 export async function GET(request:Request){
  const coverageOnly=new URL(request.url).searchParams.get('view')==='coverage';
  const c=config();
- if(!c)return supervisorResponse('partial',seeds,[],coverageOnly);
+ if(!c)return supervisorResponse('partial','unconfigured',seeds,[],coverageOnly);
  try{
   const sourceKeys=Object.keys(expectedSources);
   const r=await fetch(`${c.url}/rest/v1/official_supervisor_snapshots?select=source_key,source_url,entries,retrieved_at&source_key=in.(${sourceKeys.join(',')})&limit=${sourceKeys.length}`,{headers:{apikey:c.key},next:{revalidate:3600},signal:AbortSignal.timeout(8000)});
@@ -157,6 +158,6 @@ export async function GET(request:Request){
   const snapshots=await r.json();
   if(!Array.isArray(snapshots))throw Error();
   const selected=inspectSnapshotSelection(seeds,snapshots,expectedSources);
-  return supervisorResponse('connected',selected.snapshots,selected.rejectedKeys,coverageOnly);
- }catch{return supervisorResponse('partial',seeds,[],coverageOnly)}
+  return supervisorResponse('connected','connected',selected.snapshots,selected.rejectedKeys,coverageOnly);
+ }catch{return supervisorResponse('partial','unreachable',seeds,[],coverageOnly)}
 }
