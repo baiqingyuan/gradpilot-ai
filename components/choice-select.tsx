@@ -1,13 +1,13 @@
 'use client';
 import {useEffect,useId,useRef,useState} from 'react';
-import {ChevronDown} from 'lucide-react';
 
 type Option={value:string;label:string};
 export default function ChoiceSelect({label,value,options,onChange,disabled=false}:{label:string;value:string;options:Option[];onChange:(value:string)=>void;disabled?:boolean}){
- const [open,Open]=useState(false),[active,Active]=useState(0);const root=useRef<HTMLDivElement>(null),trigger=useRef<HTMLButtonElement>(null);const id=useId();
+ const [open,Open]=useState(false),[active,Active]=useState(0),[placement,Place]=useState<'bottom'|'top'>('bottom');const root=useRef<HTMLDivElement>(null),trigger=useRef<HTMLButtonElement>(null);const id=useId();
  const selected=options.find(o=>o.value===value);
  useEffect(()=>{if(!open)return;const outside=(event:PointerEvent)=>{if(root.current&&!root.current.contains(event.target as Node))Open(false)};document.addEventListener('pointerdown',outside);return()=>document.removeEventListener('pointerdown',outside)},[open]);
  useEffect(()=>{if(disabled)Open(false)},[disabled]);
+ useEffect(()=>{if(!open||!trigger.current)return;const rect=trigger.current.getBoundingClientRect();const spaceBelow=window.innerHeight-rect.bottom;Place(spaceBelow<220&&rect.top>spaceBelow?'top':'bottom')},[open]);
  function show(){Active(Math.max(0,options.findIndex(o=>o.value===value)));Open(true)}
  function choose(index:number){const option=options[index];if(!option)return;onChange(option.value);Open(false);trigger.current?.focus()}
  function key(e:React.KeyboardEvent){
@@ -19,5 +19,5 @@ export default function ChoiceSelect({label,value,options,onChange,disabled=fals
    e.preventDefault();const next=e.key==='Home'?0:e.key==='End'?options.length-1:Math.max(0,Math.min(options.length-1,active+(e.key==='ArrowDown'?1:-1)));Active(next);document.getElementById(`${id}-option-${next}`)?.scrollIntoView({block:'nearest'});
   }else if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(active)}
  }
- return <div ref={root} className="choice-select" onKeyDown={key}><button ref={trigger} type="button" className="choice-trigger" aria-label={`${label}：${selected?.label||value}`} aria-haspopup="listbox" aria-expanded={open} aria-controls={open?`${id}-list`:undefined} aria-activedescendant={open?`${id}-option-${active}`:undefined} disabled={disabled} onClick={()=>open?Open(false):show()}><span>{selected?.label||value}</span><ChevronDown size={16} aria-hidden="true"/></button>{open&&<div className="choice-menu" id={`${id}-list`} role="listbox" aria-label={label}>{options.map((option,index)=><button type="button" role="option" id={`${id}-option-${index}`} aria-selected={option.value===value} className={index===active?'choice-option active':'choice-option'} key={option.value} onPointerMove={()=>Active(index)} onClick={()=>choose(index)}>{option.label}</button>)}</div>}</div>
+ return <div ref={root} className="choice-select" onKeyDown={key}><button ref={trigger} type="button" className="choice-trigger" aria-label={`${label}：${selected?.label||value}`} aria-haspopup="listbox" aria-expanded={open} aria-controls={open?`${id}-list`:undefined} aria-activedescendant={open?`${id}-option-${active}`:undefined} disabled={disabled} onClick={()=>open?Open(false):show()}><span>{selected?.label||value}</span><span className="choice-chevron" aria-hidden="true"/></button>{open&&<div className="choice-menu" data-placement={placement} id={`${id}-list`} role="listbox" aria-label={label}>{options.map((option,index)=><button type="button" role="option" id={`${id}-option-${index}`} aria-selected={option.value===value} className={index===active?'choice-option active':'choice-option'} key={option.value} onPointerMove={()=>Active(index)} onClick={()=>choose(index)}>{option.label}</button>)}</div>}</div>
 }
