@@ -27,8 +27,19 @@ body {
   line-height: 1.6;
 }
 button, input, select, textarea { font: inherit; }
-button { cursor: pointer; }
-button:disabled { opacity: .45; cursor: not-allowed; }
+button {
+  cursor: pointer;
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: inherit;
+}
+button:disabled {
+  opacity: 1;
+  cursor: not-allowed;
+  color: #5c564e;
+  background: #ece8e1;
+}
 a { color: inherit; }
 h1, h2, h3, p { margin-top: 0; }
 small { font-size: 13px; }
@@ -55,6 +66,11 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   border-right: 1px solid var(--line);
   background: var(--panel);
   padding: 20px 14px;
+  position: sticky;
+  top: 0;
+  align-self: flex-start;
+  height: 100vh;
+  overflow: auto;
 }
 .brand { padding: 0 8px 20px; }
 .brand strong { display: block; font-size: 16px; font-weight: 700; }
@@ -114,11 +130,15 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .page-intro { margin: 0 0 18px; }
 .page-intro h1, .content-wrap > h1, .main-area h1 {
   font-size: 28px;
-  line-height: 1.3;
+  line-height: 1.35;
   font-weight: 700;
   letter-spacing: 0;
   margin: 0 0 8px;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
+.keep-together { white-space: nowrap; }
+.data-footnote { color: var(--muted); font-size: 13px; margin: 0 0 12px; }
 .page-intro p, .content-wrap > h1 + p { margin-bottom: 0; }
 
 .overview-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
@@ -180,8 +200,10 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   border: 1px solid #cfc6ba;
   border-radius: 4px;
   padding: 8px 12px;
+  outline-style: none;
 }
 .outline:hover { background: #f7f4ee; }
+.outline[aria-pressed=true] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
 .text-link, .school-link, .source-links a, .person-footer a {
   color: var(--accent);
   font-size: 14px;
@@ -204,6 +226,9 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .main-area .text-red-700, main .text-red-700 { color: var(--danger-ink); }
 .app-shell .action.inline-block { display: inline-block; }
 
+.lookup-row { display: flex; gap: 8px; align-items: center; }
+.lookup-row input { flex: 1; min-width: 0; }
+.lookup-extra { margin: 8px 0 0; }
 .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0; }
 .filter-bar input { flex: 1 1 100%; min-width: 0; }
 .filter-bar .choice-select { min-width: 140px; }
@@ -318,6 +343,14 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   background: var(--panel);
   color: var(--ink);
 }
+.choice-chevron {
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+  flex: none;
+}
 .choice-menu {
   position: absolute;
   z-index: 50;
@@ -334,6 +367,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   background: var(--panel);
   box-shadow: 0 8px 24px #1c191714;
 }
+.choice-menu[data-placement=top] { top: auto; bottom: calc(100% + 4px); }
 .choice-option { display: block; width: 100%; text-align: left; border: 0; border-radius: 2px; background: transparent; color: var(--ink); padding: 8px 10px; }
 .choice-option.active, .choice-option:hover { background: #f3f6f4; }
 .choice-option[aria-selected=true] { font-weight: 650; }
@@ -343,10 +377,10 @@ th { font-weight: 650; color: var(--muted); }
 
 @media (max-width: 760px) {
   .app-shell { display: block; }
-  .sidebar { width: auto; border-right: 0; border-bottom: 1px solid var(--line); padding: 12px 12px 8px; }
+  .sidebar { width: auto; height: auto; position: static; border-right: 0; border-bottom: 1px solid var(--line); padding: 12px 12px 8px; overflow: visible; }
   .brand { padding-bottom: 10px; }
-  .main-nav { display: flex; flex-wrap: wrap; gap: 4px; }
-  .navbtn { width: auto; padding: 6px 8px; font-size: 13px; border-left: 0; border-radius: 4px; }
+  .main-nav { display: flex; flex-wrap: nowrap; gap: 4px; overflow-x: auto; }
+  .navbtn { width: auto; flex: 0 0 auto; white-space: nowrap; padding: 6px 8px; font-size: 13px; border-left: 0; border-radius: 4px; }
   .navbtn.active { border-left: 0; }
   .topbar { padding: 10px 12px; }
   .top-profile { max-width: 58%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

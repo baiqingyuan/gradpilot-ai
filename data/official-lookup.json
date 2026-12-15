@@ -382,5 +382,141 @@
     "url": "https://www.mpu.edu.mo/admission_mainland/zh/postgraduate_mainland.html",
     "terms": "macao polytechnic university mpu 澳门理工大学 澳理工 环境智能 硕士",
     "verifiedAt": "2026-12-14"
+  },
+  {
+    "id": "tsinghua-recommend-catalog-2027",
+    "school": "清华大学",
+    "program": "清华大学2027年硕士研究生招生专业目录_推荐免试",
+    "url": "https://yzbm.tsinghua.edu.cn/publish/s01/s0103/detail/996743a2-3adb-4416-ac66-1e272055e0ae/1",
+    "terms": "清华大学 清华 2027 硕士 招生专业目录 推荐免试 推免",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "pku-cs-guide-2027",
+    "school": "北京大学",
+    "program": "北京大学计算机学院2027年研究生招生指南",
+    "url": "https://cs.pku.edu.cn/info/1051/5510.htm",
+    "terms": "北京大学 北大 计算机学院 2027 研究生 招生指南",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "fudan-recommend-round3-2027",
+    "school": "复旦大学",
+    "program": "复旦大学计算与智能创新学院2027年推免生招生选拔（第三轮）工作通知",
+    "url": "https://cs.fudan.edu.cn/1a/fa/c24753a793338/page.htm",
+    "terms": "复旦大学 复旦 计算与智能创新学院 2027 推免 第三轮 硕士",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "whu-cs-recommend-rules-2027",
+    "school": "武汉大学",
+    "program": "计算机学院2027年接收优秀应届本科毕业生免试攻读研究生工作实施细则",
+    "url": "https://cs.whu.edu.cn/info/1071/66091.htm",
+    "terms": "武汉大学 武大 计算机学院 2027 推免 接收 实施细则 免试",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "whu-cs-recommend-prereg-2027",
+    "school": "武汉大学",
+    "program": "计算机学院关于接收2027年推免生预报名的通知",
+    "url": "https://cs.whu.edu.cn/info/1071/65501.htm",
+    "terms": "武汉大学 武大 计算机学院 2027 推免 预报名 接收",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "hust-cs-recommend-2027",
+    "school": "华中科技大学",
+    "program": "计算机科学与技术学院2027年推荐免试攻读硕士研究生工作方案及加分细则",
+    "url": "https://cs.hust.edu.cn/info/1438/6139.htm",
+    "terms": "华中科技大学 华科 计算机学院 2027 推免 推荐免试 加分细则",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "uestc-masters-catalog-2027",
+    "school": "电子科技大学",
+    "program": "电子科技大学2027年招收攻读硕士学位研究生专业目录",
+    "url": "https://yzbm.uestc.edu.cn/zsml/sszsml/index/2027",
+    "terms": "电子科技大学 电子科大 成电 2027 硕士 招生专业目录",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "buaa-cs-recommend-2027",
+    "school": "北京航空航天大学",
+    "program": "北航计算机学院接收推荐免试攻读2027年研究生（含博士）工作方案",
+    "url": "https://scse.buaa.edu.cn/info/1093/3338.htm",
+    "terms": "北京航空航天大学 北航 计算机学院 2027 推免 接收 研究生 博士",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "tongji-recommend-prereg-2027",
+    "school": "同济大学",
+    "program": "同济大学2027年接收推荐免试研究生（含直接攻博）预报名通知",
+    "url": "https://yz.tongji.edu.cn/info/1010/4219.htm",
+    "terms": "同济大学 同济 2027 推免 预报名 接收 直接攻博",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "scu-recommend-catalog",
+    "school": "四川大学",
+    "program": "硕士接收推免生专业目录",
+    "url": "https://yz.scu.edu.cn/sszyml/tmsml",
+    "terms": "四川大学 川大 推免 专业目录 硕士 直博 接收",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "cuhk-msc-ai",
+    "school": "Chinese University of Hong Kong（香港中文大学）",
+    "program": "Master of Science in Artificial Intelligence",
+    "url": "https://mscai.erg.cuhk.edu.hk/node/133",
+    "terms": "cuhk 香港中文大学 中大 master of science in artificial intelligence 人工智能 硕士",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "cityuhk-msc-ai",
+    "school": "City University of Hong Kong（香港城市大学）",
+    "program": "Master of Science in Artificial Intelligence",
+    "url": "https://www.cs.cityu.edu.hk/en/academic-programmes/msc-artificial-intelligence/admissions",
+    "terms": "cityu 香港城市大学 城大 master of science in artificial intelligence 人工智能 硕士",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "polyu-msc-cybersecurity",
+    "school": "Hong Kong Polytechnic University（香港理工大学）",
+    "program": "Master of Science in Cybersecurity",
+    "url": "https://www.polyu.edu.hk/comp/study/taught-postgraduate-programme/msccys/",
+    "terms": "polyu 香港理工大学 理大 cybersecurity 网络安全 硕士",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "polyu-msc-agentic-ai",
+    "school": "Hong Kong Polytechnic University（香港理工大学）",
+    "program": "Master of Science in Agentic AI Systems",
+    "url": "https://www.polyu.edu.hk/comp/study/taught-postgraduate-programme/mscas/",
+    "terms": "polyu 香港理工大学 理大 agentic ai systems 人工智能 硕士",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "nus-mcomp-ai",
+    "school": "National University of Singapore（新加坡国立大学）",
+    "program": "Master of Computing in Artificial Intelligence",
+    "url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-ai/",
+    "terms": "national university of singapore nus 新加坡国立大学 新国立 master of computing artificial intelligence 人工智能 计算 硕士",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "ntu-msds",
+    "school": "Nanyang Technological University（南洋理工大学）",
+    "program": "Master of Science in Data Science (MSDS)",
+    "url": "https://www.ntu.edu.sg/computing/admissions/graduate-programmes/detail/master-of-science-in-data-science-(msds)",
+    "terms": "ntu 南洋理工 大学 data science msds 数据科学 硕士",
+    "verifiedAt": "2026-12-15"
+  },
+  {
+    "id": "ntu-mcaai",
+    "school": "Nanyang Technological University（南洋理工大学）",
+    "program": "Master of Computing In Applied AI (MCAAI)",
+    "url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-computing-in-applied-ai-mcaai",
+    "terms": "ntu 南洋理工 大学 master of computing applied ai mcaai 人工智能 计算 硕士",
+    "verifiedAt": "2026-12-15"
   }
 ]

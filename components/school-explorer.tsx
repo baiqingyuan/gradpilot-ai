@@ -83,7 +83,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
   {coverageReady?
     <p role="status">当前筛选 {schools.length} 条院校记录。师资数量按已加载名录计，可能跨目录重复。</p>:
     <p role="status">{programStatus==='loading'||coverageStatus==='loading'?'正在核对项目与师资覆盖…':'部分覆盖状态暂不可用，仍可搜索院校及查阅官网。'}</p>}
-  {(programStatus==='partial'||coverageStatus==='partial')&&<p>部分数据库资料暂不可用，覆盖范围按当前可加载的资料统计。</p>}
+  {(programStatus==='partial'||coverageStatus==='partial')&&<p>有些资料这次没加载出来，下面的数量只按当前能看到的来算。</p>}
   {coverageStatus==='unavailable'&&<button className="text-link mr-4" onClick={()=>ReloadCoverage(n=>n+1)}>重试读取师资覆盖</button>}
   {programStatus==='error'&&<button className="text-link" onClick={onRetryPrograms}>重试读取项目资料</button>}
  </div>}
