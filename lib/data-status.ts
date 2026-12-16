@@ -1,7 +1,7 @@
 export function programStatusNote(status:string){
- if(status==='snapshot')return '没有配置数据库。项目使用随网站发布的资料快照，截止日期、费用和名单请对照官网。';
- if(status==='partial')return '数据库暂时连不上，已改用随网站发布的项目快照。这是环境配置问题，不影响查阅这些快照。请对照官网核对。';
- if(status==='connected')return '截止日期和费用可能有变化，请对照官网核对。';
+ if(status==='snapshot')return '没有配置数据库，当前是随网站发布的快照，请对照官网。';
+ if(status==='partial')return '数据库暂时连不上，已改用快照，请对照官网。';
+ if(status==='connected')return '截止日期和费用可能有变化，请对照官网。';
  if(status==='error')return '项目资料没有加载出来。请重试。如果数据库没配好，刷新后通常仍能看到随网站发布的快照。';
  if(status==='demo')return '当前是演示数据，项目为虚构示例，不代表真实招生信息。';
  return '';
