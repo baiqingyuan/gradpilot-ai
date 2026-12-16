@@ -1,3 +1,4 @@
+import {formatDateTime} from './format-date';
 export type SourceRow={source_key:string;last_checked:string|null;last_status:'baseline'|'unchanged'|'changed'|'blocked'|'error'|null;last_changed:string|null};
 export type SourceStatusData={status:'loading'|'ready'|'unavailable';sources:SourceRow[]};
 const bnuCodes='001 002 003 004 005 006 009 010 011 012 015 019 022 023 026 029 030 034 035 036 037 038 039 040 042 043 045 046 047 048 050 051 052'.split(' ');
@@ -63,5 +64,5 @@ export function describeSourceStatus(id:string,verifiedAt:string|undefined,data:
  const oldest=Math.min(...checked.map(r=>Date.parse(r.last_checked!)));
  const maxHours=(key:string)=>key.startsWith('bnu-2027-dept-')||recommendKeys.includes(key)?8*24:key.startsWith('sydney-')?5*24:48;
  if(checked.some(r=>now-Date.parse(r.last_checked!)>maxHours(r.source_key)*60*60*1000))return checked.some(r=>maxHours(r.source_key)!==48)?'部分来源超过计划检查周期，请查阅官网。':'部分来源超过 48 小时未检测，请查阅官网。';
- return `最近一次完整检测：${new Date(oldest).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})}；未发现新变化，仍请核对官网。`;
+ return `最近一次完整检测：${formatDateTime(new Date(oldest).toISOString())}；未发现新变化，仍请核对官网。`;
 }

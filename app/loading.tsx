@@ -1,1 +1,1 @@
-export default function Loading(){return <main className="p-10" role="status">正在加载…</main>}
+export default function Loading(){return <main className="plain-page" role="status">正在读取页面。</main>}

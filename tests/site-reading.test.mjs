@@ -61,8 +61,13 @@ test('shared links keep the active view and do not invent a readership',()=>{
  assert.equal(again.q,'清华');
  assert.equal(again.page,2);
  assert.equal(api.pageTitle(search),'GradPilot · 院校搜索：清华');
+ assert.equal(api.pageTitle({v:'programs',pid:'cmu-mscs-fall2027'}),'GradPilot · 项目详情');
+ assert.equal(api.pageTitle({v:'schools',id:'school-1'}),'GradPilot · 院校详情');
+ assert.equal(api.pageTitle({v:'about'}),'GradPilot · 关于数据');
  assert.doesNotMatch(api.pageDescription(),/用户|背书|万人/);
  assert.match(api.pageDescription(),/不估计录取概率/);
+ assert.match(api.pageDescription({v:'mentors'}),/名录不是当年招生名单/);
+ assert.match(api.pageDescription({v:'about'}),/不估计录取概率/);
  const programs=api.programStateFromSearch({v:'programs',region:'海外',mode:'未标注',fav:'1',pid:'oxford-acs',lookup:'港大'});
  assert.equal(programs.region,'海外');
  assert.equal(programs.mode,'未标注');
