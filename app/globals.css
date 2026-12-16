@@ -25,8 +25,10 @@ body {
   font-size: 16px;
   line-height: 1.75;
   text-autospace: normal;
+  word-break: keep-all;
+  line-break: strict;
 }
-button, input, select, textarea { font: inherit; color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; outline: none; }
 button { cursor: pointer; appearance: none; border: 0; background: transparent; }
 button:disabled { cursor: not-allowed; color: var(--faint); }
 a { color: inherit; }
@@ -37,7 +39,10 @@ h1, h2, h3 {
   line-height: 1.35;
   letter-spacing: 0;
 }
-h1 { font-size: 32px; margin-bottom: 10px; text-wrap: pretty; overflow-wrap: break-word; }
+h1, h2, h3, p, li, .note, .status-line, .muted, .index-meta, .contents span { word-break: keep-all; line-break: strict; overflow-wrap: normal; }
+h1 { font-size: 32px; margin-bottom: 10px; }
+.phrase { display: inline-block; white-space: nowrap; }
+.entry-title, .name-note, a[href] { overflow-wrap: anywhere; }
 h2 { font-size: 22px; margin: 0 0 8px; }
 h3 { font-size: 18px; margin: 0 0 4px; }
 p { margin-bottom: 0.7em; }
@@ -127,14 +132,13 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .page-intro p, .content-wrap > header p { margin-bottom: 0; }
 
 .status-line {
-  font-size: 14px;
-  line-height: 1.7;
-  margin: 0 0 14px;
-  padding-bottom: 12px;
-  border-bottom: 1px solid var(--line);
-  max-width: 46em;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0 0 12px;
+  color: var(--muted);
+  max-width: 40em;
 }
-.status-line.is-alert { border-bottom-color: var(--danger-line); color: var(--danger); }
+.status-line.is-alert { color: var(--danger); }
 .note {
   margin: 0 0 16px;
   padding: 0 0 0 12px;
@@ -180,16 +184,19 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   text-decoration: none;
 }
 .action:hover { background: #322c26; }
-.outline {
+.line-btn {
   background: transparent;
-  color: var(--ink);
-  border: 1px solid var(--line);
+  color: var(--rule);
+  border: 0;
+  border-bottom: 1px solid transparent;
   border-radius: 0;
-  padding: 7px 12px;
+  padding: 6px 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
-.outline:hover { border-color: var(--ink); }
-.outline[aria-pressed=true] { border-color: var(--rule); color: var(--rule); }
-.outline:disabled { background: var(--fill); border-color: var(--line); }
+.line-btn:hover { color: var(--ink); }
+.line-btn[aria-pressed=true] { border-bottom-color: var(--rule); font-weight: 650; }
+.line-btn:disabled { background: transparent; color: var(--faint); text-decoration: none; }
 .text-link, .source-links a, .entry-actions a, .entry-list a {
   color: var(--rule);
   text-decoration: underline;

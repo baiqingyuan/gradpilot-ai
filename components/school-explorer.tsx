@@ -197,9 +197,9 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
    </button></li>;
   })}</ul>
   <div className="pager">
-   <button className="outline" disabled={current===1} onClick={()=>{onBrowse({...browse,page:current-1});window.scrollTo({top:0})}}>上一页</button>
+   <button className="line-btn" disabled={current===1} onClick={()=>{onBrowse({...browse,page:current-1});window.scrollTo({top:0})}}>上一页</button>
    <span>第 {current} 页，共 {total} 页</span>
-   <button className="outline" disabled={current>=total} onClick={()=>{onBrowse({...browse,page:current+1});window.scrollTo({top:0})}}>下一页</button>
+   <button className="line-btn" disabled={current>=total} onClick={()=>{onBrowse({...browse,page:current+1});window.scrollTo({top:0})}}>下一页</button>
    {total>3&&<form onSubmit={e=>{e.preventDefault();const n=Number(jump);if(Number.isInteger(n)&&n>=1&&n<=total){onBrowse({...browse,page:n});window.scrollTo({top:0})}}}><label>转到第 <input aria-label="页码" inputMode="numeric" value={jump} onChange={e=>Jump(e.target.value)} /> 页</label><button className="text-link">前往</button></form>}
   </div>
  </div>:null;
