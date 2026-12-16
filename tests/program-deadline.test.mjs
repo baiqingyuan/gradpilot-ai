@@ -5,6 +5,17 @@ import ts from 'typescript';
 import vm from 'node:vm';
 const code=ts.transpileModule(await readFile('lib/program.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText;
 const exports={};vm.runInNewContext(code,{exports,Date,Number});
+test('a repeated intake sentence is omitted without a space before the closing punctuation',()=>{
+ const intake='秋季入学，不能春季入学。已关闭的一轮未在该段写明入学年份；下一轮对应 2028 年秋季入学。';
+ const note='美国东部时间（EST）15:00。页面写明申请已于该时点关闭，并将于 2027 年秋季重新开放，对应 2028 年秋季入学。已关闭的一轮未在该段写明入学年份。';
+ const out=exports.deadlineNoteBeside(intake,note);
+ assert.equal(out,'美国东部时间（EST）15:00。页面写明申请已于该时点关闭，并将于 2027 年秋季重新开放，对应 2028 年秋季入学。');
+ assert.equal(out.endsWith('入学。'),true);
+ assert.equal(out.includes('已关闭的一轮'),false);
+ assert.doesNotMatch(out,/。\s|；$|；。|。。|\s$/);
+ assert.equal(exports.deadlineNoteBeside('2027年秋季入学','北美东部时间23:59；适用2027年秋季入学'),'北美东部时间23:59；适用2027年秋季入学');
+ assert.equal(exports.deadlineNoteBeside('','说明。 '),'说明。');
+});
 test('deadline warning waits beyond the date across time zones and rejects invalid dates',()=>{
  const fn=exports.deadlineMayHavePassed;
  assert.equal(fn('2027-01-06',Date.parse('2027-01-07T23:59:59Z')),false);
