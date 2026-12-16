@@ -42,6 +42,7 @@ h1, h2, h3 {
 h1, h2, h3, p, li, .note, .status-line, .muted, .index-meta, .contents span { word-break: keep-all; line-break: strict; overflow-wrap: normal; }
 h1 { font-size: 32px; margin-bottom: 10px; }
 .phrase { display: inline-block; white-space: nowrap; }
+.close-paren { margin-left: -0.5em; }
 .entry-title, .name-note { overflow-wrap: break-word; }
 a[href] { overflow-wrap: break-word; }
 .url { overflow-wrap: anywhere; word-break: break-all; }

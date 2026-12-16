@@ -152,3 +152,24 @@ const schoolCountries:Record<string,string>={
  'University of Sydney':'澳大利亚','University of New South Wales':'澳大利亚','Monash University':'澳大利亚',
 };
 export function programCountry(p:Program){return schoolCountries[p.school]||'未标注'}
+function noteSentences(value:string){
+ return value.split(/[。；]/).map(part=>part.trim()).filter(Boolean);
+}
+/** Omit a deadline sentence only when that whole sentence is already in the intake text. */
+export function deadlineNoteBeside(intake:string|null|undefined,note:string|null|undefined){
+ if(!note)return '';
+ const trimmed=note.trim();
+ if(!intake)return trimmed;
+ const seen=new Set(noteSentences(intake));
+ const chunks=trimmed.match(/[^。；]*[。；]?/g)||[];
+ let removed=false;
+ const kept:string[]=[];
+ for(const chunk of chunks){
+  const body=chunk.replace(/[。；]\s*$/,'').trim();
+  if(!body)continue;
+  if(seen.has(body)){removed=true;continue}
+  kept.push(chunk.trim());
+ }
+ if(!removed)return trimmed;
+ return kept.join('').replace(/[\s\u3000]+$/u,'').replace(/[\s\u3000]+(?=[。；])/g,'');
+}
