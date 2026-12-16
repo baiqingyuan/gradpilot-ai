@@ -13,7 +13,7 @@ function flat(params:Search){
 export async function generateMetadata({searchParams}:{searchParams:Promise<Search>}):Promise<Metadata>{
  const search=flat(await searchParams);
  const title=pageTitle(search);
- const description=pageDescription();
+ const description=pageDescription(search);
  return {title,description,openGraph:{title,description,locale:'zh_CN',type:'website',siteName:'GradPilot'},twitter:{card:'summary_large_image',title,description}};
 }
 

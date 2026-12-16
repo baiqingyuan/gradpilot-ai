@@ -4,7 +4,12 @@ import {strict as assert} from 'node:assert';
 import ts from 'typescript';
 import vm from 'node:vm';
 const code=ts.transpileModule(await readFile('lib/source-status.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
-const exports={};vm.runInNewContext(code,{exports,Date,Number,Set,Array});
+const formatCode=ts.transpileModule(await readFile('lib/format-date.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
+function load(name){
+ if(name==='./format-date'){const exports={};vm.runInNewContext(formatCode,{exports,Intl,Date});return exports}
+ throw new Error(name);
+}
+const exports={};vm.runInNewContext(code,{exports,Date,Number,Set,Array,require:load,Intl});
 const now=Date.parse('2026-11-10T08:00:00Z');
 const row={source_key:'cmu-mscs-admissions',last_checked:'2026-11-10T06:00:00Z',last_status:'unchanged',last_changed:'2026-11-09T06:00:00Z'};
 test('a previous change remains visible after later unchanged checks',()=>{

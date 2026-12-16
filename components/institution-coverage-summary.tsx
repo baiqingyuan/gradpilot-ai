@@ -1,8 +1,6 @@
 import {coverageKind,coverageLabels,type InstitutionCoverage} from '@/lib/institution-coverage';
 import {facultyFreshnessWarning} from '@/lib/faculty-freshness';
-
-const dateFormat=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'});
-const campusDate=(date:string)=>dateFormat.format(new Date(date));
+import {formatDate} from '@/lib/format-date';
 
 export function coverageBrief(row:InstitutionCoverage|undefined,programmesReady:boolean,facultyReady:boolean){
  const complete=programmesReady&&facultyReady;
@@ -32,17 +30,17 @@ export function CoverageDetailSummary({row,programmesReady,facultyReady,facultyL
         <dd>{programmesReady?`${row?.catalogueProgrammes??0} 个`:'待确认'}</dd>
       </div>
       {!!otherProgrammes&&<div><dt>其他已发布项目</dt><dd>{otherProgrammes} 个</dd></div>}
-      {!!row?.newestProgrammeCheck&&<div><dt>最近项目核验或提取</dt><dd>{campusDate(row.newestProgrammeCheck)}</dd></div>}
+      {!!row?.newestProgrammeCheck&&<div><dt>最近项目核验或提取</dt><dd>{formatDate(row.newestProgrammeCheck)}</dd></div>}
       <div>
         <dt>已加载师资名录</dt>
         <dd>{facultyReady?`${row?.faculty.length??0} 个目录，${row?.facultyRecords??0} 条`:facultyLoading?'读取中':'待确认'}</dd>
       </div>
       {!!row?.facultyRecords&&<div><dt>含研究方向</dt><dd>{row.facultyWithDirections} 条目录记录</dd></div>}
-      {!!row?.newestFacultySnapshot&&<div><dt>最近师资核验或采集</dt><dd>{campusDate(row.newestFacultySnapshot)}</dd></div>}
+      {!!row?.newestFacultySnapshot&&<div><dt>最近师资核验或采集</dt><dd>{formatDate(row.newestFacultySnapshot)}</dd></div>}
       {!!row?.manualResearchers&&<div><dt>人工整理师资资料</dt><dd>{row.manualResearchers} 条库内记录</dd></div>}
     </dl>
     {!!row?.olderProgrammes&&<p className="muted text-sm">{row.olderProgrammes} 个项目的核验或提取时间已达到 45 天，请核对官网。</p>}
     {!!olderFaculty&&<p className="muted text-sm">{olderFaculty} 个师资目录需要复核。具体见来源明细。</p>}
-    <p className="muted text-sm mt-3">同一教师可能出现在多个目录。项目要求、费用及教师招生情况以院系官网为准。</p>
+    <p className="muted">同一教师可能出现在多个目录。项目要求、费用和教师招生情况请对照院系官网。</p>
   </section>;
 }

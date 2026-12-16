@@ -5,6 +5,8 @@ import {loadCatalog} from '@/lib/catalog-cache';
 import FacultyCoveragePanel from '@/components/faculty-coverage-panel';
 import type {FacultyCoverage} from '@/lib/faculty-coverage';
 import {facultyFreshnessWarning} from '@/lib/faculty-freshness';
+import {formatDate} from '@/lib/format-date';
+import PersonSummary from '@/components/person-summary';
 import ChoiceSelect from '@/components/choice-select';
 import {schoolDisplayName,schoolChineseName,schoolSearchTerms,type Program} from '@/lib/program';
 import {compareInstitutions} from '@/lib/institution-priority';
@@ -13,7 +15,6 @@ import {directoryStatusLabel,facultyDirectories,type FacultyDirectory} from '@/l
 import {coverageKind,coverageMatches,institutionResolver,summarizeInstitutionCoverage} from '@/lib/institution-coverage';
 import {coverageBrief,CoverageDetailSummary} from '@/components/institution-coverage-summary';
 import {catalogIsFocused,focusedCatalogIncludes,type SchoolBrowse} from '@/lib/school-browse';
-import {presentRole} from '@/lib/role-label';
 import {mentors} from '@/lib/people';
 
 type School={id:string;name:string;country:string;subregion:string;city:string;aliases:string[];website:string;tags:string[];source:'moe-2026'|'moe-history'|'ror';ror?:string};
@@ -30,7 +31,6 @@ const coverageOptions=[
  {value:'sources',label:'只有院系官网入口'},
  {value:'directory',label:'仅院校目录'},
 ];
-function roleText(role:string){const shown=presentRole(role);return shown.note?`${shown.primary}（${shown.note}）`:shown.primary}
 function placeOf(s:School){return [s.country,s.subregion,s.city&&s.city!==s.subregion?s.city:''].filter(Boolean).join(' · ')}
 
 export default function SchoolExplorer({programs,programStatus,onRetryPrograms,onProgram,browse,onBrowse}:{
@@ -93,20 +93,16 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
  if(selected){
   const zh=cnAlias(selected);
   const heading=zh||selected.name;
+  const visiblePeople=people.slice(0,showAllPeople?people.length:6);
+  const peopleWarnings=visiblePeople.map(person=>facultyFreshnessWarning(person.checked,person.automatic));
+  const peopleWarning=Array.from(new Set(peopleWarnings.filter((warning):warning is string=>!!warning)));
+  const sharedPeopleWarning=peopleWarning.length===1&&peopleWarnings.every(warning=>warning===peopleWarning[0])?peopleWarning[0]:null;
   const peopleBody=people.length?<>
-   <p className="muted">已收录 {people.length} 条资料，可能存在跨单位重复，覆盖不完整。职称能确定的显示中文，并保留官网原文。</p>
-   <ul className="entry-list">{people.slice(0,showAllPeople?people.length:6).map(p=><li key={p.id}>
-    <b>{p.name}{/\(emeritus\)/i.test(p.name)&&' · 官网标注荣休'}</b>
-    <span>{p.kind==='faculty'?(p.automatic?'官网教师名录自动提取':'官网教师名录人工核验'):p.kind==='supervisor'?(p.automatic?'官网导师名单自动提取':'官网导师名单人工核验'):'人工整理'} · {p.fields.length?p.fields.join(' / '):'研究方向待核实'}</span>
-    {!!p.sourceGroups?.length&&<span>官网名录分组：{p.sourceGroups.join('、')}</span>}
-    {!!p.listedRoles?.length&&<span>官网所列职称／身份：{p.listedRoles.map(roleText).join('；')}。招生情况须另行核实。</span>}
-    {p.listings.length>0&&<span>官网所列：{p.listings.map(x=>x.direction?`${x.direction}（${roleText(x.role)}）`:roleText(x.role)).join('；')}</span>}
-    <span>{p.automatic?'抓取时间：'+(/^\d{4}-\d{2}-\d{2}$/.test(p.checked)?p.checked:new Date(p.checked).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})):'人工核验：'+p.checked}</span>
-    {facultyFreshnessWarning(p.checked,p.automatic)&&<span role="status">{facultyFreshnessWarning(p.checked,p.automatic)}</span>}
-    <span className="entry-actions">{p.source!==p.listUrl&&<a className="text-link" href={p.source} target="_blank" rel="noopener noreferrer">查看官方资料</a>}{p.source===p.listUrl&&<span>个人主页待核实</span>}{p.listUrl&&<a href={p.listUrl} target="_blank" rel="noopener noreferrer">官网名单</a>}</span>
-   </li>)}</ul>
+   <p className="muted">已收录 {people.length} 条资料，可能跨单位重复，覆盖不完整。职称能确定时显示中文，原文在「更多官网标注」里。</p>
+   {sharedPeopleWarning&&<p className="status-line" role="status">{sharedPeopleWarning}</p>}
+   <ul className="entry-list">{visiblePeople.map(person=><li key={person.id}><PersonSummary person={person} showWarning={!sharedPeopleWarning}/></li>)}</ul>
    {people.length>6&&<button className="text-link" onClick={()=>ShowAllPeople(!showAllPeople)}>{showAllPeople?'收起':`查看全部 ${people.length} 条`}</button>}
-  </>:peopleStatus!=='loading'?<p className="muted">暂未收录相关研究者，请查阅院系官网。</p>:null;
+  </>:peopleStatus!=='loading'?<p className="muted">还没有收录相关研究者，请查阅院系官网。</p>:null;
   return <div>
    <button className="text-link back-link" onClick={()=>onBrowse({...browse,id:''})}>返回院校列表</button>
    <header className="detail-hero">
@@ -120,8 +116,8 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
     <section>
      <h2>院校概览</h2>
      <dl className="fact-list">
-      <div><dt>国家 / 地区</dt><dd>{selected.country}</dd></div>
-      <div><dt>省份 / 地区</dt><dd>{selected.subregion||'暂无'}</dd></div>
+      <div><dt>国家或地区</dt><dd>{selected.country}</dd></div>
+      <div><dt>省份或地区</dt><dd>{selected.subregion||'暂无'}</dd></div>
       <div><dt>已收录项目</dt><dd>{programsReady?`${entries.length} 个`:'待确认'}</dd></div>
      </dl>
      <p className="muted">{selected.source==='moe-history'?'历史名单名称尚未与现行院校记录关联，请核对学校更名或校区。':selected.source==='ror'?'ROR 教育类机构记录可能包括院系或研究机构；并非招生资质证明。':'教育部公布的普通本科高校名单记录，不代表研究生招生项目或接收资格。'}</p>
@@ -177,7 +173,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
      <ul className="entry-list">{entries.map(p=><li key={p.id}>
       <b>{p.name}{p.isDemo?' · 演示':p.sourceKind==='catalogue_snapshot'?' · 官网目录提取':' · 官网资料'}</b>
       {p.isDemo?<span>虚构示例，无真实来源。</span>:<>
-       <span>{p.sourceKind==='catalogue_snapshot'?'官网目录提取':'人工核验'}：{p.verifiedAt?new Date(p.verifiedAt).toLocaleDateString('zh-CN',{timeZone:'Asia/Shanghai'}):'未知'}。资料并非实时。</span>
+       <span>{p.sourceKind==='catalogue_snapshot'?'官网目录提取':'人工核验'}：{p.verifiedAt?formatDate(p.verifiedAt):'日期待核实'}。资料并非实时。</span>
        <span className="entry-actions">{p.deadlineUrl&&<a href={p.deadlineUrl} target="_blank" rel="noopener noreferrer">申请官网</a>}{p.costUrl&&<a href={p.costUrl} target="_blank" rel="noopener noreferrer">费用来源</a>}</span>
       </>}
      </li>)}</ul>
@@ -208,8 +204,8 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
   <p className="note">中国内地为教育部 2026 年普通本科高校名单。其他地区为 ROR 教育类机构快照，可能包含院系或其他教育机构，不能保证覆盖完整或当前具招生资格。985、211 来自历史名单与政府参考资料，不代表现行政策或招生资格。</p>
   <div className="filter-bar">
    <input aria-label="搜索院校" placeholder="搜索院校名称、别名或城市" value={browse.q} onChange={e=>onBrowse({...browse,q:e.target.value,page:1,id:''})}/>
-   <ChoiceSelect label="选择国家或地区" value={browse.country} onChange={v=>onBrowse({...browse,country:v,province:'全部',page:1,id:''})} options={[{value:'全部',label:'全部国家 / 地区'},...countries.map(x=>({value:x,label:x}))]}/>
-   <ChoiceSelect label="选择省份或地区" disabled={browse.country==='全部'} value={browse.province} onChange={v=>onBrowse({...browse,province:v,page:1,id:''})} options={[{value:'全部',label:browse.country==='全部'?'请先选择国家 / 地区':'全部省份 / 地区'},...provinces.map(x=>({value:x,label:x}))]}/>
+   <ChoiceSelect label="选择国家或地区" value={browse.country} onChange={v=>onBrowse({...browse,country:v,province:'全部',page:1,id:''})} options={[{value:'全部',label:'全部国家或地区'},...countries.map(x=>({value:x,label:x}))]}/>
+   <ChoiceSelect label="选择省份或地区" disabled={browse.country==='全部'} value={browse.province} onChange={v=>onBrowse({...browse,province:v,page:1,id:''})} options={[{value:'全部',label:browse.country==='全部'?'请先选择国家或地区':'全部省份或地区'},...provinces.map(x=>({value:x,label:x}))]}/>
    <ChoiceSelect label="筛选资料覆盖" disabled={!coverageReady} value={coverageReady?browse.coverage:'全部'} onChange={v=>onBrowse({...browse,coverage:v,page:1,id:''})} options={coverageOptions}/>
    <ChoiceSelect label="选择高校历史标签" value={browse.tag} onChange={v=>onBrowse({...browse,tag:v,page:1,id:''})} options={[{value:'全部',label:'全部历史标签'},{value:'985',label:'985（2006 名单）'},{value:'211',label:'211（历史名单）'}]}/>
   </div>

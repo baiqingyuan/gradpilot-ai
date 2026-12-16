@@ -10,6 +10,7 @@ export const viewItems=[
  {id:'advisor',label:'升学顾问'},
  {id:'tasks',label:'行动清单'},
  {id:'admin',label:'管理后台'},
+ {id:'about',label:'关于数据'},
 ] as const;
 
 const regions=new Set(['国内','港澳台','海外']);
@@ -118,9 +119,24 @@ export function pageTitle(search:Record<string,string>){
  const label=viewFromParam(search.v);
  const q=clip(search.q,40);
  if(!search.v||search.v==='overview')return 'GradPilot · 计算机方向研究生资料';
+ if(search.v==='programs'&&search.pid)return q?`GradPilot · 项目详情：${q}`:'GradPilot · 项目详情';
+ if(search.v==='schools'&&search.id)return q?`GradPilot · 院校详情：${q}`:'GradPilot · 院校详情';
  if(q&&(search.v==='schools'||search.v==='programs'||search.v==='mentors'))return `GradPilot · ${label}：${q}`;
  return `GradPilot · ${label}`;
 }
-export function pageDescription(){
- return '整理计算机、人工智能、网络安全和大模型方向的院校目录、研究生项目、师资名录，以及已经打开核对过的官网入口。不估计录取概率，也不是学校或教育主管部门的官方发布。';
+const boundary='不估计录取概率，也不是学校或教育主管部门的官方发布。';
+export function pageDescription(search:Record<string,string>={}){
+ const lead:Record<string,string>={
+  overview:'整理计算机、人工智能、网络安全和大模型方向的院校目录、研究生项目、师资名录，以及已经打开核对过的官网入口。',
+  schools:'按名称查找院校目录，并查看已经收录的项目和师资入口。',
+  programs:search.pid?'查看一条已收录项目的截止日期、费用、方向和来源。':'筛选已收录的研究生项目，并可查找已经打开核对过的官网入口。',
+  mentors:'查看已打开的师资名录。名录不是当年招生名单。',
+  compare:'并排查看最多 4 个已收录项目的截止日期、费用和要求。',
+  radar:'查看人工整理的官网通知和申请入口，每条有核验日期。',
+  advisor:'管理员使用的问答。招生事实以官网为准。',
+  tasks:'把准备步骤记在这台浏览器里。',
+  admin:'查看监测记录和数据源。没有配置数据库时不能登录。',
+  about:'说明院校目录、项目、师资快照和官网入口从哪里来，以及怎样更新。',
+ };
+ return `${lead[search.v||'overview']||lead.overview}${boundary}`;
 }
