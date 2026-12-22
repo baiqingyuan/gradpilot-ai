@@ -1844,7 +1844,7 @@
     "deadline_note": "官网第2轮截止，适用于本地与非本地申请者及两种修读方式。滚动审理，具体关门时刻请核对申请系统。",
     "deadline_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-it",
     "cost_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-it",
-    "verified_at": "2026-11-18T08:29:44.301744+00:00",
+    "verified_at": "2026-12-22",
     "intake": "2027年9月。全日制通常1年，非全日制通常2年。",
     "study_modes": [
       "全日制",
@@ -5883,7 +5883,7 @@
         "note": "2027 年 8 月入学。需在截止前提交完整材料并缴费，官网未注明具体截止时刻。"
       }
     ],
-    "verified_at": "2026-11-23",
+    "verified_at": "2026-12-22",
     "intake": "2027年8月入学（授课型）",
     "source_kind": "official_checked",
     "study_modes": [
@@ -7225,5 +7225,219 @@
         "note": "这是入学日期，不是申请截止。"
       }
     ]
+  },
+  {
+    "id": "gatech-mscs",
+    "school": "Georgia Institute of Technology",
+    "name": "Master of Science in Computer Science",
+    "region": "海外",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "官网写明该项目面向已获计算机科学学士学位的申请者；其他专业也可申请，但可能需要补修课程。申请材料包括目的陈述、推荐信、考试成绩和 GPA。官网建议具备扎实的计算机科学本科背景，包括 C 语言。项目有课程、项目和论文三种修读方式，总学分 30。",
+    "requirements_url": "https://www.cc.gatech.edu/degree-programs/master-science-computer-science",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://www.cc.gatech.edu/degree-programs/master-science-computer-science",
+    "deadline_note": "官网写明每年只招一次，申请截止为次年秋季入学的 2 月 1 日。页面没有写入学年份，也没有写截止时刻。",
+    "verified_at": "2026-12-22",
+    "intake": "秋季入学，具体年份待核实",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "uw-cse-phd",
+    "school": "University of Washington",
+    "name": "Full-time Ph.D. Program · Allen School",
+    "region": "海外",
+    "direction": "计算机科学与工程",
+    "degree": "博士",
+    "requirements": "官网写明这是全日制研究型博士项目，学生在攻读博士过程中获得整合硕士学位。研究生教育页写明学院目前不提供独立的全日制硕士项目。录取学生可获教学或科研助理及奖学金支持，具体以官网为准。",
+    "requirements_url": "https://www.cs.washington.edu/academics/graduate/phd-program",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://www.cs.washington.edu/academics/graduate/phd-program",
+    "deadline_note": "这次打开的博士项目页没有写申请截止日期。",
+    "verified_at": "2026-12-22",
+    "intake": "待核实",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "uw-cse-pmp",
+    "school": "University of Washington",
+    "name": "Professional Master's Program · Allen School",
+    "region": "海外",
+    "direction": "计算机科学与工程",
+    "degree": "硕士",
+    "requirements": "官网写明这是面向 Puget Sound 地区软件从业者的非全日制晚间硕士项目。学院目前不提供独立的全日制硕士项目。",
+    "requirements_url": "https://www.cs.washington.edu/academics/graduate",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://www.cs.washington.edu/academics/graduate",
+    "deadline_note": "这次打开的研究生教育页没有写申请截止日期。",
+    "verified_at": "2026-12-22",
+    "intake": "待核实",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "非全日制"
+    ]
+  },
+  {
+    "id": "epfl-msc-cs",
+    "school": "École Polytechnique Fédérale de Lausanne",
+    "name": "Master of Science MSc in Computer Science",
+    "region": "海外",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "官网写明授课语言为英语，学分为 120 ECTS。项目列出 AI & Data Science、Computer Systems、Foundations of Computing、Cyber Security 等方向。非 EPFL 的计算机科学或通信系统学士可按申请材料评审。官网要求数学、算法、数据结构、数据库和编程基础。达到条件也不保证录取。",
+    "requirements_url": "https://www.epfl.ch/education/master/programs/computer-science/",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://www.epfl.ch/education/master/programs/computer-science/",
+    "deadline_note": "这次打开的项目页没有写申请截止日期。",
+    "verified_at": "2026-12-22",
+    "intake": "待核实",
+    "source_kind": "official_checked",
+    "directions": [
+      {
+        "name": "AI & Data Science"
+      },
+      {
+        "name": "Computer Systems"
+      },
+      {
+        "name": "Foundations of Computing"
+      },
+      {
+        "name": "Cyber Security"
+      }
+    ]
+  },
+  {
+    "id": "uoft-msc-cs",
+    "school": "University of Toronto",
+    "name": "Master of Science (MSc) · Computer Science",
+    "region": "海外",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "官网写明需完成计算机科学或相关学科本科学位，最后一年成绩相当于 B+。申请综合评估成绩、目的陈述和推荐信。国际申请者可提交 GRE，但不强制。官网写明国际申请者不被考虑该 MSc，并建议国际申请者申请 MScAC 或直接攻读博士。",
+    "requirements_url": "https://web.cs.toronto.edu/graduate/msc",
+    "cost": "待核实。官网写明全日制 MSc 提供由科研助理和教学助理组成的资助方案，学费金额见资助页，这次没有打开该页。",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": "2026-12-01",
+    "deadline_url": "https://web.cs.toronto.edu/graduate/msc",
+    "deadline_note": "官网写明 2027 年秋季入学申请已于 2026年12月1日关闭。只接受秋季入学。",
+    "verified_at": "2026-12-22",
+    "intake": "2027年9月秋季入学",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "ubc-msc-cs",
+    "school": "University of British Columbia",
+    "name": "MSc · Computer Science",
+    "region": "海外",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "官网写明研究型 MSc 和 PhD 申请于 9 月 15 日开放、12 月 15 日截止。研究型 MSc 和 PhD 学生保证有资助。页面另指向 Master of Data Science，那是另一个项目。",
+    "requirements_url": "https://www.cs.ubc.ca/students/grad/prospective-grads",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://www.cs.ubc.ca/students/grad/prospective-grads",
+    "deadline_note": "官网写明申请 9 月 15 日开放、12 月 15 日截止，页面没有写年份。",
+    "verified_at": "2026-12-22",
+    "intake": "待核实",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "ubc-phd-cs",
+    "school": "University of British Columbia",
+    "name": "PhD · Computer Science",
+    "region": "海外",
+    "direction": "计算机科学",
+    "degree": "博士",
+    "requirements": "官网写明研究型 MSc 和 PhD 申请于 9 月 15 日开放、12 月 15 日截止。研究型 MSc 和 PhD 学生保证有资助。",
+    "requirements_url": "https://www.cs.ubc.ca/students/grad/prospective-grads",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://www.cs.ubc.ca/students/grad/prospective-grads",
+    "deadline_note": "官网写明申请 9 月 15 日开放、12 月 15 日截止，页面没有写年份。",
+    "verified_at": "2026-12-22",
+    "intake": "待核实",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "tum-msc-informatics",
+    "school": "Technical University of Munich",
+    "name": "Master of Science (M.Sc.) Informatics",
+    "region": "海外",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "官网写明需具备与 TUM 计算机科学学士相当的 Informatics / Computer Science 本科学位，其他专业不符合该硕士申请条件。授课语言为英语，标准学制 4 学期，120 ECTS，可全日制或非全日制。来自中国的本科申请者须提交 GRE 或 GATE，以及 APS 证明。非德国本科学位须先取得 uni-assist 预审文件。",
+    "requirements_url": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/",
+    "cost": "待核实。官网写明自 2024/25 冬季学期起，非欧盟国际学生需缴学费，并另有学期费；这次打开的页面没有写出具体金额。",
+    "cost_url": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/",
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/",
+    "deadline_note": "官网写明冬季学期申请期为 2 月 1 日至 5 月 31 日，夏季学期为 10 月 1 日至 11 月 30 日。页面没有写适用年份。",
+    "verified_at": "2026-12-22",
+    "intake": "夏季或冬季学期入学，具体年份待核实",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "sdu-cs-academic-master",
+    "school": "山东大学",
+    "name": "计算机科学与技术学院 · 计算机科学与技术（学术型硕士）",
+    "region": "国内",
+    "direction": "计算机科学与技术",
+    "degree": "硕士",
+    "requirements": "学院硕士研究生页写明现设置计算机科学与技术学术型硕士学位点。具体报考条件、推免或统考安排以当年学校通知为准。",
+    "requirements_url": "https://www.cs.sdu.edu.cn/zsxx/ssyjs.htm",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://www.cs.sdu.edu.cn/zsxx/ssyjs.htm",
+    "deadline_note": "这次打开的学院页没有写 2027 年申请截止日期。",
+    "verified_at": "2026-12-22",
+    "intake": "待核实",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "sdu-cs-professional-master",
+    "school": "山东大学",
+    "name": "计算机科学与技术学院 · 计算机技术（专业型硕士）",
+    "region": "国内",
+    "direction": "计算机技术",
+    "degree": "硕士",
+    "requirements": "学院硕士研究生页写明现设置计算机技术专业型硕士学位点。具体报考条件、推免或统考安排以当年学校通知为准。",
+    "requirements_url": "https://www.cs.sdu.edu.cn/zsxx/ssyjs.htm",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://www.cs.sdu.edu.cn/zsxx/ssyjs.htm",
+    "deadline_note": "这次打开的学院页没有写 2027 年申请截止日期。",
+    "verified_at": "2026-12-22",
+    "intake": "待核实",
+    "source_kind": "official_checked"
   }
 ]

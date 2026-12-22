@@ -111,6 +111,14 @@ const schoolChineseAliases:Record<string,string>={
  'Singapore University of Technology and Design':'新加坡科技设计大学 新科设大 SUTD',
  'Singapore Management University':'新加坡管理大学 新加坡管大 新管大 SMU',
  'National University of Singapore':'新加坡国立大学 新国大 NUS',
+ 'Georgia Institute of Technology':'佐治亚理工学院 乔治亚理工 Georgia Tech GT',
+ 'University of Washington':'华盛顿大学 华大 UW',
+ 'École Polytechnique Fédérale de Lausanne':'洛桑联邦理工学院 EPFL',
+ 'University of British Columbia':'不列颠哥伦比亚大学 英属哥伦比亚大学 UBC',
+ 'Technical University of Munich':'慕尼黑工业大学 TUM',
+ 'ETH Zurich':'苏黎世联邦理工学院 ETH',
+ 'The University of Tokyo':'东京大学 东大',
+ 'Korea Advanced Institute of Science and Technology':'韩国科学技术院 KAIST',
 };
 const normalizedSchoolName=(name:string)=>name.toLocaleLowerCase().replace(/\s+/g,'');
 const aliasNameKeys=new Set(Object.keys(schoolChineseAliases).map(normalizedSchoolName));
@@ -187,6 +195,15 @@ const schoolCountries:Record<string,string>={
  'Singapore Management University':'新加坡',
  'National University of Singapore':'新加坡','University of Melbourne':'澳大利亚',
  'University of Sydney':'澳大利亚','University of New South Wales':'澳大利亚','Monash University':'澳大利亚',
+ 'Georgia Institute of Technology':'美国','University of Washington':'美国',
+ 'École Polytechnique Fédérale de Lausanne':'瑞士','ETH Zurich':'瑞士',
+ 'University of British Columbia':'加拿大','Technical University of Munich':'德国',
+ 'The University of Tokyo':'日本','Korea Advanced Institute of Science and Technology':'韩国',
+ '中国人民大学':'中国内地','华南理工大学':'中国内地','吉林大学':'中国内地','中南大学':'中国内地',
+ '东南大学':'中国内地','西北工业大学':'中国内地','中国农业大学':'中国内地','西安交通大学':'中国内地',
+ '四川大学':'中国内地','电子科技大学':'中国内地','北京大学':'中国内地','清华大学':'中国内地',
+ '复旦大学':'中国内地','武汉大学':'中国内地','华中科技大学':'中国内地','北京航空航天大学':'中国内地',
+ '同济大学':'中国内地','浙江大学':'中国内地','上海大学':'中国内地','中国科学技术大学':'中国内地',
 };
 export function programCountry(p:Program){return schoolCountries[p.school]||'未标注'}
 function noteSentences(value:string){

@@ -262,4 +262,11 @@ export const sourceCoverage=[
  {key:'cambridge-faculty',title:'剑桥大学 · 计算机系教师',scope:'初始快照 61 条教师记录，包含荣休人员；不代表招生资格。招生项目另见 2026-12-14 核对的 MPhil 与 PhD 页面',url:'https://www.cst.cam.ac.uk/people/directory/faculty',date:'2026-11-10',method:'配置每周更新；实际运行状态以后台为准'},
  {key:'cambridge-mphil-acs',title:'剑桥大学 · MPhil in Advanced Computer Science',scope:'2027年10月入学的九个月课程，申请于 2027-02-25 关闭。学费和申请费金额待核实',url:'https://www.cst.cam.ac.uk/admissions/acs/',date:'2026-12-14',method:'人工核验计算机系官网；未配置自动监测'},
  {key:'cambridge-phd-cs',title:'剑桥大学 · PhD in Computer Science',scope:'全日制三至四年或非全日制五至七年。多个截止日期并存，没有单一截止日。费用待核实',url:'https://www.cst.cam.ac.uk/admissions/phd/',date:'2026-12-14',method:'人工核验计算机系官网；未配置自动监测'},
+ {key:'gatech-mscs',title:'佐治亚理工学院 · Master of Science in Computer Science',scope:'官网写明每年秋季入学，申请截止为 2 月 1 日，页面没有写入学年份。学费待核实',url:'https://www.cc.gatech.edu/degree-programs/master-science-computer-science',date:'2026-12-22',method:'人工核验学院官网；未配置自动监测'},
+ {key:'uw-cse-phd',title:'华盛顿大学 · Full-time Ph.D. Program',scope:'全日制研究型博士，过程中获得整合硕士。学院目前不提供独立全日制硕士。截止日期和学费待核实',url:'https://www.cs.washington.edu/academics/graduate/phd-program',date:'2026-12-22',method:'人工核验学院官网；未配置自动监测'},
+ {key:'epfl-msc-cs',title:'洛桑联邦理工学院 · Master of Science MSc in Computer Science',scope:'英语授课，120 ECTS。截止日期和学费待核实',url:'https://www.epfl.ch/education/master/programs/computer-science/',date:'2026-12-22',method:'人工核验学校官网；未配置自动监测'},
+ {key:'uoft-msc-cs',title:'多伦多大学 · Master of Science (MSc)',scope:'2027 年秋季入学申请已于 2026-12-01 关闭。官网写明国际申请者不被考虑该 MSc。学费金额待核实',url:'https://web.cs.toronto.edu/graduate/msc',date:'2026-12-22',method:'人工核验计算机系官网；未配置自动监测'},
+ {key:'ubc-msc-phd',title:'不列颠哥伦比亚大学 · 计算机科学 MSc 与 PhD',scope:'申请 9 月 15 日开放、12 月 15 日截止，页面没有写年份。研究型学生保证有资助，学费金额待核实',url:'https://www.cs.ubc.ca/students/grad/prospective-grads',date:'2026-12-22',method:'人工核验计算机系官网；未配置自动监测'},
+ {key:'tum-msc-informatics',title:'慕尼黑工业大学 · Master Informatics',scope:'英语授课，120 ECTS。冬季和夏季申请窗口写在页面上，没有写年份。学费金额待核实',url:'https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/',date:'2026-12-22',method:'人工核验学校官网；未配置自动监测'},
+ {key:'sdu-cs-masters',title:'山东大学 · 计算机科学与技术学院硕士研究生',scope:'学院页写明学术型硕士和计算机技术专业型硕士学位点。2027 年截止日期待核实',url:'https://www.cs.sdu.edu.cn/zsxx/ssyjs.htm',date:'2026-12-22',method:'人工核验学院官网；未配置自动监测'},
 ];
