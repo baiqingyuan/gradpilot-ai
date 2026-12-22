@@ -517,6 +517,16 @@ test('Sydney distinguishes university-wide dates, indicative fees and research s
  assert.equal(faculty.entries.length,19);
  assert.ok(faculty.entries.every(person=>new URL(person.profile_url).hostname==='profiles.sydney.edu.au'));
 });
+test('2026-12-22 additions keep only fields written on the opened pages',()=>{
+ const gatech=programs.find(p=>p.id==='gatech-mscs');
+ assert.equal(gatech.deadline,null);assert.match(gatech.deadline_note,/2 月 1 日/);assert.match(gatech.deadline_note,/没有写入学年份/);assert.equal(gatech.cost,'待核实');
+ const toronto=programs.find(p=>p.id==='uoft-msc-cs');
+ assert.equal(toronto.deadline,'2026-12-01');assert.match(toronto.requirements,/国际申请者不被考虑/);
+ const tum=programs.find(p=>p.id==='tum-msc-informatics');
+ assert.equal(tum.deadline,null);assert.match(tum.deadline_note,/没有写适用年份/);assert.match(tum.cost,/没有写出具体金额/);
+ const sdu=programs.filter(p=>p.id==='sdu-cs-academic-master'||p.id==='sdu-cs-professional-master');
+ assert.equal(sdu.length,2);assert.ok(sdu.every(p=>p.deadline===null&&p.cost==='待核实'));
+});
 test('Cambridge programmes use only dates and degree names read from the department pages',()=>{
  const mphil=programs.find(p=>p.id==='cambridge-mphil-acs-2027');
  const phd=programs.find(p=>p.id==='cambridge-phd-cs');

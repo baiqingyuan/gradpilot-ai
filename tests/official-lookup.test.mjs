@@ -17,7 +17,11 @@ test('finds verified sources without fetching external content',async()=>{
   assert.equal(named.data.results.length,1,q);assert.equal(named.data.results[0].id,id);
  }
  const nus=await get(new Request('https://example.com/api?q='+encodeURIComponent('新加坡国立大学')));
- assert.deepEqual(nus.data.results.map(r=>r.id),['nus-mcomp','nus-mcomp-ai','nus-phd-application']);
+ assert.deepEqual(nus.data.results.map(r=>r.id),['nus-mcomp','nus-mcomp-ai','nus-phd-application','nus-mcomp-cs']);
+ const gatech=await get(new Request('https://example.com/api?q='+encodeURIComponent('佐治亚理工')));
+ assert.equal(gatech.data.results[0].id,'gatech-mscs');assert.equal(gatech.data.results[0].verifiedAt,'2026-12-22');
+ const ruc=await get(new Request('https://example.com/api?q='+encodeURIComponent('人大 高瓴')));
+ assert.ok(ruc.data.results.some(r=>r.id==='ruc-ai-academic-master'));
  const tsinghua=await get(new Request('https://example.com/api?q='+encodeURIComponent('清华')));
  assert.equal(tsinghua.data.results.length,1);assert.equal(tsinghua.data.results[0].id,'tsinghua-recommend-catalog-2027');assert.equal(tsinghua.data.results[0].verifiedAt,'2026-12-22');
  assert.equal(tsinghua.data.results[0].program,'清华大学2027年硕士研究生招生专业目录_推荐免试');

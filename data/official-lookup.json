@@ -566,5 +566,285 @@
     "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt",
     "terms": "hkust 香港科技大学 港科大 big data technology 大数据 科技 理学硕士 硕士",
     "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "ruc-ai-academic-master",
+    "school": "中国人民大学",
+    "program": "学术型硕士研究生",
+    "url": "https://ai.ruc.edu.cn/rcpy/xsxssyjs/index.htm",
+    "terms": "中国人民大学 人大 高瓴 人工智能 学术型 硕士",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "ruc-ai-professional-master",
+    "school": "中国人民大学",
+    "program": "专业学位硕士研究生",
+    "url": "https://ai.ruc.edu.cn/rcpy/zyxwssyjs/index.htm",
+    "terms": "中国人民大学 人大 高瓴 人工智能 专业学位 电子信息 硕士",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "ruc-ai-academic-phd",
+    "school": "中国人民大学",
+    "program": "学术型博士研究生",
+    "url": "https://ai.ruc.edu.cn/rcpy/xsxbsyjs/index.htm",
+    "terms": "中国人民大学 人大 高瓴 人工智能 学术型 博士",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "ruc-pgs",
+    "school": "中国人民大学",
+    "program": "人大研招网",
+    "url": "https://pgs.ruc.edu.cn/",
+    "terms": "中国人民大学 人大 研招 研究生 招生",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "scut-cs-master-list",
+    "school": "华南理工大学",
+    "program": "硕士招生",
+    "url": "https://www2.scut.edu.cn/cs/yjszs_45190/list.htm",
+    "terms": "华南理工大学 华工 计算机 硕士 招生 推免",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "scut-cs-recommend-admit-2027",
+    "school": "华南理工大学",
+    "program": "关于公示计算机科学与工程学院2027年度招收推荐免试研究生（含直博生）拟录取名单的通知",
+    "url": "https://www2.scut.edu.cn/cs/2026/1008/c45223a636980/page.htm",
+    "terms": "华南理工大学 华工 计算机 2027 推免 拟录取",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "sdu-cs-master",
+    "school": "山东大学",
+    "program": "硕士研究生",
+    "url": "https://www.cs.sdu.edu.cn/zsxx/ssyjs.htm",
+    "terms": "山东大学 山大 计算机 硕士 学术型 专业型 计算机技术",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "uestc-yz",
+    "school": "电子科技大学",
+    "program": "电子科技大学研究生招生网",
+    "url": "https://yz.uestc.edu.cn/",
+    "terms": "电子科技大学 成电 研招 硕士 博士",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "jlu-cs-admission",
+    "school": "吉林大学",
+    "program": "研究生招生",
+    "url": "https://ccst.jlu.edu.cn/rcpy/yjsjy/yjszs.htm",
+    "terms": "吉林大学 计算机 研究生 招生",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "seu-cse",
+    "school": "东南大学",
+    "program": "计算机科学与工程学院",
+    "url": "https://cse.seu.edu.cn/",
+    "terms": "东南大学 计算机 科学 工程 学院",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "nwpu-cs",
+    "school": "西北工业大学",
+    "program": "计算机学院",
+    "url": "https://jsj.nwpu.edu.cn/",
+    "terms": "西北工业大学 西工大 计算机 学院",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "csu-cs",
+    "school": "中南大学",
+    "program": "中南大学计算机学院",
+    "url": "https://cse.csu.edu.cn/",
+    "terms": "中南大学 计算机 学院",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "cau-ciee",
+    "school": "中国农业大学",
+    "program": "信息与电气工程学院",
+    "url": "https://ciee.cau.edu.cn/",
+    "terms": "中国农业大学 信息 电气 工程 学院",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "sjtu-cs",
+    "school": "上海交通大学",
+    "program": "上海交通大学计算机学院（网络空间安全学院、密码学院）",
+    "url": "https://www.cs.sjtu.edu.cn/",
+    "terms": "上海交通大学 上交 计算机 网络空间安全 密码",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "nju-cs",
+    "school": "南京大学",
+    "program": "计算机学院主页",
+    "url": "https://cs.nju.edu.cn/",
+    "terms": "南京大学 南大 计算机 学院",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "hit-cs",
+    "school": "哈尔滨工业大学",
+    "program": "计算学部",
+    "url": "https://cs.hit.edu.cn/",
+    "terms": "哈尔滨工业大学 哈工大 计算学部",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "bnu-ai",
+    "school": "北京师范大学",
+    "program": "北京师范大学人工智能学院",
+    "url": "https://ai.bnu.edu.cn/",
+    "terms": "北京师范大学 北师大 人工智能 学院",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "tju-cs",
+    "school": "天津大学",
+    "program": "计算机科学与技术学院",
+    "url": "https://cs.tju.edu.cn/",
+    "terms": "天津大学 天大 计算机 学院",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "dlut-cs",
+    "school": "大连理工大学",
+    "program": "计算机科学与技术学院",
+    "url": "https://cs.dlut.edu.cn/",
+    "terms": "大连理工大学 大工 计算机 学院",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "scu-ai",
+    "school": "四川大学",
+    "program": "四川大学人工智能学院",
+    "url": "https://ai.scu.edu.cn/",
+    "terms": "四川大学 川大 人工智能 学院",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "hkust-msc-it",
+    "school": "Hong Kong University of Science and Technology（香港科技大学）",
+    "program": "Master of Science Program in Information Technology",
+    "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-it",
+    "terms": "hkust 香港科技大学 港科大 information technology 资讯科技 理学硕士 硕士",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "nus-mcomp-cs",
+    "school": "National University of Singapore（新加坡国立大学）",
+    "program": "Master of Computing (Computer Science Specialisation)",
+    "url": "https://www.comp.nus.edu.sg/programmes/pg/mcs/",
+    "terms": "nus 新加坡国立大学 新国大 master computing computer science 计算 硕士",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "ntu-ccds-graduate",
+    "school": "Nanyang Technological University（南洋理工大学）",
+    "program": "Graduate Education at CCDS",
+    "url": "https://www.ntu.edu.sg/computing/admissions/graduate-programmes",
+    "terms": "ntu 南洋理工大学 南洋理工 computing data science 研究生",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "cityu-msc-cs",
+    "school": "City University of Hong Kong（香港城市大学）",
+    "program": "Master of Science in Computer Science",
+    "url": "https://www.cs.cityu.edu.hk/academic-programmes/msc-computer-science",
+    "terms": "cityu 香港城市大学 港城大 computer science 计算机 硕士",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "polyu-tpg",
+    "school": "Hong Kong Polytechnic University（香港理工大学）",
+    "program": "Taught Postgraduate Programme",
+    "url": "https://www.polyu.edu.hk/comp/study/taught-postgraduate-programme/",
+    "terms": "polyu 香港理工大学 港理工 授课型 研究生",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "hku-cds",
+    "school": "University of Hong Kong（香港大学）",
+    "program": "HKU School of Computing and Data Science",
+    "url": "https://www.cds.hku.hk/",
+    "terms": "hku 香港大学 港大 computing data science 计算 数据科学",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "um-fic",
+    "school": "University of Macau（澳门大学）",
+    "program": "Faculty of Information Science and Computing",
+    "url": "https://fic.um.edu.mo/",
+    "terms": "澳门大学 澳大 information science computing 资讯 科技",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "gatech-mscs",
+    "school": "Georgia Institute of Technology（佐治亚理工学院）",
+    "program": "Master of Science in Computer Science",
+    "url": "https://www.cc.gatech.edu/degree-programs/master-science-computer-science",
+    "terms": "georgia tech 佐治亚理工 乔治亚理工 computer science 计算机 硕士",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "uw-cse-graduate",
+    "school": "University of Washington（华盛顿大学）",
+    "program": "Graduate Education",
+    "url": "https://www.cs.washington.edu/academics/graduate",
+    "terms": "washington 华盛顿大学 allen computer science 研究生 博士 硕士",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "uw-cse-phd",
+    "school": "University of Washington（华盛顿大学）",
+    "program": "Full-time Ph.D. Program",
+    "url": "https://www.cs.washington.edu/academics/graduate/phd-program",
+    "terms": "washington 华盛顿大学 allen 博士 phd",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "epfl-msc-cs",
+    "school": "École Polytechnique Fédérale de Lausanne（洛桑联邦理工学院）",
+    "program": "Computer Science",
+    "url": "https://www.epfl.ch/education/master/programs/computer-science/",
+    "terms": "epfl 洛桑联邦理工 computer science 计算机 硕士",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "uoft-msc-cs",
+    "school": "University of Toronto（多伦多大学）",
+    "program": "Master of Science (MSc)",
+    "url": "https://web.cs.toronto.edu/graduate/msc",
+    "terms": "toronto 多伦多大学 computer science 计算机 硕士 msc",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "ubc-grad",
+    "school": "University of British Columbia（不列颠哥伦比亚大学）",
+    "program": "Prospective Grads",
+    "url": "https://www.cs.ubc.ca/students/grad/prospective-grads",
+    "terms": "ubc 不列颠哥伦比亚大学 英属哥伦比亚大学 computer science 硕士 博士",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "tum-msc-informatics",
+    "school": "Technical University of Munich（慕尼黑工业大学）",
+    "program": "Master Informatics",
+    "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/",
+    "terms": "tum 慕尼黑工业大学 informatics 计算机 硕士",
+    "verifiedAt": "2026-12-22"
+  },
+  {
+    "id": "utokyo-cs",
+    "school": "The University of Tokyo（东京大学）",
+    "program": "Computer Science",
+    "url": "https://www.i.u-tokyo.ac.jp/edu/course/cs/index_e.shtml",
+    "terms": "tokyo 东京大学 东大 computer science 计算机",
+    "verifiedAt": "2026-12-22"
   }
 ]
