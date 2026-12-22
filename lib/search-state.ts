@@ -1,4 +1,5 @@
 import {emptySchoolBrowse,type SchoolBrowse} from './school-browse';
+import {deadlineFilterOf,programSortOf} from './program';
 
 export const viewItems=[
  {id:'overview',label:'总览'},
@@ -30,7 +31,7 @@ function pageNum(value:string|undefined){
  return Number.isInteger(n)&&n>=1&&n<=5000?n:1;
 }
 
-export type ProgramSearchState={query:string;region:string;place:string;direction:string;mode:string;degree:string;onlyFav:boolean;detail:string|null;lookup:string};
+export type ProgramSearchState={query:string;region:string;place:string;direction:string;mode:string;degree:string;onlyFav:boolean;detail:string|null;lookup:string;due:string;sort:string;page:number};
 export function programStateFromSearch(search:Record<string,string>):ProgramSearchState{
  const active=search.v==='programs';
  return {
@@ -43,6 +44,9 @@ export function programStateFromSearch(search:Record<string,string>):ProgramSear
   onlyFav:active&&search.fav==='1',
   detail:active?clip(search.pid,120)||null:null,
   lookup:active?clip(search.lookup,80):'',
+  due:active?deadlineFilterOf(search.due):'全部',
+  sort:active?programSortOf(search.sort):'相关',
+  page:active?pageNum(search.page):1,
  };
 }
 
@@ -61,10 +65,10 @@ export function schoolBrowseFromSearch(search:Record<string,string>):SchoolBrows
  };
 }
 
-export type MentorSearchState={q:string;school:string;related:boolean};
+export type MentorSearchState={q:string;school:string;related:boolean;page:number};
 export function mentorStateFromSearch(search:Record<string,string>):MentorSearchState{
- if(search.v!=='mentors')return {q:'',school:'全部',related:false};
- return {q:clip(search.q,80),school:clip(search.school,120)||'全部',related:search.related==='1'};
+ if(search.v!=='mentors')return {q:'',school:'全部',related:false,page:1};
+ return {q:clip(search.q,80),school:clip(search.school,120)||'全部',related:search.related==='1',page:pageNum(search.page)};
 }
 export function radarFromSearch(search:Record<string,string>){
  return search.v==='radar'&&radarCategories.has(search.cat||'')?search.cat:'全部';
@@ -76,6 +80,7 @@ export function compareFromSearch(search:Record<string,string>){
 export function searchRecord(input:{
  page:string;
  query:string;region:string;place:string;direction:string;mode:string;degree:string;onlyFav:boolean;detail:string|null;lookup:string;
+ due?:string;sort?:string;programPage?:number;
  school:SchoolBrowse;
  mentor:MentorSearchState;
  radar:string;
@@ -94,6 +99,9 @@ export function searchRecord(input:{
   if(input.onlyFav)out.fav='1';
   if(input.detail)out.pid=input.detail;
   if(input.lookup)out.lookup=input.lookup;
+  if(input.due&&input.due!=='全部')out.due=deadlineFilterOf(input.due);
+  if(input.sort&&input.sort!=='相关')out.sort=programSortOf(input.sort);
+  if((input.programPage||1)>1)out.page=String(input.programPage);
  }
  if(input.page==='院校搜索'){
   if(input.school.q)out.q=input.school.q;
@@ -109,6 +117,7 @@ export function searchRecord(input:{
   if(input.mentor.q)out.q=input.mentor.q;
   if(input.mentor.school!=='全部')out.school=input.mentor.school;
   if(input.mentor.related)out.related='1';
+  if((input.mentor.page||1)>1)out.page=String(input.mentor.page);
  }
  if(input.page==='信息雷达'&&input.radar!=='全部')out.cat=input.radar;
  if(input.compare.length)out.cmp=input.compare.join(',');

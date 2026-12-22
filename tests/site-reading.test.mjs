@@ -47,7 +47,8 @@ test('school browse stays focused until a person searches or opens the full cata
 
 test('shared links keep the active view and do not invent a readership',()=>{
  const browse=run('lib/school-browse.ts');
- const api=run('lib/search-state.ts',{'./school-browse':browse});
+ const program=run('lib/program.ts');
+ const api=run('lib/search-state.ts',{'./school-browse':browse,'./program':program});
  const search=api.searchRecord({
   page:'院校搜索',query:'',region:'全部',place:'全部',direction:'全部',mode:'全部',degree:'全部',onlyFav:false,detail:null,lookup:'',
   school:{...browse.emptySchoolBrowse,q:'清华',page:2},
@@ -81,6 +82,22 @@ test('shared links keep the active view and do not invent a readership',()=>{
  });
  assert.equal(api.programStateFromSearch(round).query,'港大');
  assert.equal(api.programStateFromSearch(round).onlyFav,true);
+ const timed=api.programStateFromSearch({v:'programs',due:'可能已过',sort:'截止日期',page:'3'});
+ assert.equal(timed.due,'可能已过');
+ assert.equal(timed.sort,'截止日期');
+ assert.equal(timed.page,3);
+ assert.equal(api.programStateFromSearch({v:'programs',due:'昨天',sort:'录取率',page:'0'}).due,'全部');
+ assert.equal(api.programStateFromSearch({v:'programs',due:'昨天',sort:'录取率',page:'0'}).sort,'相关');
+ assert.equal(api.programStateFromSearch({v:'programs',due:'昨天',sort:'录取率',page:'0'}).page,1);
+ const timedRound=api.searchRecord({
+  page:'项目探索',query:'',region:'全部',place:'全部',direction:'全部',mode:'全部',degree:'全部',onlyFav:false,detail:null,lookup:'',
+  due:'仍有截止日期',sort:'学校',programPage:2,
+  school:browse.emptySchoolBrowse,mentor:{q:'',school:'全部',related:false,page:1},radar:'全部',compare:[],
+ });
+ assert.equal(timedRound.due,'仍有截止日期');
+ assert.equal(timedRound.sort,'学校');
+ assert.equal(timedRound.page,'2');
+ assert.equal(api.mentorStateFromSearch({v:'mentors',page:'4'}).page,4);
 });
 
 test('database messages distinguish a missing configuration from a failed connection',()=>{
