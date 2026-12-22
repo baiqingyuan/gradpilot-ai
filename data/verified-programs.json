@@ -12,10 +12,10 @@
     "deadline": "2027-01-31",
     "deadline_url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/",
     "cost_url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/",
-    "verified_at": "2026-11-13T09:33:58.881062+00:00",
+    "verified_at": "2026-12-22",
     "intake": "2027年8月入学（AY2027/2028 第一学期）",
     "source_kind": "official_checked",
-    "deadline_note": "官网未列具体截止时间或时区，请向学校确认",
+    "deadline_note": "申请于 2026年10月1日开放，2027年1月31日截止。官网未列具体截止时间或时区。",
     "requirements_url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/admissions/"
   },
   {
@@ -50,7 +50,7 @@
     "deadline_note": "美国东部时间（EST）15:00。页面写明申请已于该时点关闭，并将于 2027 年秋季重新开放，对应 2028 年秋季入学。已关闭的一轮未在该段写明入学年份。",
     "deadline_url": "https://csd.cs.cmu.edu/academics/masters/admissions",
     "cost_url": null,
-    "verified_at": "2026-12-14",
+    "verified_at": "2026-12-22",
     "intake": "秋季入学，不能春季入学。已关闭的一轮未在该段写明入学年份；下一轮对应 2028 年秋季入学。",
     "source_kind": "official_checked",
     "key_dates": [
@@ -73,14 +73,14 @@
     "region": "海外",
     "direction": "计算机科学",
     "degree": "硕士",
-    "requirements": "该日期来自计算机系硕士申请表；具体时间、适用申请类型和材料要求请核对官网。",
+    "requirements": "计算机系截止日期页列出硕士申请于 2026年9月15日开放、2026年12月8日截止。具体时间、适用申请类型和材料要求请核对官网。",
     "cost": "待核实",
     "is_demo": false,
     "deadline": "2026-12-08",
-    "deadline_note": "官网表格未列具体截止时间，请向学校确认",
+    "deadline_note": "官网表格未列具体截止时间。页面写明硕士申请截止日期为 2026年12月8日，入学季度为秋季。",
     "deadline_url": "https://www.cs.stanford.edu/admissions-graduate-application-deadlines",
     "cost_url": null,
-    "verified_at": "2026-11-13T09:38:27.748210+00:00",
+    "verified_at": "2026-12-22",
     "intake": "秋季入学（官网表格未写明入学年份）",
     "source_kind": "official_checked"
   },
@@ -1444,7 +1444,7 @@
     "deadline_note": "官网列2027年秋季截止日期；未列具体截止时间或时区，请向学校确认。",
     "deadline_url": "https://www.cs.purdue.edu/graduate/admission/steps.html",
     "cost_url": null,
-    "verified_at": "2026-11-13T10:15:40.750945+00:00",
+    "verified_at": "2026-12-22",
     "intake": "2027年秋季（West Lafayette 校区）",
     "source_kind": "official_checked"
   },
@@ -1713,7 +1713,7 @@
     "deadline_note": "官网现列第4轮截止，英国当地时间23:59；不保证后续轮次仍有名额。第2、3轮见下方；第1轮仅限商学院。",
     "deadline_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/artificial-intelligence/",
     "cost_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/artificial-intelligence/",
-    "verified_at": "2026-11-15T12:35:56.450107+00:00",
+    "verified_at": "2026-12-22",
     "intake": "2027年10月；一年全日制",
     "study_modes": [
       "全日制"
@@ -1809,7 +1809,7 @@
     "deadline_note": "官网第2轮截止，适用于本地与非本地申请者及两种修读方式。滚动审理，具体关门时刻请核对申请系统。",
     "deadline_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt",
     "cost_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt",
-    "verified_at": "2026-11-18T08:29:44.301744+00:00",
+    "verified_at": "2026-12-22",
     "intake": "2027年9月。全日制通常1年，非全日制通常2年。",
     "study_modes": [
       "全日制",
