@@ -23,6 +23,7 @@ test('list cards keep phrase and closing-parenthesis spans inline',()=>{
  const css=readFileSync('app/globals.css','utf8');
  assert.match(css,/\.entry-list li \.phrase \{ display: inline-block; white-space: nowrap; \}/);
  assert.match(css,/\.entry-list li \.muted, \.entry-list li \.close-paren, \.entry-list li \.num \{ display: inline; \}/);
+ assert.match(css,/\.close-paren \{ margin-left: -0\.75em; \}/);
 });
 
 test('year ranges stay together in programme titles',()=>{
