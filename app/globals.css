@@ -260,6 +260,8 @@ h1.entry-title { font-size: 32px; margin-bottom: 10px; line-height: 1.35; }
 .more summary { color: var(--rule); font-weight: 400; }
 .plain-page { max-width: 860px; margin: 0 auto; padding: 48px 32px 72px; }
 .detail-row, .entry-list li span { display: block; overflow-wrap: anywhere; word-break: break-word; }
+.entry-list li .phrase { display: inline-block; white-space: nowrap; }
+.entry-list li .muted, .entry-list li .close-paren, .entry-list li .num { display: inline; }
 .choice-select, .choice-trigger { max-width: 100%; }
 .fold { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 8px 0; margin: 8px 0 16px; }
 .fold summary { cursor: pointer; font-weight: 650; }
