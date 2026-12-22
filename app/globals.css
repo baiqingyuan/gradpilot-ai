@@ -39,7 +39,7 @@ h1, h2, h3 {
   line-height: 1.35;
   letter-spacing: 0;
 }
-h1, h2, h3, p, li, .note, .status-line, .muted, .index-meta, .contents span { word-break: keep-all; line-break: strict; overflow-wrap: normal; }
+h1, h2, h3, p, li, .note, .status-line, .muted, .index-meta, .contents span { word-break: keep-all; line-break: strict; overflow-wrap: anywhere; }
 h1 { font-size: 32px; margin-bottom: 10px; }
 .phrase { display: inline-block; white-space: nowrap; }
 .close-paren { margin-left: -0.5em; }
@@ -252,14 +252,15 @@ h1.entry-title { font-size: 32px; margin-bottom: 10px; line-height: 1.35; }
 .scan-list { margin: 8px 0 0; }
 .scan-list > div { display: grid; grid-template-columns: 3.25em minmax(0, 1fr); gap: 8px 12px; padding: 2px 0; }
 .scan-list dt { color: var(--muted); }
-.scan-list dd { margin: 0; overflow-wrap: break-word; }
+.scan-list dd { margin: 0; overflow-wrap: anywhere; word-break: break-word; }
 .num { font-variant-numeric: tabular-nums; }
 .kicker { margin: 0 0 4px; color: var(--muted); font-size: 14px; }
 .more { margin-top: 4px; }
 .more summary, .fold summary, .lookup summary { cursor: pointer; }
 .more summary { color: var(--rule); font-weight: 400; }
 .plain-page { max-width: 860px; margin: 0 auto; padding: 48px 32px 72px; }
-.detail-row, .entry-list li span { display: block; }
+.detail-row, .entry-list li span { display: block; overflow-wrap: anywhere; word-break: break-word; }
+.choice-select, .choice-trigger { max-width: 100%; }
 .fold { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 8px 0; margin: 8px 0 16px; }
 .fold summary { cursor: pointer; font-weight: 650; }
 .lookup { margin: 0 0 22px; padding: 0 0 8px 12px; border-bottom: 1px solid var(--line); border-left: 2px solid var(--rule); max-width: 44em; }
@@ -401,6 +402,7 @@ input::placeholder, textarea::placeholder { color: var(--faint); }
   .choice-option { display: flex; align-items: center; }
   .lookup summary, .fold summary, .more summary { display: flex; width: 100%; align-items: center; }
   .result-count .text-link { margin-left: 12px; }
+  .filter-bar .choice-select { min-width: min(148px, 100%); flex: 1 1 calc(50% - 8px); }
 }
 
 @media print {

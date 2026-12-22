@@ -22,7 +22,7 @@ test('one listing replaces the legacy database seed and retains its bookmark ID'
 
 test('unrelated dates and newer edits using the official links remain visible',()=>{
  const different={...old,id:'second',intake:'2028 年 8 月入学'};
- const reviewed={...old,id:'recent',verified_at:'2026-11-23'};
+ const reviewed={...old,id:'recent',verified_at:'2026-12-23'};
  const result=mergePublishedProgrammes([different,reviewed],catalogue);
  assert.equal(result.programs.length,12);
  assert.equal(Object.keys(result.programAliases).length,0);

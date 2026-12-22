@@ -35,6 +35,43 @@ export function deadlineMayHavePassed(deadline:string|null|undefined,now=Date.no
  const at=Date.parse(`${deadline}T00:00:00Z`);
  return Number.isFinite(at)&&new Date(at).toISOString().slice(0,10)===deadline&&now>=at+48*60*60*1000;
 }
+export const deadlineFilters=['全部','可能已过','仍有截止日期','截止待核实'] as const;
+export type DeadlineFilter=typeof deadlineFilters[number];
+export function deadlineFilterOf(value:string|undefined):DeadlineFilter{
+ return deadlineFilters.includes(value as DeadlineFilter)?value as DeadlineFilter:'全部';
+}
+export function matchesDeadlineFilter(program:Pick<Program,'deadline'>,filter:string,now=Date.now()):boolean{
+ const due=deadlineFilterOf(filter);
+ if(due==='全部')return true;
+ if(due==='截止待核实')return !program.deadline;
+ if(due==='可能已过')return deadlineMayHavePassed(program.deadline,now);
+ return !!program.deadline&&!deadlineMayHavePassed(program.deadline,now);
+}
+export const programSorts=['相关','截止日期','学校'] as const;
+export type ProgramSort=typeof programSorts[number];
+export function programSortOf(value:string|undefined):ProgramSort{
+ return programSorts.includes(value as ProgramSort)?value as ProgramSort:'相关';
+}
+/** Upcoming dated deadlines first, then undated records, then dates that may already have passed. */
+export function compareProgramsByDeadline(a:Pick<Program,'deadline'|'school'|'name'>,b:Pick<Program,'deadline'|'school'|'name'>,now=Date.now()):number{
+ const rank=(program:Pick<Program,'deadline'>)=>{
+  if(!program.deadline)return 2;
+  return deadlineMayHavePassed(program.deadline,now)?3:1;
+ };
+ const left=rank(a),right=rank(b);
+ if(left!==right)return left-right;
+ if(a.deadline&&b.deadline&&a.deadline!==b.deadline)return a.deadline.localeCompare(b.deadline);
+ return a.school.localeCompare(b.school,'zh-CN')||a.name.localeCompare(b.name,'zh-CN');
+}
+export function compareProgramsBySchool(a:Pick<Program,'school'|'name'>,b:Pick<Program,'school'|'name'>):number{
+ return a.school.localeCompare(b.school,'zh-CN')||a.name.localeCompare(b.name,'zh-CN');
+}
+/** Earlier rounds can pass while the listed final deadline is still ahead. */
+export function earlierRoundMayHavePassed(dates:ProgramKeyDate[]|undefined,deadline:string|null|undefined,now=Date.now()):ProgramKeyDate|null{
+ if(!dates?.length||deadlineMayHavePassed(deadline,now))return null;
+ const passed=dates.filter(row=>deadlineMayHavePassed(row.date,now)).sort((a,b)=>a.date.localeCompare(b.date));
+ return passed.length?passed[passed.length-1]:null;
+}
 const schoolChineseAliases:Record<string,string>={
  'Macao Polytechnic University':'澳门理工大学 澳門理工大學 澳理大 澳理工 MPU',
  'City University of Macau':'澳门城市大学 澳門城市大學 澳城大 澳门城大',

@@ -8,7 +8,8 @@ import {facultyFreshnessWarning} from '@/lib/faculty-freshness';
 import {formatDate} from '@/lib/format-date';
 import PersonSummary from '@/components/person-summary';
 import ChoiceSelect from '@/components/choice-select';
-import {schoolDisplayName,schoolChineseName,schoolSearchTerms,type Program} from '@/lib/program';
+import {deadlineMayHavePassed,deadlineNoteBeside,schoolDisplayName,schoolChineseName,schoolSearchTerms,type Program} from '@/lib/program';
+import {clampPage} from '@/lib/page-window';
 import {compareInstitutions} from '@/lib/institution-priority';
 import {institutionSources,institutionSourceSchools} from '@/lib/institution-insights';
 import {directoryStatusLabel,facultyDirectories,type FacultyDirectory} from '@/lib/faculty-directories';
@@ -33,11 +34,13 @@ const coverageOptions=[
 ];
 function placeOf(s:School){return [s.country,s.subregion,s.city&&s.city!==s.subregion?s.city:''].filter(Boolean).join(' · ')}
 
-export default function SchoolExplorer({programs,programStatus,onRetryPrograms,onProgram,browse,onBrowse}:{
+export default function SchoolExplorer({programs,programStatus,onRetryPrograms,onProgram,onSchoolPrograms,onSchoolMentors,browse,onBrowse}:{
  programs:Program[];
  programStatus:string;
  onRetryPrograms:()=>void;
  onProgram:(id:string)=>void;
+ onSchoolPrograms?:(school:string)=>void;
+ onSchoolMentors?:(school:string)=>void;
  browse:SchoolBrowse;
  onBrowse:(next:SchoolBrowse)=>void;
 }){
@@ -47,6 +50,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
  const [facultyDatabase,SetFacultyDatabase]=useState('');
  const [jump,Jump]=useState('');
  const [reloadCoverage,ReloadCoverage]=useState(0);
+ const [missingId,SetMissingId]=useState(false);
  const coverageRequest=useRef(0);
  const programsReady=programStatus==='connected'||programStatus==='partial'||programStatus==='snapshot';
  const facultyReady=coverageStatus==='connected'||coverageStatus==='partial';
@@ -88,8 +92,14 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
   ...facultyDirectories.filter(directory=>resolve(directory.school)===selected.id),
  ].map(link=>[link.url,link])).values()):[];
  const researchDirections=Array.from(new Set(entries.flatMap(p=>[p.direction,...(p.directions||[]).map(d=>d.name)]).filter(Boolean)));
- const pageSize=40,total=Math.max(1,Math.ceil(schools.length/pageSize)),current=schools.length?Math.min(browse.page,total):1;
+ const pageSize=40,total=Math.max(1,Math.ceil(schools.length/pageSize)),current=clampPage(browse.page,schools.length,pageSize);
  function openSchool(school:School){onBrowse({...browse,id:school.id});window.scrollTo({top:0})}
+ useEffect(()=>{
+  if(status!=='ready')return;
+  if(focused&&!coverageReady)return;
+  if(browse.id&&data.length&&!data.some(school=>school.id===browse.id)){SetMissingId(true);onBrowse({...browse,id:''});return}
+  if(schools.length&&current!==browse.page)onBrowse({...browse,page:current});
+ },[status,focused,coverageReady,browse,data,schools.length,current,onBrowse]);
  if(selected){
   const zh=cnAlias(selected);
   const heading=zh||selected.name;
@@ -122,6 +132,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
      </dl>
      <p className="muted">{selected.source==='moe-history'?'历史名单名称尚未与现行院校记录关联，请核对学校更名或校区。':selected.source==='ror'?'ROR 教育类机构记录可能包括院系或研究机构；并非招生资质证明。':'教育部公布的普通本科高校名单记录，不代表研究生招生项目或接收资格。'}</p>
      {selected.website&&/^https?:\/\//i.test(selected.website)&&<a className="text-link" href={selected.website} target="_blank" rel="noopener noreferrer">目录提供的网站</a>}
+     <p className="entry-actions">{onSchoolPrograms&&<button className="text-link" onClick={()=>onSchoolPrograms(selected.name)}>在项目列表中查找该校</button>}{onSchoolMentors&&<button className="text-link" onClick={()=>onSchoolMentors(selected.name)}>查看该校已收录名录</button>}</p>
     </section>
     <section>
      <h2>官方信息入口</h2>
@@ -139,7 +150,8 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
       <p className="muted">以下仅汇总已收录项目，申请条件和费用请以项目官网为准。</p>
       <ul className="entry-list">{entries.map(p=><li key={p.id}>
        <b>{p.name}</b>
-       <span>截止：{p.deadline||'待核实'}{p.deadlineNote&&`（${p.deadlineNote}）`}</span>
+       <span>截止：{p.deadline||'待核实'}{deadlineNoteBeside(p.intake,p.deadlineNote)&&`（${deadlineNoteBeside(p.intake,p.deadlineNote)}）`}</span>
+       {deadlineMayHavePassed(p.deadline)&&<span className="status-line is-alert">申请截止 {p.deadline} 可能已过，请对照官网是否有新一轮申请。</span>}
        <span>费用：{p.cost||'待核实'}</span>
        <button className="text-link" onClick={()=>onProgram(p.id)}>查看项目详情</button>
       </li>)}</ul>
@@ -209,7 +221,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
    <ChoiceSelect label="筛选资料覆盖" disabled={!coverageReady} value={coverageReady?browse.coverage:'全部'} onChange={v=>onBrowse({...browse,coverage:v,page:1,id:''})} options={coverageOptions}/>
    <ChoiceSelect label="选择高校历史标签" value={browse.tag} onChange={v=>onBrowse({...browse,tag:v,page:1,id:''})} options={[{value:'全部',label:'全部历史标签'},{value:'985',label:'985（2006 名单）'},{value:'211',label:'211（历史名单）'}]}/>
   </div>
-  {browse.id&&status==='ready'&&!selected&&<p role="status">这条链接里的学校不在当前目录，已回到列表。</p>}
+  {missingId&&<p role="status">这条链接里的学校不在当前目录，已回到列表。</p>}
   {status==='ready'&&<div className="result-count" role="status">
    {focused&&!coverageReady&&<p>{programStatus==='loading'||coverageStatus==='loading'?'正在整理已有资料的学校…':'覆盖状态暂时不可用。可以搜索学校名称，或查看完整目录。'}</p>}
    {focused&&coverageReady&&<p>已有资料的学校 {schools.length} 所。完整目录 {data.length} 所，默认不逐页展开。</p>}

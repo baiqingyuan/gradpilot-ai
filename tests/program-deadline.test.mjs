@@ -22,6 +22,28 @@ test('deadline warning waits beyond the date across time zones and rejects inval
  assert.equal(fn('2027-01-06',Date.parse('2027-01-08T00:00:00Z')),true);
  assert.equal(fn('2027-02-30',Date.parse('2028-01-01T00:00:00Z')),false);
  assert.equal(fn('',Date.now()),false);
+ assert.equal(fn('2026-12-15',Date.parse('2026-12-22T00:00:00Z')),true);
+ assert.equal(fn('2026-12-21',Date.parse('2026-12-22T00:00:00Z')),false);
+});
+test('deadline filters and sorts keep undated records separate from dates that may have passed',()=>{
+ const now=Date.parse('2026-12-22T00:00:00Z');
+ const rows=[
+  {school:'乙大学',name:'乙',deadline:'2027-01-06'},
+  {school:'甲大学',name:'甲',deadline:'2026-12-09'},
+  {school:'丙大学',name:'丙',deadline:null},
+  {school:'丁大学',name:'丁',deadline:'2026-12-31'},
+ ];
+ assert.equal(exports.matchesDeadlineFilter(rows[1],'可能已过',now),true);
+ assert.equal(exports.matchesDeadlineFilter(rows[0],'可能已过',now),false);
+ assert.equal(exports.matchesDeadlineFilter(rows[3],'仍有截止日期',now),true);
+ assert.equal(exports.matchesDeadlineFilter(rows[2],'截止待核实',now),true);
+ assert.equal(exports.matchesDeadlineFilter(rows[0],'全部',now),true);
+ assert.equal(exports.deadlineFilterOf('录取概率'),'全部');
+ const ordered=[...rows].sort((a,b)=>exports.compareProgramsByDeadline(a,b,now)).map(row=>row.name);
+ assert.deepEqual(ordered,['丁','乙','丙','甲']);
+ const earlier=exports.earlierRoundMayHavePassed([{label:'第一轮',date:'2026-12-01',note:''},{label:'第二轮',date:'2027-03-01',note:''}],'2027-03-01',now);
+ assert.equal(earlier.date,'2026-12-01');
+ assert.equal(exports.earlierRoundMayHavePassed([{label:'截止',date:'2026-12-09',note:''}],'2026-12-09',now),null);
 });
 test('verified overseas schools are searchable by Chinese aliases',()=>{
  for(const [school,alias] of [['University of Oxford','牛津大学'],['Carnegie Mellon University','卡内基梅隆大学'],['Stanford University','斯坦福大学'],['National University of Singapore','新加坡国立大学']]){
