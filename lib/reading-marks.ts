@@ -1,9 +1,8 @@
-/** Keep a closing full-width parenthesis against a trailing 。 or ；. */
+/** Keep the closing parenthesis on the same line as the last character, including 。 or ；. */
 export function parentheticalParts(text:string){
  const clean=text.replace(/^[\s\u3000]+|[\s\u3000]+$/gu,'');
  if(!clean)return null;
- if(!/[。；]$/.test(clean)||clean.length<2)return {head:clean,stick:''};
- return {head:clean.slice(0,-2),stick:clean.slice(-2)};
+ return {head:clean.slice(0,-1),stick:clean.slice(-1)};
 }
 
 /** Year ranges such as 2026–27 stay on one line. */

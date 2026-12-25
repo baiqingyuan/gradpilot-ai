@@ -9,21 +9,23 @@ const module={exports:{}};
 vm.runInNewContext(js,{exports:module.exports,module},{filename:'lib/reading-marks.ts'});
 const {parentheticalParts,titleNameParts}=module.exports;
 
-test('closing parentheses stick to a trailing full stop or semicolon',()=>{
+test('closing parentheses stick to the last character, including a trailing full stop or semicolon',()=>{
  const stop=parentheticalParts('页面写明硕士申请截止日期为2026年12月8日，入学季度为秋季。');
- assert.equal(stop.head,'页面写明硕士申请截止日期为2026年12月8日，入学季度为秋');
- assert.equal(stop.stick,'季。');
+ assert.equal(stop.head,'页面写明硕士申请截止日期为2026年12月8日，入学季度为秋季');
+ assert.equal(stop.stick,'。');
  const semi=parentheticalParts('北美东部时间23:59；');
- assert.equal(semi.stick,'9；');
- assert.equal(parentheticalParts('英国时间中午 12:00').stick,'');
+ assert.equal(semi.stick,'；');
+ assert.equal(parentheticalParts('英国时间中午 12:00').stick,'0');
  assert.equal(parentheticalParts(''),null);
 });
 
 test('list cards keep phrase and closing-parenthesis spans inline',()=>{
  const css=readFileSync('app/globals.css','utf8');
- assert.match(css,/\.entry-list li \.phrase \{ display: inline-block; white-space: nowrap; \}/);
+ assert.match(css,/\.entry-list li \.phrase \{ display: inline; white-space: nowrap; \}/);
  assert.match(css,/\.entry-list li \.muted, \.entry-list li \.close-paren, \.entry-list li \.num \{ display: inline; \}/);
- assert.match(css,/\.close-paren \{ margin-left: -0\.75em; \}/);
+ assert.match(css,/\.close-paren \{ margin-left: -0\.75em; white-space: nowrap; \}/);
+ assert.match(css,/\.compare-table \{ table-layout: fixed; min-width: 0; \}/);
+ assert.match(css,/\.content-wrap\.compare-wrap \{ max-width: 1180px; \}/);
 });
 
 test('year ranges stay together in programme titles',()=>{

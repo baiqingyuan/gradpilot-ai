@@ -41,8 +41,8 @@ h1, h2, h3 {
 }
 h1, h2, h3, p, li, .note, .status-line, .muted, .index-meta, .contents span { word-break: keep-all; line-break: strict; overflow-wrap: anywhere; }
 h1 { font-size: 32px; margin-bottom: 10px; }
-.phrase { display: inline-block; white-space: nowrap; }
-.close-paren { margin-left: -0.75em; }
+.phrase { display: inline; white-space: nowrap; }
+.close-paren { margin-left: -0.75em; white-space: nowrap; }
 .entry-title, .name-note { overflow-wrap: break-word; }
 a[href] { overflow-wrap: break-word; }
 .url { overflow-wrap: anywhere; word-break: break-all; }
@@ -131,6 +131,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 }
 .top-profile:hover { color: var(--rule); }
 .content-wrap { max-width: 860px; margin: 0 auto; padding: 28px 32px 72px; }
+.content-wrap.compare-wrap { max-width: 1180px; }
 .page-intro { margin: 0 0 22px; max-width: 40em; }
 .page-intro p, .content-wrap > header p { margin-bottom: 0; }
 
@@ -252,7 +253,7 @@ h1.entry-title { font-size: 32px; margin-bottom: 10px; line-height: 1.35; }
 .scan-list { margin: 8px 0 0; }
 .scan-list > div { display: grid; grid-template-columns: 3.25em minmax(0, 1fr); gap: 8px 12px; padding: 2px 0; }
 .scan-list dt { color: var(--muted); }
-.scan-list dd { margin: 0; overflow-wrap: anywhere; word-break: break-word; }
+.scan-list dd { margin: 0; overflow-wrap: break-word; word-break: keep-all; }
 .num { font-variant-numeric: tabular-nums; }
 .kicker { margin: 0 0 4px; color: var(--muted); font-size: 14px; }
 .more { margin-top: 4px; }
@@ -260,7 +261,7 @@ h1.entry-title { font-size: 32px; margin-bottom: 10px; line-height: 1.35; }
 .more summary { color: var(--rule); font-weight: 400; }
 .plain-page { max-width: 860px; margin: 0 auto; padding: 48px 32px 72px; }
 .detail-row, .entry-list li span { display: block; overflow-wrap: anywhere; word-break: break-word; }
-.entry-list li .phrase { display: inline-block; white-space: nowrap; }
+.entry-list li .phrase { display: inline; white-space: nowrap; }
 .entry-list li .muted, .entry-list li .close-paren, .entry-list li .num { display: inline; }
 .choice-select, .choice-trigger { max-width: 100%; }
 .fold { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 8px 0; margin: 8px 0 16px; }
@@ -296,11 +297,12 @@ h1.entry-title { font-size: 32px; margin-bottom: 10px; line-height: 1.35; }
 .compare-stack { display: none; }
 .compare-hint { display: none; }
 table { border-collapse: collapse; width: 100%; min-width: 640px; }
+.compare-table { table-layout: fixed; min-width: 0; }
 caption { text-align: left; margin-bottom: 8px; font-weight: 650; }
 th, td { border-top: 1px solid var(--line); padding: 10px 12px 10px 0; text-align: left; vertical-align: top; }
 th { color: var(--muted); font-weight: 650; width: 7em; }
 .compare-table th { position: sticky; left: 0; background: var(--bg); z-index: 2; min-width: 6.5em; box-shadow: 1px 0 0 var(--line); }
-.compare-table td { background: var(--bg); }
+.compare-table td { background: var(--bg); overflow-wrap: break-word; word-break: keep-all; }
 .source-note { max-width: 42em; font-size: 14px; color: var(--muted); }
 .answer { white-space: pre-wrap; max-width: 42em; }
 .colophon { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; max-width: 42em; }

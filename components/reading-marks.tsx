@@ -7,6 +7,5 @@ export function TitleName({name}:{name:string}){
 export function Parenthetical({text}:{text:string}){
  const parts=parentheticalParts(text);
  if(!parts)return null;
- if(!parts.stick)return <span className="muted">（{parts.head}）</span>;
  return <span className="muted">（{parts.head}<span className="phrase">{parts.stick}<span className="close-paren">）</span></span></span>;
 }
