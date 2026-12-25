@@ -7439,5 +7439,316 @@
     "verified_at": "2026-12-22",
     "intake": "待核实",
     "source_kind": "official_checked"
+  },
+  {
+    "region": "国内",
+    "direction": "计算机科学与技术",
+    "degree": "硕士",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "verified_at": "2026-12-25",
+    "source_kind": "official_checked",
+    "requirements_url": null,
+    "id": "whu-cs-recommend-2027-081200",
+    "school": "武汉大学",
+    "name": "计算机学院 · 计算机科学与技术（081200，学术学位，推免）",
+    "requirements": "实施细则写明该专业接收硕士推免和直博。资格、复试和录取以学院官网及全国推免服务系统为准。细则写明拟招收硕士推免生约101人，其中学术学位约53人；实际人数以最终确认录取为准。",
+    "deadline": null,
+    "deadline_url": "https://cs.whu.edu.cn/info/1071/66091.htm",
+    "deadline_note": "实施细则写明全国推免服务系统于2026年9月21日上午9时起报名。这次打开的细则没有把该日报成单一截止日期。",
+    "intake": "2027年硕士推免；学院实施细则",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "region": "国内",
+    "direction": "软件工程",
+    "degree": "硕士",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "verified_at": "2026-12-25",
+    "source_kind": "official_checked",
+    "requirements_url": null,
+    "id": "whu-cs-recommend-2027-083500",
+    "school": "武汉大学",
+    "name": "计算机学院 · 软件工程（083500，学术学位，推免）",
+    "requirements": "实施细则写明该专业接收硕士推免和直博。资格、复试和录取以学院官网及全国推免服务系统为准。",
+    "deadline": null,
+    "deadline_url": "https://cs.whu.edu.cn/info/1071/66091.htm",
+    "deadline_note": "实施细则写明全国推免服务系统于2026年9月21日上午9时起报名。这次打开的细则没有把该日报成单一截止日期。",
+    "intake": "2027年硕士推免；学院实施细则",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "region": "国内",
+    "direction": "计算机技术",
+    "degree": "硕士",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "verified_at": "2026-12-25",
+    "source_kind": "official_checked",
+    "requirements_url": null,
+    "id": "whu-cs-recommend-2027-085404",
+    "school": "武汉大学",
+    "name": "计算机学院 · 计算机技术（085404，专业学位，推免）",
+    "requirements": "实施细则写明该专业接收硕士推免。资格、复试和录取以学院官网及全国推免服务系统为准。细则写明专业学位硕士推免生约48人；实际人数以最终确认录取为准。",
+    "deadline": null,
+    "deadline_url": "https://cs.whu.edu.cn/info/1071/66091.htm",
+    "deadline_note": "实施细则写明全国推免服务系统于2026年9月21日上午9时起报名。这次打开的细则没有把该日报成单一截止日期。",
+    "intake": "2027年硕士推免；学院实施细则",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "region": "国内",
+    "direction": "软件工程",
+    "degree": "硕士",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "verified_at": "2026-12-25",
+    "source_kind": "official_checked",
+    "requirements_url": null,
+    "id": "whu-cs-recommend-2027-085405",
+    "school": "武汉大学",
+    "name": "计算机学院 · 软件工程（085405，专业学位，推免）",
+    "requirements": "实施细则写明该专业接收硕士推免。资格、复试和录取以学院官网及全国推免服务系统为准。",
+    "deadline": null,
+    "deadline_url": "https://cs.whu.edu.cn/info/1071/66091.htm",
+    "deadline_note": "实施细则写明全国推免服务系统于2026年9月21日上午9时起报名。这次打开的细则没有把该日报成单一截止日期。",
+    "intake": "2027年硕士推免；学院实施细则",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "region": "国内",
+    "direction": "智能科学与技术",
+    "degree": "博士",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "verified_at": "2026-12-25",
+    "source_kind": "official_checked",
+    "requirements_url": null,
+    "id": "whu-cs-recommend-2027-140500",
+    "school": "武汉大学",
+    "name": "计算机学院 · 智能科学与技术（140500，直博）",
+    "requirements": "实施细则写明该专业接收直博，并写明学院选拔招收直博生约50人。资格和录取以学院官网为准。",
+    "deadline": null,
+    "deadline_url": "https://cs.whu.edu.cn/info/1071/66091.htm",
+    "deadline_note": "实施细则写明全国推免服务系统于2026年9月21日上午9时起报名。这次打开的细则没有把该日报成单一截止日期。",
+    "intake": "2027年直博；学院实施细则",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "region": "国内",
+    "direction": "电子信息",
+    "degree": "博士",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "verified_at": "2026-12-25",
+    "source_kind": "official_checked",
+    "requirements_url": null,
+    "id": "whu-cs-recommend-2027-085400",
+    "school": "武汉大学",
+    "name": "计算机学院 · 电子信息（085400，直博）",
+    "requirements": "实施细则写明该专业接收直博。资格和录取以学院官网为准。",
+    "deadline": null,
+    "deadline_url": "https://cs.whu.edu.cn/info/1071/66091.htm",
+    "deadline_note": "实施细则写明全国推免服务系统于2026年9月21日上午9时起报名。这次打开的细则没有把该日报成单一截止日期。",
+    "intake": "2027年直博；学院实施细则",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "region": "国内",
+    "direction": "电子信息",
+    "degree": "硕士",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "verified_at": "2026-12-25",
+    "source_kind": "official_checked",
+    "requirements_url": "https://cs.fudan.edu.cn/1a/fa/c24753a793338/page.htm",
+    "id": "fudan-cs-recommend-2027-round3-085400",
+    "school": "复旦大学",
+    "name": "计算与智能创新学院 · 电子信息（085400，推免第三轮）",
+    "requirements": "第三轮通知写明面向已获得推免资格的2027年应届本科毕业生。报名通过全国推免服务系统。这是第三轮，不是全年完整目录。",
+    "deadline": "2026-10-12",
+    "deadline_url": "https://cs.fudan.edu.cn/_upload/article/files/f9/55/ccf385894dd7b65c24a26821a3a8/362e0a66-8e4d-4688-84cd-3bbff69389ea.pdf",
+    "deadline_note": "附件写明报名时间为2026年10月12日上午9:00之前。",
+    "intake": "2027年推免第三轮",
+    "directions": [
+      {
+        "code": "05",
+        "name": "人机交互与协同计算",
+        "study_mode": "全日制",
+        "note": "附件写明硕士，计划招收1人；实际录取人数将根据生源情况调整。"
+      },
+      {
+        "code": "07",
+        "name": "网络空间安全基础与前沿交叉",
+        "study_mode": "全日制",
+        "note": "附件写明硕士，计划招收1人；实际录取人数将根据生源情况调整。"
+      },
+      {
+        "code": "09",
+        "name": "智能系统安全",
+        "study_mode": "全日制",
+        "note": "附件写明硕士，计划招收3人；实际录取人数将根据生源情况调整。"
+      },
+      {
+        "code": "11",
+        "name": "金融科技与安全",
+        "study_mode": "全日制",
+        "note": "附件写明硕士，计划招收1人；实际录取人数将根据生源情况调整。"
+      }
+    ],
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "region": "国内",
+    "direction": "电子信息",
+    "degree": "硕士",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "verified_at": "2026-12-25",
+    "source_kind": "official_checked",
+    "requirements_url": null,
+    "id": "thu-cs-recommend-2027-085400",
+    "school": "清华大学",
+    "name": "计算机科学与技术系 · 电子信息（085400，推免）",
+    "requirements": "目录同时列出 01（全日制）计算机科学与技术专业硕士，以及 02（全日制）工程硕博士培养改革专项。具体接收条件和批次以学校及院系当年通知为准。",
+    "deadline": null,
+    "deadline_url": "https://yzbm.tsinghua.edu.cn/publish/s01/s0103/detail/996743a2-3adb-4416-ac66-1e272055e0ae/1?yxsdm=024&zslx=",
+    "deadline_note": "这次打开的院系目录没有写申请截止日期。",
+    "intake": "2027年硕士推免目录",
+    "directions": [
+      {
+        "code": "01",
+        "name": "计算机科学与技术专业硕士",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "02",
+        "name": "工程硕博士培养改革专项",
+        "study_mode": "全日制"
+      }
+    ],
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "region": "国内",
+    "direction": "软件工程",
+    "degree": "硕士",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "verified_at": "2026-12-25",
+    "source_kind": "official_checked",
+    "requirements_url": null,
+    "id": "thu-software-recommend-2027-085405",
+    "school": "清华大学",
+    "name": "软件学院 · 软件工程（085405，推免）",
+    "requirements": "目录同时列出 01（全日制）智能软件工程（专业学位），以及 02（全日制）工程硕博士培养改革专项。具体接收条件和批次以学校及院系当年通知为准。",
+    "deadline": null,
+    "deadline_url": "https://yzbm.tsinghua.edu.cn/publish/s01/s0103/detail/996743a2-3adb-4416-ac66-1e272055e0ae/1?yxsdm=410&zslx=",
+    "deadline_note": "这次打开的院系目录没有写申请截止日期。",
+    "intake": "2027年硕士推免目录",
+    "directions": [
+      {
+        "code": "01",
+        "name": "智能软件工程（专业学位）",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "02",
+        "name": "工程硕博士培养改革专项",
+        "study_mode": "全日制"
+      }
+    ],
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "region": "国内",
+    "direction": "网络空间安全",
+    "degree": "硕士",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "verified_at": "2026-12-25",
+    "source_kind": "official_checked",
+    "requirements_url": null,
+    "id": "thu-cyber-recommend-2027-085400",
+    "school": "清华大学",
+    "name": "网络科学与网络空间研究院 · 电子信息（085400，推免）",
+    "requirements": "目录同时列出 01（全日制）网络空间安全专业硕士，以及 02（全日制）工程硕博士培养改革专项。具体接收条件和批次以学校及院系当年通知为准。",
+    "deadline": null,
+    "deadline_url": "https://yzbm.tsinghua.edu.cn/publish/s01/s0103/detail/996743a2-3adb-4416-ac66-1e272055e0ae/1?yxsdm=412&zslx=",
+    "deadline_note": "这次打开的院系目录没有写申请截止日期。",
+    "intake": "2027年硕士推免目录",
+    "directions": [
+      {
+        "code": "01",
+        "name": "网络空间安全专业硕士",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "02",
+        "name": "工程硕博士培养改革专项",
+        "study_mode": "全日制"
+      }
+    ],
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "region": "国内",
+    "direction": "计算机科学与技术",
+    "degree": "硕士",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "verified_at": "2026-12-25",
+    "source_kind": "official_checked",
+    "requirements_url": null,
+    "id": "thu-iiis-recommend-2027-085400",
+    "school": "清华大学",
+    "name": "交叉信息研究院 · 电子信息（085400，推免）",
+    "requirements": "2027年推免专业目录写明该院电子信息专业学位。具体接收条件和批次以学校及院系当年通知为准。",
+    "deadline": null,
+    "deadline_url": "https://yzbm.tsinghua.edu.cn/publish/s01/s0103/detail/996743a2-3adb-4416-ac66-1e272055e0ae/1?yxsdm=047&zslx=",
+    "deadline_note": "这次打开的院系目录没有写申请截止日期。",
+    "intake": "2027年硕士推免目录",
+    "directions": [
+      {
+        "code": "01",
+        "name": "计算机科学与技术专业硕士",
+        "study_mode": "全日制"
+      }
+    ],
+    "study_modes": [
+      "全日制"
+    ]
   }
 ]

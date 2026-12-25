@@ -527,6 +527,24 @@ test('2026-12-22 additions keep only fields written on the opened pages',()=>{
  const sdu=programs.filter(p=>p.id==='sdu-cs-academic-master'||p.id==='sdu-cs-professional-master');
  assert.equal(sdu.length,2);assert.ok(sdu.every(p=>p.deadline===null&&p.cost==='待核实'));
 });
+test('2026-12-25 additions keep only fields written on the opened pages',()=>{
+ const whu=programs.filter(p=>p.id.startsWith('whu-cs-recommend-2027-'));
+ assert.equal(whu.length,6);
+ assert.ok(whu.every(p=>p.school==='武汉大学'&&p.cost==='待核实'&&p.verified_at==='2026-12-25'&&p.deadline===null));
+ assert.equal(programs.find(p=>p.id==='whu-cs-recommend-2027-081200').degree,'硕士');
+ assert.equal(programs.find(p=>p.id==='whu-cs-recommend-2027-140500').degree,'博士');
+ assert.match(programs.find(p=>p.id==='whu-cs-recommend-2027-081200').requirements,/约101人/);
+ const fudan=programs.find(p=>p.id==='fudan-cs-recommend-2027-round3-085400');
+ assert.equal(fudan.deadline,'2026-10-12');assert.match(fudan.deadline_note,/上午9:00/);assert.equal(fudan.directions.length,4);
+ assert.match(fudan.requirements,/第三轮/);
+ const thu=programs.filter(p=>p.id.startsWith('thu-')&&p.id.includes('-recommend-2027-'));
+ assert.equal(thu.length,4);assert.ok(thu.every(p=>p.deadline===null&&p.cost==='待核实'));
+ assert.ok(programs.find(p=>p.id==='thu-cs-recommend-2027-085400').directions.some(d=>d.name==='计算机科学与技术专业硕士'));
+ assert.match(programs.find(p=>p.id==='thu-cs-recommend-2027-085400').requirements,/工程硕博士培养改革专项/);
+ assert.ok(programs.find(p=>p.id==='thu-cs-recommend-2027-085400').directions.some(d=>d.name==='工程硕博士培养改革专项'));
+ assert.ok(!programs.find(p=>p.id==='thu-iiis-recommend-2027-085400').directions.some(d=>d.name==='工程硕博士培养改革专项'));
+ assert.ok(programs.find(p=>p.id==='thu-software-recommend-2027-085405').directions.some(d=>d.name==='智能软件工程（专业学位）'));
+});
 test('Cambridge programmes use only dates and degree names read from the department pages',()=>{
  const mphil=programs.find(p=>p.id==='cambridge-mphil-acs-2027');
  const phd=programs.find(p=>p.id==='cambridge-phd-cs');

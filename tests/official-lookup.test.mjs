@@ -23,7 +23,8 @@ test('finds verified sources without fetching external content',async()=>{
  const ruc=await get(new Request('https://example.com/api?q='+encodeURIComponent('人大 高瓴')));
  assert.ok(ruc.data.results.some(r=>r.id==='ruc-ai-academic-master'));
  const tsinghua=await get(new Request('https://example.com/api?q='+encodeURIComponent('清华')));
- assert.equal(tsinghua.data.results.length,1);assert.equal(tsinghua.data.results[0].id,'tsinghua-recommend-catalog-2027');assert.equal(tsinghua.data.results[0].verifiedAt,'2026-12-22');
+ assert.deepEqual(tsinghua.data.results.map(r=>r.id),['tsinghua-recommend-catalog-2027','thu-cs-recommend-catalog-2027','thu-software-recommend-catalog-2027','thu-cyber-recommend-catalog-2027','thu-iiis-recommend-catalog-2027']);
+ assert.equal(tsinghua.data.results[0].verifiedAt,'2026-12-25');
  assert.equal(tsinghua.data.results[0].program,'清华大学2027年硕士研究生招生专业目录_推荐免试');
  const cambridge=await get(new Request('https://example.com/api?q='+encodeURIComponent('剑桥')));
  assert.deepEqual(cambridge.data.results.map(r=>r.id),['cambridge-mphil-acs','cambridge-phd-cs']);
