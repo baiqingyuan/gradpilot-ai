@@ -293,10 +293,14 @@ h1.entry-title { font-size: 32px; margin-bottom: 10px; line-height: 1.35; }
 .pager input { width: 4.5em; }
 .pager form { display: flex; gap: 8px; align-items: center; }
 .table-wrap { overflow-x: auto; }
+.compare-stack { display: none; }
+.compare-hint { display: none; }
 table { border-collapse: collapse; width: 100%; min-width: 640px; }
 caption { text-align: left; margin-bottom: 8px; font-weight: 650; }
 th, td { border-top: 1px solid var(--line); padding: 10px 12px 10px 0; text-align: left; vertical-align: top; }
 th { color: var(--muted); font-weight: 650; width: 7em; }
+.compare-table th { position: sticky; left: 0; background: var(--bg); z-index: 2; min-width: 6.5em; box-shadow: 1px 0 0 var(--line); }
+.compare-table td { background: var(--bg); }
 .source-note { max-width: 42em; font-size: 14px; color: var(--muted); }
 .answer { white-space: pre-wrap; max-width: 42em; }
 .colophon { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; max-width: 42em; }
@@ -405,6 +409,8 @@ input::placeholder, textarea::placeholder { color: var(--faint); }
   .lookup summary, .fold summary, .more summary { display: flex; width: 100%; align-items: center; }
   .result-count .text-link { margin-left: 12px; }
   .filter-bar .choice-select { min-width: min(148px, 100%); flex: 1 1 calc(50% - 8px); }
+  .compare-stack { display: grid; gap: 8px; }
+  .compare-table-wrap { display: none; }
 }
 
 @media print {

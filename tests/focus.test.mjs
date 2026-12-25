@@ -13,6 +13,7 @@ test('focuses on explicitly related programs without relying on school name',()=
  assert.ok(focus({name:'计算机学院 · 计算数学（070102）',direction:''}));
  assert.ok(focus({name:'Master of Science in Computer Science · 2027',direction:''}));
  assert.ok(focus({name:'计算机学院 · 电子信息',direction:''}));
+ assert.ok(focus({name:'计算机科学与技术系 · 电子信息',direction:'',directions:[{name:'工程硕博士培养改革专项'}]}).directions.some(d=>d.name==='工程硕博士培养改革专项'));
  const system=focus({name:'计算机学院 · 电子信息',direction:'',directions:[{name:'操作系统'},{name:'人工智能'},{name:'其他未标注'}]});
  assert.equal(system.directions.length,2);assert.ok(system.directions.some(d=>d.name==='操作系统'));
 });

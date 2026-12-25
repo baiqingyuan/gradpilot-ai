@@ -73,6 +73,9 @@ test('program country filter maps verified institutions and leaves others unlabe
  assert.equal(exports.programCountry({school:'University of New South Wales'}),'澳大利亚');
  assert.equal(exports.programCountry({school:'Unknown University'}),'未标注');
  assert.ok(exports.programSearchText({school:'University of New South Wales',name:'MIT',direction:''}).includes('新南威尔士大学'));
+ assert.ok(exports.programSearchText({school:'武汉大学',name:'计算机技术',direction:''}).includes('武大'));
+ assert.ok(exports.programSearchText({school:'清华大学',name:'电子信息',direction:''}).includes('清华'));
+ assert.equal(exports.schoolDisplayName('武汉大学'),'武汉大学');
 });
 test('direction and study mode filters match the same official direction',()=>{
  const p={direction:'',directions:[{name:'教育管理',study_mode:'非全日制'},{name:'数学教育',study_mode:'全日制'}]};

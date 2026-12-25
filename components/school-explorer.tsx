@@ -8,7 +8,7 @@ import {facultyFreshnessWarning} from '@/lib/faculty-freshness';
 import {formatDate} from '@/lib/format-date';
 import PersonSummary from '@/components/person-summary';
 import ChoiceSelect from '@/components/choice-select';
-import {deadlineMayHavePassed,deadlineNoteBeside,schoolDisplayName,schoolChineseName,schoolSearchTerms,type Program} from '@/lib/program';
+import {deadlineMayHavePassed,deadlineNoteBeside,schoolDisplayName,schoolSearchTerms,type Program} from '@/lib/program';
 import {clampPage} from '@/lib/page-window';
 import {Parenthetical,TitleName} from '@/components/reading-marks';
 import {compareInstitutions} from '@/lib/institution-priority';
@@ -16,12 +16,12 @@ import {institutionSources,institutionSourceSchools} from '@/lib/institution-ins
 import {directoryStatusLabel,facultyDirectories,type FacultyDirectory} from '@/lib/faculty-directories';
 import {coverageKind,coverageMatches,institutionResolver,summarizeInstitutionCoverage} from '@/lib/institution-coverage';
 import {coverageBrief,CoverageDetailSummary} from '@/components/institution-coverage-summary';
-import {catalogIsFocused,focusedCatalogIncludes,type SchoolBrowse} from '@/lib/school-browse';
+import {catalogIsFocused,catalogSchoolHeading,focusedCatalogIncludes,type SchoolBrowse} from '@/lib/school-browse';
 import {mentors} from '@/lib/people';
 
 type School={id:string;name:string;country:string;subregion:string;city:string;aliases:string[];website:string;tags:string[];source:'moe-2026'|'moe-history'|'ror';ror?:string};
 const norm=(s:string)=>s.trim().toLocaleLowerCase().replace(/\s+/g,' ');
-const cnAlias=(s:School)=>schoolDisplayName(s.name)||(s.aliases.find(a=>/[\u4e00-\u9fff]/.test(a)&&a!==s.name)||schoolChineseName(s.name)).match(/[\u4e00-\u9fff·]+/)?.[0];
+const cnAlias=(s:School)=>catalogSchoolHeading(s.name,schoolDisplayName(s.name),s.aliases);
 const sourceLink=(s:School)=>s.source==='ror'?s.ror||'https://ror.org/':s.source==='moe-history'?(s.tags.some(x=>x.startsWith('985'))?'https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html':'https://www.moe.gov.cn/srcsite/A22/s7065/200512/t20051223_82762.html'):'https://www.moe.gov.cn/jyb_xxgk/s5743/s5744/202606/t20260618_1441074.html';
 const sourceLabel=(s:School)=>s.source==='ror'?'ROR 教育类机构记录':s.source==='moe-history'?'历史名单待关联':'教育部 2026 普通高校名单';
 const officialSchools=[...institutionSourceSchools,...facultyDirectories.map(directory=>directory.school)];

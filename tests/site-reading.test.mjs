@@ -32,7 +32,10 @@ test('role labels keep the official wording beside a reliable Chinese rank',()=>
 });
 
 test('school browse stays focused until a person searches or opens the full catalog',()=>{
- const {catalogIsFocused,focusedCatalogIncludes,emptySchoolBrowse}=run('lib/school-browse.ts');
+ const {catalogIsFocused,catalogSchoolHeading,focusedCatalogIncludes,emptySchoolBrowse}=run('lib/school-browse.ts');
+ assert.equal(catalogSchoolHeading('复旦大学','','Fudan University 復旦大學'.split(' ')),'复旦大学');
+ assert.equal(catalogSchoolHeading('复旦大学','',['復旦大學']),'复旦大学');
+ assert.equal(catalogSchoolHeading('University of Melbourne','墨尔本大学',['墨大']),'墨尔本大学');
  const base={q:'',country:'全部',province:'全部',tag:'全部',coverage:'全部',catalog:'focused'};
  assert.equal(catalogIsFocused(base),true);
  assert.equal(catalogIsFocused({...base,q:'清华'}),false);
