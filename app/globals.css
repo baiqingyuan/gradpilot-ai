@@ -41,8 +41,9 @@ h1, h2, h3 {
 }
 h1, h2, h3, p, li, .note, .status-line, .muted, .index-meta, .contents span { word-break: keep-all; line-break: strict; overflow-wrap: anywhere; }
 h1 { font-size: 32px; margin-bottom: 10px; }
-.phrase { display: inline; white-space: nowrap; }
-.close-paren { margin-left: -0.75em; white-space: nowrap; }
+.phrase { display: inline-block; white-space: nowrap; }
+.close-paren { margin-left: -0.75em; }
+.paren-note { overflow-wrap: break-word; word-break: normal; line-break: strict; }
 .entry-title, .name-note { overflow-wrap: break-word; }
 a[href] { overflow-wrap: break-word; }
 .url { overflow-wrap: anywhere; word-break: break-all; }
@@ -253,7 +254,7 @@ h1.entry-title { font-size: 32px; margin-bottom: 10px; line-height: 1.35; }
 .scan-list { margin: 8px 0 0; }
 .scan-list > div { display: grid; grid-template-columns: 3.25em minmax(0, 1fr); gap: 8px 12px; padding: 2px 0; }
 .scan-list dt { color: var(--muted); }
-.scan-list dd { margin: 0; overflow-wrap: break-word; word-break: keep-all; }
+.scan-list dd { margin: 0; overflow-wrap: anywhere; word-break: break-word; }
 .num { font-variant-numeric: tabular-nums; }
 .kicker { margin: 0 0 4px; color: var(--muted); font-size: 14px; }
 .more { margin-top: 4px; }
@@ -261,7 +262,7 @@ h1.entry-title { font-size: 32px; margin-bottom: 10px; line-height: 1.35; }
 .more summary { color: var(--rule); font-weight: 400; }
 .plain-page { max-width: 860px; margin: 0 auto; padding: 48px 32px 72px; }
 .detail-row, .entry-list li span { display: block; overflow-wrap: anywhere; word-break: break-word; }
-.entry-list li .phrase { display: inline; white-space: nowrap; }
+.entry-list li .phrase { display: inline-block; white-space: nowrap; }
 .entry-list li .muted, .entry-list li .close-paren, .entry-list li .num { display: inline; }
 .choice-select, .choice-trigger { max-width: 100%; }
 .fold { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 8px 0; margin: 8px 0 16px; }
