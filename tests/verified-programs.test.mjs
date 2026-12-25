@@ -545,6 +545,19 @@ test('2026-12-25 additions keep only fields written on the opened pages',()=>{
  assert.ok(!programs.find(p=>p.id==='thu-iiis-recommend-2027-085400').directions.some(d=>d.name==='工程硕博士培养改革专项'));
  assert.ok(programs.find(p=>p.id==='thu-software-recommend-2027-085405').directions.some(d=>d.name==='智能软件工程（专业学位）'));
 });
+test('2026-12-25 Hunan and Xiamen additions keep only fields written on the opened pages',()=>{
+ const hnu=programs.filter(p=>p.id.startsWith('hnu-cs-recommend-2027-'));
+ assert.equal(hnu.length,6);
+ assert.ok(hnu.every(p=>p.school==='湖南大学'&&p.cost==='待核实'&&p.deadline===null&&p.verified_at==='2026-12-25'));
+ assert.equal(programs.find(p=>p.id==='hnu-cs-recommend-2027-推免-081200').degree,'硕士');
+ assert.equal(programs.find(p=>p.id==='hnu-cs-recommend-2027-直博-085400').degree,'博士');
+ assert.ok(programs.find(p=>p.id==='hnu-cs-recommend-2027-推免-085400').directions.some(d=>d.name==='计算机技术'));
+ assert.match(programs.find(p=>p.id==='hnu-cs-recommend-2027-推免-081200').deadline_note,/推免招生专业目录/);
+ const xmu=programs.filter(p=>p.id.startsWith('xmu-informatics-hmt-2027-'));
+ assert.equal(xmu.length,13);
+ assert.ok(xmu.every(p=>p.school==='厦门大学'&&p.deadline===null&&/港澳台/.test(p.intake)&&/不是内地推免/.test(p.requirements)));
+ assert.ok(xmu.some(p=>p.name.includes('人工智能')&&p.degree==='硕士'));
+});
 test('Cambridge programmes use only dates and degree names read from the department pages',()=>{
  const mphil=programs.find(p=>p.id==='cambridge-mphil-acs-2027');
  const phd=programs.find(p=>p.id==='cambridge-phd-cs');

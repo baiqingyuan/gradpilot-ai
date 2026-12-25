@@ -886,5 +886,77 @@
     "url": "https://cs.fudan.edu.cn/_upload/article/files/f9/55/ccf385894dd7b65c24a26821a3a8/362e0a66-8e4d-4688-84cd-3bbff69389ea.pdf",
     "terms": "复旦大学 复旦 计算与智能创新学院 2027 推免 第三轮 电子信息 085400",
     "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "hnu-cs-recommend-2027",
+    "school": "湖南大学",
+    "program": "湖南大学计算机学院2027年接收推荐免试研究生（含直博生）预报名通知",
+    "url": "https://csee.hnu.edu.cn/info/1036/14220.htm",
+    "terms": "湖南大学 湖大 计算机学院 2027 推免 预报名 计算机科学与技术 电子信息",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "hnu-cs-assess-2027",
+    "school": "湖南大学",
+    "program": "计算机学院2027年接收推荐免试攻读研究生（含直博生）综合考核工作实施细则",
+    "url": "https://csee.hnu.edu.cn/info/1062/14228.htm",
+    "terms": "湖南大学 湖大 计算机学院 2027 推免 综合考核",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "xmu-informatics-recommend-2027",
+    "school": "厦门大学",
+    "program": "信息学院（特色化示范性软件学院）关于2027年接收推荐免试研究生（含直博生）预报名的通知",
+    "url": "https://informatics.xmu.edu.cn/info/1072/202371.htm",
+    "terms": "厦门大学 厦大 信息学院 2027 推免 预报名",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "xmu-informatics-hmt-2027",
+    "school": "厦门大学",
+    "program": "信息学院（特色化示范性软件学院）2027年港澳台研究生招生“申请－考核”选拔办法",
+    "url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "terms": "厦门大学 厦大 信息学院 2027 港澳台 计算机科学与技术 人工智能 软件工程",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "shu-cs-recommend-2027",
+    "school": "上海大学",
+    "program": "上海大学计算机工程与科学学院接收2027年推免研究生复试工作安排",
+    "url": "https://cs.shu.edu.cn/info/1081/52051.htm",
+    "terms": "上海大学 上大 计算机学院 2027 推免 复试",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "seu-cs-recommend-2027",
+    "school": "东南大学",
+    "program": "【研究生】东南大学计算机科学与工程学院、软件学院2027年接收推荐免试研究生报名通知",
+    "url": "https://cose.seu.edu.cn/2026/0710/c49343a576431/page.htm",
+    "terms": "东南大学 东大 计算机 软件学院 2027 推免 报名",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "ustc-recommend-method-2027",
+    "school": "中国科学技术大学",
+    "program": "中国科学技术大学2027年推免生接收办法",
+    "url": "https://yz.ustc.edu.cn/article/2850/182",
+    "terms": "中国科学技术大学 中科大 中国科大 2027 推免 接收办法",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "ustc-cs-summer-camp-2026",
+    "school": "中国科学技术大学",
+    "program": "计算机科学与技术学院 2026年暑期科学营报名通知",
+    "url": "https://cs.ustc.edu.cn/2026/0519/c20160a741173/page.htm",
+    "terms": "中国科学技术大学 中科大 计算机学院 科学营 0812 0854",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "mit-eecs-graduate-programs",
+    "school": "Massachusetts Institute of Technology（麻省理工学院）",
+    "program": "Graduate Programs - MIT EECS",
+    "url": "https://www.eecs.mit.edu/academics/graduate-programs/",
+    "terms": "mit massachusetts eecs 麻省理工 研究生 graduate programs",
+    "verifiedAt": "2026-12-25"
   }
 ]

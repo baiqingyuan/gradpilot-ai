@@ -241,6 +241,7 @@ const schoolCountries:Record<string,string>={
  '四川大学':'中国内地','电子科技大学':'中国内地','北京大学':'中国内地','清华大学':'中国内地',
  '复旦大学':'中国内地','武汉大学':'中国内地','华中科技大学':'中国内地','北京航空航天大学':'中国内地',
  '同济大学':'中国内地','浙江大学':'中国内地','上海大学':'中国内地','中国科学技术大学':'中国内地',
+ '厦门大学':'中国内地','湖南大学':'中国内地',
 };
 export function programCountry(p:Program){return schoolCountries[p.school]||'未标注'}
 function noteSentences(value:string){
