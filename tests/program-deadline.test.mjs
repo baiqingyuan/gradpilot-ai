@@ -76,6 +76,10 @@ test('program country filter maps verified institutions and leaves others unlabe
  assert.ok(exports.programSearchText({school:'武汉大学',name:'计算机技术',direction:''}).includes('武大'));
  assert.ok(exports.programSearchText({school:'清华大学',name:'电子信息',direction:''}).includes('清华'));
  assert.equal(exports.schoolDisplayName('武汉大学'),'武汉大学');
+ assert.equal(exports.programCountry({school:'湖南大学'}),'中国内地');
+ assert.equal(exports.programCountry({school:'厦门大学'}),'中国内地');
+ assert.ok(exports.programSearchText({school:'湖南大学',name:'计算机科学与技术',direction:''}).includes('湖大'));
+ assert.ok(exports.programSearchText({school:'厦门大学',name:'人工智能',direction:''}).includes('厦大'));
 });
 test('direction and study mode filters match the same official direction',()=>{
  const p={direction:'',directions:[{name:'教育管理',study_mode:'非全日制'},{name:'数学教育',study_mode:'全日制'}]};

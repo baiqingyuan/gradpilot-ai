@@ -22,6 +22,10 @@ test('finds verified sources without fetching external content',async()=>{
  assert.equal(gatech.data.results[0].id,'gatech-mscs');assert.equal(gatech.data.results[0].verifiedAt,'2026-12-22');
  const ruc=await get(new Request('https://example.com/api?q='+encodeURIComponent('人大 高瓴')));
  assert.ok(ruc.data.results.some(r=>r.id==='ruc-ai-academic-master'));
+ const hunan=await get(new Request('https://example.com/api?q='+encodeURIComponent('湖大 推免')));
+ assert.ok(hunan.data.results.some(r=>r.id==='hnu-cs-recommend-2027'));
+ const xiamen=await get(new Request('https://example.com/api?q='+encodeURIComponent('厦大 港澳台')));
+ assert.equal(xiamen.data.results[0].id,'xmu-informatics-hmt-2027');
  const tsinghua=await get(new Request('https://example.com/api?q='+encodeURIComponent('清华')));
  assert.deepEqual(tsinghua.data.results.map(r=>r.id),['tsinghua-recommend-catalog-2027','thu-cs-recommend-catalog-2027','thu-software-recommend-catalog-2027','thu-cyber-recommend-catalog-2027','thu-iiis-recommend-catalog-2027']);
  assert.equal(tsinghua.data.results[0].verifiedAt,'2026-12-25');

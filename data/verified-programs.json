@@ -7750,5 +7750,450 @@
     "study_modes": [
       "全日制"
     ]
+  },
+  {
+    "id": "hnu-cs-recommend-2027-推免-081000",
+    "school": "湖南大学",
+    "name": "计算机学院 · 信息与通信工程（081000，推免）",
+    "region": "国内",
+    "direction": "信息与通信工程",
+    "degree": "硕士",
+    "requirements": "预报名通知面向2027届、有望取得推免资格的普通全日制本科毕业生。资格、复试和录取以学院官网及全国推免服务系统为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://csee.hnu.edu.cn/info/1036/14220.htm",
+    "deadline_note": "预报名通知写明具体推免专业以公布的2027年研究生推免招生专业目录为准。这次打开的通知没有把单一日期写成申请截止。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年推免；学院预报名通知",
+    "source_kind": "official_checked",
+    "requirements_url": "https://csee.hnu.edu.cn/info/1062/14228.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "hnu-cs-recommend-2027-推免-081200",
+    "school": "湖南大学",
+    "name": "计算机学院 · 计算机科学与技术（081200，推免）",
+    "region": "国内",
+    "direction": "计算机科学与技术",
+    "degree": "硕士",
+    "requirements": "预报名通知面向2027届、有望取得推免资格的普通全日制本科毕业生。资格、复试和录取以学院官网及全国推免服务系统为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://csee.hnu.edu.cn/info/1036/14220.htm",
+    "deadline_note": "预报名通知写明具体推免专业以公布的2027年研究生推免招生专业目录为准。这次打开的通知没有把单一日期写成申请截止。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年推免；学院预报名通知",
+    "source_kind": "official_checked",
+    "requirements_url": "https://csee.hnu.edu.cn/info/1062/14228.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "hnu-cs-recommend-2027-推免-085400",
+    "school": "湖南大学",
+    "name": "计算机学院 · 电子信息（085400，推免）",
+    "region": "国内",
+    "direction": "电子信息",
+    "degree": "硕士",
+    "requirements": "预报名通知面向2027届、有望取得推免资格的普通全日制本科毕业生。资格、复试和录取以学院官网及全国推免服务系统为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://csee.hnu.edu.cn/info/1036/14220.htm",
+    "deadline_note": "预报名通知写明具体推免专业以公布的2027年研究生推免招生专业目录为准。这次打开的通知没有把单一日期写成申请截止。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年推免；学院预报名通知",
+    "source_kind": "official_checked",
+    "requirements_url": "https://csee.hnu.edu.cn/info/1062/14228.htm",
+    "study_modes": [
+      "全日制"
+    ],
+    "directions": [
+      {
+        "code": "",
+        "name": "计算机技术",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "",
+        "name": "软件工程",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "",
+        "name": "通信工程",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "",
+        "name": "人工智能",
+        "study_mode": "全日制"
+      },
+      {
+        "code": "",
+        "name": "大数据技术与工程",
+        "study_mode": "全日制"
+      }
+    ]
+  },
+  {
+    "id": "hnu-cs-recommend-2027-直博-081000",
+    "school": "湖南大学",
+    "name": "计算机学院 · 信息与通信工程（081000，直博）",
+    "region": "国内",
+    "direction": "信息与通信工程",
+    "degree": "博士",
+    "requirements": "预报名通知面向2027届、有望取得推免资格的普通全日制本科毕业生。资格、复试和录取以学院官网及全国推免服务系统为准。 直博专业、导师名单通知写明可参考《湖南大学2026年博士研究生招生专业目录》。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://csee.hnu.edu.cn/info/1036/14220.htm",
+    "deadline_note": "预报名通知写明具体推免专业以公布的2027年研究生推免招生专业目录为准。这次打开的通知没有把单一日期写成申请截止。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年直博；学院预报名通知",
+    "source_kind": "official_checked",
+    "requirements_url": "https://csee.hnu.edu.cn/info/1062/14228.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "hnu-cs-recommend-2027-直博-081200",
+    "school": "湖南大学",
+    "name": "计算机学院 · 计算机科学与技术（081200，直博）",
+    "region": "国内",
+    "direction": "计算机科学与技术",
+    "degree": "博士",
+    "requirements": "预报名通知面向2027届、有望取得推免资格的普通全日制本科毕业生。资格、复试和录取以学院官网及全国推免服务系统为准。 直博专业、导师名单通知写明可参考《湖南大学2026年博士研究生招生专业目录》。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://csee.hnu.edu.cn/info/1036/14220.htm",
+    "deadline_note": "预报名通知写明具体推免专业以公布的2027年研究生推免招生专业目录为准。这次打开的通知没有把单一日期写成申请截止。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年直博；学院预报名通知",
+    "source_kind": "official_checked",
+    "requirements_url": "https://csee.hnu.edu.cn/info/1062/14228.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "hnu-cs-recommend-2027-直博-085400",
+    "school": "湖南大学",
+    "name": "计算机学院 · 电子信息（085400，直博）",
+    "region": "国内",
+    "direction": "电子信息",
+    "degree": "博士",
+    "requirements": "预报名通知面向2027届、有望取得推免资格的普通全日制本科毕业生。资格、复试和录取以学院官网及全国推免服务系统为准。 直博专业、导师名单通知写明可参考《湖南大学2026年博士研究生招生专业目录》。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://csee.hnu.edu.cn/info/1036/14220.htm",
+    "deadline_note": "预报名通知写明具体推免专业以公布的2027年研究生推免招生专业目录为准。这次打开的通知没有把单一日期写成申请截止。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年直博；学院预报名通知",
+    "source_kind": "official_checked",
+    "requirements_url": "https://csee.hnu.edu.cn/info/1062/14228.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "xmu-informatics-hmt-2027-硕士-计算机科学与技术系-081200",
+    "school": "厦门大学",
+    "name": "计算机科学与技术系 · 计算机科学与技术（081200，港澳台硕士）",
+    "region": "国内",
+    "direction": "计算机科学与技术",
+    "degree": "硕士",
+    "requirements": "选拔办法面向符合身份证件和学业条件的港澳台申请者，不是内地推免通知。报名网址为面向港澳台招生信息网。资格、复试和录取以学院官网为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "deadline_note": "选拔办法写明2027年面向港澳台地区研究生招生网上报名时间以教育部公布为准。这次打开的页面没有写出具体截止日期。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年港澳台硕士；信息学院选拔办法",
+    "source_kind": "official_checked",
+    "requirements_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "xmu-informatics-hmt-2027-硕士-计算机科学与技术系-085404",
+    "school": "厦门大学",
+    "name": "计算机科学与技术系 · 计算机技术（085404，港澳台硕士）",
+    "region": "国内",
+    "direction": "计算机技术",
+    "degree": "硕士",
+    "requirements": "选拔办法面向符合身份证件和学业条件的港澳台申请者，不是内地推免通知。报名网址为面向港澳台招生信息网。资格、复试和录取以学院官网为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "deadline_note": "选拔办法写明2027年面向港澳台地区研究生招生网上报名时间以教育部公布为准。这次打开的页面没有写出具体截止日期。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年港澳台硕士；信息学院选拔办法",
+    "source_kind": "official_checked",
+    "requirements_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "xmu-informatics-hmt-2027-硕士-人工智能系-081200",
+    "school": "厦门大学",
+    "name": "人工智能系 · 计算机科学与技术（081200，港澳台硕士）",
+    "region": "国内",
+    "direction": "计算机科学与技术",
+    "degree": "硕士",
+    "requirements": "选拔办法面向符合身份证件和学业条件的港澳台申请者，不是内地推免通知。报名网址为面向港澳台招生信息网。资格、复试和录取以学院官网为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "deadline_note": "选拔办法写明2027年面向港澳台地区研究生招生网上报名时间以教育部公布为准。这次打开的页面没有写出具体截止日期。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年港澳台硕士；信息学院选拔办法",
+    "source_kind": "official_checked",
+    "requirements_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "xmu-informatics-hmt-2027-硕士-人工智能系-085410",
+    "school": "厦门大学",
+    "name": "人工智能系 · 人工智能（085410，港澳台硕士）",
+    "region": "国内",
+    "direction": "人工智能",
+    "degree": "硕士",
+    "requirements": "选拔办法面向符合身份证件和学业条件的港澳台申请者，不是内地推免通知。报名网址为面向港澳台招生信息网。资格、复试和录取以学院官网为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "deadline_note": "选拔办法写明2027年面向港澳台地区研究生招生网上报名时间以教育部公布为准。这次打开的页面没有写出具体截止日期。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年港澳台硕士；信息学院选拔办法",
+    "source_kind": "official_checked",
+    "requirements_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "xmu-informatics-hmt-2027-硕士-软件工程系-081200",
+    "school": "厦门大学",
+    "name": "软件工程系 · 计算机科学与技术（081200，港澳台硕士）",
+    "region": "国内",
+    "direction": "计算机科学与技术",
+    "degree": "硕士",
+    "requirements": "选拔办法面向符合身份证件和学业条件的港澳台申请者，不是内地推免通知。报名网址为面向港澳台招生信息网。资格、复试和录取以学院官网为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "deadline_note": "选拔办法写明2027年面向港澳台地区研究生招生网上报名时间以教育部公布为准。这次打开的页面没有写出具体截止日期。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年港澳台硕士；信息学院选拔办法",
+    "source_kind": "official_checked",
+    "requirements_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "xmu-informatics-hmt-2027-硕士-软件工程系-085405",
+    "school": "厦门大学",
+    "name": "软件工程系 · 软件工程（085405，港澳台硕士）",
+    "region": "国内",
+    "direction": "软件工程",
+    "degree": "硕士",
+    "requirements": "选拔办法面向符合身份证件和学业条件的港澳台申请者，不是内地推免通知。报名网址为面向港澳台招生信息网。资格、复试和录取以学院官网为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "deadline_note": "选拔办法写明2027年面向港澳台地区研究生招生网上报名时间以教育部公布为准。这次打开的页面没有写出具体截止日期。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年港澳台硕士；信息学院选拔办法",
+    "source_kind": "official_checked",
+    "requirements_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "xmu-informatics-hmt-2027-博士-计算机科学与技术系-081200",
+    "school": "厦门大学",
+    "name": "计算机科学与技术系 · 计算机科学与技术（081200，港澳台博士）",
+    "region": "国内",
+    "direction": "计算机科学与技术",
+    "degree": "博士",
+    "requirements": "选拔办法面向符合身份证件和学业条件的港澳台申请者，不是内地推免通知。报名网址为面向港澳台招生信息网。资格、复试和录取以学院官网为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "deadline_note": "选拔办法写明2027年面向港澳台地区研究生招生网上报名时间以教育部公布为准。这次打开的页面没有写出具体截止日期。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年港澳台博士；信息学院选拔办法",
+    "source_kind": "official_checked",
+    "requirements_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "xmu-informatics-hmt-2027-博士-计算机科学与技术系-085404",
+    "school": "厦门大学",
+    "name": "计算机科学与技术系 · 计算机技术（085404，港澳台博士）",
+    "region": "国内",
+    "direction": "计算机技术",
+    "degree": "博士",
+    "requirements": "选拔办法面向符合身份证件和学业条件的港澳台申请者，不是内地推免通知。报名网址为面向港澳台招生信息网。资格、复试和录取以学院官网为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "deadline_note": "选拔办法写明2027年面向港澳台地区研究生招生网上报名时间以教育部公布为准。这次打开的页面没有写出具体截止日期。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年港澳台博士；信息学院选拔办法",
+    "source_kind": "official_checked",
+    "requirements_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "xmu-informatics-hmt-2027-博士-人工智能系-081200",
+    "school": "厦门大学",
+    "name": "人工智能系 · 计算机科学与技术（081200，港澳台博士）",
+    "region": "国内",
+    "direction": "计算机科学与技术",
+    "degree": "博士",
+    "requirements": "选拔办法面向符合身份证件和学业条件的港澳台申请者，不是内地推免通知。报名网址为面向港澳台招生信息网。资格、复试和录取以学院官网为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "deadline_note": "选拔办法写明2027年面向港澳台地区研究生招生网上报名时间以教育部公布为准。这次打开的页面没有写出具体截止日期。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年港澳台博士；信息学院选拔办法",
+    "source_kind": "official_checked",
+    "requirements_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "xmu-informatics-hmt-2027-博士-人工智能系-085410",
+    "school": "厦门大学",
+    "name": "人工智能系 · 人工智能（085410，港澳台博士）",
+    "region": "国内",
+    "direction": "人工智能",
+    "degree": "博士",
+    "requirements": "选拔办法面向符合身份证件和学业条件的港澳台申请者，不是内地推免通知。报名网址为面向港澳台招生信息网。资格、复试和录取以学院官网为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "deadline_note": "选拔办法写明2027年面向港澳台地区研究生招生网上报名时间以教育部公布为准。这次打开的页面没有写出具体截止日期。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年港澳台博士；信息学院选拔办法",
+    "source_kind": "official_checked",
+    "requirements_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "xmu-informatics-hmt-2027-博士-软件工程系-081200",
+    "school": "厦门大学",
+    "name": "软件工程系 · 计算机科学与技术（081200，港澳台博士）",
+    "region": "国内",
+    "direction": "计算机科学与技术",
+    "degree": "博士",
+    "requirements": "选拔办法面向符合身份证件和学业条件的港澳台申请者，不是内地推免通知。报名网址为面向港澳台招生信息网。资格、复试和录取以学院官网为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "deadline_note": "选拔办法写明2027年面向港澳台地区研究生招生网上报名时间以教育部公布为准。这次打开的页面没有写出具体截止日期。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年港澳台博士；信息学院选拔办法",
+    "source_kind": "official_checked",
+    "requirements_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "xmu-informatics-hmt-2027-博士-软件工程系-085404",
+    "school": "厦门大学",
+    "name": "软件工程系 · 计算机技术（085404，港澳台博士）",
+    "region": "国内",
+    "direction": "计算机技术",
+    "degree": "博士",
+    "requirements": "选拔办法面向符合身份证件和学业条件的港澳台申请者，不是内地推免通知。报名网址为面向港澳台招生信息网。资格、复试和录取以学院官网为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "deadline_note": "选拔办法写明2027年面向港澳台地区研究生招生网上报名时间以教育部公布为准。这次打开的页面没有写出具体截止日期。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年港澳台博士；信息学院选拔办法",
+    "source_kind": "official_checked",
+    "requirements_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "xmu-informatics-hmt-2027-博士-软件工程系-085410",
+    "school": "厦门大学",
+    "name": "软件工程系 · 人工智能（085410，港澳台博士）",
+    "region": "国内",
+    "direction": "人工智能",
+    "degree": "博士",
+    "requirements": "选拔办法面向符合身份证件和学业条件的港澳台申请者，不是内地推免通知。报名网址为面向港澳台招生信息网。资格、复试和录取以学院官网为准。",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "deadline_note": "选拔办法写明2027年面向港澳台地区研究生招生网上报名时间以教育部公布为准。这次打开的页面没有写出具体截止日期。",
+    "verified_at": "2026-12-25",
+    "intake": "2027年港澳台博士；信息学院选拔办法",
+    "source_kind": "official_checked",
+    "requirements_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
+    "study_modes": [
+      "全日制"
+    ]
   }
 ]

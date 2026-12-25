@@ -275,4 +275,6 @@ export const sourceCoverage=[
  {key:'thu-software-recommend-2027',title:'清华大学 · 软件学院 2027 年推免目录',scope:'目录写明软件工程及智能软件工程、工程硕博士培养改革专项。截止日期和费用待核实',url:'https://yzbm.tsinghua.edu.cn/publish/s01/s0103/detail/996743a2-3adb-4416-ac66-1e272055e0ae/1?yxsdm=410&zslx=',date:'2026-12-25',method:'人工核验学校招生目录；未配置自动监测'},
  {key:'thu-cyber-recommend-2027',title:'清华大学 · 网络科学与网络空间研究院 2027 年推免目录',scope:'目录写明电子信息及网络空间安全专业硕士、工程硕博士培养改革专项。截止日期和费用待核实',url:'https://yzbm.tsinghua.edu.cn/publish/s01/s0103/detail/996743a2-3adb-4416-ac66-1e272055e0ae/1?yxsdm=412&zslx=',date:'2026-12-25',method:'人工核验学校招生目录；未配置自动监测'},
  {key:'thu-iiis-recommend-2027',title:'清华大学 · 交叉信息研究院 2027 年推免目录',scope:'目录写明电子信息及计算机科学与技术专业硕士。截止日期和费用待核实',url:'https://yzbm.tsinghua.edu.cn/publish/s01/s0103/detail/996743a2-3adb-4416-ac66-1e272055e0ae/1?yxsdm=047&zslx=',date:'2026-12-25',method:'人工核验学校招生目录；未配置自动监测'},
+ {key:'hnu-cs-recommend-2027',title:'湖南大学 · 计算机学院 2027 年推免预报名',scope:'预报名通知列出直博和硕士的信息与通信工程、计算机科学与技术、电子信息，以及电子信息下的计算机技术、软件工程、通信工程、人工智能、大数据技术与工程。截止日期和费用待核实',url:'https://csee.hnu.edu.cn/info/1036/14220.htm',date:'2026-12-25',method:'人工核验学院官网；未配置自动监测'},
+ {key:'xmu-informatics-hmt-2027',title:'厦门大学 · 信息学院 2027 年港澳台研究生招生',scope:'选拔办法列出计算机科学与技术系、人工智能系、软件工程系的硕士和博士专业。这是港澳台招生，不是内地推免目录。报名时间以教育部公布为准，费用待核实',url:'https://informatics.xmu.edu.cn/info/1072/205541.htm',date:'2026-12-25',method:'人工核验学院官网；未配置自动监测'},
 ];
