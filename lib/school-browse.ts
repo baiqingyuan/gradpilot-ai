@@ -20,3 +20,11 @@ export function catalogIsFocused(input:Pick<SchoolBrowse,'q'|'country'|'province
 export function focusedCatalogIncludes(kind:string){
  return kind!=='directory';
 }
+
+/** Mainland catalog names are already the official Chinese name. Do not replace them with a traditional alias. */
+export function catalogSchoolHeading(name:string,displayName:string,aliases:string[]=[]){
+ if(/[\u4e00-\u9fff]/.test(name))return name;
+ if(displayName)return displayName;
+ const chinese=aliases.find(alias=>/[\u4e00-\u9fff]/.test(alias)&&alias!==name);
+ return chinese?.match(/[\u4e00-\u9fff·]+/)?.[0]||'';
+}
