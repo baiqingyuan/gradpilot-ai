@@ -18,7 +18,7 @@ export function choiceMenuBox(
  const spaceAbove=rect.top;
  const needed=Math.min(220,menuHeight);
  const placement:ChoicePlacement=spaceBelow<needed&&spaceAbove>spaceBelow?'top':'bottom';
- const width=Math.min(Math.max(rect.width,148),Math.min(360,viewport.width*0.85));
+ const width=Math.min(Math.max(rect.width,240),Math.min(360,viewport.width*0.85));
  let left=rect.left;
  if(left+width>viewport.width-8)left=Math.max(8,viewport.width-width-8);
  if(left<8)left=8;

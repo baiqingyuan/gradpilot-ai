@@ -30,6 +30,7 @@ test('choice menus flip above the trigger and stay inside the viewport',()=>{
  const below=menu.choiceMenuBox({top:80,bottom:120,left:40,width:180},{width:1200,height:800});
  assert.equal(below.placement,'bottom');
  assert.equal(below.top,124);
+ assert.ok(below.width>=240);
  const above=menu.choiceMenuBox({top:700,bottom:740,left:40,width:180},{width:1200,height:800});
  assert.equal(above.placement,'top');
  assert.ok(above.bottom>0);
