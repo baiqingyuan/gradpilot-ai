@@ -22,5 +22,5 @@ export function FactText({text}:{text:string}){
  const clauses=factClauses(text||'');
  if(!clauses.length)return <>待核实</>;
  if(clauses.length===1)return <span className="fact-text"><FactInline text={clauses[0]}/></span>;
- return <ul className="fact-clauses">{clauses.map((clause,index)=><li key={index}><FactInline text={clause}/></li>)}</ul>;
+ return <span className="fact-clauses">{clauses.map((clause,index)=><span key={index}><FactInline text={clause}/></span>)}</span>;
 }

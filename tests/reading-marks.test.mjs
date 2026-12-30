@@ -47,7 +47,8 @@ test('list cards keep phrase and closing-parenthesis spans inline',()=>{
  assert.match(css,/\.paren-note \{ overflow-wrap: break-word; word-break: normal; line-break: strict; \}/);
  assert.match(css,/\.compare-table \{ table-layout: fixed; min-width: 0; \}/);
  assert.match(css,/\.content-wrap\.compare-wrap \{ max-width: 1180px; \}/);
- assert.match(css,/\.fact-clauses \{ margin: 0; padding: 0; list-style: none; \}/);
+ assert.match(css,/\.fact-clauses \{ display: block; margin: 0; padding: 0; \}/);
+ assert.match(css,/\.fact-clauses > span \{ display: block; margin: 0 0 0\.35em;/);
 });
 
 test('fee and requirement clauses split on full-width semicolons without dropping facts',()=>{

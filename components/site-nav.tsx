@@ -10,10 +10,12 @@ export default function SiteNav({
  page,
  counts,
  onOpen,
+ onSearch,
 }:{
  page:string;
  counts:Partial<Record<ViewLabel,string>>;
  onOpen:(label:ViewLabel)=>void;
+ onSearch?:()=>void;
 }){
  const nav=useRef<HTMLElement>(null);
  useEffect(()=>{
@@ -21,6 +23,10 @@ export default function SiteNav({
   active?.scrollIntoView({inline:'center',block:'nearest',behavior:prefersReducedMotion()?'auto':'smooth'});
  },[page]);
  return <nav ref={nav} className="main-nav" aria-label="主导航">
+  {onSearch&&<button type="button" className="navbtn nav-search" onClick={onSearch}>
+   <span className="nav-label">快速查找</span>
+   <span className="nav-count">⌘K</span>
+  </button>}
   {viewGroups.map(group=><div className="nav-group" key={group.id}>
    <p className="nav-group-label">{group.label}</p>
    {group.items.map(label=>{

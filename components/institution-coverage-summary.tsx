@@ -41,6 +41,6 @@ export function CoverageDetailSummary({row,programmesReady,facultyReady,facultyL
     </dl>
     {!!row?.olderProgrammes&&<p className="muted text-sm">{row.olderProgrammes} 个项目的核验或提取时间已达到 45 天，请核对官网。</p>}
     {!!olderFaculty&&<p className="muted text-sm">{olderFaculty} 个师资目录需要复核。具体见来源明细。</p>}
-    <p className="muted">同一教师可能出现在多个目录。项目要求、费用和教师招生情况请对照院系官网。</p>
+    <p className="muted">请对照院系官网。</p>
   </section>;
 }
