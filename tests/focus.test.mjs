@@ -42,6 +42,11 @@ test('2026-12-30 computing additions pass the public listing filter',async()=>{
  assert.equal(rows.length,12);
  for(const programme of rows)assert.ok(focus(programme),programme.id);
 });
+test('2026-12-30 catalog and overseas additions pass the public listing filter',async()=>{
+ const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>/^(cqu-cs-catalog-2027-|cqu-sse-catalog-2027-|neu-cs-catalog-2027-|neu-sse-catalog-2027-|kcl-advanced-computing-msc-2027|kcl-ai-msc-2027|tudelft-msc-computer-science|nyu-mscs|ucsd-ms-cs-fall2027|upenn-mse-cis|brown-scm-cs)/.test(p.id));
+ assert.equal(rows.length,17);
+ for(const programme of rows)assert.ok(focus(programme),programme.id);
+});
 
 test('Hunan recommend and Xiamen Hong Kong-Macao-Taiwan computing programmes pass the public listing filter',async()=>{
  const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>p.id.startsWith('hnu-cs-recommend-2027-')||p.id.startsWith('xmu-informatics-hmt-2027-'));

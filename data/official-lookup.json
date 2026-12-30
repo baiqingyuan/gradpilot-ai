@@ -213,7 +213,7 @@
     "program": "计算机科学与技术学院2027年接收推荐免试攻读硕士（博士）学位研究生章程",
     "url": "https://cs.dlut.edu.cn/info/1256/6480.htm",
     "terms": "大连理工大学 大工 推免 硕士 博士 章程",
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "hainanu-recommend-2027",
@@ -261,7 +261,7 @@
     "program": "【2027推免】南开大学计算机学院、密码与网络空间安全学院2027年接收优秀应届本科毕业生免试攻读研究生预报名的通知",
     "url": "https://cc.nankai.edu.cn/2026/0709/c13297a600172/page.htm",
     "terms": "南开大学 南开 计算机学院 密码 推免 硕士 预报名",
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "gzhu-recommend-2027",
@@ -293,7 +293,7 @@
     "program": "南京大学2027年硕士研究生招生目录",
     "url": "https://yzb.nju.edu.cn/e7/17/c47862a845591/page.htm",
     "terms": "南京大学 南大 2027 硕士 招生目录",
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "hit-masters-catalog-2027",
@@ -437,7 +437,7 @@
     "program": "电子科技大学2027年招收攻读硕士学位研究生专业目录",
     "url": "https://yzbm.uestc.edu.cn/zsml/sszsml/index/2027",
     "terms": "电子科技大学 电子科大 成电 2027 硕士 招生专业目录",
-    "verifiedAt": "2026-12-25"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "buaa-cs-recommend-2027",
@@ -637,7 +637,7 @@
     "program": "研究生招生",
     "url": "https://ccst.jlu.edu.cn/rcpy/yjsjy/yjszs.htm",
     "terms": "吉林大学 计算机 研究生 招生",
-    "verifiedAt": "2026-12-25"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "seu-cse",
@@ -813,7 +813,7 @@
     "program": "Computer Science",
     "url": "https://www.epfl.ch/education/master/programs/computer-science/",
     "terms": "epfl 洛桑联邦理工 computer science 计算机 硕士",
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "uoft-msc-cs",
@@ -837,7 +837,7 @@
     "program": "Master Informatics",
     "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/",
     "terms": "tum 慕尼黑工业大学 informatics 计算机 硕士",
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "utokyo-cs",
@@ -933,7 +933,7 @@
     "program": "【研究生】东南大学计算机科学与工程学院、软件学院2027年接收推荐免试研究生报名通知",
     "url": "https://cose.seu.edu.cn/2026/0710/c49343a576431/page.htm",
     "terms": "东南大学 东大 计算机 软件学院 2027 推免 报名",
-    "verifiedAt": "2026-12-25"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "ustc-recommend-method-2027",
@@ -1037,6 +1037,134 @@
     "program": "Computing MSc",
     "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/",
     "terms": "imperial 帝国理工 computing msc 计算 转换 硕士",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "cqu-cs-catalog-2027",
+    "school": "重庆大学",
+    "program": "计算机学院2027年硕士招生专业目录",
+    "url": "https://yz.cqu.edu.cn/sszyml/2027/14.html",
+    "terms": "重庆大学 重大 计算机学院 2027 硕士 目录 计算机科学与技术 计算机技术 推免 统考",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "cqu-sse-catalog-2027",
+    "school": "重庆大学",
+    "program": "大数据与软件学院2027年硕士招生专业目录",
+    "url": "https://yz.cqu.edu.cn/sszyml/2027/24.html",
+    "terms": "重庆大学 重大 软件学院 2027 硕士 目录 软件工程 推免 统考",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "cqu-cs-recommend-2027",
+    "school": "重庆大学",
+    "program": "重庆大学计算机学院2027年推免研究生复试录取工作实施细则",
+    "url": "https://yz.cqu.edu.cn/news/2026-09/2593.html",
+    "terms": "重庆大学 重大 计算机学院 2027 推免 复试",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "neu-masters-catalog-2027",
+    "school": "东北大学",
+    "program": "东北大学2027年硕士研究生招生专业目录",
+    "url": "https://yz.neu.edu.cn/2026/0930/c5933a480171/page.htm",
+    "terms": "东北大学 东北大 2027 硕士 招生目录 计算机 软件 人工智能",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "neu-recommend-method-2027",
+    "school": "东北大学",
+    "program": "东北大学2027年接收推荐免试研究生工作办法",
+    "url": "https://yz.neu.edu.cn/2026/0720/c5932a458191/page.htm",
+    "terms": "东北大学 东北大 2027 推免 接收办法",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "nju-cs-recommend-2027",
+    "school": "南京大学",
+    "program": "南京大学计算机学院2027年接收推荐免试研究生工作实施细则",
+    "url": "https://cs.nju.edu.cn/dd/ea/c1659a843242/page.htm",
+    "terms": "南京大学 南大 计算机学院 2027 推免 实施细则",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "jlu-cs-recommend-2027",
+    "school": "吉林大学",
+    "program": "2027年计算机科学与技术学院接收推荐免试攻读硕士学位研究生复试录取实施细则",
+    "url": "https://ccst.jlu.edu.cn/info/1229/21178.htm",
+    "terms": "吉林大学 吉大 计算机学院 2027 推免 复试",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "jlu-recommend-catalog-2027",
+    "school": "吉林大学",
+    "program": "吉林大学2027年接收优秀应届本科毕业生免试攻读研究生招生简章及专业目录",
+    "url": "https://yzb.jlu.edu.cn/info/1047/3637.htm",
+    "terms": "吉林大学 吉大 2027 推免 简章 专业目录",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "uestc-recommend-2027",
+    "school": "电子科技大学",
+    "program": "电子科技大学接收2027年优秀应届本科毕业生免试攻读研究生（含直博生）通知",
+    "url": "https://yz.uestc.edu.cn/info/1081/5939.htm",
+    "terms": "电子科技大学 电子科大 成电 2027 推免 直博",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "kcl-advanced-computing-msc",
+    "school": "King's College London（伦敦国王学院）",
+    "program": "Advanced Computing MSc",
+    "url": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/advanced-computing-msc",
+    "terms": "kcl 国王 伦敦国王学院 advanced computing msc 计算机 硕士",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "kcl-ai-msc",
+    "school": "King's College London（伦敦国王学院）",
+    "program": "Artificial Intelligence MSc",
+    "url": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/artificial-intelligence-msc",
+    "terms": "kcl 国王 伦敦国王学院 artificial intelligence msc 人工智能 硕士",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "tudelft-msc-cs",
+    "school": "Delft University of Technology（代尔夫特理工大学）",
+    "program": "MSc Computer Science",
+    "url": "https://www.tudelft.nl/en/education/programmes/masters/cs/msc-computer-science",
+    "terms": "tudelft 代尔夫特 理工 computer science msc 计算机 硕士",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "nyu-mscs",
+    "school": "New York University（纽约大学）",
+    "program": "Master of Science in Computer Science (MSCS)",
+    "url": "https://cs.nyu.edu/home/master/prospective_mscs",
+    "terms": "nyu 纽约大学 courant computer science mscs 计算机 硕士",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "ucsd-ms-cs",
+    "school": "University of California San Diego（加州大学圣地亚哥分校）",
+    "program": "UCSD CSE Graduate Admissions",
+    "url": "https://cse.ucsd.edu/graduate/admissions",
+    "terms": "ucsd 加州大学 圣地亚哥 computer science ms 计算机 硕士",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "upenn-mse-cis",
+    "school": "University of Pennsylvania（宾夕法尼亚大学）",
+    "program": "Computer and Information Science, MSE",
+    "url": "https://www.cis.upenn.edu/mse-in-cis/",
+    "terms": "upenn 宾夕法尼亚 宾大 computer information science mse 计算机 硕士",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "brown-scm-cs",
+    "school": "Brown University（布朗大学）",
+    "program": "Master of Science in Computer Science",
+    "url": "https://graduateprograms.brown.edu/graduate-program/computer-science-scm",
+    "terms": "brown 布朗 大学 computer science scm 计算机 硕士",
     "verifiedAt": "2026-12-30"
   }
 ]

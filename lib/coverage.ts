@@ -284,4 +284,12 @@ export const sourceCoverage=[
  {key:'eth-msc-cs',title:'苏黎世联邦理工学院 · Master Computer Science',scope:'英语授课，120 ECTS。国际学士申请截止2026年11月30日11:59 CET。学费待核实',url:'https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences/computer-science.html',date:'2026-12-30',method:'人工核验学校官网；未配置自动监测'},
  {key:'columbia-cs-ms',title:'哥伦比亚大学 · Master of Science (CS MS)',scope:'秋季优先截止1月15日、最终截止2月15日，页面没有写年份。学费待核实',url:'https://www.cs.columbia.edu/education/admissions8/',date:'2026-12-30',method:'人工核验院系官网；未配置自动监测'},
  {key:'imperial-computing-msc-2027',title:'帝国理工学院 · Computing MSc',scope:'2027年10月入学的转换类计算硕士。已核对学生费用类别和申请轮次',url:'https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/',date:'2026-12-30',method:'人工核验学校官网；未配置自动监测'},
+ {key:'cqu-cs-catalog-2027',title:'重庆大学 · 计算机学院 2027 年硕士目录',scope:'目录列出计算机科学与技术、计算机技术，并区分推免与统考计划人数。截止日期和费用待核实',url:'https://yz.cqu.edu.cn/sszyml/2027/14.html',date:'2026-12-30',method:'人工核验学校研招目录；未配置自动监测'},
+ {key:'neu-masters-catalog-2027',title:'东北大学 · 2027 年硕士招生专业目录',scope:'目录列出计算机科学与工程学院和软件学院的计算机、软件、人工智能相关专业。截止日期和费用待核实',url:'https://yz.neu.edu.cn/2026/0930/c5933a480171/page.htm',date:'2026-12-30',method:'人工核验学校研招目录；未配置自动监测'},
+ {key:'kcl-advanced-computing-msc-2027',title:'伦敦国王学院 · Advanced Computing MSc',scope:'2027/28 学费已核对。课程页没有列出该课程自己的截止日期',url:'https://www.kcl.ac.uk/study/postgraduate-taught/courses/advanced-computing-msc',date:'2026-12-30',method:'人工核验学校官网；未配置自动监测'},
+ {key:'tudelft-msc-cs',title:'代尔夫特理工大学 · MSc Computer Science',scope:'英语授课，120 EC。非欧盟截止日期没有写年份，学费待核实',url:'https://www.tudelft.nl/en/education/programmes/masters/cs/msc-computer-science',date:'2026-12-30',method:'人工核验学校官网；未配置自动监测'},
+ {key:'nyu-mscs',title:'纽约大学 · MSCS',scope:'截止写明 Feb 12 和 Nov 1，没有写年份。学费待核实',url:'https://cs.nyu.edu/home/master/prospective_mscs',date:'2026-12-30',method:'人工核验院系官网；未配置自动监测'},
+ {key:'ucsd-ms-cs-fall2027',title:'加州大学圣地亚哥分校 · MS Computer Science',scope:'Fall 2027 申请截止 2026年12月16日 11:59 PST。学费待核实',url:'https://cse.ucsd.edu/graduate/admissions',date:'2026-12-30',method:'人工核验院系官网；未配置自动监测'},
+ {key:'upenn-mse-cis',title:'宾夕法尼亚大学 · CIS MSE',scope:'常规截止 2027年2月1日，面向 Fall 2027。学费待核实',url:'https://www.cis.upenn.edu/mse-in-cis/',date:'2026-12-30',method:'人工核验院系官网；未配置自动监测'},
+ {key:'brown-scm-cs',title:'布朗大学 · Computer Science ScM',scope:'截止日期没有写年份，学费待核实',url:'https://graduateprograms.brown.edu/graduate-program/computer-science-scm',date:'2026-12-30',method:'人工核验学校官网；未配置自动监测'},
 ];

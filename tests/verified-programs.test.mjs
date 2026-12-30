@@ -579,6 +579,27 @@ test('2026-12-30 additions keep only fields written on the opened pages',()=>{
  const imperial=programs.find(p=>p.id==='imperial-computing-msc-2027');
  assert.equal(imperial.deadline,'2027-04-28');assert.match(imperial.requirements,/不含大量计算内容/);assert.match(imperial.cost,/Overseas £48,300/);
 });
+test('2026-12-30 catalog and overseas additions keep only fields written on the opened pages',()=>{
+ const cqu=programs.filter(p=>p.id.startsWith('cqu-cs-catalog-2027-')||p.id.startsWith('cqu-sse-catalog-2027-'));
+ assert.equal(cqu.length,4);
+ assert.ok(cqu.every(p=>p.school==='重庆大学'&&p.cost==='待核实'&&p.deadline===null&&p.verified_at==='2026-12-30'));
+ assert.ok(cqu.some(p=>p.name.includes('085404')));
+ const neu=programs.filter(p=>p.id.startsWith('neu-cs-catalog-2027-')||p.id.startsWith('neu-sse-catalog-2027-'));
+ assert.equal(neu.length,6);
+ assert.ok(neu.every(p=>p.school==='东北大学'&&p.deadline===null&&p.cost==='待核实'));
+ const kcl=programs.find(p=>p.id==='kcl-advanced-computing-msc-2027');
+ assert.equal(kcl.deadline,null);assert.match(kcl.cost,/£42,900/);assert.match(kcl.deadline_note,/没有把月份写成具体日期/);
+ const tudelft=programs.find(p=>p.id==='tudelft-msc-computer-science');
+ assert.equal(tudelft.deadline,null);assert.match(tudelft.deadline_note,/没有写适用年份/);
+ const nyu=programs.find(p=>p.id==='nyu-mscs');
+ assert.equal(nyu.deadline,null);assert.match(nyu.deadline_note,/没有写适用年份/);
+ const ucsd=programs.find(p=>p.id==='ucsd-ms-cs-fall2027');
+ assert.equal(ucsd.deadline,'2026-12-16');assert.match(ucsd.deadline_note,/11:59 PST/);
+ const upenn=programs.find(p=>p.id==='upenn-mse-cis');
+ assert.equal(upenn.deadline,'2027-02-01');assert.match(upenn.intake,/Fall 2027/);
+ const brown=programs.find(p=>p.id==='brown-scm-cs');
+ assert.equal(brown.deadline,null);assert.match(brown.deadline_note,/没有写适用年份/);
+});
 test('Cambridge programmes use only dates and degree names read from the department pages',()=>{
  const mphil=programs.find(p=>p.id==='cambridge-mphil-acs-2027');
  const phd=programs.find(p=>p.id==='cambridge-phd-cs');
