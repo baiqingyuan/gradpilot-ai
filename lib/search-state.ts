@@ -1,5 +1,6 @@
 import {emptySchoolBrowse,type SchoolBrowse} from './school-browse';
 import {deadlineFilterOf,programSortOf} from './program';
+import {radarFilterOf} from './radar-filter';
 
 export const viewItems=[
  {id:'overview',label:'总览'},
@@ -23,7 +24,7 @@ export const viewGroups=[
 const regions=new Set(['国内','港澳台','海外']);
 const modes=new Set(['全日制','非全日制','未标注']);
 const covers=new Set(['both','programmes','researchers','sources','directory']);
-const radarCategories=new Set(['四川大学推免资格','国内院校接收','海外申请']);
+const radarCategories=new Set(['四川大学推免资格','国内院校接收','海外申请','推免','统考','海外']);
 
 export function viewFromParam(value:string|undefined){
  return viewItems.find(item=>item.id===value)?.label||'总览';
@@ -77,7 +78,8 @@ export function mentorStateFromSearch(search:Record<string,string>):MentorSearch
  return {q:clip(search.q,80),school:clip(search.school,120)||'全部',related:search.related==='1',page:pageNum(search.page)};
 }
 export function radarFromSearch(search:Record<string,string>){
- return search.v==='radar'&&radarCategories.has(search.cat||'')?search.cat:'全部';
+ if(search.v!=='radar'||!radarCategories.has(search.cat||''))return '全部';
+ return radarFilterOf(search.cat);
 }
 export function compareFromSearch(search:Record<string,string>){
  return (search.cmp||'').split(',').map(item=>item.trim()).filter(item=>item.length>0&&item.length<=80).slice(0,4);
@@ -125,7 +127,7 @@ export function searchRecord(input:{
   if(input.mentor.related)out.related='1';
   if((input.mentor.page||1)>1)out.page=String(input.mentor.page);
  }
- if(input.page==='信息雷达'&&input.radar!=='全部')out.cat=input.radar;
+ if(input.page==='信息雷达'&&input.radar!=='全部')out.cat=radarFilterOf(input.radar);
  if(input.compare.length)out.cmp=input.compare.join(',');
  return out;
 }

@@ -118,7 +118,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
   const peopleWarning=Array.from(new Set(peopleWarnings.filter((warning):warning is string=>!!warning)));
   const sharedPeopleWarning=peopleWarning.length===1&&peopleWarnings.every(warning=>warning===peopleWarning[0])?peopleWarning[0]:null;
   const peopleBody=people.length?<>
-   <p className="muted">已收录 {people.length} 条资料，可能跨单位重复，覆盖不完整。职称能确定时显示中文，原文在「更多官网标注」里。</p>
+   <p className="muted">已收录 {people.length} 条，覆盖不完整。</p>
    {sharedPeopleWarning&&<p className="status-line" role="status">{sharedPeopleWarning}</p>}
    <ul className="entry-list">{visiblePeople.map((person,index)=><StaggerItem key={person.id} index={index}><PersonSummary person={person} showWarning={!sharedPeopleWarning}/></StaggerItem>)}</ul>
    {people.length>6&&<button className="text-link" onClick={()=>ShowAllPeople(!showAllPeople)}>{showAllPeople?'收起':`查看全部 ${people.length} 条`}</button>}
@@ -140,7 +140,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
       <div><dt>省份或地区</dt><dd>{selected.subregion||'暂无'}</dd></div>
       <div><dt>已收录项目</dt><dd>{programsReady?`${entries.length} 个`:'待确认'}</dd></div>
      </dl>
-     <p className="muted">{selected.source==='moe-history'?'历史名单名称尚未与现行院校记录关联，请核对学校更名或校区。':selected.source==='ror'?'ROR 教育类机构记录可能包括院系或研究机构；并非招生资质证明。':'教育部公布的普通本科高校名单记录，不代表研究生招生项目或接收资格。'}</p>
+     <ScopeNote><p>{selected.source==='moe-history'?'历史名单名称尚未与现行院校记录关联，请核对学校更名或校区。':selected.source==='ror'?'ROR 教育类机构记录可能包括院系或研究机构；并非招生资质证明。':'教育部公布的普通本科高校名单记录，不代表研究生招生项目或接收资格。'}</p></ScopeNote>
      {selected.website&&/^https?:\/\//i.test(selected.website)&&<a className="text-link" href={selected.website} target="_blank" rel="noopener noreferrer">目录提供的网站</a>}
      <p className="entry-actions">{onSchoolPrograms&&<button className="text-link" onClick={()=>onSchoolPrograms(selected.name)}>在项目列表中查找该校</button>}{onSchoolMentors&&<button className="text-link" onClick={()=>onSchoolMentors(selected.name)}>查看该校已收录名录</button>}</p>
     </section>
@@ -148,7 +148,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
      <h2>官方信息入口</h2>
      {official.length?<ul className="entry-list">{official.map(link=><li key={link.url}>
       <a className="text-link" href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a>
-      <span className="index-meta">入口检查：{link.checked}。内容可能变化。</span>
+      <span className="index-meta">检查于 {link.checked}</span>
       {('listing' in link||'gap' in link)&&directoryStatusLabel(link as FacultyDirectory)&&<span>{directoryStatusLabel(link as FacultyDirectory)}</span>}
       {'scope' in link&&typeof link.scope==='string'&&<span>{link.scope}</span>}
      </li>)}</ul>:<p className="muted">尚未收录该校的招生和师资专门入口，请通过学校官网查找。</p>}
@@ -157,7 +157,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
     <section>
      <h2>申请与费用</h2>
      {entries.length?<>
-      <p className="muted">以下仅汇总已收录项目，申请条件和费用请以项目官网为准。</p>
+      <p className="muted">已收录项目。费用和要求请对照官网。</p>
       <ul className="entry-list">{entries.map((p,index)=><StaggerItem key={p.id} index={index}>
        <b><TitleName name={p.name}/></b>
        <span>截止：{p.deadline||'待核实'}<Parenthetical text={deadlineNoteBeside(p.intake,p.deadlineNote)}/></span>
@@ -170,7 +170,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
     <section>
      <h2>研究方向</h2>
      {researchDirections.length?<>
-      <p className="muted">展示部分已收录目录方向，完整方向请进入项目详情并核对官网。</p>
+      <p className="muted">已收录方向。完整列表见项目详情。</p>
       <p>{researchDirections.slice(0,20).join('、')}</p>
      </>:<p className="muted">尚未收录研究方向。</p>}
     </section>
@@ -180,12 +180,12 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
      {peopleStatus==='loading'&&<p role="status">正在读取研究者资料…</p>}
      {peopleStatus==='unavailable'&&<p>自动资料暂时无法读取，以下为可用的人工整理资料。</p>}
      {peopleBody}
-     <p className="muted">自动提取信息可能过期或遗漏；导师招生状态与项目指导资格须单独核实。</p>
+     <p className="muted">名录不是当年招生名单。</p>
     </section>
     {!!selectedCoverage?.faculty.length&&<FacultyCoveragePanel sources={selectedCoverage.faculty} school="全部" status={coverageStatus}/>}
     <section>
      <h2>资料来源与时效</h2>
-     <p className="muted">{sourceLabel(selected)}。{selected.source==='ror'?'数据快照 2026-10-20':'本科院校名单截至 2026-06-17，历史标签按对应年份'}。目录并非实时；官网地址、办学状态及招生资格均须重新核实。</p>
+     <p className="muted">{sourceLabel(selected)}。{selected.source==='ror'?'快照 2026-10-20':'名单截至 2026-06-17'}。请对照官网。</p>
      <p className="entry-actions">
       <a className="text-link" href={sourceLink(selected)} target="_blank" rel="noopener noreferrer">查看目录来源</a>
       {selected.tags.some(t=>t.startsWith('985'))&&<a className="text-link" href="https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html" target="_blank" rel="noopener noreferrer">985 历史名单</a>}
@@ -195,7 +195,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
      <ul className="entry-list">{entries.map((p,index)=><StaggerItem key={p.id} index={index}>
       <b>{p.name}{p.isDemo?' · 演示':p.sourceKind==='catalogue_snapshot'?' · 官网目录提取':' · 官网资料'}</b>
       {p.isDemo?<span>虚构示例，无真实来源。</span>:<>
-       <span>{p.sourceKind==='catalogue_snapshot'?'官网目录提取':'人工核验'}：{p.verifiedAt?formatDate(p.verifiedAt):'日期待核实'}。资料并非实时。</span>
+       <span>{p.sourceKind==='catalogue_snapshot'?'官网目录提取':'人工核验'}：{p.verifiedAt?formatDate(p.verifiedAt):'日期待核实'}</span>
        <span className="entry-actions">{p.deadlineUrl&&<a href={p.deadlineUrl} target="_blank" rel="noopener noreferrer">申请官网</a>}{p.costUrl&&<a href={p.costUrl} target="_blank" rel="noopener noreferrer">费用来源</a>}</span>
       </>}
      </StaggerItem>)}</ul>

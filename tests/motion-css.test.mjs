@@ -12,8 +12,8 @@ test('motion styles keep book layout rules and reduced-motion fallback',()=>{
  assert.match(css,/\.paren-note \{ overflow-wrap: break-word; word-break: normal; line-break: strict; \}/);
  assert.match(css,/\.compare-table \{ table-layout: fixed; min-width: 0; \}/);
  assert.match(css,/\.content-wrap\.compare-wrap \{ max-width: 1180px; \}/);
- assert.match(css,/\.compare-stack \{ display: none; \}/);
- assert.match(css,/@media \(max-width: 800px\) \{[\s\S]*\.compare-stack \{ display: grid; gap: 8px; \}/);
+ assert.match(css,/\.compare-stack \{ display: none; min-width: 0; \}/);
+ assert.match(css,/@media \(max-width: 800px\) \{[\s\S]*\.compare-stack \{ display: grid; gap: 8px; min-width: 0; \}/);
  assert.match(css,/@media \(max-width: 800px\) \{[\s\S]*\.compare-table-wrap \{ display: none; \}/);
  assert.match(css,/--ease-out: cubic-bezier\(0\.16, 1, 0\.3, 1\);/);
  assert.match(css,/\.nav-ink \{/);
@@ -21,4 +21,7 @@ test('motion styles keep book layout rules and reduced-motion fallback',()=>{
  assert.match(css,/@media \(max-width: 800px\) \{[\s\S]*\.main-nav \{[\s\S]*overflow-x: auto;/);
  assert.match(css,/@media \(prefers-reduced-motion: reduce\) \{[\s\S]*animation: none !important;/);
  assert.match(css,/@media \(prefers-reduced-motion: reduce\) \{[\s\S]*transition: none !important;/);
+ assert.match(css,/\.command-panel \{[\s\S]*box-shadow: none;/);
+ assert.match(css,/\.command-mask \{[\s\S]*background: rgba\(28, 25, 21, 0\.28\);/);
+ assert.doesNotMatch(css,/\.command-panel \{[\s\S]*backdrop-filter/);
 });

@@ -51,7 +51,8 @@ test('school browse stays focused until a person searches or opens the full cata
 test('shared links keep the active view and do not invent a readership',()=>{
  const browse=run('lib/school-browse.ts');
  const program=run('lib/program.ts');
- const api=run('lib/search-state.ts',{'./school-browse':browse,'./program':program});
+ const radar=run('lib/radar-filter.ts');
+ const api=run('lib/search-state.ts',{'./school-browse':browse,'./program':program,'./radar-filter':radar});
  const search=api.searchRecord({
   page:'院校搜索',query:'',region:'全部',place:'全部',direction:'全部',mode:'全部',degree:'全部',onlyFav:false,detail:null,lookup:'',
   school:{...browse.emptySchoolBrowse,q:'清华',page:2},
