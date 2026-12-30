@@ -19,10 +19,10 @@ import {CoverageDetailSummary} from '@/components/institution-coverage-summary';
 import {catalogIsFocused,catalogSchoolHeading,focusedCatalogIncludes,schoolLightFilters,type SchoolBrowse} from '@/lib/school-browse';
 import {compareSchoolsForList,matchesSchoolLight,schoolHasSubstance,schoolLightCounts,schoolLightLabels,schoolListMetaLine,schoolListPlaceText,schoolMentorCount,schoolProgrammeCount} from '@/lib/school-list';
 import {mentors} from '@/lib/people';
+import {defaultSchoolSection,schoolDetailStats,schoolSectionLabels,schoolSections,schoolTagBadges,type SchoolSection} from '@/lib/school-sections';
 import {ChoiceInk,Collapse,StaggerItem,ViewPane} from '@/components/motion-ui';
 import {scrollPageTop} from '@/lib/motion';
 import SearchField from '@/components/search-field';
-import ScopeNote from '@/components/scope-note';
 import FoldList from '@/components/fold-list';
 
 type School={id:string;name:string;country:string;subregion:string;city:string;aliases:string[];website:string;tags:string[];source:'moe-2026'|'moe-history'|'ror';ror?:string};
@@ -59,6 +59,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
  const [reloadCoverage,ReloadCoverage]=useState(0);
  const [missingId,SetMissingId]=useState(false);
  const [filtersOpen,SetFiltersOpen]=useState(false);
+ const [section,SetSection]=useState<SchoolSection>('programmes');
  const coverageRequest=useRef(0);
  useEffect(()=>{
   if(browse.q.trim()||browse.country!=='全部'||browse.province!=='全部'||browse.tag!=='全部'||browse.coverage!=='全部')SetFiltersOpen(true);
@@ -136,6 +137,8 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
  ].map(link=>[link.url,link])).values()):[];
  const radarRows=selected?radarSourcesForSchool(radarSources,selected.name,resolve):[];
  const researchDirections=Array.from(new Set(entries.flatMap(p=>[p.direction,...(p.directions||[]).map(d=>d.name)]).filter(Boolean)));
+ const officialCount=official.length+(selected?.website&&/^https?:\/\//i.test(selected.website)?1:0);
+ const mentorCount=selected?(peopleReady?people.length:schoolMentorCount(mentorCounts.get(selected.id),selectedCoverage,peopleReady)):0;
  const pageSize=40,total=Math.max(1,Math.ceil(schools.length/pageSize)),current=clampPage(browse.page,schools.length,pageSize);
  function openSchool(school:School){onBrowse({...browse,id:school.id});scrollPageTop()}
  useEffect(()=>{
@@ -144,6 +147,11 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
   if(browse.id&&data.length&&!data.some(school=>school.id===browse.id)){SetMissingId(true);onBrowse({...browse,id:''});return}
   if(schools.length&&current!==browse.page)onBrowse({...browse,page:current});
  },[status,focused,coverageReady,browse,data,schools.length,current,onBrowse]);
+ const sectionReady=programsReady&&peopleReady&&coverageReady;
+ useEffect(()=>{
+  if(!selected||!sectionReady)return;
+  SetSection(defaultSchoolSection({programmes:entries.length,mentors:mentorCount,official:officialCount,radar:radarRows.length}));
+ },[selected?.id,sectionReady]);
  let pane:ReactNode=null;
  if(selected){
   const zh=cnAlias(selected);
@@ -155,28 +163,23 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
    {sharedPeopleWarning&&<p className="status-line" role="status">{sharedPeopleWarning}</p>}
    <FoldList key={`people-${selected.id}`} items={people} renderItem={(person,index)=><StaggerItem key={person.id} index={index}><PersonSummary person={person} showWarning={!sharedPeopleWarning}/></StaggerItem>}/>
   </>:peopleStatus!=='loading'?<p className="muted">尚未收录该校导师。</p>:null;
+  const badges=schoolTagBadges(selected.tags);
+  const sectionCounts:Record<SchoolSection,number>={programmes:entries.length,mentors:mentorCount,official:officialCount,radar:radarRows.length,overview:researchDirections.length};
   pane=<div>
    <button className="text-link back-link" onClick={()=>{onBrowse({...browse,id:''});scrollPageTop()}}>返回院校列表</button>
-   <header className="detail-hero">
+   <header className="detail-hero school-hero">
     <h1>{heading}</h1>
-    {heading!==selected.name&&<p className="name-note">校名原文：{selected.name}</p>}
+    {heading!==selected.name&&<p className="name-note">{selected.name}</p>}
     {!zh&&!/[\u4e00-\u9fff]/.test(selected.name)&&<p className="name-note">尚无已核对的中文校名，保留原文。</p>}
-    <p>{placeOf(selected)}</p>
-    {!!selected.tags.length&&<p className="index-meta">{selected.tags.join(' · ')}</p>}
+    <p className="index-meta">{placeOf(selected)}</p>
+    {!!badges.length&&<p className="school-badges">{badges.map(badge=><span className="school-badge" key={badge}>{badge}</span>)}</p>}
+    <p className="school-stats">{schoolDetailStats(entries.length,mentorCount,officialCount)}</p>
    </header>
+   <div className="choice-row school-tabs" role="tablist" aria-label="院校资料板块">
+    {schoolSections.map(id=><button key={id} type="button" role="tab" aria-selected={section===id} className={section===id?'selected':''} onClick={()=>SetSection(id)}>{schoolSectionLabels[id]}<span className="choice-count">{sectionCounts[id]}</span>{section===id&&<ChoiceInk id="school-section-ink"/>}</button>)}
+   </div>
    <div className="detail-stack">
-    <section>
-     <h2>官网入口</h2>
-     {selected.website&&/^https?:\/\//i.test(selected.website)&&<p><a className="text-link" href={selected.website} target="_blank" rel="noopener noreferrer">学校网站</a></p>}
-     {official.length?<FoldList key={`official-${selected.id}`} items={official} renderItem={link=><li key={link.url}>
-      <a className="text-link" href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a>
-      <span className="index-meta">检查于 {link.checked}</span>
-      {('listing' in link||'gap' in link)&&directoryStatusLabel(link as FacultyDirectory)&&<span>{directoryStatusLabel(link as FacultyDirectory)}</span>}
-     </li>}/>:<p className="muted">尚未收录该校专门入口。</p>}
-     <p className="entry-actions">{onSchoolPrograms&&<button className="text-link" onClick={()=>onSchoolPrograms(selected.name)}>在项目列表中查找该校</button>}{onSchoolMentors&&<button className="text-link" onClick={()=>onSchoolMentors(selected.name)}>查看该校已收录名录</button>}</p>
-    </section>
-    <section>
-     <h2>已收录项目</h2>
+    {section==='programmes'&&<section>
      {entries.length?<FoldList key={`programmes-${selected.id}`} items={entries} renderItem={(p,index)=><StaggerItem key={p.id} index={index}>
        <b><TitleName name={p.name}/></b>
        <span>截止：{p.deadline||'待核实'}<Parenthetical text={deadlineNoteBeside(p.intake,p.deadlineNote)}/></span>
@@ -184,39 +187,46 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
        <span className="fact-line">费用：<FactText text={p.cost||'待核实'}/></span>
        <button className="text-link" onClick={()=>onProgram(p.id)}>查看项目详情</button>
       </StaggerItem>}/>:<p className="muted">{programStatus==='loading'?'正在读取项目资料…':programsReady?'尚未收录该校项目。':'项目资料暂不可用。'}</p>}
-    </section>
-    <section>
-     <h2>已收录导师</h2>
-     {warningSchools.some(school=>resolve(school)===selected.id)&&<p role="status">部分较新资料未通过检查，正在展示其他可用资料，请核对官网。</p>}
+     {onSchoolPrograms&&<p className="entry-actions"><button className="text-link" onClick={()=>onSchoolPrograms(selected.name)}>在项目列表中查找该校</button></p>}
+    </section>}
+    {section==='mentors'&&<section>
+     {warningSchools.some(school=>resolve(school)===selected.id)&&<p role="status">部分较新资料未通过检查，正在展示其他可用资料。</p>}
      {peopleStatus==='loading'&&<p role="status">正在读取研究者资料…</p>}
      {peopleStatus==='unavailable'&&<p>自动资料暂时无法读取，以下为可用的人工整理资料。</p>}
      {peopleBody}
-    </section>
-    <section>
-     <h2>信息雷达来源</h2>
+     {onSchoolMentors&&<p className="entry-actions"><button className="text-link" onClick={()=>onSchoolMentors(selected.name)}>查看该校已收录名录</button></p>}
+    </section>}
+    {section==='official'&&<section>
+     {selected.website&&/^https?:\/\//i.test(selected.website)&&<p><a className="text-link" href={selected.website} target="_blank" rel="noopener noreferrer">学校网站</a></p>}
+     {official.length?<FoldList key={`official-${selected.id}`} items={official} renderItem={link=><li key={link.url}>
+      <a className="text-link" href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a>
+      <span className="index-meta">检查于 {link.checked}</span>
+      {('listing' in link||'gap' in link)&&directoryStatusLabel(link as FacultyDirectory)&&<span>{directoryStatusLabel(link as FacultyDirectory)}</span>}
+     </li>}/>:<p className="muted">尚未收录该校专门入口。</p>}
+    </section>}
+    {section==='radar'&&<section>
      {radarRows.length?<FoldList key={`radar-${selected.id}`} items={radarRows} renderItem={source=><li key={source.id}>
       <a className="text-link" href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>
       <span className="index-meta">{source.kind} · 核验于 {source.verified}</span>
      </li>}/>:<p className="muted">尚未收录该校雷达来源。</p>}
-    </section>
-    {researchDirections.length>0&&<section>
-     <h2>研究方向</h2>
-     <p>{researchDirections.slice(0,20).join('、')}</p>
     </section>}
-    <details className="more">
-     <summary>资料覆盖与时效</summary>
-     <CoverageDetailSummary row={selectedCoverage} programmesReady={programsReady} facultyReady={facultyReady} facultyLoading={coverageStatus==='loading'}/>
-     {!!selectedCoverage?.faculty.length&&<FacultyCoveragePanel sources={selectedCoverage.faculty} school="全部" status={coverageStatus}/>}
-    </details>
-    <details className="more">
-     <summary>目录来源</summary>
-     <p className="muted">{sourceLabel(selected)}。{selected.source==='ror'?'快照 2026-10-20':'名单截至 2026-06-17'}。目录记录不代表研究生招生资格。</p>
-     <p className="entry-actions">
-      <a className="text-link" href={sourceLink(selected)} target="_blank" rel="noopener noreferrer">查看目录来源</a>
-      {selected.tags.some(t=>t.startsWith('985'))&&<a className="text-link" href="https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html" target="_blank" rel="noopener noreferrer">985 历史名单</a>}
-      {selected.tags.some(t=>t.includes('2005名单'))&&<a className="text-link" href="https://www.moe.gov.cn/srcsite/A22/s7065/200512/t20051223_82762.html" target="_blank" rel="noopener noreferrer">211 历史名单</a>}
-     </p>
-    </details>
+    {section==='overview'&&<section>
+     {researchDirections.length>0?<><h2>研究方向</h2><p>{researchDirections.slice(0,20).join('、')}</p></>:<p className="muted">还没有从已收录项目里整理出方向。</p>}
+     <details className="more">
+      <summary>资料覆盖与时效</summary>
+      <CoverageDetailSummary row={selectedCoverage} programmesReady={programsReady} facultyReady={facultyReady} facultyLoading={coverageStatus==='loading'}/>
+      {!!selectedCoverage?.faculty.length&&<FacultyCoveragePanel sources={selectedCoverage.faculty} school="全部" status={coverageStatus}/>}
+     </details>
+     <details className="more">
+      <summary>目录来源</summary>
+      <p className="muted">{sourceLabel(selected)}。{selected.source==='ror'?'快照 2026-10-20':'名单截至 2026-06-17'}。目录记录不代表研究生招生资格。</p>
+      <p className="entry-actions">
+       <a className="text-link" href={sourceLink(selected)} target="_blank" rel="noopener noreferrer">查看目录来源</a>
+       {selected.tags.some(t=>t.startsWith('985'))&&<a className="text-link" href="https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html" target="_blank" rel="noopener noreferrer">985 历史名单</a>}
+       {selected.tags.some(t=>t.includes('2005名单'))&&<a className="text-link" href="https://www.moe.gov.cn/srcsite/A22/s7065/200512/t20051223_82762.html" target="_blank" rel="noopener noreferrer">211 历史名单</a>}
+      </p>
+     </details>
+    </section>}
    </div>
   </div>;
  } else {
@@ -241,11 +251,8 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
   </div>
  </div>:null;
  pane=<div>
-  <div className="page-intro"><h1>院校搜索</h1><p className="page-lead">先看已有资料的学校。输入名称后会到完整目录里查找。</p></div>
-  <ScopeNote>
-   <p>默认只列出已经有项目、师资或院系入口的学校。有已收录项目或导师的学校排在前面。排序按清北、华五、C9、历史 985 和 211，不是学术排名。历史名单不完整，未标记不等于双非。</p>
-   <p>中国内地为教育部 2026 年普通本科高校名单。其他地区为 ROR 教育类机构快照，可能包含院系或其他教育机构，不能保证覆盖完整或当前具招生资格。985、211 来自历史名单与政府参考资料，不代表现行政策或招生资格。</p>
-  </ScopeNote>
+  <div className="page-intro"><h1>院校搜索</h1><p className="page-lead">按名称查找学校，并查看已收录的项目和师资。</p></div>
+  <div className="filter-toolbar">
   <div className="filter-bar">
    <SearchField label="搜索院校" placeholder="搜索院校名称、别名或城市" value={browse.q} onChange={q=>{onBrowse({...browse,q,page:1,id:''});if(q.trim())SetFiltersOpen(true)}}/>
   </div>
@@ -256,6 +263,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
    <ChoiceSelect label="筛选资料覆盖" disabled={!coverageReady} value={coverageReady?browse.coverage:'全部'} onChange={v=>{onBrowse({...browse,coverage:v,page:1,id:''});SetFiltersOpen(true)}} options={coverageOptions}/>
    <ChoiceSelect label="选择高校历史标签" value={browse.tag} onChange={v=>{onBrowse({...browse,tag:v,page:1,id:''});SetFiltersOpen(true)}} options={[{value:'全部',label:'全部历史标签'},{value:'985',label:'985（2006 名单）'},{value:'211',label:'211（历史名单）'}]}/>
   </div></Collapse></div>
+  </div>
   {missingId&&<p role="status">这条链接里的学校不在当前目录，已回到列表。</p>}
   {status==='ready'&&<div className="result-count" role="status">
    {focused&&!coverageReady&&<p>{programStatus==='loading'||coverageStatus==='loading'?'正在整理已有资料的学校…':'覆盖状态暂时不可用。可以搜索学校名称，或查看完整目录。'}</p>}

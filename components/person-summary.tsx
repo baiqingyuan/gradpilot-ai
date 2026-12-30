@@ -49,7 +49,7 @@ export default function PersonSummary({
    {showSchool?' · ':''}
    {role?.primary||'职称待核实'} · {department}
   </p>
-  {person.fields.length===0?<p className="muted">研究方向待核实，请对照官网。</p>:<p>研究方向：{person.fields.join('、')}</p>}
+  {person.fields.length===0?<p className="muted">研究方向待核实。</p>:<p>研究方向：{person.fields.join('、')}</p>}
   {warning&&<p className="status-line" role="status">{warning}</p>}
   <details className="more"><summary>核验来源</summary>
    <p className="index-meta">{kindLabel(person)} · {checkedLabel(person)}</p>

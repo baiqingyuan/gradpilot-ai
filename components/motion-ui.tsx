@@ -1,6 +1,6 @@
 'use client';
 import {AnimatePresence,LayoutGroup,MotionConfig,motion,useReducedMotion} from 'motion/react';
-import type {ReactNode} from 'react';
+import {useEffect,useState,type ReactNode} from 'react';
 import {chipTransition,collapseTransition,pageExit,pageTransition,springInk,staggerDelay} from '@/lib/motion';
 
 export function MotionRoot({children}:{children:ReactNode}){
@@ -45,6 +45,11 @@ export function ChoiceInk({id}:{id:string}){
 
 export function Collapse({open,id,children}:{open:boolean;id?:string;children:ReactNode}){
  const reduce=useReducedMotion();
+ const [overflow,setOverflow]=useState<'hidden'|'visible'>(open&&reduce?'visible':'hidden');
+ useEffect(()=>{
+  if(!open){setOverflow('hidden');return}
+  if(reduce)setOverflow('visible');
+ },[open,reduce]);
  return <AnimatePresence initial={false}>
   {open&&<motion.div
    id={id}
@@ -53,7 +58,9 @@ export function Collapse({open,id,children}:{open:boolean;id?:string;children:Re
    animate={{height:'auto',opacity:1}}
    exit={reduce?undefined:{height:0,opacity:0}}
    transition={reduce?{duration:0}:collapseTransition}
-   style={{overflow:'hidden'}}
+   style={{overflow}}
+   onAnimationStart={()=>setOverflow('hidden')}
+   onAnimationComplete={()=>{if(open)setOverflow('visible')}}
   >{children}</motion.div>}
  </AnimatePresence>;
 }

@@ -57,10 +57,10 @@ function TimelineRow({program,index,fav,compare,taskAdded,onDetail,onFavorite,on
  const inCompare=compare.includes(program.id);
  return <StaggerItem index={index}>
   <p className="index-meta"><span className="num date-keep">{program.deadline}</span> · {deadlineDaysLabel(program.deadline)}</p>
-  <h2>{shown.primary}</h2>
+  <p className="entry-kicker">{shown.primary}</p>
   {shown.note&&<p className="name-note">{shown.note}</p>}
-  <p className="entry-title"><TitleName name={program.name}/></p>
-  <p className="entry-actions">
+  <h2 className="entry-title"><TitleName name={program.name}/></h2>
+  <p className="entry-actions entry-actions-quiet">
    <button className="text-link" onClick={()=>onDetail(program.id)}>查看详情</button>
    <button className="text-link" aria-pressed={fav.includes(program.id)} onClick={()=>onFavorite(program.id)}>{favoriteToggleLabel(fav.includes(program.id))}</button>
    <button className="text-link" aria-pressed={inCompare} disabled={!inCompare&&compare.length>=compareLimit} onClick={()=>onCompare(program.id)}>{inCompare?'移出比较':compareAddHint(compare.length,false)}</button>
