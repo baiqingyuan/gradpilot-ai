@@ -1,4 +1,4 @@
-import {emptySchoolBrowse,type SchoolBrowse} from './school-browse';
+import {emptySchoolBrowse,schoolLightOf,type SchoolBrowse} from './school-browse';
 import {deadlineFilterOf,programSortOf} from './program';
 import {radarFilterOf} from './radar-filter';
 
@@ -66,6 +66,7 @@ export function schoolBrowseFromSearch(search:Record<string,string>):SchoolBrows
   province:clip(search.province,40)||'全部',
   tag,
   coverage:covers.has(search.cover||'')?search.cover:'全部',
+  light:schoolLightOf(search.light),
   catalog:search.catalog==='all'?'all':'focused',
   page:pageNum(search.page),
   id:clip(search.id,80),
@@ -122,6 +123,7 @@ export function searchRecord(input:{
   if(input.school.province!=='全部')out.province=input.school.province;
   if(input.school.tag!=='全部')out.tag=input.school.tag;
   if(input.school.coverage!=='全部')out.cover=input.school.coverage;
+  if(input.school.light&&input.school.light!=='全部')out.light=input.school.light;
   if(input.school.catalog==='all')out.catalog='all';
   if(input.school.page>1)out.page=String(input.school.page);
   if(input.school.id)out.id=input.school.id;

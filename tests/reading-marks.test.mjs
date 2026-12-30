@@ -41,7 +41,8 @@ test('list cards keep phrase and closing-parenthesis spans inline',()=>{
  const css=readFileSync('app/globals.css','utf8');
  assert.match(css,/\.phrase \{ display: inline-block; white-space: nowrap; \}/);
  assert.match(css,/\.entry-list li \.phrase \{ display: inline-block; white-space: nowrap; \}/);
- assert.match(css,/\.entry-list li \.muted, \.entry-list li \.close-paren, \.entry-list li \.num \{ display: inline; \}/);
+ assert.match(css,/\.entry-list li \.muted, \.entry-list li \.close-paren, \.entry-list li \.num, \.entry-list li \.fact-text \{ display: inline; \}/);
+ assert.match(css,/\.entry-list li \.fact-line \{ display: block; \}/);
  assert.match(css,/\.close-paren \{ margin-left: 0; \}/);
  assert.match(css,/\.close-paren\.is-tight \{ margin-left: -0\.75em; \}/);
  assert.match(css,/\.paren-note \{ overflow-wrap: break-word; word-break: normal; line-break: strict; \}/);
