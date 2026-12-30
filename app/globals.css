@@ -47,7 +47,12 @@ h1, h2, h3 {
 h1, h2, h3, p, li, .note, .status-line, .muted, .index-meta, .contents span { word-break: keep-all; line-break: strict; overflow-wrap: anywhere; }
 h1 { font-size: 32px; margin-bottom: 10px; }
 .phrase { display: inline-block; white-space: nowrap; }
-.close-paren { margin-left: -0.75em; }
+.close-paren { margin-left: 0; }
+.close-paren.is-tight { margin-left: -0.75em; }
+.fact-text { overflow-wrap: break-word; word-break: keep-all; line-break: strict; }
+.fact-clauses { margin: 0; padding: 0; list-style: none; }
+.fact-clauses li { margin: 0 0 0.35em; overflow-wrap: break-word; word-break: keep-all; line-break: strict; }
+.fact-clauses li:last-child { margin-bottom: 0; }
 .paren-note { overflow-wrap: break-word; word-break: normal; line-break: strict; }
 .entry-title, .name-note { overflow-wrap: break-word; }
 a[href] { overflow-wrap: break-word; }
@@ -468,7 +473,7 @@ caption { text-align: left; margin-bottom: 8px; font-weight: 650; }
 th, td { border-top: 1px solid var(--line); padding: 10px 12px 10px 0; text-align: left; vertical-align: top; }
 th { color: var(--muted); font-weight: 650; width: 7em; }
 .compare-table th { position: sticky; left: 0; background: var(--bg); z-index: 2; min-width: 6.5em; box-shadow: 1px 0 0 var(--line); }
-.compare-table td { background: var(--bg); overflow-wrap: break-word; word-break: keep-all; }
+.compare-table td { background: var(--bg); overflow-wrap: break-word; word-break: keep-all; line-break: strict; }
 .source-note { max-width: 42em; font-size: 14px; color: var(--muted); }
 .answer { white-space: pre-wrap; max-width: 42em; }
 .colophon { margin-top: 36px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; max-width: 42em; }

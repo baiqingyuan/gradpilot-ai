@@ -7,7 +7,8 @@ test('motion styles keep book layout rules and reduced-motion fallback',()=>{
  assert.match(css,/\.phrase \{ display: inline-block; white-space: nowrap; \}/);
  assert.match(css,/\.entry-list li \.phrase \{ display: inline-block; white-space: nowrap; \}/);
  assert.match(css,/\.entry-list li \.muted, \.entry-list li \.close-paren, \.entry-list li \.num \{ display: inline; \}/);
- assert.match(css,/\.close-paren \{ margin-left: -0\.75em; \}/);
+ assert.match(css,/\.close-paren \{ margin-left: 0; \}/);
+ assert.match(css,/\.close-paren\.is-tight \{ margin-left: -0\.75em; \}/);
  assert.match(css,/\.paren-note \{ overflow-wrap: break-word; word-break: normal; line-break: strict; \}/);
  assert.match(css,/\.compare-table \{ table-layout: fixed; min-width: 0; \}/);
  assert.match(css,/\.content-wrap\.compare-wrap \{ max-width: 1180px; \}/);
