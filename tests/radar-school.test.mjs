@@ -33,4 +33,9 @@ test('radar rows expose the related school without inventing a campus',()=>{
   const mapped=api.radarSchoolOf(source.institution);
   assert.ok(mapped.label);
  }
+ const resolve=name=>name==='四川大学'||name==='四川大学教务处'?'scu':name==='清华大学'||name==='清华大学研究生招生网'?'thu':'';
+ const scu=api.radarSourcesForSchool(radar.radarSources,'四川大学',resolve);
+ assert.ok(scu.some(source=>source.id==='scu-academic'));
+ assert.ok(scu.every(source=>source.institution.startsWith('四川大学')));
+ assert.equal(api.radarSourcesForSchool(radar.radarSources,'未知大学',resolve).length,0);
 });

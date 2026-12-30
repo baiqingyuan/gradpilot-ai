@@ -329,6 +329,7 @@ a[target="_blank"]::after {
 .entry-title { font-size: 18px; margin-bottom: 8px; }
 h1.entry-title { font-size: 32px; margin-bottom: 10px; line-height: 1.35; }
 .entry-actions { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin-top: 6px; }
+.school-heading { font: inherit; padding: 0; }
 .group-stack { display: grid; gap: 8px; }
 .group-stack > section { margin-top: 18px; }
 .detail-stack > section, .content-wrap > section { padding-top: 8px; margin-top: 8px; }

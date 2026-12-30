@@ -14,6 +14,16 @@ export function programActionTask(school:string,name:string,maxLen=actionTaskMax
  return `${prefix}${mid.slice(0,room).trim()}${suffix}`;
 }
 
+export function mentorActionTask(name:string,school:string,maxLen=actionTaskMaxLen){
+ const prefix='查看 ';
+ const suffix=' 导师主页与套磁准备';
+ const mid=`${name.trim()}（${school.trim()}）`;
+ const full=`${prefix}${mid}${suffix}`;
+ if(full.length<=maxLen)return full;
+ const room=Math.max(0,maxLen-prefix.length-suffix.length);
+ return `${prefix}${mid.slice(0,room).trim()}${suffix}`;
+}
+
 export function actionFilterOf(value:string|undefined):ActionFilter{
  return actionFilters.includes(value as ActionFilter)?value as ActionFilter:'全部';
 }

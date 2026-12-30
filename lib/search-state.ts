@@ -72,10 +72,10 @@ export function schoolBrowseFromSearch(search:Record<string,string>):SchoolBrows
  };
 }
 
-export type MentorSearchState={q:string;school:string;related:boolean;page:number};
+export type MentorSearchState={q:string;school:string;related:boolean;page:number;region?:string;direction?:string};
 export function mentorStateFromSearch(search:Record<string,string>):MentorSearchState{
- if(search.v!=='mentors')return {q:'',school:'全部',related:false,page:1};
- return {q:clip(search.q,80),school:clip(search.school,120)||'全部',related:search.related==='1',page:pageNum(search.page)};
+ if(search.v!=='mentors')return {q:'',school:'全部',related:false,page:1,region:'全部',direction:'全部'};
+ return {q:clip(search.q,80),school:clip(search.school,120)||'全部',related:search.related==='1',page:pageNum(search.page),region:clip(search.region,40)||'全部',direction:clip(search.direction,80)||'全部'};
 }
 export function radarFromSearch(search:Record<string,string>){
  if(search.v!=='radar'||!radarCategories.has(search.cat||''))return '全部';
@@ -130,6 +130,8 @@ export function searchRecord(input:{
   if(input.mentor.q)out.q=input.mentor.q;
   if(input.mentor.school!=='全部')out.school=input.mentor.school;
   if(input.mentor.related)out.related='1';
+  if(input.mentor.region&&input.mentor.region!=='全部')out.region=input.mentor.region;
+  if(input.mentor.direction&&input.mentor.direction!=='全部')out.direction=input.mentor.direction;
   if((input.mentor.page||1)>1)out.page=String(input.mentor.page);
  }
  if(input.page==='信息雷达'){

@@ -33,3 +33,12 @@ export function matchesRadarQuery(source:Pick<RadarSource,'title'|'description'|
  if(!q)return true;
  return radarSearchText(source).toLocaleLowerCase().replace(/\s+/g,'').includes(q);
 }
+
+export function radarSourcesForSchool<T extends Pick<RadarSource,'institution'>>(sources:T[],school:string,resolve:(name:string)=>string|undefined|null){
+ const id=resolve(school);
+ if(!id)return [];
+ return sources.filter(source=>{
+  const mapped=radarSchoolOf(source.institution);
+  return !!(mapped.school&&(resolve(mapped.school)===id||resolve(mapped.label)===id));
+ });
+}

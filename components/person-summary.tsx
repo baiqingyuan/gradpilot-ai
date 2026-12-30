@@ -1,6 +1,7 @@
 import {facultyFreshnessWarning} from '@/lib/faculty-freshness';
 import {formatDateTime} from '@/lib/format-date';
 import {presentRole} from '@/lib/role-label';
+import {schoolDisplayName} from '@/lib/program';
 import type {Person} from '@/lib/supervisor-data';
 
 function kindLabel(person:Person){
@@ -17,19 +18,40 @@ function roleText(role:string){
  return shown.note?`${shown.primary}（${shown.note}）`:shown.primary;
 }
 
-export default function PersonSummary({person,sortNote,showWarning=true}:{person:Person;sortNote?:string;showWarning?:boolean}){
+export default function PersonSummary({
+ person,
+ sortNote,
+ showWarning=true,
+ showSchool=false,
+ onOpenSchool,
+ onAddTask,
+ taskAdded=false,
+}:{
+ person:Person;
+ sortNote?:string;
+ showWarning?:boolean;
+ showSchool?:boolean;
+ onOpenSchool?:(school:string)=>void;
+ onAddTask?:(person:Person)=>void;
+ taskAdded?:boolean;
+}){
  const roleRaw=person.listedRoles?.[0]||person.listings.find(item=>item.role)?.role||'';
  const role=roleRaw?presentRole(roleRaw):null;
  const department=person.department||'院系待核实';
  const latinDepartment=/[A-Za-z]{4,}/.test(department)&&!/[\u4e00-\u9fff]/.test(department);
  const extraRoles=(person.listedRoles||[]).filter(item=>item!==roleRaw);
  const warning=showWarning?facultyFreshnessWarning(person.checked,person.automatic):null;
+ const schoolLabel=schoolDisplayName(person.school)||person.school;
  return <>
   <h3>{person.name}{/\(emeritus\)/i.test(person.name)&&<span className="name-note">官网标注荣休</span>}</h3>
-  <p className="index-meta">{role?.primary||'职称待核实'} · {department}</p>
+  <p className="index-meta">
+   {showSchool&&(onOpenSchool?<button type="button" className="text-link" onClick={()=>onOpenSchool(person.school)}>{schoolLabel}</button>:schoolLabel)}
+   {showSchool?' · ':''}
+   {role?.primary||'职称待核实'} · {department}
+  </p>
   {person.fields.length===0?<p className="muted">研究方向待核实，请对照官网。</p>:<p>研究方向：{person.fields.join('、')}</p>}
   {warning&&<p className="status-line" role="status">{warning}</p>}
-  <details className="more"><summary>更多官网标注</summary>
+  <details className="more"><summary>核验来源</summary>
    <p className="index-meta">{kindLabel(person)} · {checkedLabel(person)}</p>
    {role?.note&&<p>{role.note}</p>}
    {latinDepartment&&<p className="muted">院系名称保留官网原文。</p>}
@@ -41,7 +63,8 @@ export default function PersonSummary({person,sortNote,showWarning=true}:{person
   </details>
   <p className="entry-actions">
    {person.listUrl&&<a href={person.listUrl} target="_blank" rel="noopener noreferrer">官网名单</a>}
-   {person.source!==person.listUrl?<a href={person.source} target="_blank" rel="noopener noreferrer">教师官网</a>:<span className="muted">个人主页待核实</span>}
+   {person.source!==person.listUrl?<a href={person.source} target="_blank" rel="noopener noreferrer">官网主页</a>:<span className="muted">个人主页待核实</span>}
+   {onAddTask&&<button type="button" className="text-link" aria-pressed={taskAdded} onClick={()=>onAddTask(person)}>{taskAdded?'已在清单':'加入行动清单'}</button>}
   </p>
  </>;
 }

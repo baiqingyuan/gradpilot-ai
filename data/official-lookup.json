@@ -51,9 +51,9 @@
     "id": "unsw-mit",
     "school": "University of New South Wales（新南威尔士大学）",
     "program": "Master of Information Technology",
-    "url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International",
+    "url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology",
     "terms": "unsw new south wales 新南威尔士 大学 information technology 信息技术 硕士",
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "ucl-ml",
@@ -325,7 +325,7 @@
     "program": "M.S. Program",
     "url": "https://siebelschool.illinois.edu/academics/graduate/ms-program",
     "terms": "university of illinois urbana champaign uiuc siebel 伊利诺伊 厄巴纳 香槟 m.s. program 硕士",
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "uiuc-mcs-urbana",
@@ -333,7 +333,7 @@
     "program": "Master of Computer Science in Urbana-Champaign",
     "url": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs/campus-master-computer-science",
     "terms": "university of illinois urbana champaign uiuc siebel 伊利诺伊 厄巴纳 香槟 master of computer science mcs urbana 计算机 硕士",
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "mpu-phd-computer-application",
@@ -797,7 +797,7 @@
     "program": "Graduate Education",
     "url": "https://www.cs.washington.edu/academics/graduate",
     "terms": "washington 华盛顿大学 allen computer science 研究生 博士 硕士",
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "uw-cse-phd",
@@ -1165,6 +1165,86 @@
     "program": "Master of Science in Computer Science",
     "url": "https://graduateprograms.brown.edu/graduate-program/computer-science-scm",
     "terms": "brown 布朗 大学 computer science scm 计算机 硕士",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "manchester-ai-msc",
+    "school": "University of Manchester（曼彻斯特大学）",
+    "program": "MSc Artificial Intelligence",
+    "url": "https://www.manchester.ac.uk/study/masters/courses/list/21574/msc-artificial-intelligence/",
+    "terms": "manchester 曼彻斯特 曼大 artificial intelligence 人工智能 硕士 2027",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "manchester-cyber-msc",
+    "school": "University of Manchester（曼彻斯特大学）",
+    "program": "MSc Cyber Security",
+    "url": "https://www.manchester.ac.uk/study/masters/courses/list/21575/msc-cyber-security/",
+    "terms": "manchester 曼彻斯特 曼大 cyber security 网络安全 硕士 2027",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "manchester-ml-msc",
+    "school": "University of Manchester（曼彻斯特大学）",
+    "program": "MSc Machine Learning",
+    "url": "https://www.manchester.ac.uk/study/masters/courses/list/21576/msc-machine-learning/",
+    "terms": "manchester 曼彻斯特 曼大 machine learning 机器学习 硕士 2027",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "edinburgh-cs-msc",
+    "school": "University of Edinburgh（爱丁堡大学）",
+    "program": "Computer Science MSc",
+    "url": "https://study.ed.ac.uk/programmes/postgraduate-taught/110-computer-science",
+    "terms": "edinburgh 爱丁堡 大学 computer science 计算机 硕士 2027",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "utaustin-ms-research",
+    "school": "The University of Texas at Austin（得克萨斯大学奥斯汀分校）",
+    "program": "PhD and MS Research Programs",
+    "url": "https://www.cs.utexas.edu/graduate/research-degrees",
+    "terms": "ut austin 得克萨斯 奥斯汀 computer science 硕士 博士 研究",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "utaustin-online-mscs",
+    "school": "The University of Texas at Austin（得克萨斯大学奥斯汀分校）",
+    "program": "Master's of Computer Science",
+    "url": "https://cdso.utexas.edu/mscs",
+    "terms": "ut austin 得克萨斯 奥斯汀 online mscs 在线 计算机 硕士",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "uiuc-phd-cs",
+    "school": "University of Illinois Urbana-Champaign（伊利诺伊大学厄巴纳香槟分校）",
+    "program": "Ph.D. Program",
+    "url": "https://siebelschool.illinois.edu/academics/graduate/phd-program",
+    "terms": "uiuc 伊利诺伊 厄巴纳 香槟 phd 博士 computer science",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "gatech-phd-cs",
+    "school": "Georgia Institute of Technology（佐治亚理工学院）",
+    "program": "Ph.D. in Computer Science",
+    "url": "https://www.cc.gatech.edu/degree-programs/phd-computer-science",
+    "terms": "georgia tech 佐治亚理工 博士 phd computer science",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "gatech-omscs",
+    "school": "Georgia Institute of Technology（佐治亚理工学院）",
+    "program": "Online Master of Science in Computer Science (OMSCS)",
+    "url": "https://omscs.gatech.edu/",
+    "terms": "georgia tech 佐治亚理工 omscs 在线 计算机 硕士",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "uw-cse-pmp",
+    "school": "University of Washington（华盛顿大学）",
+    "program": "Professional Master's Program",
+    "url": "https://www.cs.washington.edu/academics/graduate/pmp/",
+    "terms": "washington 华盛顿大学 allen pmp 专业硕士",
     "verifiedAt": "2026-12-30"
   }
 ]

@@ -39,3 +39,19 @@ test('program action tasks stay unique and readable',()=>{
  assert.equal(clearCompletedTasks(marked).length,0);
  assert.equal(JSON.parse(serializeActionTasks(marked))[0].text,'核对材料');
 });
+
+test('mentor action tasks stay unique and readable',()=>{
+ const {mentorActionTask,addUniqueTask,hasActionTask}=run('lib/action-list.ts');
+ const text=mentorActionTask('唐杰','清华大学');
+ assert.equal(text,'查看 唐杰（清华大学） 导师主页与套磁准备');
+ const first=addUniqueTask([],text);
+ assert.equal(first.added,true);
+ const again=addUniqueTask(first.tasks,text);
+ assert.equal(again.added,false);
+ assert.equal(again.exists,true);
+ assert.equal(hasActionTask(again.tasks,text),true);
+ const long=mentorActionTask('甲'.repeat(80),'示例大学');
+ assert.equal(long.length<=120,true);
+ assert.match(long,/^查看 /);
+ assert.match(long,/导师主页与套磁准备$/);
+});

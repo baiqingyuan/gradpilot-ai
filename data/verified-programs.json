@@ -498,20 +498,24 @@
   {
     "id": "unsw-mit-overview",
     "school": "University of New South Wales",
-    "name": "Master of Information Technology · 项目概览",
+    "name": "Master of Information Technology",
     "region": "海外",
     "direction": "信息技术、人工智能、数据库系统、网络安全",
     "degree": "硕士",
-    "requirements": "官网按相关与非相关专业背景提供不同入学路径；学历等效性、语言及具体要求请核对官网。",
-    "cost": "2027 年国际生学费待核实；官网现列部分 2026 年参考费用，不作为 2027 年报价。",
+    "requirements": "项目页写明全日制通常 2 年，96 UOC，Kensington 校区，Term 1、2、3 入学。相关专业背景要求学士学位加权平均分至少 65%；非相关专业背景走 Graduate Certificate 衔接路径。具体语言和学历等效性请核对官网。",
+    "cost": "项目页列出 2027 年指示性费用：国际生第一年全额学费 $65,500，完成学位全额学费 $136,500；联邦支持名额第一年 $10,000，完成学位 $20,000。金额带星号，具体以官网为准。",
     "is_demo": false,
     "deadline": null,
-    "deadline_note": "具体批次截止日期待核实",
-    "deadline_url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International",
-    "cost_url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology?studentType=International",
-    "verified_at": "2026-11-10",
-    "intake": "官网显示 2027 年入学批次开放，具体时间请复核",
-    "source_kind": "official_checked"
+    "deadline_note": "这次打开的项目页没有写申请截止日期。",
+    "deadline_url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology",
+    "cost_url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology",
+    "verified_at": "2026-12-30",
+    "intake": "Term 1、2、3；项目页写明 2028 年起改用新学年历，此前入学的修读时长可能不同",
+    "source_kind": "official_checked",
+    "requirements_url": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology",
+    "study_modes": [
+      "全日制"
+    ]
   },
   {
     "id": "bjtu-cs-recommend-2027-081200",
@@ -1455,16 +1459,16 @@
     "region": "海外",
     "direction": "计算机科学",
     "degree": "硕士",
-    "requirements": "此记录为 M.S. in Computer Science，须与 MCS、在线课程及校内五年制项目区分；具体申请资格和材料请查官网。",
-    "requirements_url": "https://siebelschool.illinois.edu/admissions/graduate/application-deadlines",
+    "requirements": "项目页写明这是研究型硕士，需完成 28 个课程学分和 4 个论文学分，并可计入计算机科学博士。具体申请资格请查官网。",
+    "requirements_url": "https://siebelschool.illinois.edu/academics/graduate/ms-program",
     "cost": "学费及适用年份待核实；申请费请查官网。",
     "is_demo": false,
     "deadline": null,
-    "deadline_note": "官网列12月1日，未注明适用年份；请核对申请系统。",
+    "deadline_note": "截止日期页列出秋季入学申请截止 December 15、决定截止 March 15，截止时刻为美国中部时间 23:59。未注明适用年份。",
     "deadline_url": "https://siebelschool.illinois.edu/admissions/graduate/application-deadlines",
     "cost_url": null,
-    "verified_at": "2026-11-13T10:15:40.750945+00:00",
-    "intake": "秋季入学；具体适用年份待确认",
+    "verified_at": "2026-12-30",
+    "intake": "仅秋季入学；页面没有写入学年份",
     "source_kind": "official_checked"
   },
   {
@@ -1479,11 +1483,11 @@
     "cost": "学费及适用年份待核实；申请费请查官网。",
     "is_demo": false,
     "deadline": null,
-    "deadline_note": "官网列秋季5月1日、春季10月15日，未注明适用年份；请核对申请系统。",
+    "deadline_note": "截止日期页列出 Urbana-Champaign MCS 秋季申请截止 May 1、春季 October 15，截止时刻为美国中部时间 23:59。未注明这些日期本身的适用年份。附注写明国际申请者建议在 March 15 前提交，以便赶上 Fall 2027 入学的签证时间；最终仍按 May 1 审理。",
     "deadline_url": "https://siebelschool.illinois.edu/admissions/graduate/application-deadlines",
     "cost_url": null,
-    "verified_at": "2026-11-13T10:15:40.750945+00:00",
-    "intake": "秋季或春季；具体适用年份待确认",
+    "verified_at": "2026-12-30",
+    "intake": "秋季或春季；附注提到 Fall 2027",
     "source_kind": "official_checked"
   },
   {
@@ -7267,20 +7271,20 @@
   {
     "id": "uw-cse-pmp",
     "school": "University of Washington",
-    "name": "Professional Master's Program · Allen School",
+    "name": "Professional Master's Program",
     "region": "海外",
     "direction": "计算机科学与工程",
     "degree": "硕士",
-    "requirements": "官网写明这是面向 Puget Sound 地区软件从业者的非全日制晚间硕士项目。学院目前不提供独立的全日制硕士项目。",
-    "requirements_url": "https://www.cs.washington.edu/academics/graduate",
+    "requirements": "项目页写明这是面向在职软件从业者的非全日制晚间硕士，通常 40 学分，平均两年半至 3 年完成。招生页要求已有计算相关职业背景，申请时居住在 Seattle/Puget Sound 都会区，并具备在美国非全日制学习的资格。这次打开的招生页没有写 GRE。",
+    "requirements_url": "https://www.cs.washington.edu/academics/graduate/pmp/admissions/",
     "cost": "待核实",
     "cost_url": null,
     "is_demo": false,
     "deadline": null,
-    "deadline_url": "https://www.cs.washington.edu/academics/graduate",
-    "deadline_note": "这次打开的研究生教育页没有写申请截止日期。",
-    "verified_at": "2026-12-22",
-    "intake": "待核实",
+    "deadline_url": "https://www.cs.washington.edu/academics/graduate/pmp/admissions/",
+    "deadline_note": "招生页列出三轮申请截止：秋季入学 July 1、冬季 November 1、春季 February 1。没有写适用年份，也不招夏季入学。",
+    "verified_at": "2026-12-30",
+    "intake": "秋季、冬季、春季；页面没有写入学年份",
     "source_kind": "official_checked",
     "study_modes": [
       "非全日制"
@@ -9110,5 +9114,274 @@
     "study_modes": [
       "全日制"
     ]
+  },
+  {
+    "id": "manchester-ai-msc-2027",
+    "school": "University of Manchester",
+    "name": "MSc Artificial Intelligence · 2027年入学",
+    "direction": "人工智能",
+    "deadline": "2027-05-21",
+    "deadline_note": "第四轮申请节点；课程可能提前满位，之后申请仅视余位考虑。",
+    "intake": "2027年入学；12个月全日制",
+    "requirements": "课程页要求较强计算机背景和编程能力。中国申请者通常要求四年制学士学位成绩至少 85%，或相当于一等学位。同系列课程只提交一个首选申请。",
+    "cost": "2027年全日制每年学费：国际生 £41,400；英国本地生 £17,600。自费国际申请者录取后需缴 £2,500 押金。",
+    "deadline_url": "https://www.manchester.ac.uk/study/masters/courses/list/21574/msc-artificial-intelligence/",
+    "cost_url": "https://www.manchester.ac.uk/study/masters/courses/list/21574/msc-artificial-intelligence/",
+    "requirements_url": "https://www.manchester.ac.uk/study/masters/courses/list/21574/msc-artificial-intelligence/",
+    "key_dates": [
+      {
+        "label": "第一轮申请",
+        "date": "2026-11-06",
+        "note": "官网计划于2027-01-08前给出结果。"
+      },
+      {
+        "label": "第二轮申请",
+        "date": "2027-01-01",
+        "note": "官网计划于2027-03-05前给出结果。"
+      },
+      {
+        "label": "第三轮申请",
+        "date": "2027-02-26",
+        "note": "官网计划于2027-04-30前给出结果。"
+      },
+      {
+        "label": "第四轮申请",
+        "date": "2027-05-21",
+        "note": "官网计划于2027-06-18前给出结果。"
+      }
+    ],
+    "region": "海外",
+    "degree": "硕士",
+    "study_modes": [
+      "全日制"
+    ],
+    "is_demo": false,
+    "source_kind": "official_checked",
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "manchester-cyber-msc-2027",
+    "school": "University of Manchester",
+    "name": "MSc Cyber Security · 2027年入学",
+    "direction": "网络安全",
+    "deadline": "2027-05-21",
+    "deadline_note": "第四轮申请节点；课程可能提前满位，之后申请仅视余位考虑。",
+    "intake": "2027年入学；12个月全日制",
+    "requirements": "课程页要求较强计算机背景和编程能力。中国申请者通常要求四年制学士学位成绩至少 85%，或相当于一等学位。",
+    "cost": "2027年全日制每年学费：国际生 £41,400；英国本地生 £17,600。自费国际申请者录取后需缴 £2,500 押金。",
+    "deadline_url": "https://www.manchester.ac.uk/study/masters/courses/list/21575/msc-cyber-security/",
+    "cost_url": "https://www.manchester.ac.uk/study/masters/courses/list/21575/msc-cyber-security/",
+    "requirements_url": "https://www.manchester.ac.uk/study/masters/courses/list/21575/msc-cyber-security/",
+    "key_dates": [
+      {
+        "label": "第一轮申请",
+        "date": "2026-11-06",
+        "note": "官网计划于2027-01-08前给出结果。"
+      },
+      {
+        "label": "第二轮申请",
+        "date": "2027-01-01",
+        "note": "官网计划于2027-03-05前给出结果。"
+      },
+      {
+        "label": "第三轮申请",
+        "date": "2027-02-26",
+        "note": "官网计划于2027-04-30前给出结果。"
+      },
+      {
+        "label": "第四轮申请",
+        "date": "2027-05-21",
+        "note": "官网计划于2027-06-18前给出结果。"
+      }
+    ],
+    "region": "海外",
+    "degree": "硕士",
+    "study_modes": [
+      "全日制"
+    ],
+    "is_demo": false,
+    "source_kind": "official_checked",
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "manchester-ml-msc-2027",
+    "school": "University of Manchester",
+    "name": "MSc Machine Learning · 2027年入学",
+    "direction": "机器学习",
+    "deadline": "2027-05-21",
+    "deadline_note": "第四轮申请节点；课程可能提前满位，之后申请仅视余位考虑。",
+    "intake": "2027年入学；12个月全日制",
+    "requirements": "课程页要求较强计算机背景，并要求数学基础，例如微积分、线性代数、概率或统计中至少一门成绩较好。中国申请者通常要求四年制学士学位成绩至少 85%。",
+    "cost": "2027年全日制每年学费：国际生 £41,400；英国本地生 £17,600。自费国际申请者录取后需缴 £2,500 押金。",
+    "deadline_url": "https://www.manchester.ac.uk/study/masters/courses/list/21576/msc-machine-learning/",
+    "cost_url": "https://www.manchester.ac.uk/study/masters/courses/list/21576/msc-machine-learning/",
+    "requirements_url": "https://www.manchester.ac.uk/study/masters/courses/list/21576/msc-machine-learning/",
+    "key_dates": [
+      {
+        "label": "第一轮申请",
+        "date": "2026-11-06",
+        "note": "官网计划于2027-01-08前给出结果。"
+      },
+      {
+        "label": "第二轮申请",
+        "date": "2027-01-01",
+        "note": "官网计划于2027-03-05前给出结果。"
+      },
+      {
+        "label": "第三轮申请",
+        "date": "2027-02-26",
+        "note": "官网计划于2027-04-30前给出结果。"
+      },
+      {
+        "label": "第四轮申请",
+        "date": "2027-05-21",
+        "note": "官网计划于2027-06-18前给出结果。"
+      }
+    ],
+    "region": "海外",
+    "degree": "硕士",
+    "study_modes": [
+      "全日制"
+    ],
+    "is_demo": false,
+    "source_kind": "official_checked",
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "edinburgh-cs-msc-2027",
+    "school": "University of Edinburgh",
+    "name": "Computer Science MSc · 2027年入学",
+    "direction": "计算机科学",
+    "deadline": "2027-05-31",
+    "deadline_note": "第二轮截止 31 May，决定 31 July。第一轮截止 31 March，决定 31 May。页面写明 2027 年入学，日期旁没有再写年份。材料须在申请截止前提交，并在提交申请后 28 天内补齐。",
+    "intake": "2027年9月；一年全日制，也可非全日制最长 3 年",
+    "requirements": "要求英国 2:1 或国际同等学历，专业包括计算机、人工智能、数学等相关学科。须有编程课程，以及相当于 60 SCQF 或 30 ECTS 的数学学分。IELTS Academic 总分 7.0。",
+    "cost": "课程页写明学费见动态费用页，并列出一年全日制费用入口。这次打开的费用页没有读出金额，学费待核实。录取后需缴 £1,500 押金抵扣学费。",
+    "deadline_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/110-computer-science",
+    "cost_url": "https://study.ed.ac.uk/programmes/postgraduate-taught-campus-fees?programme_code=PTMSCCMPSI1F&year=2027",
+    "requirements_url": "https://study.ed.ac.uk/programmes/postgraduate-taught/110-computer-science",
+    "key_dates": [
+      {
+        "label": "第一轮申请",
+        "date": "2027-03-31",
+        "note": "决定日期 31 May。"
+      },
+      {
+        "label": "第二轮申请",
+        "date": "2027-05-31",
+        "note": "决定日期 31 July。"
+      }
+    ],
+    "region": "海外",
+    "degree": "硕士",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "is_demo": false,
+    "source_kind": "official_checked",
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "utaustin-ms-cs-oncampus",
+    "school": "The University of Texas at Austin",
+    "name": "Master of Science in Computer Science · 校内研究型",
+    "direction": "计算机科学",
+    "deadline": null,
+    "deadline_note": "申请页列出申请截止 December 15、推荐信截止 December 20，硕士录取结果 April 1。没有写适用年份。",
+    "intake": "页面没有写入学年份",
+    "requirements": "研究学位页写明这是校内 Master of Science in Computer Science，有论文和课程两种路径。每门课 3 学分，通常完成 10 门课，页面写明 2 年完成。",
+    "cost": "待核实",
+    "deadline_url": "https://www.cs.utexas.edu/graduate/apply",
+    "cost_url": null,
+    "requirements_url": "https://www.cs.utexas.edu/graduate/research-degrees",
+    "region": "海外",
+    "degree": "硕士",
+    "is_demo": false,
+    "source_kind": "official_checked",
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "utaustin-mscs-online",
+    "school": "The University of Texas at Austin",
+    "name": "Master of Science in Computer Science · 在线",
+    "direction": "计算机科学",
+    "deadline": null,
+    "deadline_note": "在线项目页列出秋季申请 12 月 15 日开放、优先截止 March 15、最终截止 April 15；春季申请 6 月 1 日开放、优先截止 August 1、最终截止 September 1。没有写适用年份。",
+    "intake": "秋季或春季入学；页面没有写入学年份",
+    "requirements": "项目页写明在线授课，30 学分、10 门课，可非全日制或全日制。申请者须持有认可院校学士学位，通常要求高年级课程 GPA 至少 3.0。",
+    "cost": "项目页写明 10 门课总学费 $10,000，或每门 $1,000，另加适用费用。国际支持和逾期注册费可能另计。",
+    "deadline_url": "https://cdso.utexas.edu/mscs",
+    "cost_url": "https://cdso.utexas.edu/mscs",
+    "requirements_url": "https://cdso.utexas.edu/mscs",
+    "region": "海外",
+    "degree": "硕士",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ],
+    "is_demo": false,
+    "source_kind": "official_checked",
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "uiuc-phd-cs",
+    "school": "University of Illinois Urbana-Champaign",
+    "name": "Ph.D. in Computer Science",
+    "direction": "计算机科学",
+    "deadline": null,
+    "deadline_note": "截止日期页列出仅秋季入学，申请截止 December 15，决定截止 March 15，时刻为美国中部时间 23:59。没有把该日期写成某一年。",
+    "intake": "仅秋季入学；页面没有写入学年份",
+    "requirements": "博士项目页写明至少 48 个课程学分（已有计算机硕士可减至 16，其他研究生学位可减至 24），其中至少 20 个为计算机课程学分，并完成至少 32 个论文研究学分。",
+    "cost": "待核实",
+    "deadline_url": "https://siebelschool.illinois.edu/admissions/graduate/application-deadlines",
+    "cost_url": null,
+    "requirements_url": "https://siebelschool.illinois.edu/academics/graduate/phd-program",
+    "region": "海外",
+    "degree": "博士",
+    "is_demo": false,
+    "source_kind": "official_checked",
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "gatech-phd-cs",
+    "school": "Georgia Institute of Technology",
+    "name": "Ph.D. in Computer Science",
+    "direction": "计算机科学",
+    "deadline": null,
+    "deadline_note": "这次打开的博士项目页没有写申请截止日期。",
+    "intake": "待核实",
+    "requirements": "项目页写明这是计算学院内计算机科学、交互计算、计算科学与工程、网络安全与隐私等学院的联合博士。课程包括研究生学习导论 CS 7001，以及广度与辅修要求。",
+    "cost": "待核实",
+    "deadline_url": "https://www.cc.gatech.edu/degree-programs/phd-computer-science",
+    "cost_url": null,
+    "requirements_url": "https://www.cc.gatech.edu/degree-programs/phd-computer-science",
+    "region": "海外",
+    "degree": "博士",
+    "is_demo": false,
+    "source_kind": "official_checked",
+    "verified_at": "2026-12-30"
+  },
+  {
+    "id": "gatech-omscs",
+    "school": "Georgia Institute of Technology",
+    "name": "Online Master of Science in Computer Science (OMSCS)",
+    "direction": "计算机科学",
+    "deadline": null,
+    "deadline_note": "截止日期页写明全年接受秋季和春季入学申请，没有夏季入学。秋季入学截止 March 1，春季入学截止 August 15。没有写适用年份。",
+    "intake": "秋季或春季入学；页面没有写入学年份",
+    "requirements": "截止日期页列出申请材料包括成绩单、简历和三封推荐信。国际申请者须提交 TOEFL 或 IELTS。",
+    "cost": "待核实",
+    "deadline_url": "https://omscs.gatech.edu/deadlines-decisions-requirements-and-guidelines",
+    "cost_url": null,
+    "requirements_url": "https://omscs.gatech.edu/deadlines-decisions-requirements-and-guidelines",
+    "region": "海外",
+    "degree": "硕士",
+    "study_modes": [
+      "非全日制"
+    ],
+    "is_demo": false,
+    "source_kind": "official_checked",
+    "verified_at": "2026-12-30"
   }
 ]

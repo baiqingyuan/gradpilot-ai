@@ -327,6 +327,7 @@ const schoolCountries:Record<string,string>={
  '东北大学':'中国内地','重庆大学':'中国内地',
 };
 export function programCountry(p:Program){return schoolCountries[p.school]||'未标注'}
+export function schoolRegion(school:string){return schoolCountries[school]||''}
 function noteSentences(value:string){
  return value.split(/[。；]/).map(part=>part.trim()).filter(Boolean);
 }

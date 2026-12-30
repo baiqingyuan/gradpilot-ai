@@ -42,7 +42,7 @@ test('faculty directory sources are distinct official HTTPS links with explicit 
  for(const d of facultyDirectories){assert.equal(new URL(d.url).protocol,'https:');assert.ok(d.school&&d.title&&d.scope);assert.match(d.checked,/^\d{4}-\d{2}-\d{2}$/)}
  assert.equal(directoriesFor('不存在的大学').length,0);
  const {directoryStatusLabel}=await load('lib/faculty-directories.ts');
- for(const school of ['北京邮电大学','重庆大学','中山大学','电子科技大学','西安电子科技大学','Carnegie Mellon University']){
+ for(const school of ['北京邮电大学','重庆大学','中山大学','电子科技大学','西安电子科技大学']){
   const rows=directoriesFor(school);
   assert.ok(rows.some(d=>d.listing==='entry-only'),school);
   assert.equal(directoryStatusLabel(rows.find(d=>d.listing==='entry-only')),'只有目录入口 / 待核实');

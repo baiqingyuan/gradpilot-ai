@@ -14,9 +14,8 @@ test('deadline notes preserve official time zones and fee categories',()=>{
  assert.equal(stanford.deadline,'2026-12-08');assert.match(stanford.deadline_note,/未列具体截止时间/);assert.match(stanford.intake,/未写明入学年份/);
 });
 test('Australian programs do not invent international deadlines or prices',()=>{
- for(const id of ['sydney-mcs-overview','unsw-mit-overview']){
-  const p=programs.find(x=>x.id===id);assert.ok(p);assert.equal(p.deadline,null);assert.match(p.cost,/待核实/);assert.equal(new URL(p.deadline_url).protocol,'https:');
- }
+ const sydney=programs.find(x=>x.id==='sydney-mcs-overview');assert.ok(sydney);assert.equal(sydney.deadline,null);assert.match(sydney.cost,/待核实/);assert.equal(new URL(sydney.deadline_url).protocol,'https:');
+ const unsw=programs.find(x=>x.id==='unsw-mit-overview');assert.ok(unsw);assert.equal(unsw.deadline,null);assert.match(unsw.cost,/\$65,500/);assert.match(unsw.cost,/\$136,500/);assert.equal(unsw.verified_at,'2026-12-30');assert.equal(new URL(unsw.deadline_url).hostname,'www.unsw.edu.au');
 });
 test('Melbourne preserves international fees, online intakes and research scholarship rounds',()=>{
  const rows=programs.filter(p=>p.school==='University of Melbourne');
@@ -617,4 +616,18 @@ test('Cambridge programmes use only dates and degree names read from the departm
  assert.equal(phd.deadline_url,'https://www.cst.cam.ac.uk/admissions/phd/');
  assert.match(phd.cost,/待核实/);
  assert.equal(phd.verified_at,'2026-12-14');
+});
+test('2026-12-30 mentor-round overseas additions keep only fields written on the opened pages',()=>{
+ const man=programs.find(p=>p.id==='manchester-ai-msc-2027');
+ assert.equal(man.deadline,'2027-05-21');assert.match(man.cost,/£41,400/);assert.deepEqual(man.key_dates.map(d=>d.date),['2026-11-06','2027-01-01','2027-02-26','2027-05-21']);
+ const edin=programs.find(p=>p.id==='edinburgh-cs-msc-2027');
+ assert.equal(edin.deadline,'2027-05-31');assert.match(edin.cost,/学费待核实/);assert.match(edin.intake,/2027年9月/);
+ const online=programs.find(p=>p.id==='utaustin-mscs-online');
+ assert.equal(online.deadline,null);assert.match(online.deadline_note,/March 15/);assert.match(online.deadline_note,/April 15/);assert.match(online.cost,/\$10,000/);assert.match(online.deadline_note,/没有写适用年份/);
+ const phd=programs.find(p=>p.id==='uiuc-phd-cs');
+ assert.equal(phd.degree,'博士');assert.equal(phd.deadline,null);assert.match(phd.deadline_note,/December 15/);assert.match(phd.requirements,/48/);
+ const omscs=programs.find(p=>p.id==='gatech-omscs');
+ assert.equal(omscs.deadline,null);assert.match(omscs.deadline_note,/March 1/);assert.match(omscs.deadline_note,/August 15/);assert.match(omscs.deadline_note,/没有写适用年份/);
+ const pmp=programs.find(p=>p.id==='uw-cse-pmp');
+ assert.match(pmp.requirements,/没有写 GRE/);assert.match(pmp.deadline_note,/July 1/);
 });

@@ -41,7 +41,13 @@ test('finds verified sources without fetching external content',async()=>{
  const kcl=await get(new Request('https://example.com/api?q='+encodeURIComponent('KCL')));
  assert.ok(kcl.data.results.some(r=>r.id==='kcl-advanced-computing-msc'));
  const uiuc=await get(new Request('https://example.com/api?q='+encodeURIComponent('伊利诺伊')));
- assert.deepEqual(uiuc.data.results.map(r=>r.id),['uiuc-ms-program','uiuc-mcs-urbana']);
+ assert.deepEqual(uiuc.data.results.map(r=>r.id),['uiuc-ms-program','uiuc-mcs-urbana','uiuc-phd-cs']);
+ const manchesterAi=await get(new Request('https://example.com/api?q='+encodeURIComponent('曼大 人工智能')));
+ assert.ok(manchesterAi.data.results.some(r=>r.id==='manchester-ai-msc'));
+ const edinburghCs=await get(new Request('https://example.com/api?q='+encodeURIComponent('爱丁堡 计算机')));
+ assert.ok(edinburghCs.data.results.some(r=>r.id==='edinburgh-cs-msc'));
+ const omscs=await get(new Request('https://example.com/api?q='+encodeURIComponent('OMSCS')));
+ assert.equal(omscs.data.results[0].id,'gatech-omscs');
  assert.ok(cambridge.data.results.every(r=>r.verifiedAt==='2026-12-22'&&r.url.startsWith('https://www.cst.cam.ac.uk/')));
  const stanford=await get(new Request('https://example.com/api?q='+encodeURIComponent('斯坦福')));
  assert.equal(stanford.data.results.length,1);assert.equal(stanford.data.results[0].id,'stanford-deadlines');assert.equal(stanford.data.results[0].program,'Graduate Application Deadlines');
