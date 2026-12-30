@@ -66,8 +66,12 @@ test('long lists preview five rows and name the remaining count',()=>{
 });
 
 test('advisor shortcuts stay as fill-in prompts',()=>{
- assert.equal(advisor.advisorPrompts.length,4);
+ assert.equal(advisor.advisorPrompts.length,6);
  assert.equal(advisor.advisorPromptOf('对比我已收藏的项目'),'对比我已收藏的项目');
  assert.equal(advisor.advisorPromptOf('随便问问'),'');
  assert.match(advisor.advisorPrompts.join(' '),/套磁邮件/);
+ assert.match(advisor.advisorPrompts.join(' '),/推荐信/);
+ const rows=advisor.advisorPromptRows();
+ assert.equal(rows[0].length,3);
+ assert.equal(rows[1].length,3);
 });

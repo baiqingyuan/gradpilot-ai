@@ -29,4 +29,14 @@ test('motion styles keep book layout rules and reduced-motion fallback',()=>{
  assert.match(css,/\.command-panel \{[\s\S]*box-shadow: none;/);
  assert.match(css,/\.command-mask \{[\s\S]*background: rgba\(28, 25, 21, 0\.28\);/);
  assert.doesNotMatch(css,/\.command-panel \{[\s\S]*backdrop-filter/);
+ assert.match(css,/\[data-theme="dark"\] \{[\s\S]*--bg: #141416;/);
+ assert.match(css,/\[data-theme="dark"\] \{[\s\S]*--fill: #1d1d20;/);
+ assert.match(css,/\[data-theme="dark"\] \{[\s\S]*--line: #2f2f34;/);
+ assert.match(css,/\[data-theme="dark"\] \{[\s\S]*--ink: #f0ede6;/);
+ assert.match(css,/\[data-theme="dark"\] \{[\s\S]*--rule: #e09f9f;/);
+ assert.doesNotMatch(css,/@media \(prefers-color-scheme: dark\)/);
+ assert.match(css,/\.choice-menu\.is-portal \{[\s\S]*z-index: 60;/);
+ assert.match(css,/\.filter-toolbar \{/);
+ assert.match(css,/\.advisor-board \{/);
+ assert.match(css,/\.settings-panel \{/);
 });

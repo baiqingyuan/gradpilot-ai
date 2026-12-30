@@ -1,6 +1,7 @@
 import './globals.css';
 import type {Metadata} from 'next';
 import {pageDescription} from '@/lib/search-state';
+import {themeBootScript} from '@/lib/theme';
 
 export const metadata:Metadata={
  metadataBase:new URL('https://gradpilot-ai-five.vercel.app'),
@@ -9,5 +10,10 @@ export const metadata:Metadata={
 };
 
 export default function Layout({children}:{children:React.ReactNode}){
- return <html lang="zh-CN"><body>{children}</body></html>;
+ return <html lang="zh-CN" data-theme="light" suppressHydrationWarning>
+  <head>
+   <script dangerouslySetInnerHTML={{__html:themeBootScript}}/>
+  </head>
+  <body>{children}</body>
+ </html>;
 }
