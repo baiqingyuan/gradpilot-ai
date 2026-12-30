@@ -20,7 +20,7 @@ export function groupSupervisors(records:RawSupervisor[]):Person[]{
 }
 export function mergeSupervisors(automatic:Person[]):Person[]{
  const added=new Set(automatic.map(m=>m.school+'|'+m.name));
- return [...automatic,...mentors.filter(m=>!added.has(m.school+'|'+m.name)).map(m=>({...m,major:'',listings:[],automatic:false,kind:'manual' as const}))];
+ return [...automatic,...mentors.filter(m=>!added.has(m.school+'|'+m.name)).map(m=>({...m,major:'',listings:[],listedRoles:m.role?[m.role]:[],automatic:false,kind:'manual' as const}))];
 }
 // Shares one request between the school detail and mentor page within a browser session.
 type SupervisorLoad={status:string;database:string;people:Person[];warningSchools:string[];coverage:FacultyCoverage[]};

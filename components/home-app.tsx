@@ -22,7 +22,8 @@ import {loadCatalog} from '@/lib/catalog-cache';
 import {institutionResolver} from '@/lib/institution-coverage';
 import {compareFromSearch,mentorStateFromSearch,pageTitle,programStateFromSearch,radarFromSearch,radarQueryFromSearch,schoolBrowseFromSearch,searchRecord,viewFromParam,viewItems,type MentorSearchState} from '@/lib/search-state';
 import {favoriteExportText,keepKnownIds,readStoredStringList} from '@/lib/local-store';
-import {actionFilters,addUniqueTask,clearCompletedTasks,completedActionCount,filterActionTasks,hasActionTask,programActionTask,readActionTasks,removeActionTask,serializeActionTasks,toggleActionTask,type ActionTask} from '@/lib/action-list';
+import {actionFilters,addUniqueTask,clearCompletedTasks,completedActionCount,filterActionTasks,hasActionTask,mentorActionTask,programActionTask,readActionTasks,removeActionTask,serializeActionTasks,toggleActionTask,type ActionTask} from '@/lib/action-list';
+import type {Person} from '@/lib/supervisor-data';
 import {compareSummaryText,filterCompareRows,programOfficialUrl} from '@/lib/compare';
 import {matchesRadarFilter,radarFilterCounts,radarFilterLabels} from '@/lib/radar-filter';
 import {matchesRadarQuery,radarSchoolOf} from '@/lib/radar-school';
@@ -208,6 +209,14 @@ export default function HomeApp({initialSearch}:{initialSearch:Record<string,str
   if(result.full){SetFlash('行动清单已满');return}
   if(result.added){persistTasks(result.tasks);SetFlash('已加入行动清单')}
  }
+ function mentorTaskOf(person:Person){return mentorActionTask(person.name,schoolDisplayName(person.school)||person.school)}
+ function addMentorTask(person:Person){
+  const text=mentorTaskOf(person);
+  if(hasActionTask(tasks,text)){SetFlash('已在清单');return}
+  const result=addUniqueTask(tasks,text);
+  if(result.full){SetFlash('行动清单已满');return}
+  if(result.added){persistTasks(result.tasks);SetFlash('已加入行动清单')}
+ }
  function addTypedTask(){
   if(!task.trim())return;
   const result=addUniqueTask(tasks,task);
@@ -216,20 +225,20 @@ export default function HomeApp({initialSearch}:{initialSearch:Record<string,str
   if(result.added){persistTasks(result.tasks);Task('')}
  }
  function changeProgram<T>(setter:(value:T)=>void){return (value:T)=>{setter(value);ProgramPage(1)}}
- function openMentors(school:string){SetMentorBrowse({q:'',school,related:false,page:1});S('导师搜索');D(null)}
+ function openMentors(school:string){SetMentorBrowse({q:'',school,related:false,page:1,region:'全部',direction:'全部'});S('导师搜索');D(null)}
  function openSchoolPrograms(school:string){Q(schoolDisplayName(school)||school);R('全部');ProgramLocation('全部');Direction('全部');StudyMode('全部');Degree('全部');OnlyFav(false);Due('全部');Sort('相关');ProgramPage(1);D(null);S('项目探索')}
  function clearProgramFilters(){Q('');R('全部');ProgramLocation('全部');Direction('全部');StudyMode('全部');Degree('全部');OnlyFav(false);Due('全部');Sort('相关');ProgramPage(1);SetConfirmClearFav(false);SetFlash('已清空筛选')}
  function jumpSearch(target:'院校搜索'|'项目探索'|'导师搜索'){
   const q=jumpQuery.trim();
   D(null);
   if(target==='院校搜索'){SetSchoolBrowse({...emptySchoolBrowse,q,catalog:q?'all':'focused'});S('院校搜索');return}
-  if(target==='导师搜索'){SetMentorBrowse({q,school:'全部',related:false,page:1});S('导师搜索');return}
+  if(target==='导师搜索'){SetMentorBrowse({q,school:'全部',related:false,page:1,region:'全部',direction:'全部'});S('导师搜索');return}
   Q(q);R('全部');ProgramLocation('全部');Direction('全部');StudyMode('全部');Degree('全部');OnlyFav(false);Due('全部');Sort('相关');ProgramPage(1);S('项目探索');
  }
  function openView(label:typeof viewItems[number]['label']){
   D(null);
   if(label==='院校搜索')SetSchoolBrowse(emptySchoolBrowse);
-  if(label==='导师搜索')SetMentorBrowse({q:'',school:'全部',related:false,page:1});
+  if(label==='导师搜索')SetMentorBrowse({q:'',school:'全部',related:false,page:1,region:'全部',direction:'全部'});
   S(label);
  }
  async function openSchoolPage(school:string){
@@ -269,7 +278,7 @@ export default function HomeApp({initialSearch}:{initialSearch:Record<string,str
   if(hit.kind==='view'&&hit.view){openView(hit.view as typeof viewItems[number]['label']);return}
   if(hit.kind==='school'&&hit.schoolId){SetSchoolBrowse({...emptySchoolBrowse,id:hit.schoolId,catalog:'all'});D(null);S('院校搜索');return}
   if(hit.kind==='program'&&hit.programId){D(hit.programId);S('项目探索');return}
-  if(hit.kind==='mentor'){SetMentorBrowse({q:hit.mentorQuery||'',school:hit.mentorSchool||'全部',related:false,page:1});D(null);S('导师搜索')}
+  if(hit.kind==='mentor'){SetMentorBrowse({q:hit.mentorQuery||'',school:hit.mentorSchool||'全部',related:false,page:1,region:'全部',direction:'全部'});D(null);S('导师搜索')}
  }
  async function copyCompareSummary(){
   const rows=selected.map(program=>({
@@ -359,7 +368,7 @@ export default function HomeApp({initialSearch}:{initialSearch:Record<string,str
 <details className="fold"><summary>可以先做的事</summary><p className="muted">{active.school||active.major?`${active.school||'学校未填'} · ${active.major||'专业未填'} · ${active.year} · ${active.goal}`:'还没填学校和专业。下面是通用步骤。'}</p><ol className="compact-steps">{tips.map(tip=><li key={tip}>{tip}</li>)}</ol></details>
 <section><h2>记在这台浏览器里的</h2><p className="stat-line"><span>收藏的项目</span><b>{fav.length}</b></p><p className="stat-line"><span>行动清单</span><b>{tasks.length}</b></p>{favoriteRows.length>0&&<ul className="entry-list">{favoriteRows.slice(0,5).map((p,index)=><StaggerItem key={p.id} index={index}><b>{schoolDisplayName(p.school)||p.school}</b><span>{p.name}</span><span className="index-meta">截止：{p.deadline||'待核实'}</span><button className="text-link" onClick={()=>{D(p.id);S('项目探索')}}>查看详情</button></StaggerItem>)}</ul>}{favoriteRows.length>5&&<p className="muted">首页只列出前 5 条。完整清单在项目页打开「只看收藏」。</p>}<p className="entry-actions"><button className="text-link" onClick={()=>{OnlyFav(true);S('项目探索')}}>去看收藏</button><button className="text-link" onClick={()=>S('项目探索')}>去项目列表</button><button className="text-link" onClick={()=>S('行动清单')}>去行动清单</button>{fav.length>0&&<button className="text-link" onClick={()=>void exportFavorites()}>{exported?'清单已复制':'复制收藏清单'}</button>}</p></section></>}
 {page==='院校搜索'&&<SchoolExplorer programs={programs} programStatus={dataStatus} onRetryPrograms={()=>Refresh(n=>n+1)} onProgram={id=>{D(id);S('项目探索')}} onSchoolPrograms={openSchoolPrograms} onSchoolMentors={openMentors} browse={schoolBrowse} onBrowse={SetSchoolBrowse}/>}
-{page==='导师搜索'&&<MentorExplorer profile={active} browse={mentorBrowse} onBrowse={SetMentorBrowse}/>}
+{page==='导师搜索'&&<MentorExplorer profile={active} browse={mentorBrowse} onBrowse={SetMentorBrowse} onOpenSchool={school=>void openSchoolPage(school)} onAddTask={addMentorTask} taskAdded={person=>hasActionTask(tasks,mentorTaskOf(person))}/>}
 {page==='项目探索'&&<ViewPane id={item&&shownItem?`program-${item.id}`:'program-list'}>{item&&shownItem?<article><button className="text-link back-link" onClick={()=>D(null)}>返回列表</button><header className="detail-hero"><p className="kicker"><button className="text-link" onClick={()=>void openSchoolPage(item.school)}>{shownItem.primary}</button></p>{shownItem.note&&<p className="name-note">{shownItem.note}</p>}<h1 className="entry-title"><TitleName name={item.name}/></h1><p className="index-meta">{item.region||'地区待核实'} · {programCountry(item)} · {item.degree||'学位待核实'}</p>{soonNote(item.deadline)&&<p className="status-line is-alert" role="status">{deadlineSoonLabel(item.deadline)}</p>}{passedNote(item.deadline)}{earlierRoundNote(item)}{verificationMayBeStale(item.verifiedAt)&&<p className="status-line" role="status">距上次核验或提取已超过 45 天，请对照官网。</p>}</header><div className="detail-stack"><section><h2>关键信息</h2><dl className="fact-list"><div><dt>入学周期</dt><dd>{item.intake||'待核实'}</dd></div>{!!item.studyModes?.length&&<div><dt>学习方式</dt><dd>{item.studyModes.join('、')}</dd></div>}<div><dt>申请截止</dt><dd><span className="num date-keep">{item.deadline||'待核实'}</span>{soonNote(item.deadline)}<Parenthetical text={deadlineNoteBeside(item.intake,item.deadlineNote)}/></dd></div><div><dt>费用</dt><dd><FactText text={item.cost||'待核实'}/></dd></div><div><dt>核验</dt><dd>{verifiedText(item)}</dd></div></dl><p className="muted">生活费、奖学金和没写明的材料请对照官网。不估计录取概率。</p></section><ProgramKeyDates dates={item.keyDates||[]}/>{item.directions&&item.directions.length>0&&<section><h2>官网所列方向</h2>{item.scopeFiltered&&<p className="muted">这里只列出与关注领域直接相关的方向，其余请对照官网。</p>}<p className="muted">各方向的适用条件和学习方式请对照官网。</p><ul className="entry-list">{item.directions.map((d,index)=><StaggerItem key={d.code+'|'+d.name+'|'+d.study_mode} index={index}><b>{d.code?`${d.code} · `:''}{d.name}</b><span>{d.study_mode}{d.note?` · 官网备注：${d.note}`:''}</span></StaggerItem>)}</ul></section>}{!item.directions?.length&&<section><h2>研究方向</h2><p>{item.direction||'待核实'}</p></section>}<section><h2>申请条件</h2><p><FactText text={item.requirement||'待核实'}/></p>{item.requirementUrl&&<p><a className="text-link" href={item.requirementUrl} target="_blank" rel="noopener noreferrer">入学要求官网</a></p>}</section><section><h2>来源</h2>{item.isDemo?<p className="muted">示例项目，没有对应的真实官网或申请时间。</p>:<p className="entry-actions source-links-first">{item.deadlineUrl&&<a className="text-link" href={item.deadlineUrl} target="_blank" rel="noopener noreferrer">申请信息官网</a>}{item.requirementUrl&&<a className="text-link" href={item.requirementUrl} target="_blank" rel="noopener noreferrer">入学要求官网</a>}{item.costUrl&&<a className="text-link" href={item.costUrl} target="_blank" rel="noopener noreferrer">费用来源</a>}</p>}<p className="source-status-line" role="status">{describeSourceStatus(item.id,item.verifiedAt,sourceStatus)}</p><details className="more"><summary>检测口径</summary><p className="muted">页面变化不一定表示招生条件或费用变了。资料不是实时更新，请对照官网。</p><SourceReviewHistory programId={item.id}/></details></section><section><h2>导师</h2><p className="muted">招生和指导资格请在导师页或教师官网核对。名录不是当年招生名单。</p><p className="entry-actions"><button className="text-link" onClick={()=>void openSchoolPage(item.school)}>查看该校院校页</button><button className="text-link" onClick={()=>openMentors(item.school)}>查看该校已收录名录</button><button className="text-link" onClick={()=>S('导师搜索')}>前往导师搜索</button></p></section></div><p className="detail-actions"><button className="action" onClick={()=>favorite(item.id)}>{fav.includes(item.id)?'取消收藏':'收藏项目'}</button><button className="line-btn" aria-pressed={hasActionTask(tasks,programTaskOf(item))} onClick={()=>addProgramTask(item)}>{hasActionTask(tasks,programTaskOf(item))?'已在清单':'加入行动清单'}</button></p></article>:<>
 <header className="page-intro"><h1>项目</h1><p className="page-lead">筛选已经收录的项目。</p></header>
 <ScopeNote><p>名称里看不出关联的记录可能被漏掉。排序不代表录取概率。</p><p>方向和学习方式按已收录记录匹配。没标注不代表学校不提供。截止日期按已收录日期判断，超过日期两天后才提示可能已过。当前筛选会留在网址里。</p></ScopeNote>

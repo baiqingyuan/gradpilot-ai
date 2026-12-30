@@ -5,7 +5,6 @@ import {loadCatalog} from '@/lib/catalog-cache';
 import FacultyCoveragePanel from '@/components/faculty-coverage-panel';
 import type {FacultyCoverage} from '@/lib/faculty-coverage';
 import {facultyFreshnessWarning} from '@/lib/faculty-freshness';
-import {formatDate} from '@/lib/format-date';
 import PersonSummary from '@/components/person-summary';
 import ChoiceSelect from '@/components/choice-select';
 import {deadlineMayHavePassed,deadlineNoteBeside,schoolDisplayName,schoolSearchTerms,type Program} from '@/lib/program';
@@ -13,6 +12,8 @@ import {clampPage} from '@/lib/page-window';
 import {FactText,Parenthetical,TitleName} from '@/components/reading-marks';
 import {compareInstitutions} from '@/lib/institution-priority';
 import {institutionSources,institutionSourceSchools} from '@/lib/institution-insights';
+import {radarSources} from '@/lib/radar';
+import {radarSourcesForSchool} from '@/lib/radar-school';
 import {directoryStatusLabel,facultyDirectories,type FacultyDirectory} from '@/lib/faculty-directories';
 import {coverageKind,coverageMatches,institutionResolver,summarizeInstitutionCoverage} from '@/lib/institution-coverage';
 import {coverageBrief,CoverageDetailSummary} from '@/components/institution-coverage-summary';
@@ -100,6 +101,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
   ...institutionSourceSchools.filter(name=>resolve(name)===selected.id).flatMap(institutionSources),
   ...facultyDirectories.filter(directory=>resolve(directory.school)===selected.id),
  ].map(link=>[link.url,link])).values()):[];
+ const radarRows=selected?radarSourcesForSchool(radarSources,selected.name,resolve):[];
  const researchDirections=Array.from(new Set(entries.flatMap(p=>[p.direction,...(p.directions||[]).map(d=>d.name)]).filter(Boolean)));
  const pageSize=40,total=Math.max(1,Math.ceil(schools.length/pageSize)),current=clampPage(browse.page,schools.length,pageSize);
  function openSchool(school:School){onBrowse({...browse,id:school.id});scrollPageTop()}
@@ -118,11 +120,10 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
   const peopleWarning=Array.from(new Set(peopleWarnings.filter((warning):warning is string=>!!warning)));
   const sharedPeopleWarning=peopleWarning.length===1&&peopleWarnings.every(warning=>warning===peopleWarning[0])?peopleWarning[0]:null;
   const peopleBody=people.length?<>
-   <p className="muted">已收录 {people.length} 条，覆盖不完整。</p>
    {sharedPeopleWarning&&<p className="status-line" role="status">{sharedPeopleWarning}</p>}
    <ul className="entry-list">{visiblePeople.map((person,index)=><StaggerItem key={person.id} index={index}><PersonSummary person={person} showWarning={!sharedPeopleWarning}/></StaggerItem>)}</ul>
    {people.length>6&&<button className="text-link" onClick={()=>ShowAllPeople(!showAllPeople)}>{showAllPeople?'收起':`查看全部 ${people.length} 条`}</button>}
-  </>:peopleStatus!=='loading'?<p className="muted">还没有收录相关研究者，请查阅院系官网。</p>:null;
+  </>:peopleStatus!=='loading'?<p className="muted">尚未收录该校导师。</p>:null;
   pane=<div>
    <button className="text-link back-link" onClick={()=>{onBrowse({...browse,id:''});scrollPageTop()}}>返回院校列表</button>
    <header className="detail-hero">
@@ -134,72 +135,57 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
    </header>
    <div className="detail-stack">
     <section>
-     <h2>院校概览</h2>
-     <dl className="fact-list">
-      <div><dt>国家或地区</dt><dd>{selected.country}</dd></div>
-      <div><dt>省份或地区</dt><dd>{selected.subregion||'暂无'}</dd></div>
-      <div><dt>已收录项目</dt><dd>{programsReady?`${entries.length} 个`:'待确认'}</dd></div>
-     </dl>
-     <ScopeNote><p>{selected.source==='moe-history'?'历史名单名称尚未与现行院校记录关联，请核对学校更名或校区。':selected.source==='ror'?'ROR 教育类机构记录可能包括院系或研究机构；并非招生资质证明。':'教育部公布的普通本科高校名单记录，不代表研究生招生项目或接收资格。'}</p></ScopeNote>
-     {selected.website&&/^https?:\/\//i.test(selected.website)&&<a className="text-link" href={selected.website} target="_blank" rel="noopener noreferrer">目录提供的网站</a>}
-     <p className="entry-actions">{onSchoolPrograms&&<button className="text-link" onClick={()=>onSchoolPrograms(selected.name)}>在项目列表中查找该校</button>}{onSchoolMentors&&<button className="text-link" onClick={()=>onSchoolMentors(selected.name)}>查看该校已收录名录</button>}</p>
-    </section>
-    <section>
-     <h2>官方信息入口</h2>
+     <h2>官网入口</h2>
+     {selected.website&&/^https?:\/\//i.test(selected.website)&&<p><a className="text-link" href={selected.website} target="_blank" rel="noopener noreferrer">学校网站</a></p>}
      {official.length?<ul className="entry-list">{official.map(link=><li key={link.url}>
       <a className="text-link" href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a>
       <span className="index-meta">检查于 {link.checked}</span>
       {('listing' in link||'gap' in link)&&directoryStatusLabel(link as FacultyDirectory)&&<span>{directoryStatusLabel(link as FacultyDirectory)}</span>}
-      {'scope' in link&&typeof link.scope==='string'&&<span>{link.scope}</span>}
-     </li>)}</ul>:<p className="muted">尚未收录该校的招生和师资专门入口，请通过学校官网查找。</p>}
+     </li>)}</ul>:<p className="muted">尚未收录该校专门入口。</p>}
+     <p className="entry-actions">{onSchoolPrograms&&<button className="text-link" onClick={()=>onSchoolPrograms(selected.name)}>在项目列表中查找该校</button>}{onSchoolMentors&&<button className="text-link" onClick={()=>onSchoolMentors(selected.name)}>查看该校已收录名录</button>}</p>
     </section>
-    <CoverageDetailSummary row={selectedCoverage} programmesReady={programsReady} facultyReady={facultyReady} facultyLoading={coverageStatus==='loading'}/>
     <section>
-     <h2>申请与费用</h2>
-     {entries.length?<>
-      <p className="muted">已收录项目。费用和要求请对照官网。</p>
-      <ul className="entry-list">{entries.map((p,index)=><StaggerItem key={p.id} index={index}>
+     <h2>已收录项目</h2>
+     {entries.length?<ul className="entry-list">{entries.map((p,index)=><StaggerItem key={p.id} index={index}>
        <b><TitleName name={p.name}/></b>
        <span>截止：{p.deadline||'待核实'}<Parenthetical text={deadlineNoteBeside(p.intake,p.deadlineNote)}/></span>
        {deadlineMayHavePassed(p.deadline)&&<span className="status-line is-alert">申请截止 {p.deadline} 可能已过，请对照官网是否有新一轮申请。</span>}
        <span>费用：<FactText text={p.cost||'待核实'}/></span>
        <button className="text-link" onClick={()=>onProgram(p.id)}>查看项目详情</button>
-      </StaggerItem>)}</ul>
-     </>:<p className="muted">{programStatus==='loading'?'正在读取项目资料…':programsReady?'尚无该校的项目资料。可从官网查看具体学院和项目。':'项目资料暂不可用，请查阅官网。'}</p>}
+      </StaggerItem>)}</ul>:<p className="muted">{programStatus==='loading'?'正在读取项目资料…':programsReady?'尚未收录该校项目。':'项目资料暂不可用。'}</p>}
     </section>
     <section>
-     <h2>研究方向</h2>
-     {researchDirections.length?<>
-      <p className="muted">已收录方向。完整列表见项目详情。</p>
-      <p>{researchDirections.slice(0,20).join('、')}</p>
-     </>:<p className="muted">尚未收录研究方向。</p>}
-    </section>
-    <section>
-     <h2>相关研究者</h2>
+     <h2>已收录导师</h2>
      {warningSchools.some(school=>resolve(school)===selected.id)&&<p role="status">部分较新资料未通过检查，正在展示其他可用资料，请核对官网。</p>}
      {peopleStatus==='loading'&&<p role="status">正在读取研究者资料…</p>}
      {peopleStatus==='unavailable'&&<p>自动资料暂时无法读取，以下为可用的人工整理资料。</p>}
      {peopleBody}
-     <p className="muted">名录不是当年招生名单。</p>
     </section>
-    {!!selectedCoverage?.faculty.length&&<FacultyCoveragePanel sources={selectedCoverage.faculty} school="全部" status={coverageStatus}/>}
     <section>
-     <h2>资料来源与时效</h2>
-     <p className="muted">{sourceLabel(selected)}。{selected.source==='ror'?'快照 2026-10-20':'名单截至 2026-06-17'}。请对照官网。</p>
+     <h2>信息雷达来源</h2>
+     {radarRows.length?<ul className="entry-list">{radarRows.map(source=><li key={source.id}>
+      <a className="text-link" href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>
+      <span className="index-meta">{source.kind} · 核验于 {source.verified}</span>
+     </li>)}</ul>:<p className="muted">尚未收录该校雷达来源。</p>}
+    </section>
+    {researchDirections.length>0&&<section>
+     <h2>研究方向</h2>
+     <p>{researchDirections.slice(0,20).join('、')}</p>
+    </section>}
+    <details className="more">
+     <summary>资料覆盖与时效</summary>
+     <CoverageDetailSummary row={selectedCoverage} programmesReady={programsReady} facultyReady={facultyReady} facultyLoading={coverageStatus==='loading'}/>
+     {!!selectedCoverage?.faculty.length&&<FacultyCoveragePanel sources={selectedCoverage.faculty} school="全部" status={coverageStatus}/>}
+    </details>
+    <details className="more">
+     <summary>目录来源</summary>
+     <p className="muted">{sourceLabel(selected)}。{selected.source==='ror'?'快照 2026-10-20':'名单截至 2026-06-17'}。目录记录不代表研究生招生资格。</p>
      <p className="entry-actions">
       <a className="text-link" href={sourceLink(selected)} target="_blank" rel="noopener noreferrer">查看目录来源</a>
       {selected.tags.some(t=>t.startsWith('985'))&&<a className="text-link" href="https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html" target="_blank" rel="noopener noreferrer">985 历史名单</a>}
       {selected.tags.some(t=>t.includes('2005名单'))&&<a className="text-link" href="https://www.moe.gov.cn/srcsite/A22/s7065/200512/t20051223_82762.html" target="_blank" rel="noopener noreferrer">211 历史名单</a>}
-      {selected.tags.some(t=>t.includes('政府参考'))&&<a className="text-link" href="https://www.jiashan.gov.cn/module/download/downfile.jsp?classid=0&filename=c51e18acf97b451dbac12c7f1f00c4fc.pdf" target="_blank" rel="noopener noreferrer">211 政府参考名单</a>}
      </p>
-     <ul className="entry-list">{entries.map((p,index)=><StaggerItem key={p.id} index={index}>
-      <b>{p.name}{p.isDemo?' · 演示':p.sourceKind==='catalogue_snapshot'?' · 官网目录提取':' · 官网资料'}</b>
-      {p.isDemo?<span>虚构示例，无真实来源。</span>:<>
-       <span>{p.sourceKind==='catalogue_snapshot'?'官网目录提取':'人工核验'}：{p.verifiedAt?formatDate(p.verifiedAt):'日期待核实'}</span>
-       <span className="entry-actions">{p.deadlineUrl&&<a href={p.deadlineUrl} target="_blank" rel="noopener noreferrer">申请官网</a>}{p.costUrl&&<a href={p.costUrl} target="_blank" rel="noopener noreferrer">费用来源</a>}</span>
-      </>}
-     </StaggerItem>)}</ul>
-    </section>
+    </details>
    </div>
   </div>;
  } else {

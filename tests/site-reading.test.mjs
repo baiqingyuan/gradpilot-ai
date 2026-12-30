@@ -104,6 +104,15 @@ test('shared links keep the active view and do not invent a readership',()=>{
  assert.equal(timedRound.sort,'学校');
  assert.equal(timedRound.page,'2');
  assert.equal(api.mentorStateFromSearch({v:'mentors',page:'4'}).page,4);
+ const mentorRound=api.searchRecord({
+  page:'导师搜索',query:'',region:'全部',place:'全部',direction:'全部',mode:'全部',degree:'全部',onlyFav:false,detail:null,lookup:'',
+  school:browse.emptySchoolBrowse,mentor:{q:'清华',school:'清华大学',related:false,page:1,region:'中国内地',direction:'知识图谱'},radar:'全部',compare:[],
+ });
+ assert.equal(mentorRound.v,'mentors');
+ assert.equal(mentorRound.region,'中国内地');
+ assert.equal(mentorRound.direction,'知识图谱');
+ assert.equal(api.mentorStateFromSearch(mentorRound).region,'中国内地');
+ assert.equal(api.mentorStateFromSearch(mentorRound).direction,'知识图谱');
  const radarSearch=api.searchRecord({
   page:'信息雷达',query:'',region:'全部',place:'全部',direction:'全部',mode:'全部',degree:'全部',onlyFav:false,detail:null,lookup:'',
   school:browse.emptySchoolBrowse,mentor:{q:'',school:'全部',related:false,page:1},radar:'海外',radarQuery:'NYU',compare:[],

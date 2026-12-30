@@ -103,12 +103,12 @@
 | 华东师范大学 | `data/ecnu-cs-faculty.json` | `service/ecnu_faculty.py` | `ecnu-faculty-refresh.yml` | 2026-11-10 |
 | 哈尔滨工业大学 | `data/hit-cs-faculty.json`、`hit-software-faculty.json`、`hit-cyber-faculty.json`、`hit-ai-faculty.json`、`hit-lab-faculty.json` | `service/hit_faculty.py` | `hit-faculty-refresh.yml` | 前台加载这五个单位。`data/hit-editor-faculty.json` 在仓库里，聚焦视图不展示编辑部，接口没有加载它 |
 | 上海大学 | `data/shu-cs-faculty.json` | `service/shu_faculty.py` | `shu-faculty-refresh.yml` | 2026-11-10 |
-| 四川大学 | `data/scu-ai-faculty.json` | `service/scu_faculty.py` | `scu-faculty-refresh.yml` | 只含人工智能学院教授栏目。`lib/people.ts` 另有少量人工记录 |
+| 四川大学 | `data/scu-ai-faculty.json` | `service/scu_faculty.py` | `scu-faculty-refresh.yml` | 只含人工智能学院教授栏目。`lib/people.ts` 另有少量人工记录，2026-12-30 又核验了人工智能学院个人页 |
 | 南京大学 | `data/nju-cs-professors.json`、`data/nju-cs-associate-list.json` | `service/nju_faculty.py` | `nju-faculty-refresh.yml`、`nju-associate-refresh.yml` | 师资队伍总入口没有单独快照，见下表 |
 | 中国科学技术大学 | `data/ustc-cs-professors.json`、`data/ustc-cs-associate-professors.json` | `service/ustc_faculty.py` | `ustc-faculty-refresh.yml`、`ustc-associate-refresh.yml` | 教授地址见下一节 |
 | 牛津大学 | `data/oxford-cs-faculty.json` | `service/oxford_faculty.py` | `oxford-faculty-refresh.yml` | 2026-11-07。另有高级计算机科学硕士的人工项目 |
 | 剑桥大学 | `data/cambridge-cs-faculty.json` | `service/cambridge_faculty.py` | `cambridge-faculty-refresh.yml` | 有教师目录。2026-12-14 另核对了 MPhil 与 PhD 招生页 |
-| 北京大学 | 随站没有快照 | `service/mentor_catalog.py` | `mentor-refresh.yml` | 只有数据库里通过校验的更新才会出现名单。`lib/people.ts` 另有少量人工记录 |
+| 北京大学 | 随站没有快照 | `service/mentor_catalog.py` | `mentor-refresh.yml` | 只有数据库里通过校验的更新才会出现名单。`lib/people.ts` 另有少量人工记录，2026-12-30 又核验了计算机学院个人页 |
 
 ## 只有目录入口 / 待核实
 
@@ -121,11 +121,8 @@
 | 中山大学 | `https://cse.sysu.edu.cn/faculty` | 2026-12-22 | 访问规则文件返回 HTTP 403，未继续请求师资页 | 已有计算机学院推免项目，师资名单未接入 |
 | 电子科技大学 | `https://www.scse.uestc.edu.cn/` | 2026-12-22 | 返回 HTTP 202，正文是脚本验证页，未绕过 | 研招目录和通知栏目另有入口，教师名单未接入 |
 | 西安电子科技大学 | `https://cs.xidian.edu.cn/szdw/dsjs.htm` | 2026-12-22 | 读取访问规则时连接被关闭，未继续请求师资页 | 没有已收录项目 |
-| 卡内基梅隆大学 | `https://csd.cs.cmu.edu/people/research-tenure-faculty` | 2026-11-13 | 采集环境无法核对访问规则 | 计算机科学硕士仍是人工核验项目；教师名单未接入 |
 | 香港浸会大学 | `https://scholars.hkbu.edu.hk/en/organisations/department-of-computer-science/persons/` | 2026-11-19 | 自动请求没有得到有效目录 | 已有项目。站内部分个人资料是人工核验，不是完整名单 |
-| 清华大学 | `https://www.cs.tsinghua.edu.cn/szzk/jzgml.htm` | 2026-11-07 | 页面标注 2020 年更新，未接入自动名单 | 推免栏目在信息雷达里，教师名单未采集 |
 | 浙江大学 | 计算机学院 2026 年 1 月导师信息表 PDF | 2026-11-10 | 只保留 PDF 入口，未提取名单 | 没有随站教师快照 |
-| 上海交通大学 | `https://www.cs.sjtu.edu.cn/jiaoshiml` | 2026-11-07 | 只保留教师目录入口 | 2027 年推免专业目录另有快照 |
 | 复旦大学 | `https://cs.fudan.edu.cn/50021/list.htm` | 2026-11-07 | 官网标注为存档，未接入自动名单 | 没有随站教师快照 |
 | 南京大学 | `https://cs.nju.edu.cn/1651/listm.htm` | 2026-11-07 | 这个总入口没有单独快照 | 教授目录和副教授栏目已有快照 |
 | 澳门科技大学 | 工程科学系学位导师页 | 2026-11-19 | 这一页没有单独快照 | 学院教研团队和学位导师已有快照 |
@@ -199,6 +196,12 @@
 2026-12-30 又打开了一批覆盖偏薄的院校页。写入项目的，只用来自当天打开页面或附件的名称和字段。重庆大学研招网计算机学院、大数据与软件学院 2027 年硕士目录列出计算机科学与技术、计算机技术和软件工程，并区分推免与统考计划人数。东北大学 2027 年硕士目录列出计算机科学与工程学院的计算机科学与技术、计算机技术、人工智能、智能科学与技术，以及软件学院的软件工程。伦敦国王学院 Advanced Computing MSc 和 Artificial Intelligence MSc 费用页列出 2027/28 学费。代尔夫特理工大学计算机科学硕士页写明英语授课和 120 EC。纽约大学 MSCS 页列出学分和截止月份。加州大学圣地亚哥分校 CSE 招生页写明 Fall 2027 申请截止 2026年12月16日 11:59 PST。宾夕法尼亚大学 CIS MSE 招生页写明常规截止 2027年2月1日，面向 Fall 2027。布朗大学计算机科学硕士页列出春、秋季截止日期。官网没写的费用继续标待核实。南京大学 2027 年硕士目录附件当天重新打开，计算机相关专业仍由原目录快照提供，没有另写重复项目。
 
 下面这些页面这次没有写成项目。浙江大学计算机学院和软件学院读取访问规则时 TLS 中断。东北大学计算机学院 `www` 主机证书主机名不匹配，不带 `www` 的地址打开的是邮件系统。重庆大学计算机学院首页返回 HTTP 412。电子科技大学计算机学院返回 HTTP 202 验证页。香港城市大学研究生院项目页返回访问校验页。吉林大学推免目录附件下载页要求验证码。南京大学计算机学院推免细则 PDF 没有列出专业名称。东南大学计算机学院报名通知 PDF 没有列出专业表。这些都没有绕过。信息雷达里当天能打开的来源，核验日期改为 2026-12-30。北京理工大学计算机学院这次读取访问规则时 TLS 中断，雷达日期保持上次记录。
+
+2026-12-30 又打开了一批计算机学院师资名录和个人主页，并补了覆盖偏薄的海外项目。人工核验导师只记录当天页面写明的姓名、院系或职称、研究方向和可打开的主页，核验日期都是 2026-12-30。新增记录覆盖清华大学、北京大学、四川大学人工智能学院、上海交通大学、苏黎世联邦理工学院、帝国理工学院、伦敦国王学院、加州大学圣地亚哥分校、纽约大学和卡内基梅隆大学。南京大学、中国科学技术大学、香港大学、香港中文大学和新加坡国立大学的师资目录当天能打开，站内已有随站快照，没有另写重复名单。苏黎世联邦理工学院个人页正文由脚本渲染，职称和方向取自当天打开的教授名录。伦敦国王学院 Martin Albrecht 的研究兴趣第三条在官网原文里就是 “Cryptography outside the tam”，按页面原文收录。
+
+这次写入项目的，只用来自当天打开页面的名称和字段。曼彻斯特大学人工智能、网络安全和机器学习硕士列出 2027 年四轮申请节点和国际生学费 £41,400。爱丁堡大学 Computer Science MSc 写明 2027 年 9 月入学，两轮截止日期是 3 月 31 日和 5 月 31 日；费用页没有读出金额。新南威尔士大学信息技术硕士列出 2027 年指示性学费。得克萨斯大学奥斯汀分校校内计算机硕士写明论文和课程两种路径；在线硕士总学费 $10,000，秋季优先截止 March 15、最终截止 April 15。伊利诺伊大学厄巴纳香槟分校计算机科学博士截止日期页列出 December 15，没有写年份。佐治亚理工学院计算机科学博士页没有写申请截止日期；OMSCS 秋季截止 March 1、春季截止 August 15，没有写年份。华盛顿大学 Professional Master's Program 招生页列出三轮截止日期，没有写 GRE。
+
+下面这些页面这次没有写成新项目或新导师。四川大学计算机学院首页返回 HTTP 202 验证页，没有绕过；人工智能学院个人页可以打开。爱丁堡大学 2027 年课程费用页没有读出学费金额。悉尼大学和南洋理工大学已有项目或师资快照，这次没有另补重复条目。
 
 ## 更新与时效
 
