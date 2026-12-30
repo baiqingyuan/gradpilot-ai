@@ -8,10 +8,16 @@ export const viewItems=[
  {id:'mentors',label:'导师搜索'},
  {id:'compare',label:'项目比较'},
  {id:'radar',label:'信息雷达'},
- {id:'advisor',label:'升学顾问'},
  {id:'tasks',label:'行动清单'},
- {id:'admin',label:'管理后台'},
+ {id:'advisor',label:'升学顾问'},
  {id:'about',label:'关于数据'},
+ {id:'admin',label:'管理后台'},
+] as const;
+
+export const viewGroups=[
+ {id:'browse',label:'核心浏览',items:['总览','院校搜索','项目探索','导师搜索','项目比较']},
+ {id:'plan',label:'资讯与规划',items:['信息雷达','行动清单','升学顾问']},
+ {id:'other',label:'其他',items:['关于数据','管理后台']},
 ] as const;
 
 const regions=new Set(['国内','港澳台','海外']);

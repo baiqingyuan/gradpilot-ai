@@ -18,8 +18,10 @@ import {coverageKind,coverageMatches,institutionResolver,summarizeInstitutionCov
 import {coverageBrief,CoverageDetailSummary} from '@/components/institution-coverage-summary';
 import {catalogIsFocused,catalogSchoolHeading,focusedCatalogIncludes,type SchoolBrowse} from '@/lib/school-browse';
 import {mentors} from '@/lib/people';
-import {StaggerItem,ViewPane} from '@/components/motion-ui';
+import {Collapse,StaggerItem,ViewPane} from '@/components/motion-ui';
 import {scrollPageTop} from '@/lib/motion';
+import SearchField from '@/components/search-field';
+import ScopeNote from '@/components/scope-note';
 
 type School={id:string;name:string;country:string;subregion:string;city:string;aliases:string[];website:string;tags:string[];source:'moe-2026'|'moe-history'|'ror';ror?:string};
 const norm=(s:string)=>s.trim().toLocaleLowerCase().replace(/\s+/g,' ');
@@ -54,7 +56,11 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
  const [jump,Jump]=useState('');
  const [reloadCoverage,ReloadCoverage]=useState(0);
  const [missingId,SetMissingId]=useState(false);
+ const [filtersOpen,SetFiltersOpen]=useState(false);
  const coverageRequest=useRef(0);
+ useEffect(()=>{
+  if(browse.q.trim()||browse.country!=='全部'||browse.province!=='全部'||browse.tag!=='全部'||browse.coverage!=='全部')SetFiltersOpen(true);
+ },[browse.q,browse.country,browse.province,browse.tag,browse.coverage]);
  const programsReady=programStatus==='connected'||programStatus==='partial'||programStatus==='snapshot';
  const facultyReady=coverageStatus==='connected'||coverageStatus==='partial';
  const coverageReady=programsReady&&facultyReady;
@@ -216,15 +222,20 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
   </div>
  </div>:null;
  pane=<div>
-  <div className="page-intro"><h1>院校搜索</h1><p className="muted">默认只列出已经有项目、师资或院系入口的学校，方便先找目标院校。输入名称，或选择国家、省份、历史标签后，会到完整目录里查找。排序按清北、华五、C9、历史 985 和 211，不是学术排名。历史名单不完整，未标记不等于双非。</p></div>
-  <p className="note">中国内地为教育部 2026 年普通本科高校名单。其他地区为 ROR 教育类机构快照，可能包含院系或其他教育机构，不能保证覆盖完整或当前具招生资格。985、211 来自历史名单与政府参考资料，不代表现行政策或招生资格。</p>
+  <div className="page-intro"><h1>院校搜索</h1><p className="page-lead">先看已有资料的学校。输入名称后会到完整目录里查找。</p></div>
+  <ScopeNote>
+   <p>默认只列出已经有项目、师资或院系入口的学校。排序按清北、华五、C9、历史 985 和 211，不是学术排名。历史名单不完整，未标记不等于双非。</p>
+   <p>中国内地为教育部 2026 年普通本科高校名单。其他地区为 ROR 教育类机构快照，可能包含院系或其他教育机构，不能保证覆盖完整或当前具招生资格。985、211 来自历史名单与政府参考资料，不代表现行政策或招生资格。</p>
+  </ScopeNote>
   <div className="filter-bar">
-   <input aria-label="搜索院校" placeholder="搜索院校名称、别名或城市" value={browse.q} onChange={e=>onBrowse({...browse,q:e.target.value,page:1,id:''})}/>
-   <ChoiceSelect label="选择国家或地区" value={browse.country} onChange={v=>onBrowse({...browse,country:v,province:'全部',page:1,id:''})} options={[{value:'全部',label:'全部国家或地区'},...countries.map(x=>({value:x,label:x}))]}/>
-   <ChoiceSelect label="选择省份或地区" disabled={browse.country==='全部'} value={browse.province} onChange={v=>onBrowse({...browse,province:v,page:1,id:''})} options={[{value:'全部',label:browse.country==='全部'?'请先选择国家或地区':'全部省份或地区'},...provinces.map(x=>({value:x,label:x}))]}/>
-   <ChoiceSelect label="筛选资料覆盖" disabled={!coverageReady} value={coverageReady?browse.coverage:'全部'} onChange={v=>onBrowse({...browse,coverage:v,page:1,id:''})} options={coverageOptions}/>
-   <ChoiceSelect label="选择高校历史标签" value={browse.tag} onChange={v=>onBrowse({...browse,tag:v,page:1,id:''})} options={[{value:'全部',label:'全部历史标签'},{value:'985',label:'985（2006 名单）'},{value:'211',label:'211（历史名单）'}]}/>
+   <SearchField label="搜索院校" placeholder="搜索院校名称、别名或城市" value={browse.q} onChange={q=>{onBrowse({...browse,q,page:1,id:''});if(q.trim())SetFiltersOpen(true)}}/>
   </div>
+  <div className="fold filters"><button type="button" className="fold-summary" aria-expanded={filtersOpen} aria-controls="school-filters" onClick={()=>SetFiltersOpen(!filtersOpen)}>筛选条件</button><Collapse open={filtersOpen} id="school-filters"><div className="filter-bar">
+   <ChoiceSelect label="选择国家或地区" value={browse.country} onChange={v=>{onBrowse({...browse,country:v,province:'全部',page:1,id:''});SetFiltersOpen(true)}} options={[{value:'全部',label:'全部国家或地区'},...countries.map(x=>({value:x,label:x}))]}/>
+   <ChoiceSelect label="选择省份或地区" disabled={browse.country==='全部'} value={browse.province} onChange={v=>{onBrowse({...browse,province:v,page:1,id:''});SetFiltersOpen(true)}} options={[{value:'全部',label:browse.country==='全部'?'请先选择国家或地区':'全部省份或地区'},...provinces.map(x=>({value:x,label:x}))]}/>
+   <ChoiceSelect label="筛选资料覆盖" disabled={!coverageReady} value={coverageReady?browse.coverage:'全部'} onChange={v=>{onBrowse({...browse,coverage:v,page:1,id:''});SetFiltersOpen(true)}} options={coverageOptions}/>
+   <ChoiceSelect label="选择高校历史标签" value={browse.tag} onChange={v=>{onBrowse({...browse,tag:v,page:1,id:''});SetFiltersOpen(true)}} options={[{value:'全部',label:'全部历史标签'},{value:'985',label:'985（2006 名单）'},{value:'211',label:'211（历史名单）'}]}/>
+  </div></Collapse></div>
   {missingId&&<p role="status">这条链接里的学校不在当前目录，已回到列表。</p>}
   {status==='ready'&&<div className="result-count" role="status">
    {focused&&!coverageReady&&<p>{programStatus==='loading'||coverageStatus==='loading'?'正在整理已有资料的学校…':'覆盖状态暂时不可用。可以搜索学校名称，或查看完整目录。'}</p>}

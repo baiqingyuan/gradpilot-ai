@@ -1,0 +1,25 @@
+import {readFileSync} from 'node:fs';
+import {strict as assert} from 'node:assert';
+import {test} from 'node:test';
+import ts from 'typescript';
+import vm from 'node:vm';
+
+function run(file,requireMap={}){
+ const js=ts.transpileModule(readFileSync(file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
+ const module={exports:{}};
+ vm.runInNewContext(js,{exports:module.exports,module,require:(name)=>{if(requireMap[name])return requireMap[name];throw new Error(name)}},{filename:file});
+ return module.exports;
+}
+
+test('sidebar groups cover every view once and keep the original labels',()=>{
+ const browse=run('lib/school-browse.ts');
+ const program=run('lib/program.ts');
+ const api=run('lib/search-state.ts',{'./school-browse':browse,'./program':program});
+ const labels=api.viewItems.map(item=>item.label);
+ const grouped=api.viewGroups.flatMap(group=>[...group.items]);
+ assert.deepEqual(grouped,labels);
+ assert.equal(new Set(grouped).size,labels.length);
+ assert.equal(api.viewGroups[0].label,'核心浏览');
+ assert.equal(api.viewGroups[1].label,'资讯与规划');
+ assert.equal(api.viewGroups[2].label,'其他');
+});

@@ -16,6 +16,8 @@ test('motion styles keep book layout rules and reduced-motion fallback',()=>{
  assert.match(css,/@media \(max-width: 800px\) \{[\s\S]*\.compare-table-wrap \{ display: none; \}/);
  assert.match(css,/--ease-out: cubic-bezier\(0\.16, 1, 0\.3, 1\);/);
  assert.match(css,/\.nav-ink \{/);
+ assert.match(css,/\.nav-group-label \{/);
+ assert.match(css,/@media \(max-width: 800px\) \{[\s\S]*\.main-nav \{[\s\S]*overflow-x: auto;/);
  assert.match(css,/@media \(prefers-reduced-motion: reduce\) \{[\s\S]*animation: none !important;/);
  assert.match(css,/@media \(prefers-reduced-motion: reduce\) \{[\s\S]*transition: none !important;/);
 });
