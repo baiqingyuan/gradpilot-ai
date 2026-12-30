@@ -1,5 +1,5 @@
 'use client';
-import {useEffect,useMemo,useRef,useState} from 'react';
+import {useEffect,useMemo,useRef,useState,type ReactNode} from 'react';
 import {loadSupervisorCoverage,loadSupervisors,mergeSupervisors,type Person} from '@/lib/supervisor-data';
 import {loadCatalog} from '@/lib/catalog-cache';
 import FacultyCoveragePanel from '@/components/faculty-coverage-panel';
@@ -18,6 +18,8 @@ import {coverageKind,coverageMatches,institutionResolver,summarizeInstitutionCov
 import {coverageBrief,CoverageDetailSummary} from '@/components/institution-coverage-summary';
 import {catalogIsFocused,catalogSchoolHeading,focusedCatalogIncludes,type SchoolBrowse} from '@/lib/school-browse';
 import {mentors} from '@/lib/people';
+import {StaggerItem,ViewPane} from '@/components/motion-ui';
+import {scrollPageTop} from '@/lib/motion';
 
 type School={id:string;name:string;country:string;subregion:string;city:string;aliases:string[];website:string;tags:string[];source:'moe-2026'|'moe-history'|'ror';ror?:string};
 const norm=(s:string)=>s.trim().toLocaleLowerCase().replace(/\s+/g,' ');
@@ -94,13 +96,14 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
  ].map(link=>[link.url,link])).values()):[];
  const researchDirections=Array.from(new Set(entries.flatMap(p=>[p.direction,...(p.directions||[]).map(d=>d.name)]).filter(Boolean)));
  const pageSize=40,total=Math.max(1,Math.ceil(schools.length/pageSize)),current=clampPage(browse.page,schools.length,pageSize);
- function openSchool(school:School){onBrowse({...browse,id:school.id});window.scrollTo({top:0})}
+ function openSchool(school:School){onBrowse({...browse,id:school.id});scrollPageTop()}
  useEffect(()=>{
   if(status!=='ready')return;
   if(focused&&!coverageReady)return;
   if(browse.id&&data.length&&!data.some(school=>school.id===browse.id)){SetMissingId(true);onBrowse({...browse,id:''});return}
   if(schools.length&&current!==browse.page)onBrowse({...browse,page:current});
  },[status,focused,coverageReady,browse,data,schools.length,current,onBrowse]);
+ let pane:ReactNode=null;
  if(selected){
   const zh=cnAlias(selected);
   const heading=zh||selected.name;
@@ -111,11 +114,11 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
   const peopleBody=people.length?<>
    <p className="muted">已收录 {people.length} 条资料，可能跨单位重复，覆盖不完整。职称能确定时显示中文，原文在「更多官网标注」里。</p>
    {sharedPeopleWarning&&<p className="status-line" role="status">{sharedPeopleWarning}</p>}
-   <ul className="entry-list">{visiblePeople.map(person=><li key={person.id}><PersonSummary person={person} showWarning={!sharedPeopleWarning}/></li>)}</ul>
+   <ul className="entry-list">{visiblePeople.map((person,index)=><StaggerItem key={person.id} index={index}><PersonSummary person={person} showWarning={!sharedPeopleWarning}/></StaggerItem>)}</ul>
    {people.length>6&&<button className="text-link" onClick={()=>ShowAllPeople(!showAllPeople)}>{showAllPeople?'收起':`查看全部 ${people.length} 条`}</button>}
   </>:peopleStatus!=='loading'?<p className="muted">还没有收录相关研究者，请查阅院系官网。</p>:null;
-  return <div>
-   <button className="text-link back-link" onClick={()=>onBrowse({...browse,id:''})}>返回院校列表</button>
+  pane=<div>
+   <button className="text-link back-link" onClick={()=>{onBrowse({...browse,id:''});scrollPageTop()}}>返回院校列表</button>
    <header className="detail-hero">
     <h1>{heading}</h1>
     {heading!==selected.name&&<p className="name-note">校名原文：{selected.name}</p>}
@@ -149,13 +152,13 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
      <h2>申请与费用</h2>
      {entries.length?<>
       <p className="muted">以下仅汇总已收录项目，申请条件和费用请以项目官网为准。</p>
-      <ul className="entry-list">{entries.map(p=><li key={p.id}>
+      <ul className="entry-list">{entries.map((p,index)=><StaggerItem key={p.id} index={index}>
        <b><TitleName name={p.name}/></b>
        <span>截止：{p.deadline||'待核实'}<Parenthetical text={deadlineNoteBeside(p.intake,p.deadlineNote)}/></span>
        {deadlineMayHavePassed(p.deadline)&&<span className="status-line is-alert">申请截止 {p.deadline} 可能已过，请对照官网是否有新一轮申请。</span>}
        <span>费用：{p.cost||'待核实'}</span>
        <button className="text-link" onClick={()=>onProgram(p.id)}>查看项目详情</button>
-      </li>)}</ul>
+      </StaggerItem>)}</ul>
      </>:<p className="muted">{programStatus==='loading'?'正在读取项目资料…':programsReady?'尚无该校的项目资料。可从官网查看具体学院和项目。':'项目资料暂不可用，请查阅官网。'}</p>}
     </section>
     <section>
@@ -183,36 +186,36 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
       {selected.tags.some(t=>t.includes('2005名单'))&&<a className="text-link" href="https://www.moe.gov.cn/srcsite/A22/s7065/200512/t20051223_82762.html" target="_blank" rel="noopener noreferrer">211 历史名单</a>}
       {selected.tags.some(t=>t.includes('政府参考'))&&<a className="text-link" href="https://www.jiashan.gov.cn/module/download/downfile.jsp?classid=0&filename=c51e18acf97b451dbac12c7f1f00c4fc.pdf" target="_blank" rel="noopener noreferrer">211 政府参考名单</a>}
      </p>
-     <ul className="entry-list">{entries.map(p=><li key={p.id}>
+     <ul className="entry-list">{entries.map((p,index)=><StaggerItem key={p.id} index={index}>
       <b>{p.name}{p.isDemo?' · 演示':p.sourceKind==='catalogue_snapshot'?' · 官网目录提取':' · 官网资料'}</b>
       {p.isDemo?<span>虚构示例，无真实来源。</span>:<>
        <span>{p.sourceKind==='catalogue_snapshot'?'官网目录提取':'人工核验'}：{p.verifiedAt?formatDate(p.verifiedAt):'日期待核实'}。资料并非实时。</span>
        <span className="entry-actions">{p.deadlineUrl&&<a href={p.deadlineUrl} target="_blank" rel="noopener noreferrer">申请官网</a>}{p.costUrl&&<a href={p.costUrl} target="_blank" rel="noopener noreferrer">费用来源</a>}</span>
       </>}
-     </li>)}</ul>
+     </StaggerItem>)}</ul>
     </section>
    </div>
   </div>;
- }
+ } else {
  const visible=schools.slice((current-1)*pageSize,current*pageSize);
  const listBody=schools.length>0?<div>
   <p className="result-count">第 {current} / {total} 页</p>
-  <ul className="index-list">{visible.map(s=>{
+  <ul className="index-list">{visible.map((s,index)=>{
    const zh=cnAlias(s);const heading=zh||s.name;
-   return <li key={s.id}><button className="index-row" onClick={()=>openSchool(s)}>
+   return <StaggerItem key={s.id} index={index}><button className="index-row" onClick={()=>openSchool(s)}>
     <span><span className="index-title">{heading}</span>{heading!==s.name&&<span className="name-note">校名原文：{s.name}</span>}{!zh&&!/[\u4e00-\u9fff]/.test(s.name)&&<span className="name-note">尚无已核对的中文校名，保留原文。</span>}</span>
     <span className="index-meta">{placeOf(s)}{s.tags.length?` · ${s.tags.join(' · ')}`:''} · {sourceLabel(s)}</span>
     <span className="index-aside">{coverageBrief(coverage.get(s.id),programsReady,facultyReady)}</span>
-   </button></li>;
+   </button></StaggerItem>;
   })}</ul>
   <div className="pager">
-   <button className="line-btn" disabled={current===1} onClick={()=>{onBrowse({...browse,page:current-1});window.scrollTo({top:0})}}>上一页</button>
+   <button className="line-btn" disabled={current===1} onClick={()=>{onBrowse({...browse,page:current-1});scrollPageTop()}}>上一页</button>
    <span>第 {current} 页，共 {total} 页</span>
-   <button className="line-btn" disabled={current>=total} onClick={()=>{onBrowse({...browse,page:current+1});window.scrollTo({top:0})}}>下一页</button>
-   {total>3&&<form onSubmit={e=>{e.preventDefault();const n=Number(jump);if(Number.isInteger(n)&&n>=1&&n<=total){onBrowse({...browse,page:n});window.scrollTo({top:0})}}}><label>转到第 <input aria-label="页码" inputMode="numeric" value={jump} onChange={e=>Jump(e.target.value)} /> 页</label><button className="text-link">前往</button></form>}
+   <button className="line-btn" disabled={current>=total} onClick={()=>{onBrowse({...browse,page:current+1});scrollPageTop()}}>下一页</button>
+   {total>3&&<form onSubmit={e=>{e.preventDefault();const n=Number(jump);if(Number.isInteger(n)&&n>=1&&n<=total){onBrowse({...browse,page:n});scrollPageTop()}}}><label>转到第 <input aria-label="页码" inputMode="numeric" value={jump} onChange={e=>Jump(e.target.value)} /> 页</label><button className="text-link">前往</button></form>}
   </div>
  </div>:null;
- return <div>
+ pane=<div>
   <div className="page-intro"><h1>院校搜索</h1><p className="muted">默认只列出已经有项目、师资或院系入口的学校，方便先找目标院校。输入名称，或选择国家、省份、历史标签后，会到完整目录里查找。排序按清北、华五、C9、历史 985 和 211，不是学术排名。历史名单不完整，未标记不等于双非。</p></div>
   <p className="note">中国内地为教育部 2026 年普通本科高校名单。其他地区为 ROR 教育类机构快照，可能包含院系或其他教育机构，不能保证覆盖完整或当前具招生资格。985、211 来自历史名单与政府参考资料，不代表现行政策或招生资格。</p>
   <div className="filter-bar">
@@ -238,4 +241,6 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
   {status==='ready'&&schools.length===0&&!(focused&&!coverageReady)&&<p className="empty" role="status">没有匹配的院校。可以更换关键词，或查看完整目录。</p>}
   {listBody}
  </div>;
+ }
+ return <ViewPane id={selected?`school-${selected.id}`:'school-list'}>{pane}</ViewPane>;
 }
