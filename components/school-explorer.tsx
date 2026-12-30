@@ -10,19 +10,20 @@ import ChoiceSelect from '@/components/choice-select';
 import {deadlineMayHavePassed,deadlineNoteBeside,schoolDisplayName,schoolSearchTerms,type Program} from '@/lib/program';
 import {clampPage} from '@/lib/page-window';
 import {FactText,Parenthetical,TitleName} from '@/components/reading-marks';
-import {compareInstitutions} from '@/lib/institution-priority';
 import {institutionSources,institutionSourceSchools} from '@/lib/institution-insights';
 import {radarSources} from '@/lib/radar';
 import {radarSourcesForSchool} from '@/lib/radar-school';
 import {directoryStatusLabel,facultyDirectories,type FacultyDirectory} from '@/lib/faculty-directories';
 import {coverageKind,coverageMatches,institutionResolver,summarizeInstitutionCoverage} from '@/lib/institution-coverage';
-import {coverageBrief,CoverageDetailSummary} from '@/components/institution-coverage-summary';
-import {catalogIsFocused,catalogSchoolHeading,focusedCatalogIncludes,type SchoolBrowse} from '@/lib/school-browse';
+import {CoverageDetailSummary} from '@/components/institution-coverage-summary';
+import {catalogIsFocused,catalogSchoolHeading,focusedCatalogIncludes,schoolLightFilters,type SchoolBrowse} from '@/lib/school-browse';
+import {compareSchoolsForList,matchesSchoolLight,schoolHasSubstance,schoolLightCounts,schoolLightLabels,schoolListCountText,schoolMentorCount,schoolProgrammeCount} from '@/lib/school-list';
 import {mentors} from '@/lib/people';
-import {Collapse,StaggerItem,ViewPane} from '@/components/motion-ui';
+import {ChoiceInk,Collapse,StaggerItem,ViewPane} from '@/components/motion-ui';
 import {scrollPageTop} from '@/lib/motion';
 import SearchField from '@/components/search-field';
 import ScopeNote from '@/components/scope-note';
+import FoldList from '@/components/fold-list';
 
 type School={id:string;name:string;country:string;subregion:string;city:string;aliases:string[];website:string;tags:string[];source:'moe-2026'|'moe-history'|'ror';ror?:string};
 const norm=(s:string)=>s.trim().toLocaleLowerCase().replace(/\s+/g,' ');
@@ -50,7 +51,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
  browse:SchoolBrowse;
  onBrowse:(next:SchoolBrowse)=>void;
 }){
- const [data,Data]=useState<School[]>([]),[status,Status]=useState('loading'),[reload,Reload]=useState(0),[automatic,Automatic]=useState<Person[]>([]),[peopleStatus,PeopleStatus]=useState('idle'),[showAllPeople,ShowAllPeople]=useState(false),[warningSchools,WarningSchools]=useState<string[]>([]);
+ const [data,Data]=useState<School[]>([]),[status,Status]=useState('loading'),[reload,Reload]=useState(0),[automatic,Automatic]=useState<Person[]>([]),[peopleStatus,PeopleStatus]=useState('idle'),[warningSchools,WarningSchools]=useState<string[]>([]);
  const [facultyCoverage,SetFacultyCoverage]=useState<FacultyCoverage[]>([]);
  const [coverageStatus,SetCoverageStatus]=useState('loading');
  const [facultyDatabase,SetFacultyDatabase]=useState('');
@@ -64,6 +65,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
  },[browse.q,browse.country,browse.province,browse.tag,browse.coverage]);
  const programsReady=programStatus==='connected'||programStatus==='partial'||programStatus==='snapshot';
  const facultyReady=coverageStatus==='connected'||coverageStatus==='partial';
+ const peopleReady=peopleStatus==='connected'||peopleStatus==='partial';
  const coverageReady=programsReady&&facultyReady;
  useEffect(()=>{
   let active=true;
@@ -74,29 +76,60 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
   }).catch(()=>{if(active&&coverageRequest.current===request)SetCoverageStatus('unavailable')});
   return()=>{active=false};
  },[reloadCoverage]);
+ useEffect(()=>{
+  let active=true;
+  PeopleStatus('loading');
+  loadSupervisors().then(result=>{
+   if(!active)return;
+   Automatic(result.people);PeopleStatus(result.status);WarningSchools(result.warningSchools);
+   coverageRequest.current++;
+   SetFacultyCoverage(result.coverage);SetCoverageStatus(result.status);SetFacultyDatabase(result.database);
+  }).catch(()=>{if(active)PeopleStatus('unavailable')});
+  return()=>{active=false};
+ },[reloadCoverage]);
  useEffect(()=>{let active=true;Status('loading');loadCatalog().then(v=>{if(active){Data(v as School[]);Status('ready')}}).catch(()=>{if(active)Status('error')});return ()=>{active=false}},[reload]);
  const selected=browse.id?data.find(school=>school.id===browse.id)||null:null;
- useEffect(()=>{if(!selected)return;let active=true;PeopleStatus('loading');ShowAllPeople(false);loadSupervisors().then(result=>{if(active){Automatic(result.people);PeopleStatus(result.status);WarningSchools(result.warningSchools);coverageRequest.current++;SetFacultyCoverage(result.coverage);SetCoverageStatus(result.status);SetFacultyDatabase(result.database)}}).catch(()=>{if(active)PeopleStatus('unavailable')});return()=>{active=false}},[selected]);
  const countries=useMemo(()=>{const preferred=['中国内地','美国','英国','澳大利亚','中国香港','新加坡'];return Array.from(new Set(data.map(s=>s.country).filter(Boolean))).sort((a,b)=>{const ai=preferred.indexOf(a),bi=preferred.indexOf(b);return (ai<0?99:ai)-(bi<0?99:bi)||a.localeCompare(b,'zh-CN')})},[data]);
  const provinces=useMemo(()=>browse.country==='全部'?[]:Array.from(new Set(data.filter(s=>s.country===browse.country).map(s=>s.subregion).filter(Boolean))).sort((a,b)=>a.localeCompare(b,'zh-CN')),[data,browse.country]);
- const orderedData=useMemo(()=>[...data].sort(compareInstitutions),[data]);
  const resolve=useMemo(()=>institutionResolver(data),[data]);
  const coverage=useMemo(()=>summarizeInstitutionCoverage(resolve,programsReady?programs:[],facultyReady?facultyCoverage:[],mentors,officialSchools),[resolve,programs,programsReady,facultyCoverage,facultyReady]);
+ const mergedPeople=useMemo(()=>mergeSupervisors(automatic),[automatic]);
+ const mentorCounts=useMemo(()=>{
+  const counts=new Map<string,number>();
+  if(!peopleReady)return counts;
+  for(const person of mergedPeople){
+   const id=resolve(person.school);
+   if(!id)continue;
+   counts.set(id,(counts.get(id)||0)+1);
+  }
+  return counts;
+ },[mergedPeople,peopleReady,resolve]);
  const matchingSchools=useMemo(()=>{
   const n=norm(browse.q);
-  return orderedData.filter(s=>(browse.country==='全部'||s.country===browse.country)&&(browse.province==='全部'||s.subregion===browse.province)
+  return data.filter(s=>(browse.country==='全部'||s.country===browse.country)&&(browse.province==='全部'||s.subregion===browse.province)
    &&(browse.tag==='全部'||s.tags.some(t=>t.startsWith(browse.tag)))&&(!n||[...schoolSearchTerms(s.name,s.aliases),s.city,s.subregion].some(x=>norm(x).includes(n))));
- },[orderedData,browse.q,browse.country,browse.province,browse.tag]);
+ },[data,browse.q,browse.country,browse.province,browse.tag]);
  const focused=catalogIsFocused(browse);
- const schools=useMemo(()=>{
-  const matched=coverageReady?matchingSchools.filter(s=>coverageMatches(coverage.get(s.id),browse.coverage)):matchingSchools;
+ const countedSchools=useMemo(()=>matchingSchools.map(school=>{
+  const row=coverage.get(school.id);
+  const programmes=schoolProgrammeCount(row);
+  const mentors=schoolMentorCount(mentorCounts.get(school.id),row,peopleReady);
+  return {school,programmes,mentors,substance:schoolHasSubstance(programmes,mentors)};
+ }),[matchingSchools,coverage,mentorCounts,peopleReady]);
+ const lightBase=useMemo(()=>{
+  const matched=coverageReady?countedSchools.filter(item=>coverageMatches(coverage.get(item.school.id),browse.coverage)):countedSchools;
   if(!focused)return matched;
   if(!coverageReady)return [];
-  return matched.filter(s=>focusedCatalogIncludes(coverageKind(coverage.get(s.id))));
- },[matchingSchools,coverageReady,coverage,browse.coverage,focused]);
+  return matched.filter(item=>focusedCatalogIncludes(coverageKind(coverage.get(item.school.id))));
+ },[countedSchools,coverageReady,coverage,browse.coverage,focused]);
+ const lightCounts=useMemo(()=>schoolLightCounts(lightBase),[lightBase]);
+ const schools=useMemo(()=>{
+  const filtered=coverageReady||browse.light==='全部'?lightBase.filter(item=>matchesSchoolLight(browse.light,item.programmes,item.mentors)):lightBase;
+  return [...filtered].sort((a,b)=>compareSchoolsForList(a.school,b.school,a.substance,b.substance)).map(item=>item.school);
+ },[lightBase,coverageReady,browse.light]);
  const selectedCoverage=selected?coverage.get(selected.id):undefined;
  const entries=selectedCoverage?.programmes??[];
- const people=selected?mergeSupervisors(automatic).filter(person=>resolve(person.school)===selected.id):[];
+ const people=selected?mergedPeople.filter(person=>resolve(person.school)===selected.id):[];
  const official=selected?Array.from(new Map([
   ...institutionSourceSchools.filter(name=>resolve(name)===selected.id).flatMap(institutionSources),
   ...facultyDirectories.filter(directory=>resolve(directory.school)===selected.id),
@@ -115,14 +148,12 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
  if(selected){
   const zh=cnAlias(selected);
   const heading=zh||selected.name;
-  const visiblePeople=people.slice(0,showAllPeople?people.length:6);
-  const peopleWarnings=visiblePeople.map(person=>facultyFreshnessWarning(person.checked,person.automatic));
+  const peopleWarnings=people.map(person=>facultyFreshnessWarning(person.checked,person.automatic));
   const peopleWarning=Array.from(new Set(peopleWarnings.filter((warning):warning is string=>!!warning)));
   const sharedPeopleWarning=peopleWarning.length===1&&peopleWarnings.every(warning=>warning===peopleWarning[0])?peopleWarning[0]:null;
   const peopleBody=people.length?<>
    {sharedPeopleWarning&&<p className="status-line" role="status">{sharedPeopleWarning}</p>}
-   <ul className="entry-list">{visiblePeople.map((person,index)=><StaggerItem key={person.id} index={index}><PersonSummary person={person} showWarning={!sharedPeopleWarning}/></StaggerItem>)}</ul>
-   {people.length>6&&<button className="text-link" onClick={()=>ShowAllPeople(!showAllPeople)}>{showAllPeople?'收起':`查看全部 ${people.length} 条`}</button>}
+   <FoldList key={`people-${selected.id}`} items={people} renderItem={(person,index)=><StaggerItem key={person.id} index={index}><PersonSummary person={person} showWarning={!sharedPeopleWarning}/></StaggerItem>}/>
   </>:peopleStatus!=='loading'?<p className="muted">尚未收录该校导师。</p>:null;
   pane=<div>
    <button className="text-link back-link" onClick={()=>{onBrowse({...browse,id:''});scrollPageTop()}}>返回院校列表</button>
@@ -137,22 +168,22 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
     <section>
      <h2>官网入口</h2>
      {selected.website&&/^https?:\/\//i.test(selected.website)&&<p><a className="text-link" href={selected.website} target="_blank" rel="noopener noreferrer">学校网站</a></p>}
-     {official.length?<ul className="entry-list">{official.map(link=><li key={link.url}>
+     {official.length?<FoldList key={`official-${selected.id}`} items={official} renderItem={link=><li key={link.url}>
       <a className="text-link" href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a>
       <span className="index-meta">检查于 {link.checked}</span>
       {('listing' in link||'gap' in link)&&directoryStatusLabel(link as FacultyDirectory)&&<span>{directoryStatusLabel(link as FacultyDirectory)}</span>}
-     </li>)}</ul>:<p className="muted">尚未收录该校专门入口。</p>}
+     </li>}/>:<p className="muted">尚未收录该校专门入口。</p>}
      <p className="entry-actions">{onSchoolPrograms&&<button className="text-link" onClick={()=>onSchoolPrograms(selected.name)}>在项目列表中查找该校</button>}{onSchoolMentors&&<button className="text-link" onClick={()=>onSchoolMentors(selected.name)}>查看该校已收录名录</button>}</p>
     </section>
     <section>
      <h2>已收录项目</h2>
-     {entries.length?<ul className="entry-list">{entries.map((p,index)=><StaggerItem key={p.id} index={index}>
+     {entries.length?<FoldList key={`programmes-${selected.id}`} items={entries} renderItem={(p,index)=><StaggerItem key={p.id} index={index}>
        <b><TitleName name={p.name}/></b>
        <span>截止：{p.deadline||'待核实'}<Parenthetical text={deadlineNoteBeside(p.intake,p.deadlineNote)}/></span>
        {deadlineMayHavePassed(p.deadline)&&<span className="status-line is-alert">申请截止 {p.deadline} 可能已过，请对照官网是否有新一轮申请。</span>}
-       <span>费用：<FactText text={p.cost||'待核实'}/></span>
+       <span className="fact-line">费用：<FactText text={p.cost||'待核实'}/></span>
        <button className="text-link" onClick={()=>onProgram(p.id)}>查看项目详情</button>
-      </StaggerItem>)}</ul>:<p className="muted">{programStatus==='loading'?'正在读取项目资料…':programsReady?'尚未收录该校项目。':'项目资料暂不可用。'}</p>}
+      </StaggerItem>}/>:<p className="muted">{programStatus==='loading'?'正在读取项目资料…':programsReady?'尚未收录该校项目。':'项目资料暂不可用。'}</p>}
     </section>
     <section>
      <h2>已收录导师</h2>
@@ -163,10 +194,10 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
     </section>
     <section>
      <h2>信息雷达来源</h2>
-     {radarRows.length?<ul className="entry-list">{radarRows.map(source=><li key={source.id}>
+     {radarRows.length?<FoldList key={`radar-${selected.id}`} items={radarRows} renderItem={source=><li key={source.id}>
       <a className="text-link" href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>
       <span className="index-meta">{source.kind} · 核验于 {source.verified}</span>
-     </li>)}</ul>:<p className="muted">尚未收录该校雷达来源。</p>}
+     </li>}/>:<p className="muted">尚未收录该校雷达来源。</p>}
     </section>
     {researchDirections.length>0&&<section>
      <h2>研究方向</h2>
@@ -194,10 +225,13 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
   <p className="result-count">第 {current} / {total} 页</p>
   <ul className="index-list">{visible.map((s,index)=>{
    const zh=cnAlias(s);const heading=zh||s.name;
+   const row=coverage.get(s.id);
+   const programmes=schoolProgrammeCount(row);
+   const mentorCount=schoolMentorCount(mentorCounts.get(s.id),row,peopleReady);
    return <StaggerItem key={s.id} index={index}><button className="index-row" onClick={()=>openSchool(s)}>
     <span><span className="index-title">{heading}</span>{heading!==s.name&&<span className="name-note">校名原文：{s.name}</span>}{!zh&&!/[\u4e00-\u9fff]/.test(s.name)&&<span className="name-note">尚无已核对的中文校名，保留原文。</span>}</span>
     <span className="index-meta">{placeOf(s)}{s.tags.length?` · ${s.tags.join(' · ')}`:''} · {sourceLabel(s)}</span>
-    <span className="index-aside">{coverageBrief(coverage.get(s.id),programsReady,facultyReady)}</span>
+    <span className="index-aside">{schoolListCountText(programmes,mentorCount,programsReady,peopleReady)}</span>
    </button></StaggerItem>;
   })}</ul>
   <div className="pager">
@@ -210,12 +244,13 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
  pane=<div>
   <div className="page-intro"><h1>院校搜索</h1><p className="page-lead">先看已有资料的学校。输入名称后会到完整目录里查找。</p></div>
   <ScopeNote>
-   <p>默认只列出已经有项目、师资或院系入口的学校。排序按清北、华五、C9、历史 985 和 211，不是学术排名。历史名单不完整，未标记不等于双非。</p>
+   <p>默认只列出已经有项目、师资或院系入口的学校。有已收录项目或导师的学校排在前面。排序按清北、华五、C9、历史 985 和 211，不是学术排名。历史名单不完整，未标记不等于双非。</p>
    <p>中国内地为教育部 2026 年普通本科高校名单。其他地区为 ROR 教育类机构快照，可能包含院系或其他教育机构，不能保证覆盖完整或当前具招生资格。985、211 来自历史名单与政府参考资料，不代表现行政策或招生资格。</p>
   </ScopeNote>
   <div className="filter-bar">
    <SearchField label="搜索院校" placeholder="搜索院校名称、别名或城市" value={browse.q} onChange={q=>{onBrowse({...browse,q,page:1,id:''});if(q.trim())SetFiltersOpen(true)}}/>
   </div>
+  <div className="choice-row school-light-filters" role="group" aria-label="轻筛选院校">{schoolLightFilters.map(filter=><button key={filter} type="button" aria-pressed={browse.light===filter} className={browse.light===filter?'selected':''} disabled={!coverageReady&&filter!=='全部'} onClick={()=>onBrowse({...browse,light:filter,page:1,id:''})}>{schoolLightLabels[filter]}<span className="choice-count">{coverageReady?lightCounts[filter]:'—'}</span>{browse.light===filter&&<ChoiceInk id="school-light-ink"/>}</button>)}</div>
   <div className="fold filters"><button type="button" className="fold-summary" aria-expanded={filtersOpen} aria-controls="school-filters" onClick={()=>SetFiltersOpen(!filtersOpen)}>筛选条件</button><Collapse open={filtersOpen} id="school-filters"><div className="filter-bar">
    <ChoiceSelect label="选择国家或地区" value={browse.country} onChange={v=>{onBrowse({...browse,country:v,province:'全部',page:1,id:''});SetFiltersOpen(true)}} options={[{value:'全部',label:'全部国家或地区'},...countries.map(x=>({value:x,label:x}))]}/>
    <ChoiceSelect label="选择省份或地区" disabled={browse.country==='全部'} value={browse.province} onChange={v=>{onBrowse({...browse,province:v,page:1,id:''});SetFiltersOpen(true)}} options={[{value:'全部',label:browse.country==='全部'?'请先选择国家或地区':'全部省份或地区'},...provinces.map(x=>({value:x,label:x}))]}/>

@@ -1,14 +1,6 @@
-import {coverageKind,coverageLabels,type InstitutionCoverage} from '@/lib/institution-coverage';
+import {type InstitutionCoverage} from '@/lib/institution-coverage';
 import {facultyFreshnessWarning} from '@/lib/faculty-freshness';
 import {formatDate} from '@/lib/format-date';
-
-export function coverageBrief(row:InstitutionCoverage|undefined,programmesReady:boolean,facultyReady:boolean){
- const complete=programmesReady&&facultyReady;
- const programmes=row?.programmes.length??0;
- const faculty=row?.facultyRecords??0;
- const manual=row?.manualResearchers??0;
- return `${complete?coverageLabels[coverageKind(row)]:'覆盖状态待确认'} · ${programmesReady?`项目 ${programmes} 个`:'项目待确认'} · ${facultyReady?`师资名录 ${faculty} 条`:'师资待确认'}${manual?' · 另有人工整理':''}`;
-}
 
 export function CoverageDetailSummary({row,programmesReady,facultyReady,facultyLoading}:{
   row:InstitutionCoverage|undefined;

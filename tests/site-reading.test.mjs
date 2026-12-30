@@ -46,6 +46,8 @@ test('school browse stays focused until a person searches or opens the full cata
  assert.equal(focusedCatalogIncludes('both'),true);
  assert.equal(focusedCatalogIncludes('sources'),true);
  assert.equal(emptySchoolBrowse.catalog,'focused');
+ assert.equal(emptySchoolBrowse.light,'全部');
+ assert.equal(catalogIsFocused({...base,light:'programmes'}),true);
 });
 
 test('shared links keep the active view and do not invent a readership',()=>{
@@ -67,6 +69,14 @@ test('shared links keep the active view and do not invent a readership',()=>{
  const again=api.schoolBrowseFromSearch(search);
  assert.equal(again.q,'清华');
  assert.equal(again.page,2);
+ assert.equal(again.light,'全部');
+ const lightSearch=api.searchRecord({
+  page:'院校搜索',query:'',region:'全部',place:'全部',direction:'全部',mode:'全部',degree:'全部',onlyFav:false,detail:null,lookup:'',
+  school:{...browse.emptySchoolBrowse,light:'programmes'},
+  mentor:{q:'',school:'全部',related:false},radar:'全部',compare:[],
+ });
+ assert.equal(lightSearch.light,'programmes');
+ assert.equal(api.schoolBrowseFromSearch(lightSearch).light,'programmes');
  assert.equal(api.pageTitle(search),'GradPilot · 院校搜索：清华');
  assert.equal(api.pageTitle({v:'programs',pid:'cmu-mscs-fall2027'}),'GradPilot · 项目详情');
  assert.equal(api.pageTitle({v:'schools',id:'school-1'}),'GradPilot · 院校详情');
