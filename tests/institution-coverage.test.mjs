@@ -10,7 +10,7 @@ async function load(path,dependencies={}){
  const {outputText}=ts.transpileModule(await readFile(path,'utf8'),{
   compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022},
  });
- vm.runInNewContext(outputText,{exports,require:(name)=>dependencies[name],Date,Map,Set});
+ vm.runInNewContext(outputText,{exports,require:(name)=>dependencies[name],Date,Map,Set,Intl});
  return exports;
 }
 

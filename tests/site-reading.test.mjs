@@ -7,7 +7,7 @@ import vm from 'node:vm';
 function run(file,requireMap={}){
  const js=ts.transpileModule(readFileSync(file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
  const module={exports:{}};
- vm.runInNewContext(js,{exports:module.exports,module,require:(name)=>{if(requireMap[name])return requireMap[name];throw new Error(name)}},{filename:file});
+ vm.runInNewContext(js,{exports:module.exports,module,require:(name)=>{if(requireMap[name])return requireMap[name];throw new Error(name)},Date,Number,Intl,Map,Set},{filename:file});
  return module.exports;
 }
 
@@ -51,7 +51,9 @@ test('school browse stays focused until a person searches or opens the full cata
 test('shared links keep the active view and do not invent a readership',()=>{
  const browse=run('lib/school-browse.ts');
  const program=run('lib/program.ts');
- const radar=run('lib/radar-filter.ts');
+ const radarSource=run('lib/radar.ts');
+ const radarSchool=run('lib/radar-school.ts',{'./program':program,'./radar':radarSource});
+ const radar=run('lib/radar-filter.ts',{'./radar':radarSource,'./radar-school':radarSchool});
  const api=run('lib/search-state.ts',{'./school-browse':browse,'./program':program,'./radar-filter':radar});
  const search=api.searchRecord({
   page:'院校搜索',query:'',region:'全部',place:'全部',direction:'全部',mode:'全部',degree:'全部',onlyFav:false,detail:null,lookup:'',
@@ -102,6 +104,15 @@ test('shared links keep the active view and do not invent a readership',()=>{
  assert.equal(timedRound.sort,'学校');
  assert.equal(timedRound.page,'2');
  assert.equal(api.mentorStateFromSearch({v:'mentors',page:'4'}).page,4);
+ const radarSearch=api.searchRecord({
+  page:'信息雷达',query:'',region:'全部',place:'全部',direction:'全部',mode:'全部',degree:'全部',onlyFav:false,detail:null,lookup:'',
+  school:browse.emptySchoolBrowse,mentor:{q:'',school:'全部',related:false,page:1},radar:'海外',radarQuery:'NYU',compare:[],
+ });
+ assert.equal(radarSearch.v,'radar');
+ assert.equal(radarSearch.cat,'海外');
+ assert.equal(radarSearch.q,'NYU');
+ assert.equal(api.radarQueryFromSearch(radarSearch),'NYU');
+ assert.equal(api.pageTitle(radarSearch),'GradPilot · 信息雷达：NYU');
 });
 
 test('database messages distinguish a missing configuration from a failed connection',()=>{

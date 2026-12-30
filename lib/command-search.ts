@@ -1,4 +1,4 @@
-import {programSearchText,schoolDisplayName,schoolSearchTerms,type Program} from './program';
+import {programSearchText,schoolChineseName,schoolDisplayName,schoolNameKey,schoolSearchTerms,type Program} from './program';
 import {viewItems} from './search-state';
 
 export type CommandKind='view'|'school'|'program'|'mentor';
@@ -16,6 +16,13 @@ export type CommandHit={
 };
 export type CommandSchool={id:string;name:string;aliases?:string[];city?:string;country?:string;subregion?:string};
 export type CommandMentor={id:string;name:string;school:string;department?:string;fields?:string[]};
+export type CommandCoverage={
+ programSchools?:Iterable<string>;
+ officialSchools?:Iterable<string>;
+};
+
+export const commandGroupPreview=4;
+export const commandGroupLimit=24;
 
 const viewHints:Record<string,string>={
  总览:'首页 快捷查找',
@@ -49,6 +56,38 @@ function rankHit(haystack:string,query:string){
  return hay.includes(q)?2:9;
 }
 
+function coverageKeys(names:Iterable<string>|undefined){
+ const keys=new Set<string>();
+ if(!names)return keys;
+ for(const name of names){
+  const key=schoolNameKey(name);
+  if(key)keys.add(key);
+ }
+ return keys;
+}
+
+function schoolCovered(school:CommandSchool,programKeys:Set<string>,officialKeys:Set<string>){
+ const keys=[school.name,...(school.aliases||[]),schoolDisplayName(school.name),schoolChineseName(school.name)].map(schoolNameKey).filter(Boolean);
+ return keys.some(key=>programKeys.has(key)||officialKeys.has(key));
+}
+
+function schoolMatchScore(school:CommandSchool,query:string){
+ const q=commandNorm(query);
+ const heading=schoolDisplayName(school.name)||school.name;
+ const terms=[heading,school.name,schoolChineseName(school.name),...schoolSearchTerms(school.name,school.aliases||[])]
+  .flatMap(term=>term.split(/\s+/).concat(term))
+  .map(commandNorm)
+  .filter(Boolean);
+ if(terms.some(term=>term===q))return 0;
+ if(terms.some(term=>term.startsWith(q)))return 1;
+ const hay=commandNorm([heading,school.name,...schoolSearchTerms(school.name,school.aliases||[]),school.city||'',school.subregion||'',school.country||''].join(' '));
+ return rankHit(hay,q);
+}
+
+export function officialLookupSchoolName(label:string){
+ return label.replace(/（[^）]*）\s*$/,'').trim();
+}
+
 export function commandViewHits(query:string):CommandHit[]{
  const q=query.trim();
  return viewItems
@@ -58,29 +97,31 @@ export function commandViewHits(query:string):CommandHit[]{
   .map(({item})=>({id:`view:${item.id}`,kind:'view' as const,title:item.label,subtitle:'栏目直达',view:item.label}));
 }
 
-export function commandSchoolHits(schools:CommandSchool[],query:string,limit=6):CommandHit[]{
+export function commandSchoolHits(schools:CommandSchool[],query:string,limit=commandGroupLimit,coverage:CommandCoverage={}):CommandHit[]{
  const q=query.trim();
  if(!q)return [];
+ const programKeys=coverageKeys(coverage.programSchools);
+ const officialKeys=coverageKeys(coverage.officialSchools);
  return schools
   .map(school=>{
    const heading=schoolDisplayName(school.name)||school.name;
-   const hay=[heading,school.name,...schoolSearchTerms(school.name,school.aliases||[]),school.city||'',school.subregion||'',school.country||''].join(' ');
-   return {school,heading,score:rankHit(hay,q),hay};
+   const covered=schoolCovered(school,programKeys,officialKeys);
+   return {school,heading,covered,score:schoolMatchScore(school,q)};
   })
   .filter(row=>row.score<9)
-  .sort((a,b)=>a.score-b.score||a.heading.localeCompare(b.heading,'zh-CN'))
+  .sort((a,b)=>Number(b.covered)-Number(a.covered)||a.score-b.score||a.heading.localeCompare(b.heading,'zh-CN'))
   .slice(0,limit)
-  .map(({school,heading})=>({
+  .map(({school,heading,covered})=>({
    id:`school:${school.id}`,
    kind:'school' as const,
    title:heading,
-   subtitle:heading!==school.name?school.name:[school.country,school.subregion,school.city].filter(Boolean).join(' · ')||'院校目录',
+   subtitle:covered?(heading!==school.name?`${school.name} · 已有收录`:'已有收录'):(heading!==school.name?school.name:[school.country,school.subregion,school.city].filter(Boolean).join(' · ')||'院校目录'),
    schoolId:school.id,
    schoolName:school.name,
   }));
 }
 
-export function commandProgramHits(programs:Program[],query:string,limit=6):CommandHit[]{
+export function commandProgramHits(programs:Program[],query:string,limit=commandGroupLimit):CommandHit[]{
  const q=query.trim();
  if(!q)return [];
  return programs
@@ -101,7 +142,7 @@ export function commandProgramHits(programs:Program[],query:string,limit=6):Comm
   }));
 }
 
-export function commandMentorHits(mentors:CommandMentor[],query:string,limit=6):CommandHit[]{
+export function commandMentorHits(mentors:CommandMentor[],query:string,limit=commandGroupLimit):CommandHit[]{
  const q=query.trim();
  if(!q)return [];
  return mentors
@@ -128,9 +169,11 @@ export function commandSearchGroups(input:{
  schools:CommandSchool[];
  programs:Program[];
  mentors:CommandMentor[];
+ officialSchools?:Iterable<string>;
 }){
+ const coverage={programSchools:input.programs.map(program=>program.school),officialSchools:input.officialSchools};
  const views=commandViewHits(input.query);
- const schools=commandSchoolHits(input.schools,input.query);
+ const schools=commandSchoolHits(input.schools,input.query,commandGroupLimit,coverage);
  const programs=commandProgramHits(input.programs,input.query);
  const mentors=commandMentorHits(input.mentors,input.query);
  return [
@@ -139,6 +182,13 @@ export function commandSearchGroups(input:{
   {id:'program',label:'已收录项目',hits:programs},
   {id:'mentor',label:'已收录导师',hits:mentors},
  ].filter(group=>group.hits.length>0);
+}
+
+export function previewCommandGroups<T extends {id:string;hits:CommandHit[]}>(groups:T[],expanded:Record<string,boolean>={},preview=commandGroupPreview){
+ return groups.map(group=>{
+  const open=!!expanded[group.id]||group.hits.length<=preview;
+  return {...group,hits:open?group.hits:group.hits.slice(0,preview),hidden:open?0:group.hits.length-preview};
+ });
 }
 
 export function flattenCommandHits(groups:{hits:CommandHit[]}[]){

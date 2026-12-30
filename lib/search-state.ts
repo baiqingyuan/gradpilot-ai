@@ -81,6 +81,10 @@ export function radarFromSearch(search:Record<string,string>){
  if(search.v!=='radar'||!radarCategories.has(search.cat||''))return '全部';
  return radarFilterOf(search.cat);
 }
+export function radarQueryFromSearch(search:Record<string,string>){
+ if(search.v!=='radar')return '';
+ return clip(search.q,80);
+}
 export function compareFromSearch(search:Record<string,string>){
  return (search.cmp||'').split(',').map(item=>item.trim()).filter(item=>item.length>0&&item.length<=80).slice(0,4);
 }
@@ -92,6 +96,7 @@ export function searchRecord(input:{
  school:SchoolBrowse;
  mentor:MentorSearchState;
  radar:string;
+ radarQuery?:string;
  compare:string[];
 }){
  const out:Record<string,string>={};
@@ -127,7 +132,10 @@ export function searchRecord(input:{
   if(input.mentor.related)out.related='1';
   if((input.mentor.page||1)>1)out.page=String(input.mentor.page);
  }
- if(input.page==='信息雷达'&&input.radar!=='全部')out.cat=radarFilterOf(input.radar);
+ if(input.page==='信息雷达'){
+  if(input.radar!=='全部')out.cat=radarFilterOf(input.radar);
+  if(input.radarQuery)out.q=clip(input.radarQuery,80);
+ }
  if(input.compare.length)out.cmp=input.compare.join(',');
  return out;
 }
@@ -138,7 +146,7 @@ export function pageTitle(search:Record<string,string>){
  if(!search.v||search.v==='overview')return 'GradPilot · 计算机方向研究生资料';
  if(search.v==='programs'&&search.pid)return q?`GradPilot · 项目详情：${q}`:'GradPilot · 项目详情';
  if(search.v==='schools'&&search.id)return q?`GradPilot · 院校详情：${q}`:'GradPilot · 院校详情';
- if(q&&(search.v==='schools'||search.v==='programs'||search.v==='mentors'))return `GradPilot · ${label}：${q}`;
+ if(q&&(search.v==='schools'||search.v==='programs'||search.v==='mentors'||search.v==='radar'))return `GradPilot · ${label}：${q}`;
  return `GradPilot · ${label}`;
 }
 const boundary='不估计录取概率，也不是学校或教育主管部门的官方发布。';

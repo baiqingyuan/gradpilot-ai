@@ -4,7 +4,7 @@ import {test} from 'node:test';
 import ts from 'typescript';
 import vm from 'node:vm';
 const code=ts.transpileModule(await readFile('lib/program.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText;
-const exports={};vm.runInNewContext(code,{exports,Date,Number});
+const exports={};vm.runInNewContext(code,{exports,Date,Number,Intl});
 test('a repeated intake sentence is omitted without a space before the closing punctuation',()=>{
  const intake='秋季入学，不能春季入学。已关闭的一轮未在该段写明入学年份；下一轮对应 2028 年秋季入学。';
  const note='美国东部时间（EST）15:00。页面写明申请已于该时点关闭，并将于 2027 年秋季重新开放，对应 2028 年秋季入学。已关闭的一轮未在该段写明入学年份。';
@@ -44,6 +44,32 @@ test('deadline filters and sorts keep undated records separate from dates that m
  const earlier=exports.earlierRoundMayHavePassed([{label:'第一轮',date:'2026-12-01',note:''},{label:'第二轮',date:'2027-03-01',note:''}],'2027-03-01',now);
  assert.equal(earlier.date,'2026-12-01');
  assert.equal(exports.earlierRoundMayHavePassed([{label:'截止',date:'2026-12-09',note:''}],'2026-12-09',now),null);
+});
+test('countdown and upcoming lists use only explicit calendar dates',()=>{
+ const now=Date.parse('2026-12-30T04:00:00Z');
+ assert.equal(exports.deadlineDaysRemaining('2027-01-06',now),7);
+ assert.equal(exports.deadlineSoonLabel('2027-01-06',now),'距截止 7 天');
+ assert.equal(exports.deadlineSoonLabel('2027-03-22',now),null);
+ assert.equal(exports.deadlineSoonLabel('2026-12-16',now),null);
+ assert.equal(exports.deadlineSoonLabel('',now),null);
+ assert.equal(exports.deadlineSoonLabel('Feb 12',now),null);
+ assert.equal(exports.deadlineDaysRemaining('2027-02-30',now),null);
+ const rows=[
+  {school:'牛津大学',name:'ACS',deadline:'2027-01-06'},
+  {school:'纽约大学',name:'MSCS',deadline:null},
+  {school:'UCSD',name:'MS',deadline:'2026-12-16'},
+  {school:'港大',name:'MSc',deadline:'2027-01-04'},
+  {school:'示例',name:'demo',deadline:'2027-01-05',isDemo:true},
+ ];
+ assert.deepEqual(exports.upcomingDeadlinePrograms(rows,4,now).map(row=>row.name),['MSc','ACS']);
+ const verified=[
+  {school:'乙',name:'旧',verifiedAt:'2026-11-10'},
+  {school:'甲',name:'新',verifiedAt:'2026-12-30'},
+  {school:'丙',name:'无'},
+ ];
+ assert.deepEqual([...verified].sort(exports.compareProgramsByVerified).map(row=>row.name),['新','旧','无']);
+ assert.equal(exports.programSortOf('核验'),'核验');
+ assert.equal(exports.programSortLabels['截止日期'],'近期截止优先');
 });
 test('verified overseas schools are searchable by Chinese aliases',()=>{
  for(const [school,alias] of [['University of Oxford','牛津大学'],['Carnegie Mellon University','卡内基梅隆大学'],['Stanford University','斯坦福大学'],['National University of Singapore','新加坡国立大学'],['University of Waterloo','滑铁卢大学'],['Columbia University','哥伦比亚大学'],['ETH Zurich','苏黎世联邦理工学院'],['Cornell University','康奈尔']]){

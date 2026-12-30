@@ -38,6 +38,11 @@ export function NavInk(){
  return <motion.span className="nav-ink" layoutId="nav-ink" transition={reduce?{duration:0}:springInk} aria-hidden="true"/>;
 }
 
+export function ChoiceInk({id}:{id:string}){
+ const reduce=useReducedMotion();
+ return <motion.span className="choice-ink" layoutId={id} transition={reduce?{duration:0}:springInk} aria-hidden="true"/>;
+}
+
 export function Collapse({open,id,children}:{open:boolean;id?:string;children:ReactNode}){
  const reduce=useReducedMotion();
  return <AnimatePresence initial={false}>
