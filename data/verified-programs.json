@@ -1501,8 +1501,8 @@
     "deadline_note": "申请页列秋季2月1日、春季10月1日，但未标年份；2027年秋季具体截止日期请向学校确认。",
     "deadline_url": "https://www.cs.cornell.edu/master-engineering-computer-science/apply",
     "cost_url": null,
-    "verified_at": "2026-11-13T10:15:40.750945+00:00",
-    "intake": "概览页显示接受2027年秋季申请；Ithaca 校区",
+    "verified_at": "2026-12-30",
+    "intake": "项目页写明正在接受 2027 年秋季入学申请；Ithaca 校区",
     "source_kind": "official_checked"
   },
   {
@@ -2133,10 +2133,10 @@
     "cost": "全程学费：全日制 HK$300,000，非全日制 HK$260,000，待校方批准。录取留位费计入学费。",
     "is_demo": false,
     "deadline": "2027-01-31",
-    "deadline_note": "具体截止时间请向项目方核实",
+    "deadline_note": "研究生院项目页写明申请截止 31 January 2027。具体时刻请向项目方核实。",
     "deadline_url": "https://msc.cse.cuhk.edu.hk/?page_id=90&lang=en",
     "cost_url": "https://msc.cse.cuhk.edu.hk/?page_id=124&lang=en",
-    "verified_at": "2026-11-18",
+    "verified_at": "2026-12-30",
     "intake": "2027/28 学年入学",
     "study_modes": [
       "全日制",
@@ -8194,6 +8194,284 @@
     "requirements_url": "https://informatics.xmu.edu.cn/info/1072/205541.htm",
     "study_modes": [
       "全日制"
+    ]
+  },
+  {
+    "id": "bit-cs-recommend-2027-digital-performance",
+    "school": "北京理工大学",
+    "name": "计算机学院 · 智能数字表演（推免硕士）",
+    "region": "国内",
+    "direction": "计算机",
+    "degree": "硕士",
+    "requirements": "学院通知欢迎已获得所在高校推荐免试资格的优秀应届本科毕业生。招收类别写明智能数字表演（学术学位，学制三年）。通知没有列出专业代码。费用待核实。",
+    "requirements_url": "https://cs.bit.edu.cn/tzgg/4d632f0195df4f51b98d27b18a618e3f.htm",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": "2026-09-19",
+    "deadline_note": "学院通知写明报名同学须在9月19日中午12点前完成问卷星填写和资料上传。通知发布于2026年9月15日，未列时区。",
+    "deadline_url": "https://cs.bit.edu.cn/tzgg/4d632f0195df4f51b98d27b18a618e3f.htm",
+    "verified_at": "2026-12-30",
+    "intake": "2027年推免硕士；计算机学院接收通知",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "bit-cs-recommend-2027-software",
+    "school": "北京理工大学",
+    "name": "计算机学院 · 软件工程（推免硕士）",
+    "region": "国内",
+    "direction": "软件工程",
+    "degree": "硕士",
+    "requirements": "学院通知欢迎已获得所在高校推荐免试资格的优秀应届本科毕业生。招收类别写明软件工程（专业学位，学制两年）。通知没有列出专业代码。费用待核实。",
+    "requirements_url": "https://cs.bit.edu.cn/tzgg/4d632f0195df4f51b98d27b18a618e3f.htm",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": "2026-09-19",
+    "deadline_note": "学院通知写明报名同学须在9月19日中午12点前完成问卷星填写和资料上传。通知发布于2026年9月15日，未列时区。",
+    "deadline_url": "https://cs.bit.edu.cn/tzgg/4d632f0195df4f51b98d27b18a618e3f.htm",
+    "verified_at": "2026-12-30",
+    "intake": "2027年推免硕士；计算机学院接收通知",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ]
+  },
+  {
+    "id": "csu-cs-recommend-2027-cs",
+    "school": "中南大学",
+    "name": "计算机学院 · 计算机科学与技术（推免硕士）",
+    "region": "国内",
+    "direction": "计算机科学与技术",
+    "degree": "硕士",
+    "requirements": "附件写明招生专业包括学术学位计算机科学与技术、低空技术与工程，以及专业学位电子信息，并以学校2027年推免生招生专业目录为准。申请者须为有望取得推免资格的2027届优秀本科毕业生。考核含机试、外语面试和综合素质面试。费用待核实。",
+    "requirements_url": "https://cse.csu.edu.cn/__local/0/6A/5D/F1A355E8026674388A3566A3CDC_C27D323A_2268D.pdf",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": "2026-09-10",
+    "deadline_note": "附件写明申请时间为2026年8月28日至9月10日，通过中南大学推免生服务系统网上报名。未列具体截止时刻。",
+    "deadline_url": "https://cse.csu.edu.cn/__local/0/6A/5D/F1A355E8026674388A3566A3CDC_C27D323A_2268D.pdf",
+    "verified_at": "2026-12-30",
+    "intake": "2027年推免硕士；计算机学院考核录取通知",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "csu-cs-recommend-2027-eie",
+    "school": "中南大学",
+    "name": "计算机学院 · 电子信息（推免硕士）",
+    "region": "国内",
+    "direction": "电子信息",
+    "degree": "硕士",
+    "requirements": "附件写明招生专业包括学术学位计算机科学与技术、低空技术与工程，以及专业学位电子信息，并以学校2027年推免生招生专业目录为准。申请者须为有望取得推免资格的2027届优秀本科毕业生。考核含机试、外语面试和综合素质面试。费用待核实。",
+    "requirements_url": "https://cse.csu.edu.cn/__local/0/6A/5D/F1A355E8026674388A3566A3CDC_C27D323A_2268D.pdf",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": "2026-09-10",
+    "deadline_note": "附件写明申请时间为2026年8月28日至9月10日，通过中南大学推免生服务系统网上报名。未列具体截止时刻。",
+    "deadline_url": "https://cse.csu.edu.cn/__local/0/6A/5D/F1A355E8026674388A3566A3CDC_C27D323A_2268D.pdf",
+    "verified_at": "2026-12-30",
+    "intake": "2027年推免硕士；计算机学院考核录取通知",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "nwpu-cs-phd-2027-081200",
+    "school": "西北工业大学",
+    "name": "计算机学院 · 计算机科学与技术（081200，2027申请-考核博士）",
+    "region": "国内",
+    "direction": "计算机科学与技术",
+    "degree": "博士",
+    "requirements": "实施方案列出学术型博士计算机科学与技术（专业代码 0812 00）。报考条件包括已获硕士学位或应届硕士毕业生等，具体以原文为准。这是申请-考核博士，不是硕士推免目录。费用待核实。",
+    "requirements_url": "https://jsj.nwpu.edu.cn/info/1599/31105.htm",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_note": "实施方案写明资格审核通过的考生须在11月26日前邮寄材料，未写年份。网报批次为2027年第一次申请-考核制招生。没有把邮寄日期填作申请截止。",
+    "deadline_url": "https://jsj.nwpu.edu.cn/info/1599/31105.htm",
+    "verified_at": "2026-12-30",
+    "intake": "2027年第一次申请-考核博士；计算机学院实施方案",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "nwpu-cs-phd-2027-083500",
+    "school": "西北工业大学",
+    "name": "计算机学院 · 软件工程（083500，2027申请-考核博士）",
+    "region": "国内",
+    "direction": "软件工程",
+    "degree": "博士",
+    "requirements": "实施方案列出学术型博士软件工程（专业代码 0835 00）。报考条件包括已获硕士学位或应届硕士毕业生等，具体以原文为准。这是申请-考核博士，不是硕士推免目录。费用待核实。",
+    "requirements_url": "https://jsj.nwpu.edu.cn/info/1599/31105.htm",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_note": "实施方案写明资格审核通过的考生须在11月26日前邮寄材料，未写年份。网报批次为2027年第一次申请-考核制招生。没有把邮寄日期填作申请截止。",
+    "deadline_url": "https://jsj.nwpu.edu.cn/info/1599/31105.htm",
+    "verified_at": "2026-12-30",
+    "intake": "2027年第一次申请-考核博士；计算机学院实施方案",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "nwpu-cs-phd-2027-085404",
+    "school": "西北工业大学",
+    "name": "计算机学院 · 计算机技术（085404，2027申请-考核博士）",
+    "region": "国内",
+    "direction": "计算机技术",
+    "degree": "博士",
+    "requirements": "实施方案列出工程博士计算机技术（专业代码 085404）。报考条件包括已获硕士学位或应届硕士毕业生等，具体以原文为准。这是申请-考核博士，不是硕士推免目录。费用待核实。",
+    "requirements_url": "https://jsj.nwpu.edu.cn/info/1599/31105.htm",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_note": "实施方案写明资格审核通过的考生须在11月26日前邮寄材料，未写年份。网报批次为2027年第一次申请-考核制招生。没有把邮寄日期填作申请截止。",
+    "deadline_url": "https://jsj.nwpu.edu.cn/info/1599/31105.htm",
+    "verified_at": "2026-12-30",
+    "intake": "2027年第一次申请-考核博士；计算机学院实施方案",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "nwpu-cs-phd-2027-085410",
+    "school": "西北工业大学",
+    "name": "计算机学院 · 人工智能（085410，2027申请-考核博士）",
+    "region": "国内",
+    "direction": "人工智能",
+    "degree": "博士",
+    "requirements": "实施方案列出工程博士人工智能（专业代码 085410）。报考条件包括已获硕士学位或应届硕士毕业生等，具体以原文为准。这是申请-考核博士，不是硕士推免目录。费用待核实。",
+    "requirements_url": "https://jsj.nwpu.edu.cn/info/1599/31105.htm",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_note": "实施方案写明资格审核通过的考生须在11月26日前邮寄材料，未写年份。网报批次为2027年第一次申请-考核制招生。没有把邮寄日期填作申请截止。",
+    "deadline_url": "https://jsj.nwpu.edu.cn/info/1599/31105.htm",
+    "verified_at": "2026-12-30",
+    "intake": "2027年第一次申请-考核博士；计算机学院实施方案",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "waterloo-mmath-cs",
+    "school": "University of Waterloo",
+    "name": "Computer Science - Master of Math (MMath)",
+    "region": "海外",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "项目页写明需要计算机科学或工程荣誉学士学位或同等学历，成绩至少 78%。目前只录取论文方向。申请材料包括简历、不超过500词的兴趣陈述、成绩单、三封推荐信（至少两封学术推荐）以及适用的英语成绩。",
+    "requirements_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/computer-science-master-math-mmath",
+    "cost": "项目页未写出学费金额，请查学校财务页。费用待核实。",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_note": "项目页列出12月1日对应次年9月入学、6月1日对应次年1月入学、10月1日对应次年5月入学，没有写适用年份。",
+    "deadline_url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/computer-science-master-math-mmath",
+    "verified_at": "2026-12-30",
+    "intake": "秋季、冬季、春季均可入学；全日制通常24个月",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制",
+      "非全日制"
+    ]
+  },
+  {
+    "id": "eth-msc-computer-science",
+    "school": "ETH Zurich",
+    "name": "Master Computer Science · Master of Science ETH",
+    "region": "海外",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "项目页写明授课语言为英语，120 ECTS，学制2年。合格学科包括计算机科学，以及电子工程、数学、机械工程、物理等相关领域。国际学士申请者须在截止前提交英语 C1 证明、两封推荐信和约一页动机信。",
+    "requirements_url": "https://ethz.ch/en/studies/master/application/master-informatik.html",
+    "cost": "这次打开的项目页和申请材料页没有写出学费金额。费用待核实。",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": "2026-11-30",
+    "deadline_note": "申请日期页写明国际学士学位申请窗口为2026年11月1日至30日，截止2026年11月30日11:59 CET。瑞士学士学位另有2027年4月窗口。不能春季入学。",
+    "deadline_url": "https://ethz.ch/en/studies/master/application/dates.html",
+    "verified_at": "2026-12-30",
+    "intake": "2027年秋季学期；开学日写明2027年9月20日",
+    "source_kind": "official_checked",
+    "study_modes": [
+      "全日制"
+    ],
+    "directions": [
+      {
+        "name": "Data Management Systems"
+      },
+      {
+        "name": "Machine Intelligence"
+      },
+      {
+        "name": "Secure and Reliable Systems"
+      },
+      {
+        "name": "Visual and Interactive Computing"
+      },
+      {
+        "name": "Theoretical Computer Science"
+      }
+    ]
+  },
+  {
+    "id": "columbia-cs-ms",
+    "school": "Columbia University",
+    "name": "Master of Science (CS MS)",
+    "region": "海外",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "招生页写明计算机科学硕士面向希望加深计算机科学理解的申请者。软件工程、理论、人工智能、机器学习、视觉与图形、自然语言处理等方向申请该项目。招生页没有写出学费金额。",
+    "requirements_url": "https://www.cs.columbia.edu/education/admissions8/",
+    "cost": "待核实",
+    "cost_url": null,
+    "is_demo": false,
+    "deadline": null,
+    "deadline_note": "招生页列出秋季优先截止1月15日、最终截止2月15日，春季截止10月15日，没有写适用年份。",
+    "deadline_url": "https://www.cs.columbia.edu/education/admissions8/",
+    "verified_at": "2026-12-30",
+    "intake": "秋季或春季入学；页面没有写入学年份",
+    "source_kind": "official_checked"
+  },
+  {
+    "id": "imperial-computing-msc-2027",
+    "school": "Imperial College London",
+    "name": "Computing MSc · 2027年入学",
+    "region": "海外",
+    "direction": "计算机科学",
+    "degree": "硕士",
+    "requirements": "课程页写明面向计算含量不多的一等学位申请者，属于转换类计算硕士。最低学术要求为一等学位且学科不含大量计算内容，并有良好数学成绩。英语采用学校较高档要求。注意与 Computing (AI and ML) 的背景要求区分。",
+    "requirements_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/",
+    "cost": "2027年入学课程页列学费：Overseas £48,300；Home £25,850。另有申请费 £90（每份申请，不按课程数），不含生活费；费用身份由学校认定。",
+    "cost_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/",
+    "is_demo": false,
+    "deadline": "2027-04-28",
+    "deadline_note": "官网现列第4轮截止，英国当地时间23:59；不保证后续轮次仍有名额。第2、3轮见下方；第1轮仅限商学院。",
+    "deadline_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/",
+    "verified_at": "2026-12-30",
+    "intake": "2027年10月；一年全日制",
+    "study_modes": [
+      "全日制"
+    ],
+    "source_kind": "official_checked",
+    "key_dates": [
+      {
+        "label": "第2轮申请截止",
+        "date": "2027-01-06",
+        "note": "英国当地时间23:59；官网预计3月3日前答复。"
+      },
+      {
+        "label": "第3轮申请截止",
+        "date": "2027-03-10",
+        "note": "英国当地时间23:59；官网预计5月5日前答复。"
+      },
+      {
+        "label": "第4轮申请截止",
+        "date": "2027-04-28",
+        "note": "英国当地时间23:59；官网预计7月1日前答复。"
+      }
     ]
   }
 ]

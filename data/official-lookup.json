@@ -109,7 +109,7 @@
     "program": "Master's in Computer Science",
     "url": "https://www.cs.cornell.edu/masters-engineering-computer-science",
     "terms": "cornell 康奈尔 大学 master computer science 计算机 科学 硕士",
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "hkust-msc-ai",
@@ -141,7 +141,7 @@
     "program": "MSc in Computer Science",
     "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-computer-science",
     "terms": "cuhk 香港中文大学 中大 computer science 计算机 科学 硕士",
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "cityuhk-msc-cs",
@@ -149,7 +149,7 @@
     "program": "Master of Science in Computer Science",
     "url": "https://www.cs.cityu.edu.hk/academic-programmes/msc-computer-science/admissions",
     "terms": "cityu 香港城市大学 城大 computer science 计算机 科学 硕士",
-    "verifiedAt": "2026-12-22"
+    "verifiedAt": "2026-12-30"
   },
   {
     "id": "polyu-msc-it",
@@ -958,5 +958,85 @@
     "url": "https://www.eecs.mit.edu/academics/graduate-programs/",
     "terms": "mit massachusetts eecs 麻省理工 研究生 graduate programs",
     "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "bit-cs-recommend-2027",
+    "school": "北京理工大学",
+    "program": "北京理工大学计算机学院2027年接收优秀应届本科毕业生推荐免试攻读研究生的通知",
+    "url": "https://cs.bit.edu.cn/tzgg/4d632f0195df4f51b98d27b18a618e3f.htm",
+    "terms": "北京理工大学 北理工 计算机学院 2027 推免 软件工程 智能数字表演",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "bit-recommend-method-2027",
+    "school": "北京理工大学",
+    "program": "北京理工大学2027年接收优秀应届本科毕业生推荐免试攻读研究生（含本直博生）办法",
+    "url": "https://grd.bit.edu.cn/zsgz/ssyjs/gzzd_ss/6b1d8fd351f842058342d4d25e9c04cb.htm",
+    "terms": "北京理工大学 北理工 2027 推免 本直博 办法",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "csu-cs-recommend-2027",
+    "school": "中南大学",
+    "program": "计算机学院2027年推荐优秀应届本科毕业生免试攻读研究生考核录取工作通知",
+    "url": "https://cse.csu.edu.cn/info/1040/11449.htm",
+    "terms": "中南大学 中南 计算机学院 2027 推免 计算机科学与技术 电子信息",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "nwpu-cs-phd-2027",
+    "school": "西北工业大学",
+    "program": "计算机学院2027年博士研究生招生“申请-考核”制实施方案",
+    "url": "https://jsj.nwpu.edu.cn/info/1599/31105.htm",
+    "terms": "西北工业大学 西工大 计算机学院 2027 博士 申请考核",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "hit-cs-phd-2027",
+    "school": "哈尔滨工业大学",
+    "program": "哈尔滨工业大学计算学部2027年博士研究生“申请-考核”、硕博连读博士秋季招生工作方案",
+    "url": "https://cs.hit.edu.cn/2026/1021/c11271a403088/page.htm",
+    "terms": "哈尔滨工业大学 哈工大 计算学部 2027 博士 申请考核 硕博连读",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "hit-recommend-2027",
+    "school": "哈尔滨工业大学",
+    "program": "哈尔滨工业大学关于2027年接收优秀应届本科毕业生免试攻读研究生报名的通知",
+    "url": "https://yzb.hit.edu.cn/2026/0717/c22276a397589/page.htm",
+    "terms": "哈尔滨工业大学 哈工大 2027 推免 报名",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "waterloo-mmath-cs",
+    "school": "University of Waterloo（滑铁卢大学）",
+    "program": "Computer Science - Master of Math (MMath)",
+    "url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/computer-science-master-math-mmath",
+    "terms": "waterloo 滑铁卢 大学 computer science mmath 计算机 科学 硕士",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "eth-msc-cs",
+    "school": "ETH Zurich（苏黎世联邦理工学院）",
+    "program": "Master Computer Science",
+    "url": "https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences/computer-science.html",
+    "terms": "eth zurich 苏黎世 联邦 理工 master computer science 计算机 科学 硕士",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "columbia-cs-ms",
+    "school": "Columbia University（哥伦比亚大学）",
+    "program": "Master of Science (CS MS)",
+    "url": "https://www.cs.columbia.edu/education/admissions8/",
+    "terms": "columbia 哥伦比亚 哥大 computer science ms 计算机 科学 硕士",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "imperial-computing-msc",
+    "school": "Imperial College London（帝国理工学院）",
+    "program": "Computing MSc",
+    "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/",
+    "terms": "imperial 帝国理工 computing msc 计算 转换 硕士",
+    "verifiedAt": "2026-12-30"
   }
 ]

@@ -46,7 +46,7 @@ test('deadline filters and sorts keep undated records separate from dates that m
  assert.equal(exports.earlierRoundMayHavePassed([{label:'截止',date:'2026-12-09',note:''}],'2026-12-09',now),null);
 });
 test('verified overseas schools are searchable by Chinese aliases',()=>{
- for(const [school,alias] of [['University of Oxford','牛津大学'],['Carnegie Mellon University','卡内基梅隆大学'],['Stanford University','斯坦福大学'],['National University of Singapore','新加坡国立大学']]){
+ for(const [school,alias] of [['University of Oxford','牛津大学'],['Carnegie Mellon University','卡内基梅隆大学'],['Stanford University','斯坦福大学'],['National University of Singapore','新加坡国立大学'],['University of Waterloo','滑铁卢大学'],['Columbia University','哥伦比亚大学'],['ETH Zurich','苏黎世联邦理工学院'],['Cornell University','康奈尔']]){
   assert.ok(exports.programSearchText({school,name:'MS',direction:''}).includes(alias));
  }
 });

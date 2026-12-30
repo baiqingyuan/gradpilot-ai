@@ -558,6 +558,27 @@ test('2026-12-25 Hunan and Xiamen additions keep only fields written on the open
  assert.ok(xmu.every(p=>p.school==='厦门大学'&&p.deadline===null&&/港澳台/.test(p.intake)&&/不是内地推免/.test(p.requirements)));
  assert.ok(xmu.some(p=>p.name.includes('人工智能')&&p.degree==='硕士'));
 });
+test('2026-12-30 additions keep only fields written on the opened pages',()=>{
+ const bit=programs.filter(p=>p.id.startsWith('bit-cs-recommend-2027-'));
+ assert.equal(bit.length,2);
+ assert.ok(bit.every(p=>p.school==='北京理工大学'&&p.cost==='待核实'&&p.deadline==='2026-09-19'&&p.verified_at==='2026-12-30'));
+ assert.ok(bit.some(p=>p.name.includes('软件工程')));
+ assert.ok(bit.every(p=>/没有列出专业代码/.test(p.requirements)));
+ const csu=programs.filter(p=>p.id.startsWith('csu-cs-recommend-2027-'));
+ assert.equal(csu.length,2);
+ assert.ok(csu.every(p=>p.school==='中南大学'&&p.deadline==='2026-09-10'&&p.cost==='待核实'));
+ const nwpu=programs.filter(p=>p.id.startsWith('nwpu-cs-phd-2027-'));
+ assert.equal(nwpu.length,4);
+ assert.ok(nwpu.every(p=>p.degree==='博士'&&p.deadline===null&&p.cost==='待核实'));
+ const waterloo=programs.find(p=>p.id==='waterloo-mmath-cs');
+ assert.equal(waterloo.deadline,null);assert.match(waterloo.deadline_note,/没有写适用年份/);assert.match(waterloo.requirements,/78%/);
+ const eth=programs.find(p=>p.id==='eth-msc-computer-science');
+ assert.equal(eth.deadline,'2026-11-30');assert.match(eth.deadline_note,/11:59 CET/);assert.match(eth.cost,/待核实/);
+ const columbia=programs.find(p=>p.id==='columbia-cs-ms');
+ assert.equal(columbia.deadline,null);assert.match(columbia.deadline_note,/没有写适用年份/);
+ const imperial=programs.find(p=>p.id==='imperial-computing-msc-2027');
+ assert.equal(imperial.deadline,'2027-04-28');assert.match(imperial.requirements,/不含大量计算内容/);assert.match(imperial.cost,/Overseas £48,300/);
+});
 test('Cambridge programmes use only dates and degree names read from the department pages',()=>{
  const mphil=programs.find(p=>p.id==='cambridge-mphil-acs-2027');
  const phd=programs.find(p=>p.id==='cambridge-phd-cs');
