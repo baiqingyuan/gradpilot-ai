@@ -131,4 +131,8 @@ test('program-level study modes are used without inventing direction rows',()=>{
  assert.equal(exports.programCountry({school:'University College London'}),'英国');
  assert.equal(exports.programCountry({school:'University of Cambridge'}),'英国');
  assert.equal(exports.programCountry({school:'University of Toronto'}),'加拿大');
+ assert.equal(exports.programCountry({school:'McGill University'}),'加拿大');
+ assert.equal(exports.programCountry({school:'University of California, Berkeley'}),'美国');
+ assert.ok(exports.programSearchText({school:'McGill University',name:'MSc',direction:''}).includes('麦吉尔大学'));
+ assert.ok(exports.programSearchText({school:'University of California, Berkeley',name:'MS',direction:''}).includes('伯克利'));
 });

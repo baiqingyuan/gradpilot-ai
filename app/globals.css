@@ -542,6 +542,12 @@ h1.entry-title { font-size: 32px; margin-bottom: 10px; line-height: 1.35; }
 .fact-list dd .deadline-soon,
 .index-meta .deadline-soon { display: inline; }
 .upcoming-block { margin: 0 0 28px; }
+.program-layout-switch { margin-top: 4px; }
+.deadline-timeline { min-width: 0; }
+.timeline-month { margin: 0 0 22px; }
+.timeline-month h2 { font-size: 20px; margin-bottom: 4px; }
+.timeline-month.is-passed { margin-top: 8px; }
+.compare-col-actions { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 8px; }
 .command-more { display: inline-block; margin: 4px 8px 8px; font-size: 13px; }
 .task-list > li {
   display: flex;

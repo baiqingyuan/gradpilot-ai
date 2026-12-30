@@ -158,10 +158,11 @@ test('manual review evidence links to the programme sources and names its field 
 });
 test('new US records distinguish dated intakes and unversioned recurring deadlines',()=>{
  const purdue=programs.find(p=>p.id==='purdue-mscs-fall2027');assert.equal(purdue.deadline,'2026-12-01');assert.match(purdue.intake,/2027年秋季.*West Lafayette/);
- const ids=['illinois-mscs-overview','illinois-mcs-urbana-overview','cornell-meng-ithaca-fall2027','ucla-mscs-overview','utaustin-mscs-overview'];
+ const ids=['illinois-mscs-overview','illinois-mcs-urbana-overview','cornell-meng-ithaca-fall2027','utaustin-mscs-overview'];
  for(const id of ids){const p=programs.find(p=>p.id===id);assert.ok(p);assert.equal(p.deadline,null);assert.match(p.deadline_note,/未.*年份/);assert.match(p.cost,/待核实/);assert.equal(new URL(p.deadline_url).protocol,'https:')}
  assert.match(programs.find(p=>p.id==='illinois-mcs-urbana-overview').requirements,/不包括 Chicago、Online/);
- assert.match(programs.find(p=>p.id==='ucla-mscs-overview').requirements,/已持计算机或相近专业硕士/);
+ const ucla=programs.find(p=>p.id==='ucla-mscs-overview');
+ assert.equal(ucla.deadline,'2026-12-15');assert.match(ucla.deadline_note,/2026年12月15日/);assert.match(ucla.cost,/待核实/);
 });
 test('UK 2027 records preserve stages, fee categories and conversion background',()=>{
  const man=programs.find(p=>p.id==='manchester-acs-2027'),bri=programs.find(p=>p.id==='bristol-human-ai-conversion-2027');
@@ -630,4 +631,22 @@ test('2026-12-30 mentor-round overseas additions keep only fields written on the
  assert.equal(omscs.deadline,null);assert.match(omscs.deadline_note,/March 1/);assert.match(omscs.deadline_note,/August 15/);assert.match(omscs.deadline_note,/没有写适用年份/);
  const pmp=programs.find(p=>p.id==='uw-cse-pmp');
  assert.match(pmp.requirements,/没有写 GRE/);assert.match(pmp.deadline_note,/July 1/);
+});
+test('2026-12-30 thin-coverage additions keep only fields written on the opened pages',()=>{
+ const mcgill=programs.find(p=>p.id==='mcgill-msc-cs-thesis-fall2027');
+ assert.equal(mcgill.deadline,'2026-12-15');assert.match(mcgill.deadline_note,/2027年2月15日/);assert.match(mcgill.cost,/待核实/);
+ const mcgillPhd=programs.find(p=>p.id==='mcgill-phd-cs');
+ assert.equal(mcgillPhd.deadline,null);assert.match(mcgillPhd.deadline_note,/没有写适用年份/);
+ const berkeley=programs.find(p=>p.id==='berkeley-ms-cs-fall2027');
+ assert.equal(berkeley.deadline,'2026-12-01');assert.match(berkeley.deadline_note,/8:59 pm PST/);assert.match(berkeley.requirements,/不接受 GRE/);
+ const ucla=programs.find(p=>p.id==='ucla-mscs-overview');
+ assert.equal(ucla.deadline,'2026-12-15');assert.match(ucla.deadline_note,/23:59/);assert.equal(ucla.verified_at,'2026-12-30');
+ const uci=programs.find(p=>p.id==='uci-ms-cs');
+ assert.equal(uci.deadline,null);assert.match(uci.deadline_note,/没有写年份/);assert.match(uci.requirements,/47/);
+ const msml=programs.find(p=>p.id==='cmu-msml');
+ assert.equal(msml.deadline,'2026-12-09');assert.match(msml.requirements,/16 个月/);assert.deepEqual(msml.key_dates.map(d=>d.date),['2026-11-18','2026-12-09']);
+ const uoft=programs.find(p=>p.id==='uoft-phd-cs');
+ assert.equal(uoft.deadline,'2026-12-01');assert.match(uoft.deadline_note,/已于 2026年12月1日关闭/);
+ const mlmi=programs.find(p=>p.id==='cambridge-mphil-mlmi-2027');
+ assert.equal(mlmi.deadline,'2026-12-08');assert.match(mlmi.cost,/待核实/);assert.match(mlmi.intake,/2027年10月1日/);
 });

@@ -56,7 +56,8 @@ test('shared links keep the active view and do not invent a readership',()=>{
  const radarSource=run('lib/radar.ts');
  const radarSchool=run('lib/radar-school.ts',{'./program':program,'./radar':radarSource});
  const radar=run('lib/radar-filter.ts',{'./radar':radarSource,'./radar-school':radarSchool});
- const api=run('lib/search-state.ts',{'./school-browse':browse,'./program':program,'./radar-filter':radar});
+ const timeline=run('lib/program-timeline.ts',{'./program':program});
+ const api=run('lib/search-state.ts',{'./school-browse':browse,'./program':program,'./radar-filter':radar,'./program-timeline':timeline});
  const search=api.searchRecord({
   page:'院校搜索',query:'',region:'全部',place:'全部',direction:'全部',mode:'全部',degree:'全部',onlyFav:false,detail:null,lookup:'',
   school:{...browse.emptySchoolBrowse,q:'清华',page:2},
@@ -105,6 +106,14 @@ test('shared links keep the active view and do not invent a readership',()=>{
  assert.equal(api.programStateFromSearch({v:'programs',due:'昨天',sort:'录取率',page:'0'}).due,'全部');
  assert.equal(api.programStateFromSearch({v:'programs',due:'昨天',sort:'录取率',page:'0'}).sort,'相关');
  assert.equal(api.programStateFromSearch({v:'programs',due:'昨天',sort:'录取率',page:'0'}).page,1);
+ assert.equal(api.programStateFromSearch({v:'programs',layout:'timeline'}).layout,'timeline');
+ assert.equal(api.programStateFromSearch({v:'programs',layout:'cards'}).layout,'list');
+ const layoutRound=api.searchRecord({
+  page:'项目探索',query:'',region:'全部',place:'全部',direction:'全部',mode:'全部',degree:'全部',onlyFav:false,detail:null,lookup:'',
+  due:'全部',sort:'相关',programPage:1,layout:'timeline',
+  school:browse.emptySchoolBrowse,mentor:{q:'',school:'全部',related:false,page:1},radar:'全部',compare:[],
+ });
+ assert.equal(layoutRound.layout,'timeline');
  const timedRound=api.searchRecord({
   page:'项目探索',query:'',region:'全部',place:'全部',direction:'全部',mode:'全部',degree:'全部',onlyFav:false,detail:null,lookup:'',
   due:'仍有截止日期',sort:'学校',programPage:2,

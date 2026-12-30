@@ -1,5 +1,6 @@
 import {emptySchoolBrowse,schoolLightOf,type SchoolBrowse} from './school-browse';
 import {deadlineFilterOf,programSortOf} from './program';
+import {programLayoutOf} from './program-timeline';
 import {radarFilterOf} from './radar-filter';
 
 export const viewItems=[
@@ -38,7 +39,7 @@ function pageNum(value:string|undefined){
  return Number.isInteger(n)&&n>=1&&n<=5000?n:1;
 }
 
-export type ProgramSearchState={query:string;region:string;place:string;direction:string;mode:string;degree:string;onlyFav:boolean;detail:string|null;lookup:string;due:string;sort:string;page:number};
+export type ProgramSearchState={query:string;region:string;place:string;direction:string;mode:string;degree:string;onlyFav:boolean;detail:string|null;lookup:string;due:string;sort:string;page:number;layout:string};
 export function programStateFromSearch(search:Record<string,string>):ProgramSearchState{
  const active=search.v==='programs';
  return {
@@ -54,6 +55,7 @@ export function programStateFromSearch(search:Record<string,string>):ProgramSear
   due:active?deadlineFilterOf(search.due):'全部',
   sort:active?programSortOf(search.sort):'相关',
   page:active?pageNum(search.page):1,
+  layout:active?programLayoutOf(search.layout):'list',
  };
 }
 
@@ -93,7 +95,7 @@ export function compareFromSearch(search:Record<string,string>){
 export function searchRecord(input:{
  page:string;
  query:string;region:string;place:string;direction:string;mode:string;degree:string;onlyFav:boolean;detail:string|null;lookup:string;
- due?:string;sort?:string;programPage?:number;
+ due?:string;sort?:string;programPage?:number;layout?:string;
  school:SchoolBrowse;
  mentor:MentorSearchState;
  radar:string;
@@ -116,6 +118,7 @@ export function searchRecord(input:{
   if(input.due&&input.due!=='全部')out.due=deadlineFilterOf(input.due);
   if(input.sort&&input.sort!=='相关')out.sort=programSortOf(input.sort);
   if((input.programPage||1)>1)out.page=String(input.programPage);
+  if(input.layout==='timeline')out.layout='timeline';
  }
  if(input.page==='院校搜索'){
   if(input.school.q)out.q=input.school.q;

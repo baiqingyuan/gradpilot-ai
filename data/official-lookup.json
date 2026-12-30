@@ -1246,5 +1246,93 @@
     "url": "https://www.cs.washington.edu/academics/graduate/pmp/",
     "terms": "washington 华盛顿大学 allen pmp 专业硕士",
     "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "mcgill-msc-cs-thesis",
+    "school": "McGill University（麦吉尔大学）",
+    "program": "Computer Science (M.Sc.)",
+    "url": "https://www.mcgill.ca/gradapplicants/program/computer-science-msc",
+    "terms": "mcgill 麦吉尔 计算机 硕士 thesis msc",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "mcgill-phd-cs",
+    "school": "McGill University（麦吉尔大学）",
+    "program": "Computer Science (PhD)",
+    "url": "https://www.mcgill.ca/gradapplicants/program/computer-science-phd",
+    "terms": "mcgill 麦吉尔 计算机 博士 phd",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "berkeley-eecs-research-admissions",
+    "school": "University of California, Berkeley（加州大学伯克利分校）",
+    "program": "Graduate Research Program Admissions",
+    "url": "https://eecs.berkeley.edu/academics/graduate/research-programs/admissions/",
+    "terms": "berkeley 伯克利 eecs 计算机 硕士 博士",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "uci-phd-cs",
+    "school": "University of California, Irvine（加州大学尔湾分校）",
+    "program": "Ph.D. in Computer Science",
+    "url": "https://ics.uci.edu/academics/graduate-programs/phd-cs/",
+    "terms": "irvine 尔湾 uci 计算机 博士 phd",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "uci-ms-cs",
+    "school": "University of California, Irvine（加州大学尔湾分校）",
+    "program": "Computer Science, M.S.",
+    "url": "https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/departmentofcomputerscience/computerscience_ms/",
+    "terms": "irvine 尔湾 uci 计算机 硕士 ms",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "cmu-msml",
+    "school": "Carnegie Mellon University（卡内基梅隆大学）",
+    "program": "Master's in Machine Learning",
+    "url": "https://ml.cmu.edu/academics/primary-ms-machine-learning-masters",
+    "terms": "cmu 卡内基梅隆 机器学习 硕士 msml",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "uoft-phd-cs",
+    "school": "University of Toronto（多伦多大学）",
+    "program": "Doctor of Philosophy (PhD)",
+    "url": "https://web.cs.toronto.edu/graduate/phd",
+    "terms": "toronto 多大 多伦多 计算机 博士 phd",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "cambridge-mphil-mlmi",
+    "school": "University of Cambridge（剑桥大学）",
+    "program": "MPhil in Machine Learning and Machine Intelligence",
+    "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpmsl",
+    "terms": "cambridge 剑桥 mlmi 机器学习 硕士 mphil",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "ucla-graduate-requirements",
+    "school": "University of California, Los Angeles（加利福尼亚大学洛杉矶分校）",
+    "program": "Graduate Application Requirements",
+    "url": "https://www.cs.ucla.edu/graduate-requirements/",
+    "terms": "ucla 洛杉矶 计算机 硕士 博士 申请要求",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "xmu-cs-recommend-2027",
+    "school": "厦门大学",
+    "program": "信息学院（特色化示范性软件学院）关于2027年接收推荐免试研究生（含直博生）预报名的通知",
+    "url": "https://informatics.xmu.edu.cn/info/1072/202371.htm",
+    "terms": "厦门大学 厦大 信息学院 2027 推免 预报名",
+    "verifiedAt": "2026-12-30"
+  },
+  {
+    "id": "hit-computing-yjszs",
+    "school": "哈尔滨工业大学",
+    "program": "研究生招生",
+    "url": "https://computing.hit.edu.cn/11474/list.htm",
+    "terms": "哈尔滨工业大学 哈工大 计算学部 研究生招生",
+    "verifiedAt": "2026-12-30"
   }
 ]

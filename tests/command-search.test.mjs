@@ -17,7 +17,8 @@ test('command search matches school aliases, programs and mentors',()=>{
  const radarSource=run('lib/radar.ts');
  const radarSchool=run('lib/radar-school.ts',{'./program':program,'./radar':radarSource});
  const radar=run('lib/radar-filter.ts',{'./radar':radarSource,'./radar-school':radarSchool});
- const search=run('lib/search-state.ts',{'./school-browse':browse,'./program':program,'./radar-filter':radar});
+ const timeline=run('lib/program-timeline.ts',{'./program':program});
+ const search=run('lib/search-state.ts',{'./school-browse':browse,'./program':program,'./radar-filter':radar,'./program-timeline':timeline});
  const api=run('lib/command-search.ts',{'./program':program,'./search-state':search});
  const schools=[
   {id:'whu',name:'武汉大学',aliases:['武大'],city:'武汉',country:'中国内地'},
@@ -64,7 +65,8 @@ test('command search ranks covered schools first and previews four hits',()=>{
  const radarSource=run('lib/radar.ts');
  const radarSchool=run('lib/radar-school.ts',{'./program':program,'./radar':radarSource});
  const radar=run('lib/radar-filter.ts',{'./radar':radarSource,'./radar-school':radarSchool});
- const search=run('lib/search-state.ts',{'./school-browse':browse,'./program':program,'./radar-filter':radar});
+ const timeline=run('lib/program-timeline.ts',{'./program':program});
+ const search=run('lib/search-state.ts',{'./school-browse':browse,'./program':program,'./radar-filter':radar,'./program-timeline':timeline});
  const api=run('lib/command-search.ts',{'./program':program,'./search-state':search});
  const schools=[
   {id:'nyu',name:'New York University',aliases:['NYU'],city:'New York',country:'美国'},

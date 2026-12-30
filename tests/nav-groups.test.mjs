@@ -17,7 +17,8 @@ test('sidebar groups cover every view once and keep the original labels',()=>{
  const radarSource=run('lib/radar.ts');
  const radarSchool=run('lib/radar-school.ts',{'./program':program,'./radar':radarSource});
  const radar=run('lib/radar-filter.ts',{'./radar':radarSource,'./radar-school':radarSchool});
- const api=run('lib/search-state.ts',{'./school-browse':browse,'./program':program,'./radar-filter':radar});
+ const timeline=run('lib/program-timeline.ts',{'./program':program});
+ const api=run('lib/search-state.ts',{'./school-browse':browse,'./program':program,'./radar-filter':radar,'./program-timeline':timeline});
  const labels=api.viewItems.map(item=>item.label);
  const grouped=api.viewGroups.flatMap(group=>[...group.items]);
  assert.deepEqual(grouped,labels);
