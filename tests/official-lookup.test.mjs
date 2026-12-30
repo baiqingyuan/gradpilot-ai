@@ -43,6 +43,12 @@ test('finds verified sources without fetching external content',async()=>{
  assert.equal(bjtu.data.results[0].id,'bjtu-recommend-2027');
  const imperialAi=await get(new Request('https://example.com/api?q='+encodeURIComponent('帝国理工 人工智能')));
  assert.ok(imperialAi.data.results.some(r=>r.id==='imperial-ai-msc'));
+ const bit=await get(new Request('https://example.com/api?q='+encodeURIComponent('北理工 推免')));
+ assert.ok(bit.data.results.some(r=>r.id==='bit-cs-recommend-2027'));
+ const waterloo=await get(new Request('https://example.com/api?q='+encodeURIComponent('滑铁卢')));
+ assert.equal(waterloo.data.results[0].id,'waterloo-mmath-cs');
+ const columbia=await get(new Request('https://example.com/api?q='+encodeURIComponent('哥大')));
+ assert.equal(columbia.data.results[0].id,'columbia-cs-ms');
  assert.ok(links.every(s=>s.id&&s.school&&s.program&&s.url.startsWith('https://')&&/^\d{4}-\d{2}-\d{2}$/.test(s.verifiedAt)));
 });
 test('rejects empty or excessive queries',async()=>{

@@ -37,6 +37,12 @@ test('Melbourne coursework and research programmes reach the focused public list
  for(const p of rows)assert.ok(focus(p),p.id);
 });
 
+test('2026-12-30 computing additions pass the public listing filter',async()=>{
+ const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>/^(bit-cs-recommend-2027-|csu-cs-recommend-2027-|nwpu-cs-phd-2027-|waterloo-mmath-cs|eth-msc-computer-science|columbia-cs-ms|imperial-computing-msc-2027)/.test(p.id));
+ assert.equal(rows.length,12);
+ for(const programme of rows)assert.ok(focus(programme),programme.id);
+});
+
 test('Hunan recommend and Xiamen Hong Kong-Macao-Taiwan computing programmes pass the public listing filter',async()=>{
  const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>p.id.startsWith('hnu-cs-recommend-2027-')||p.id.startsWith('xmu-informatics-hmt-2027-'));
  assert.equal(rows.length,19);
