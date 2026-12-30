@@ -12,10 +12,13 @@ test('finds verified sources without fetching external content',async()=>{
  assert.equal(result.data.results[0].id,'oxford-acs');assert.equal(result.data.results[0].verifiedAt,'2026-11-06');assert.match(result.headers['Cache-Control'],/s-maxage/);
  const cmu=await get(new Request('https://example.com/api?q=cmu'));assert.equal(cmu.data.results[0].id,'cmu-mscs');assert.equal(cmu.data.results[0].verifiedAt,'2026-12-22');
  const unsupported=await get(new Request('https://example.com/api?q='+encodeURIComponent('牛津法律')));assert.equal(unsupported.data.status,'unsupported');
- for(const [q,id] of [['牛津大学','oxford-acs'],['卡内基梅隆大学','cmu-mscs'],['University of Oxford','oxford-acs']]){
+ for(const [q,id] of [['牛津大学','oxford-acs'],['University of Oxford','oxford-acs']]){
   const named=await get(new Request('https://example.com/api?q='+encodeURIComponent(q)));
   assert.equal(named.data.results.length,1,q);assert.equal(named.data.results[0].id,id);
  }
+ const cmuNamed=await get(new Request('https://example.com/api?q='+encodeURIComponent('卡内基梅隆大学')));
+ assert.ok(cmuNamed.data.results.some(r=>r.id==='cmu-mscs'));
+ assert.ok(cmuNamed.data.results.some(r=>r.id==='cmu-msml'));
  const nus=await get(new Request('https://example.com/api?q='+encodeURIComponent('新加坡国立大学')));
  assert.deepEqual(nus.data.results.map(r=>r.id),['nus-mcomp','nus-mcomp-ai','nus-phd-application','nus-mcomp-cs']);
  const gatech=await get(new Request('https://example.com/api?q='+encodeURIComponent('佐治亚理工')));
@@ -31,7 +34,7 @@ test('finds verified sources without fetching external content',async()=>{
  assert.equal(tsinghua.data.results[0].verifiedAt,'2026-12-25');
  assert.equal(tsinghua.data.results[0].program,'清华大学2027年硕士研究生招生专业目录_推荐免试');
  const cambridge=await get(new Request('https://example.com/api?q='+encodeURIComponent('剑桥')));
- assert.deepEqual(cambridge.data.results.map(r=>r.id),['cambridge-mphil-acs','cambridge-phd-cs']);
+ assert.deepEqual(cambridge.data.results.map(r=>r.id),['cambridge-mphil-acs','cambridge-phd-cs','cambridge-mphil-mlmi']);
  const nankai=await get(new Request('https://example.com/api?q='+encodeURIComponent('南开')));
  assert.equal(nankai.data.results.length,1);assert.equal(nankai.data.results[0].id,'nankai-recommend-notice-2027');assert.equal(nankai.data.results[0].verifiedAt,'2026-12-30');
  const nyu=await get(new Request('https://example.com/api?q='+encodeURIComponent('NYU')));
@@ -48,7 +51,12 @@ test('finds verified sources without fetching external content',async()=>{
  assert.ok(edinburghCs.data.results.some(r=>r.id==='edinburgh-cs-msc'));
  const omscs=await get(new Request('https://example.com/api?q='+encodeURIComponent('OMSCS')));
  assert.equal(omscs.data.results[0].id,'gatech-omscs');
- assert.ok(cambridge.data.results.every(r=>r.verifiedAt==='2026-12-22'&&r.url.startsWith('https://www.cst.cam.ac.uk/')));
+ assert.ok(cambridge.data.results.some(r=>r.id==='cambridge-mphil-acs'));
+ assert.ok(cambridge.data.results.some(r=>r.id==='cambridge-mphil-mlmi'&&r.verifiedAt==='2026-12-30'));
+ const mcgill=await get(new Request('https://example.com/api?q='+encodeURIComponent('麦吉尔')));
+ assert.ok(mcgill.data.results.some(r=>r.id==='mcgill-msc-cs-thesis'));
+ const berkeley=await get(new Request('https://example.com/api?q='+encodeURIComponent('伯克利')));
+ assert.equal(berkeley.data.results[0].id,'berkeley-eecs-research-admissions');
  const stanford=await get(new Request('https://example.com/api?q='+encodeURIComponent('斯坦福')));
  assert.equal(stanford.data.results.length,1);assert.equal(stanford.data.results[0].id,'stanford-deadlines');assert.equal(stanford.data.results[0].program,'Graduate Application Deadlines');
  const bjtu=await get(new Request('https://example.com/api?q='+encodeURIComponent('北交大')));

@@ -50,9 +50,21 @@ export function schoolLightCounts(
 }
 
 export function schoolListCountText(programmes:number,mentors:number,programmesReady:boolean,mentorsReady:boolean){
- const programmeText=programmesReady?`${programmes} 个项目`:'项目待确认';
- const mentorText=mentorsReady?`${mentors} 位导师`:'导师待确认';
- return `${programmeText} · ${mentorText}`;
+ const parts:string[]=[];
+ if(!programmesReady)parts.push('项目待确认');
+ else if(programmes>0)parts.push(`${programmes} 个项目`);
+ if(!mentorsReady)parts.push('导师待确认');
+ else if(mentors>0)parts.push(`${mentors} 位导师`);
+ return parts.join(' · ');
+}
+
+export function schoolListPlaceText(country:string,subregion:string,city:string){
+ const locality=city&&city!==subregion?city:subregion||city;
+ return [country,locality].filter(Boolean).join(' · ');
+}
+
+export function schoolListMetaLine(place:string,programmes:number,mentors:number,programmesReady:boolean,mentorsReady:boolean){
+ return [place,schoolListCountText(programmes,mentors,programmesReady,mentorsReady)].filter(Boolean).join(' · ');
 }
 
 type NamedSchool={name:string;country:string;tags:string[]};

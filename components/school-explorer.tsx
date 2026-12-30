@@ -17,7 +17,7 @@ import {directoryStatusLabel,facultyDirectories,type FacultyDirectory} from '@/l
 import {coverageKind,coverageMatches,institutionResolver,summarizeInstitutionCoverage} from '@/lib/institution-coverage';
 import {CoverageDetailSummary} from '@/components/institution-coverage-summary';
 import {catalogIsFocused,catalogSchoolHeading,focusedCatalogIncludes,schoolLightFilters,type SchoolBrowse} from '@/lib/school-browse';
-import {compareSchoolsForList,matchesSchoolLight,schoolHasSubstance,schoolLightCounts,schoolLightLabels,schoolListCountText,schoolMentorCount,schoolProgrammeCount} from '@/lib/school-list';
+import {compareSchoolsForList,matchesSchoolLight,schoolHasSubstance,schoolLightCounts,schoolLightLabels,schoolListMetaLine,schoolListPlaceText,schoolMentorCount,schoolProgrammeCount} from '@/lib/school-list';
 import {mentors} from '@/lib/people';
 import {ChoiceInk,Collapse,StaggerItem,ViewPane} from '@/components/motion-ui';
 import {scrollPageTop} from '@/lib/motion';
@@ -230,8 +230,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
    const mentorCount=schoolMentorCount(mentorCounts.get(s.id),row,peopleReady);
    return <StaggerItem key={s.id} index={index}><button className="index-row" onClick={()=>openSchool(s)}>
     <span><span className="index-title">{heading}</span>{heading!==s.name&&<span className="name-note">校名原文：{s.name}</span>}{!zh&&!/[\u4e00-\u9fff]/.test(s.name)&&<span className="name-note">尚无已核对的中文校名，保留原文。</span>}</span>
-    <span className="index-meta">{placeOf(s)}{s.tags.length?` · ${s.tags.join(' · ')}`:''} · {sourceLabel(s)}</span>
-    <span className="index-aside">{schoolListCountText(programmes,mentorCount,programsReady,peopleReady)}</span>
+    <span className="index-meta">{schoolListMetaLine(schoolListPlaceText(s.country,s.subregion,s.city),programmes,mentorCount,programsReady,peopleReady)}</span>
    </button></StaggerItem>;
   })}</ul>
   <div className="pager">

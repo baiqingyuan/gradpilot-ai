@@ -45,3 +45,15 @@ export function compareSummaryText(rows:CompareSummaryRow[]){
 export function programOfficialUrl(program:{deadlineUrl?:string;requirementUrl?:string;costUrl?:string}){
  return program.deadlineUrl||program.requirementUrl||program.costUrl||'';
 }
+
+export const compareLimit=4;
+
+export function compareAddHint(currentCount:number,alreadyIn:boolean){
+ if(alreadyIn)return '已在比较';
+ if(currentCount>=compareLimit)return `比较已满 ${compareLimit} 项`;
+ return `加入比较 ${currentCount+1}/${compareLimit}`;
+}
+
+export function favoriteToggleLabel(favorited:boolean){
+ return favorited?'已收藏':'收藏';
+}

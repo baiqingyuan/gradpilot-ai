@@ -26,7 +26,13 @@ test('school light filters keep collected programmes and mentors countable',()=>
  assert.equal(list.matchesSchoolLight('programmes',0,4),false);
  assert.equal(list.matchesSchoolLight('mentors',0,3),true);
  assert.equal(list.schoolListCountText(4,5,true,true),'4 个项目 · 5 位导师');
+ assert.equal(list.schoolListCountText(0,0,true,true),'');
+ assert.equal(list.schoolListCountText(0,3,true,true),'3 位导师');
  assert.equal(list.schoolListCountText(0,0,false,false),'项目待确认 · 导师待确认');
+ assert.equal(list.schoolListPlaceText('中国内地','北京市','北京市'),'中国内地 · 北京市');
+ assert.equal(list.schoolListMetaLine('中国内地 · 北京市',4,5,true,true),'中国内地 · 北京市 · 4 个项目 · 5 位导师');
+ assert.equal(list.schoolListMetaLine('中国内地 · 北京市',0,0,true,true),'中国内地 · 北京市');
+ assert.doesNotMatch(list.schoolListMetaLine('中国内地 · 北京市',0,0,true,true),/211|985|教育部|0 个项目/);
  const counts=list.schoolLightCounts([{programmes:4,mentors:5},{programmes:0,mentors:2},{programmes:1,mentors:0},{programmes:0,mentors:0}]);
  assert.equal(counts['全部'],4);
  assert.equal(counts.programmes,2);

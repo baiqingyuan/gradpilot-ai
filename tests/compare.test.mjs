@@ -32,3 +32,13 @@ test('compare diff filter hides identical rows and keeps the program title',()=>
  assert.equal(compareSummaryText([]),'当前没有可复制的比较项目。');
  assert.equal(programOfficialUrl({requirementUrl:'https://example.edu/req',deadlineUrl:'https://example.edu/deadline'}),'https://example.edu/deadline');
 });
+test('favorite and compare labels keep the four-item limit visible',()=>{
+ const {compareAddHint,favoriteToggleLabel,compareLimit}=run('lib/compare.ts');
+ assert.equal(compareLimit,4);
+ assert.equal(favoriteToggleLabel(false),'收藏');
+ assert.equal(favoriteToggleLabel(true),'已收藏');
+ assert.equal(compareAddHint(0,false),'加入比较 1/4');
+ assert.equal(compareAddHint(3,false),'加入比较 4/4');
+ assert.equal(compareAddHint(4,false),'比较已满 4 项');
+ assert.equal(compareAddHint(2,true),'已在比较');
+});

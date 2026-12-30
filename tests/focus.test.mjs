@@ -47,6 +47,12 @@ test('2026-12-30 catalog and overseas additions pass the public listing filter',
  assert.equal(rows.length,17);
  for(const programme of rows)assert.ok(focus(programme),programme.id);
 });
+test('2026-12-30 thin-coverage programmes pass the public listing filter',async()=>{
+ const ids=['mcgill-msc-cs-thesis-fall2027','mcgill-phd-cs','berkeley-ms-cs-fall2027','berkeley-phd-cs-fall2027','uci-ms-cs','uci-phd-cs','cmu-msml','uoft-phd-cs','cambridge-mphil-mlmi-2027','ucla-mscs-overview'];
+ const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>ids.includes(p.id));
+ assert.equal(rows.length,ids.length);
+ for(const programme of rows)assert.ok(focus(programme),programme.id);
+});
 test('2026-12-30 mentor-round overseas programmes pass the public listing filter',async()=>{
  const ids=['manchester-ai-msc-2027','manchester-cyber-msc-2027','manchester-ml-msc-2027','edinburgh-cs-msc-2027','utaustin-ms-cs-oncampus','utaustin-mscs-online','uiuc-phd-cs','gatech-phd-cs','gatech-omscs'];
  const rows=JSON.parse(await readFile('data/verified-programs.json','utf8')).filter(p=>ids.includes(p.id));
