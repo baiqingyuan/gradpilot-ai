@@ -33,7 +33,13 @@ test('finds verified sources without fetching external content',async()=>{
  const cambridge=await get(new Request('https://example.com/api?q='+encodeURIComponent('剑桥')));
  assert.deepEqual(cambridge.data.results.map(r=>r.id),['cambridge-mphil-acs','cambridge-phd-cs']);
  const nankai=await get(new Request('https://example.com/api?q='+encodeURIComponent('南开')));
- assert.equal(nankai.data.results.length,1);assert.equal(nankai.data.results[0].id,'nankai-recommend-notice-2027');assert.equal(nankai.data.results[0].verifiedAt,'2026-12-22');
+ assert.equal(nankai.data.results.length,1);assert.equal(nankai.data.results[0].id,'nankai-recommend-notice-2027');assert.equal(nankai.data.results[0].verifiedAt,'2026-12-30');
+ const nyu=await get(new Request('https://example.com/api?q='+encodeURIComponent('NYU')));
+ assert.equal(nyu.data.results[0].id,'nyu-mscs');
+ const cqu=await get(new Request('https://example.com/api?q='+encodeURIComponent('重大 计算机学院')));
+ assert.ok(cqu.data.results.some(r=>r.id==='cqu-cs-catalog-2027'));
+ const kcl=await get(new Request('https://example.com/api?q='+encodeURIComponent('KCL')));
+ assert.ok(kcl.data.results.some(r=>r.id==='kcl-advanced-computing-msc'));
  const uiuc=await get(new Request('https://example.com/api?q='+encodeURIComponent('伊利诺伊')));
  assert.deepEqual(uiuc.data.results.map(r=>r.id),['uiuc-ms-program','uiuc-mcs-urbana']);
  assert.ok(cambridge.data.results.every(r=>r.verifiedAt==='2026-12-22'&&r.url.startsWith('https://www.cst.cam.ac.uk/')));
