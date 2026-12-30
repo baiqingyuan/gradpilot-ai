@@ -19,8 +19,14 @@ export default function SiteNav({
 }){
  const nav=useRef<HTMLElement>(null);
  useEffect(()=>{
-  const active=nav.current?.querySelector<HTMLElement>('.navbtn.active');
-  active?.scrollIntoView({inline:'center',block:'nearest',behavior:prefersReducedMotion()?'auto':'smooth'});
+  const node=nav.current;
+  const active=node?.querySelector<HTMLElement>('.navbtn.active');
+  if(!node||!active)return;
+  const frame=window.requestAnimationFrame(()=>{
+   const left=active.offsetLeft-(node.clientWidth-active.clientWidth)/2;
+   node.scrollTo({left:Math.max(0,left),behavior:prefersReducedMotion()?'auto':'smooth'});
+  });
+  return()=>window.cancelAnimationFrame(frame);
  },[page]);
  return <nav ref={nav} className="main-nav" aria-label="主导航">
   {onSearch&&<button type="button" className="navbtn nav-search" onClick={onSearch}>

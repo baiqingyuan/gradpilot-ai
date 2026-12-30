@@ -12,20 +12,30 @@ function run(file){
 }
 
 test('program action tasks stay unique and readable',()=>{
- const {programActionTask,addUniqueTask,hasActionTask}=run('lib/action-list.ts');
+ const {programActionTask,addUniqueTask,hasActionTask,readActionTasks,toggleActionTask,filterActionTasks,clearCompletedTasks,serializeActionTasks}=run('lib/action-list.ts');
  const text=programActionTask('滑铁卢大学','Computer Science - Master of Math (MMath)');
  assert.equal(text,'核对 滑铁卢大学 · Computer Science - Master of Math (MMath) 申请材料与截止时间');
  const first=addUniqueTask([],text);
  assert.equal(first.added,true);
  assert.equal(first.tasks.length,1);
+ assert.equal(first.tasks[0].done,false);
  const again=addUniqueTask(first.tasks,text);
  assert.equal(again.added,false);
  assert.equal(again.exists,true);
  assert.equal(again.tasks.length,1);
  assert.equal(hasActionTask(again.tasks,text),true);
- assert.equal(addUniqueTask(['已有'],'  ').added,false);
+ assert.equal(addUniqueTask([{text:'已有',done:false}],'  ').added,false);
  const long=programActionTask('示例大学','甲'.repeat(200));
  assert.equal(long.length<=120,true);
  assert.match(long,/^核对 /);
  assert.match(long,/申请材料与截止时间$/);
+ const legacy=readActionTasks(JSON.stringify(['核对材料','核对材料','']));
+ assert.equal(legacy.length,1);
+ assert.equal(legacy[0].done,false);
+ const marked=toggleActionTask(legacy,'核对材料');
+ assert.equal(marked[0].done,true);
+ assert.equal(filterActionTasks(marked,'已完成').length,1);
+ assert.equal(filterActionTasks(marked,'待办').length,0);
+ assert.equal(clearCompletedTasks(marked).length,0);
+ assert.equal(JSON.parse(serializeActionTasks(marked))[0].text,'核对材料');
 });

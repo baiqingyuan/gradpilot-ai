@@ -343,6 +343,7 @@ h1.entry-title { font-size: 32px; margin-bottom: 10px; line-height: 1.35; }
 .scan-list dt { color: var(--muted); }
 .scan-list dd { margin: 0; overflow-wrap: anywhere; word-break: break-word; }
 .num { font-variant-numeric: tabular-nums; }
+.date-keep { white-space: nowrap; }
 .kicker { margin: 0 0 4px; color: var(--muted); font-size: 14px; }
 .more { margin-top: 4px; }
 .more summary, .fold summary, .lookup summary { cursor: pointer; }
@@ -459,8 +460,83 @@ h1.entry-title { font-size: 32px; margin-bottom: 10px; line-height: 1.35; }
 .entry-more { margin-top: 6px; }
 .entry-more .muted, .entry-more .status-line { margin-bottom: 0.4em; }
 .choice-row { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 8px 0 12px; }
-.choice-row button { padding: 4px 0; border-bottom: 2px solid transparent; }
+.choice-row button {
+  position: relative;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
 .choice-row button.selected { border-bottom-color: var(--rule); font-weight: 650; }
+.radar-filters button.selected,
+.task-filters button.selected { border-bottom-color: transparent; }
+.choice-ink {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--rule);
+  pointer-events: none;
+}
+.choice-count {
+  margin-left: 0.4em;
+  color: var(--faint);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 400;
+}
+.choice-row button.selected .choice-count { color: var(--rule); }
+.light-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  margin: 0 0 12px;
+}
+.light-controls button {
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+  transition: color var(--dur-fast) var(--ease-out), border-color var(--dur) var(--ease-out);
+}
+.light-controls button.selected,
+.light-controls .line-btn[aria-pressed=true] {
+  border-bottom-color: var(--rule);
+  font-weight: 650;
+  color: var(--ink);
+}
+.deadline-soon {
+  display: inline;
+  margin-left: 0.55em;
+  color: var(--danger);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.entry-list li .deadline-soon,
+.fact-list dd .deadline-soon,
+.index-meta .deadline-soon { display: inline; }
+.upcoming-block { margin: 0 0 28px; }
+.command-more { display: inline-block; margin: 4px 8px 8px; font-size: 13px; }
+.task-list > li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.task-check {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  min-width: 0;
+  flex: 1;
+}
+.task-check input { margin-top: 0.45em; accent-color: var(--rule); }
+.task-list > li.is-done .task-check span {
+  color: var(--faint);
+  text-decoration: line-through;
+  text-underline-offset: 3px;
+  transition: color var(--dur) var(--ease-out), opacity var(--dur) var(--ease-out);
+}
+.entry-list li .task-check span { display: inline; }
 .pager { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; margin: 16px 0; font-size: 14px; }
 .pager input { width: 4.5em; }
 .pager form { display: flex; gap: 8px; align-items: center; }
@@ -701,7 +777,7 @@ input::placeholder, textarea::placeholder { color: var(--faint); }
   .contents button, .index-row, .setup-grid { grid-template-columns: 1fr; }
   .fact-list > div { grid-template-columns: 1fr; gap: 2px; }
   .index-aside { grid-column: 1; }
-  .navbtn, .action, .line-btn, .text-link, .choice-trigger, .choice-option, .top-profile, .copy-link, .lookup-row button, .entry-actions a, .entry-actions button, summary, .index-row, .fold-summary, .filter-chip, .search-clear, .jump-actions button, .command-hit, .nav-search {
+  .navbtn, .action, .line-btn, .text-link, .choice-trigger, .choice-option, .top-profile, .copy-link, .lookup-row button, .entry-actions a, .entry-actions button, summary, .index-row, .fold-summary, .filter-chip, .search-clear, .jump-actions button, .command-hit, .nav-search, .light-controls button, .choice-row button, .command-more {
     min-height: 44px;
   }
   .command-layer { padding: 12px 12px 16px; align-items: stretch; }

@@ -1,7 +1,7 @@
 'use client';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {AnimatePresence,motion,useReducedMotion} from 'motion/react';
-import {commandSearchGroups,flattenCommandHits,moveCommandIndex,type CommandHit,type CommandMentor,type CommandSchool} from '@/lib/command-search';
+import {commandSearchGroups,flattenCommandHits,moveCommandIndex,previewCommandGroups,type CommandHit,type CommandMentor,type CommandSchool} from '@/lib/command-search';
 import type {Program} from '@/lib/program';
 import {springSoft} from '@/lib/motion';
 
@@ -10,6 +10,7 @@ export default function CommandPalette({
  programs,
  schools,
  mentors,
+ officialSchools,
  loading,
  onClose,
  onPick,
@@ -18,6 +19,7 @@ export default function CommandPalette({
  programs:Program[];
  schools:CommandSchool[];
  mentors:CommandMentor[];
+ officialSchools?:string[];
  loading:boolean;
  onClose:()=>void;
  onPick:(hit:CommandHit)=>void;
@@ -27,12 +29,15 @@ export default function CommandPalette({
  const list=useRef<HTMLDivElement>(null);
  const [query,SetQuery]=useState('');
  const [active,SetActive]=useState(0);
- const groups=useMemo(()=>commandSearchGroups({query,schools,programs,mentors}),[query,schools,programs,mentors]);
- const hits=useMemo(()=>flattenCommandHits(groups),[groups]);
+ const [expanded,SetExpanded]=useState<Record<string,boolean>>({});
+ const groups=useMemo(()=>commandSearchGroups({query,schools,programs,mentors,officialSchools}),[query,schools,programs,mentors,officialSchools]);
+ const visible=useMemo(()=>previewCommandGroups(groups,expanded),[groups,expanded]);
+ const hits=useMemo(()=>flattenCommandHits(visible),[visible]);
  useEffect(()=>{
   if(!open)return;
   SetQuery('');
   SetActive(0);
+  SetExpanded({});
   const timer=window.setTimeout(()=>input.current?.focus(),0);
   const previous=document.body.style.overflow;
   document.body.style.overflow='hidden';
@@ -41,7 +46,8 @@ export default function CommandPalette({
    document.body.style.overflow=previous;
   };
  },[open]);
- useEffect(()=>{SetActive(0)},[query,hits.length]);
+ useEffect(()=>{SetActive(0);SetExpanded({})},[query]);
+ useEffect(()=>{SetActive(index=>Math.min(index,Math.max(0,hits.length-1)))},[hits.length]);
  useEffect(()=>{
   if(!open)return;
   const node=list.current?.querySelector<HTMLElement>('[aria-selected=true]');
@@ -95,7 +101,7 @@ export default function CommandPalette({
      onChange={event=>SetQuery(event.target.value)}
     />
     <div className="command-results" id="command-results" role="listbox" ref={list}>
-     {hits.length===0?<p className="command-empty" role="status">{query.trim()?(loading?'正在读取资料…':'没有匹配的栏目、院校、项目或导师。'):'输入学校简称、项目或导师姓名。'}</p>:groups.map(group=><section key={group.id} className="command-group">
+     {hits.length===0?<p className="command-empty" role="status">{query.trim()?(loading?'正在读取资料…':'没有匹配的栏目、院校、项目或导师。'):'输入学校简称、项目或导师姓名。'}</p>:visible.map(group=><section key={group.id} className="command-group">
       <h2>{group.label}</h2>
       <ul>
        {group.hits.map(hit=>{
@@ -116,6 +122,7 @@ export default function CommandPalette({
         </li>;
        })}
       </ul>
+      {group.hidden>0&&<button type="button" className="text-link command-more" onClick={()=>SetExpanded(current=>({...current,[group.id]:true}))}>展开其余 {group.hidden} 条</button>}
      </section>)}
     </div>
     <p className="command-hint">↑↓ 选择 · Enter 打开 · Esc 关闭</p>

@@ -7,14 +7,16 @@ import vm from 'node:vm';
 function run(file,requireMap={}){
  const js=ts.transpileModule(readFileSync(file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
  const module={exports:{}};
- vm.runInNewContext(js,{exports:module.exports,module,require:(name)=>{if(requireMap[name])return requireMap[name];throw new Error(name)}},{filename:file});
+ vm.runInNewContext(js,{exports:module.exports,module,require:(name)=>{if(requireMap[name])return requireMap[name];throw new Error(name)},Date,Number,Intl,Map,Set},{filename:file});
  return module.exports;
 }
 
 test('command search matches school aliases, programs and mentors',()=>{
  const browse=run('lib/school-browse.ts');
  const program=run('lib/program.ts');
- const radar=run('lib/radar-filter.ts');
+ const radarSource=run('lib/radar.ts');
+ const radarSchool=run('lib/radar-school.ts',{'./program':program,'./radar':radarSource});
+ const radar=run('lib/radar-filter.ts',{'./radar':radarSource,'./radar-school':radarSchool});
  const search=run('lib/search-state.ts',{'./school-browse':browse,'./program':program,'./radar-filter':radar});
  const api=run('lib/command-search.ts',{'./program':program,'./search-state':search});
  const schools=[
@@ -40,7 +42,7 @@ test('command search matches school aliases, programs and mentors',()=>{
  assert.equal(api.commandSchoolHits(schools,'港大')[0].schoolId,'hku');
  assert.equal(api.commandSchoolHits(schools,'北理')[0].schoolId,'bit');
  assert.equal(api.commandSchoolHits(schools,'滑铁卢')[0].schoolId,'waterloo');
- assert.equal(api.commandSchoolHits(schools,'NYU')[0].schoolId,'nyu');
+ assert.equal(api.commandSchoolHits(schools,'NYU',24,{programSchools:['New York University'],officialSchools:['New York University']})[0].schoolId,'nyu');
  assert.equal(api.commandSchoolHits(schools,'南开')[0].schoolId,'nankai');
  assert.equal(api.commandSchoolHits(schools,'港城大')[0].schoolId,'cityu');
  assert.equal(api.commandSchoolHits(schools,'爱丁堡')[0].schoolId,'edinburgh');
@@ -54,4 +56,46 @@ test('command search matches school aliases, programs and mentors',()=>{
  assert.equal(api.commandSearchGroups({query:'',schools,programs,mentors})[0].id,'view');
  assert.equal(api.moveCommandIndex(0,-1,3),2);
  assert.equal(api.flattenCommandHits(groups).length>0,true);
+});
+
+test('command search ranks covered schools first and previews four hits',()=>{
+ const browse=run('lib/school-browse.ts');
+ const program=run('lib/program.ts');
+ const radarSource=run('lib/radar.ts');
+ const radarSchool=run('lib/radar-school.ts',{'./program':program,'./radar':radarSource});
+ const radar=run('lib/radar-filter.ts',{'./radar':radarSource,'./radar-school':radarSchool});
+ const search=run('lib/search-state.ts',{'./school-browse':browse,'./program':program,'./radar-filter':radar});
+ const api=run('lib/command-search.ts',{'./program':program,'./search-state':search});
+ const schools=[
+  {id:'nyu',name:'New York University',aliases:['NYU'],city:'New York',country:'美国'},
+  {id:'nyu-ad',name:'New York University Abu Dhabi',aliases:['NYU Abu Dhabi'],city:'Abu Dhabi',country:'阿联酋'},
+  {id:'nyu-fl',name:'New York University Florence',aliases:['NYU','NYU Florence'],city:'Florence',country:'意大利'},
+  {id:'nyu-pa',name:'New York University Paris',aliases:['NYU Paris'],city:'Paris',country:'法国'},
+  {id:'nyu-sh',name:'上海纽约大学',aliases:['NYU Shanghai'],city:'上海',country:'中国内地'},
+  {id:'ucsd',name:'University of California San Diego',aliases:['UCSD'],city:'San Diego',country:'美国'},
+  {id:'ucsd-do',name:'Universidad Católica Santo Domingo',aliases:['UCSD'],city:'Santo Domingo',country:'多米尼加'},
+  {id:'hku',name:'University of Hong Kong',aliases:['HKU'],city:'Hong Kong',country:'中国香港'},
+  {id:'bit',name:'北京理工大学',aliases:['BIT'],city:'北京',country:'中国内地'},
+ ];
+ const programs=[
+  {id:'nyu-mscs',school:'New York University',name:'Master of Science in Computer Science (MSCS)',region:'海外',direction:'计算机科学',degree:'硕士',cost:'待核实',requirement:'待核实'},
+  {id:'ucsd-ms',school:'University of California San Diego',name:'MS in Computer Science · Fall 2027',region:'海外',direction:'计算机科学',degree:'硕士',cost:'待核实',requirement:'待核实'},
+  {id:'hku-msc',school:'University of Hong Kong',name:'MSc Computer Science',region:'港澳台',direction:'计算机科学',degree:'硕士',cost:'待核实',requirement:'待核实'},
+  {id:'bit-cs',school:'北京理工大学',name:'计算机学院 · 推免',region:'国内',direction:'计算机',degree:'硕士',cost:'待核实',requirement:'待核实'},
+ ];
+ const coverage={programSchools:programs.map(row=>row.school),officialSchools:['New York University','University of California San Diego','University of Hong Kong','北京理工大学']};
+ const nyu=api.commandSchoolHits(schools,'NYU',24,coverage);
+ assert.equal(nyu[0].schoolId,'nyu');
+ assert.ok(nyu.findIndex(hit=>hit.schoolId==='nyu')<nyu.findIndex(hit=>hit.schoolId==='nyu-fl'));
+ assert.equal(api.commandSchoolHits(schools,'UCSD',24,coverage)[0].schoolId,'ucsd');
+ assert.equal(api.commandSchoolHits(schools,'港大',24,coverage)[0].schoolId,'hku');
+ assert.equal(api.commandSchoolHits(schools,'北理',24,coverage)[0].schoolId,'bit');
+ const grouped=api.commandSearchGroups({query:'NYU',schools,programs,mentors:[],officialSchools:coverage.officialSchools});
+ const preview=api.previewCommandGroups(grouped);
+ const schoolGroup=preview.find(group=>group.id==='school');
+ const programGroup=preview.find(group=>group.id==='program');
+ assert.ok(schoolGroup.hits.length<=4);
+ assert.equal(programGroup.hits[0].programId,'nyu-mscs');
+ assert.ok(schoolGroup.hidden>=1);
+ assert.equal(api.officialLookupSchoolName('New York University（纽约大学）'),'New York University');
 });

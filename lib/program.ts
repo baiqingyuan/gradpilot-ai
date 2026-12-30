@@ -47,11 +47,17 @@ export function matchesDeadlineFilter(program:Pick<Program,'deadline'>,filter:st
  if(due==='可能已过')return deadlineMayHavePassed(program.deadline,now);
  return !!program.deadline&&!deadlineMayHavePassed(program.deadline,now);
 }
-export const programSorts=['相关','截止日期','学校'] as const;
+export const programSorts=['相关','截止日期','核验','学校'] as const;
 export type ProgramSort=typeof programSorts[number];
 export function programSortOf(value:string|undefined):ProgramSort{
  return programSorts.includes(value as ProgramSort)?value as ProgramSort:'相关';
 }
+export const programSortLabels:Record<ProgramSort,string>={
+ 相关:'默认排序',
+ 截止日期:'近期截止优先',
+ 核验:'最新核验优先',
+ 学校:'按学校名称排序',
+};
 /** Upcoming dated deadlines first, then undated records, then dates that may already have passed. */
 export function compareProgramsByDeadline(a:Pick<Program,'deadline'|'school'|'name'>,b:Pick<Program,'deadline'|'school'|'name'>,now=Date.now()):number{
  const rank=(program:Pick<Program,'deadline'>)=>{
@@ -65,6 +71,43 @@ export function compareProgramsByDeadline(a:Pick<Program,'deadline'|'school'|'na
 }
 export function compareProgramsBySchool(a:Pick<Program,'school'|'name'>,b:Pick<Program,'school'|'name'>):number{
  return a.school.localeCompare(b.school,'zh-CN')||a.name.localeCompare(b.name,'zh-CN');
+}
+/** Newest verification first. Missing or invalid dates stay last; this does not invent a check date. */
+export function compareProgramsByVerified(a:Pick<Program,'verifiedAt'|'school'|'name'>,b:Pick<Program,'verifiedAt'|'school'|'name'>):number{
+ const stamp=(value:string|undefined)=>{
+  if(!value)return Number.NEGATIVE_INFINITY;
+  const at=Date.parse(value);
+  return Number.isFinite(at)?at:Number.NEGATIVE_INFINITY;
+ };
+ const left=stamp(a.verifiedAt),right=stamp(b.verifiedAt);
+ if(left!==right)return right-left;
+ return a.school.localeCompare(b.school,'zh-CN')||a.name.localeCompare(b.name,'zh-CN');
+}
+const shanghaiDay=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'});
+function isCalendarDate(value:string|null|undefined):value is string{
+ if(!value||!/^\d{4}-\d{2}-\d{2}$/.test(value))return false;
+ const at=Date.parse(`${value}T00:00:00Z`);
+ return Number.isFinite(at)&&new Date(at).toISOString().slice(0,10)===value;
+}
+/** Whole calendar days from the Beijing date to an explicit YYYY-MM-DD deadline. Never infers a missing date. */
+export function deadlineDaysRemaining(deadline:string|null|undefined,now=Date.now()):number|null{
+ if(!isCalendarDate(deadline))return null;
+ const today=shanghaiDay.format(new Date(now));
+ if(!isCalendarDate(today))return null;
+ return Math.round((Date.parse(`${deadline}T00:00:00Z`)-Date.parse(`${today}T00:00:00Z`))/86400000);
+}
+/** Countdown only for dates still ahead and within 60 days. Passed dates keep the existing warning. */
+export function deadlineSoonLabel(deadline:string|null|undefined,now=Date.now()):string|null{
+ if(deadlineMayHavePassed(deadline,now))return null;
+ const days=deadlineDaysRemaining(deadline,now);
+ if(days===null||days<0||days>60)return null;
+ return `距截止 ${days} 天`;
+}
+export function upcomingDeadlinePrograms<T extends Pick<Program,'deadline'|'school'|'name'|'isDemo'>>(programs:T[],limit=4,now=Date.now()):T[]{
+ return programs
+  .filter(program=>!program.isDemo&&!!program.deadline&&isCalendarDate(program.deadline)&&!deadlineMayHavePassed(program.deadline,now))
+  .sort((a,b)=>compareProgramsByDeadline(a,b,now))
+  .slice(0,Math.max(0,limit));
 }
 /** Earlier rounds can pass while the listed final deadline is still ahead. */
 export function earlierRoundMayHavePassed(dates:ProgramKeyDate[]|undefined,deadline:string|null|undefined,now=Date.now()):ProgramKeyDate|null{
@@ -203,6 +246,32 @@ export function schoolChineseName(school:string){return schoolChineseAliases[sch
 /** Visible Chinese name. The full alias string stays in search via schoolChineseName. */
 export function schoolDisplayName(school:string){
  return (schoolChineseAliases[school]||'').match(/[\u4e00-\u9fff·]+/)?.[0]||'';
+}
+const knownSchoolNeedles=(()=>{
+ const rows:{needle:string;school:string}[]=[];
+ const seen=new Set<string>();
+ function add(needle:string,school:string){
+  const key=needle.trim();
+  if(!key||seen.has(key))return;
+  seen.add(key);
+  rows.push({needle:key,school});
+ }
+ for(const [name,aliases] of Object.entries(schoolChineseAliases)){
+  add(name,name);
+  add(name.replace(/^\s*the\s+/i,''),name);
+  for(const alias of aliases.match(/[\u4e00-\u9fff·]+/g)||[])add(alias,name);
+ }
+ return rows.sort((a,b)=>b.needle.length-a.needle.length||a.needle.localeCompare(b.needle,'zh-CN'));
+})();
+/** Longest vetted school name or Chinese alias at the start of a label. Does not guess from partial words. */
+export function knownSchoolFromText(text:string){
+ const raw=text.trim();
+ if(!raw)return '';
+ if(schoolChineseAliases[raw])return raw;
+ for(const row of knownSchoolNeedles){
+  if(raw===row.needle||raw.startsWith(row.needle))return row.school;
+ }
+ return '';
 }
 export function programSearchText(p:Program){return [p.school,...listedEnglishNames(p.school),schoolChineseName(p.school),programText(p)].join(' ')}
 /** Verification age is a warning, not a claim that the source has changed. */

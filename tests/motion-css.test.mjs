@@ -21,6 +21,9 @@ test('motion styles keep book layout rules and reduced-motion fallback',()=>{
  assert.match(css,/@media \(max-width: 800px\) \{[\s\S]*\.main-nav \{[\s\S]*overflow-x: auto;/);
  assert.match(css,/@media \(prefers-reduced-motion: reduce\) \{[\s\S]*animation: none !important;/);
  assert.match(css,/@media \(prefers-reduced-motion: reduce\) \{[\s\S]*transition: none !important;/);
+ assert.match(css,/\.deadline-soon \{[\s\S]*color: var\(--danger\);/);
+ assert.match(css,/\.date-keep \{ white-space: nowrap; \}/);
+ assert.match(css,/\.choice-ink \{/);
  assert.match(css,/\.command-panel \{[\s\S]*box-shadow: none;/);
  assert.match(css,/\.command-mask \{[\s\S]*background: rgba\(28, 25, 21, 0\.28\);/);
  assert.doesNotMatch(css,/\.command-panel \{[\s\S]*backdrop-filter/);

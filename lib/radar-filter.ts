@@ -1,4 +1,5 @@
 import type {RadarSource} from './radar';
+import {matchesRadarQuery} from './radar-school';
 
 export const radarFilterLabels=['全部','推免','统考','海外'] as const;
 export type RadarFilterLabel=typeof radarFilterLabels[number];
@@ -29,4 +30,16 @@ export function matchesRadarFilter(source:Pick<RadarSource,'title'|'description'
  if(current==='推免')return source.category==='四川大学推免资格'||/推免|推荐免试|免试攻读/.test(text);
  if(current==='统考')return /统考|考试招生|专业目录/.test(text)&&!/推免|推荐免试/.test(source.title);
  return source.category===filter;
+}
+
+export function radarFilterCounts(sources:Pick<RadarSource,'title'|'description'|'institution'|'category'|'kind'>[],query=''){
+ const counts:Record<RadarFilterLabel,number>={'全部':0,'推免':0,'统考':0,'海外':0};
+ for(const source of sources){
+  if(!matchesRadarQuery(source,query))continue;
+  counts['全部']+=1;
+  if(matchesRadarFilter(source,'推免'))counts['推免']+=1;
+  if(matchesRadarFilter(source,'统考'))counts['统考']+=1;
+  if(matchesRadarFilter(source,'海外'))counts['海外']+=1;
+ }
+ return counts;
 }
