@@ -10,7 +10,7 @@ import PersonSummary from '@/components/person-summary';
 import ChoiceSelect from '@/components/choice-select';
 import {deadlineMayHavePassed,deadlineNoteBeside,schoolDisplayName,schoolSearchTerms,type Program} from '@/lib/program';
 import {clampPage} from '@/lib/page-window';
-import {Parenthetical,TitleName} from '@/components/reading-marks';
+import {FactText,Parenthetical,TitleName} from '@/components/reading-marks';
 import {compareInstitutions} from '@/lib/institution-priority';
 import {institutionSources,institutionSourceSchools} from '@/lib/institution-insights';
 import {directoryStatusLabel,facultyDirectories,type FacultyDirectory} from '@/lib/faculty-directories';
@@ -162,7 +162,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
        <b><TitleName name={p.name}/></b>
        <span>截止：{p.deadline||'待核实'}<Parenthetical text={deadlineNoteBeside(p.intake,p.deadlineNote)}/></span>
        {deadlineMayHavePassed(p.deadline)&&<span className="status-line is-alert">申请截止 {p.deadline} 可能已过，请对照官网是否有新一轮申请。</span>}
-       <span>费用：{p.cost||'待核实'}</span>
+       <span>费用：<FactText text={p.cost||'待核实'}/></span>
        <button className="text-link" onClick={()=>onProgram(p.id)}>查看项目详情</button>
       </StaggerItem>)}</ul>
      </>:<p className="muted">{programStatus==='loading'?'正在读取项目资料…':programsReady?'尚无该校的项目资料。可从官网查看具体学院和项目。':'项目资料暂不可用，请查阅官网。'}</p>}
