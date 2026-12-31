@@ -315,6 +315,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
   max-width: 40em;
 }
 .status-line.is-alert { color: var(--danger); }
+.radar-check-note { margin: 0; }
+.radar-card .card-actions { flex-wrap: wrap; }
 .note {
   margin: 0 0 16px;
   padding: 0 0 0 12px;

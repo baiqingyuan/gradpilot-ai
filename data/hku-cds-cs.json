@@ -1,7 +1,7 @@
 {
   "source_key": "hku-cds-cs",
   "source_url": "https://www.cds.hku.hk/about/academic-staff/?_sft_division=computer-science",
-  "retrieved_at": "2026-11-18T08:46:47.622081+00:00",
+  "retrieved_at": "2026-12-31T04:36:15.179821+00:00",
   "entries": [
     {
       "name": "Prof. CHAN, Hubert T.H.",
@@ -13,13 +13,6 @@
     {
       "name": "Prof. CHEN, Ho (IDS)",
       "profile_url": "https://www.cs.hku.hk/people/academic-staff/chenho",
-      "direction": "",
-      "role": "Chair Professor",
-      "source_group": "计算机科学学部"
-    },
-    {
-      "name": "Prof. WANG, Xiao-Jing",
-      "profile_url": "https://cs.hku.hk/index.php/people/academic-staff/xjwang26",
       "direction": "",
       "role": "Chair Professor",
       "source_group": "计算机科学学部"
@@ -137,6 +130,20 @@
       "source_group": "计算机科学学部"
     },
     {
+      "name": "Prof. Liu, Yuhan",
+      "profile_url": "https://www.cs.hku.hk/people/academic-staff/yuhanl/",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. Luo, Andrew",
+      "profile_url": "https://www.cs.hku.hk/people/academic-staff/luo-andrew/",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
       "name": "Prof. OLIVEIRA, Bruno",
       "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/bruno",
       "direction": "",
@@ -186,6 +193,13 @@
       "source_group": "计算机科学学部"
     },
     {
+      "name": "Prof. WANG, Xiao-Jing",
+      "profile_url": "https://cs.hku.hk/index.php/people/academic-staff/xjwang26",
+      "direction": "",
+      "role": "Chair Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
       "name": "Prof. WU, Chenshu",
       "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/chenshu",
       "direction": "",
@@ -211,6 +225,13 @@
       "profile_url": "https://www.cs.hku.hk/index.php/people/academic-staff/smyiu",
       "direction": "",
       "role": "Professor",
+      "source_group": "计算机科学学部"
+    },
+    {
+      "name": "Prof. Zhang, Zihan",
+      "profile_url": "https://www.cs.hku.hk/people/academic-staff/zihanz/",
+      "direction": "",
+      "role": "Assistant Professor",
       "source_group": "计算机科学学部"
     },
     {

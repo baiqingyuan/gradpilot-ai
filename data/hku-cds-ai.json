@@ -1,7 +1,7 @@
 {
   "source_key": "hku-cds-ai",
   "source_url": "https://www.cds.hku.hk/about/academic-staff/?_sft_division=ai-data-science",
-  "retrieved_at": "2026-11-18T08:47:00.884953+00:00",
+  "retrieved_at": "2026-12-31T04:36:15.179821+00:00",
   "entries": [
     {
       "name": "Prof. CAO, Yuan",
@@ -20,6 +20,13 @@
     {
       "name": "Prof. Dai, Bo",
       "profile_url": "https://ai.hku.hk/people/academic-staff/bdai",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. Fan, Yu",
+      "profile_url": "https://www.ai.hku.hk/people/academic-staff/yufn/",
       "direction": "",
       "role": "Assistant Professor",
       "source_group": "人工智能与数据科学学部"
@@ -60,7 +67,7 @@
       "source_group": "人工智能与数据科学学部"
     },
     {
-      "name": "Prof. Kirkley, Alec William",
+      "name": "Prof. KIRKLEY, Alec William",
       "profile_url": "https://ai.hku.hk/people/academic-staff/akirkley",
       "direction": "",
       "role": "Assistant Professor",
@@ -88,6 +95,13 @@
       "source_group": "人工智能与数据科学学部"
     },
     {
+      "name": "Prof. Li, Bingcong",
+      "profile_url": "https://www.ai.hku.hk/people/academic-staff/bcli/",
+      "direction": "",
+      "role": "Assistant Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
       "name": "Prof. LI, Hongyang",
       "profile_url": "https://ai.hku.hk/index.php/people/academic-staff/hongyang",
       "direction": "",
@@ -102,17 +116,10 @@
       "source_group": "人工智能与数据科学学部"
     },
     {
-      "name": "Prof. Luo, Andrew",
-      "profile_url": "https://www.cds.hku.hk/about/academic-staff/?_sft_division=ai-data-science",
-      "direction": "",
-      "role": "Assistant Professor",
-      "source_group": "人工智能与数据科学学部"
-    },
-    {
       "name": "Prof. LUO, Ping",
       "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/pluo",
       "direction": "",
-      "role": "Associate Professor",
+      "role": "Professor",
       "source_group": "人工智能与数据科学学部"
     },
     {
@@ -204,6 +211,13 @@
       "profile_url": "https://www.ai.hku.hk/index.php/people/academic-staff/yzyu",
       "direction": "",
       "role": "Chair Professor",
+      "source_group": "人工智能与数据科学学部"
+    },
+    {
+      "name": "Prof. Zhang, Yanzhe",
+      "profile_url": "https://www.ai.hku.hk/people/academic-staff/zyanzhe/",
+      "direction": "",
+      "role": "Assistant Professor",
       "source_group": "人工智能与数据科学学部"
     },
     {

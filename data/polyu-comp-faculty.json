@@ -1,7 +1,7 @@
 {
   "source_key": "polyu-comp-faculty",
   "source_url": "https://www.polyu.edu.hk/comp/people/academic-staff/",
-  "retrieved_at": "2026-11-18T09:44:29.707890+00:00",
+  "retrieved_at": "2026-12-31T04:36:15.179821+00:00",
   "entries": [
     {
       "name": "Prof. LI Qing",
@@ -372,6 +372,13 @@
       "role": "Research Assistant Professor",
       "direction": "",
       "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-li-zecheng/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Dr LIU Chunhui",
+      "role": "Research Assistant Professor",
+      "direction": "",
+      "profile_url": "https://www.polyu.edu.hk/comp/people/academic-staff/dr-liu-chunhui/",
       "source_group": "官网 Academic Staff 栏目"
     },
     {

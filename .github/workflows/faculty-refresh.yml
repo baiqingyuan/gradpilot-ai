@@ -1,29 +1,36 @@
-name: Nankai CS associate faculty directory refresh
+name: Faculty directory refresh
 on:
   workflow_dispatch:
+    inputs:
+      school:
+        description: School key to refresh, or all
+        required: false
+        default: all
   schedule:
-    # Weekly on Wednesday 10:35 Beijing time; Actions can run late.
-    - cron: '35 2 * * 3'
+    # Weekly Monday 12:40 Beijing time; Actions can run late.
+    - cron: '40 4 * * 1'
 permissions:
   contents: read
 concurrency:
-  group: nankai-associate-refresh
+  group: faculty-directory-refresh
   cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 120
     env:
       SUPABASE_URL: ${{ secrets.MONITOR_SUPABASE_URL }}
       SUPABASE_SECRET_KEY: ${{ secrets.MONITOR_SUPABASE_SECRET_KEY }}
       ENABLE_SUPERVISOR_REFRESH: ${{ vars.ENABLE_SUPERVISOR_REFRESH }}
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - name: Refresh Nankai associate faculty directory if configured
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Refresh faculty directories if configured
         shell: bash
+        env:
+          SCHOOL: ${{ github.event.inputs.school || 'all' }}
         run: |
           if [[ "$ENABLE_SUPERVISOR_REFRESH" == true && -n "$SUPABASE_URL" && -n "$SUPABASE_SECRET_KEY" ]]; then
-            python3 service/nankai_faculty.py --associate
+            python3 service/run_all_faculty_refresh.py --only "$SCHOOL"
           else
             echo 'Faculty refresh is not enabled; no requests were made.'
           fi

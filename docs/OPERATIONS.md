@@ -55,8 +55,8 @@ Python 采集脚本的依赖在 `service/requirements.txt`。测试不需要把�
 
 工作流在 `.github/workflows/`：
 
-- `official-monitor.yml`：按配置检查固定官网页面是否变化，并写入监测记录。它不会自动发布招生数据。
-- 各校 `*-faculty-refresh.yml`、`hust-highlights-refresh.yml`、`mentor-refresh.yml`：采集对应学校的教师目录，写入 `official_supervisor_snapshots`。学校和脚本的对照表在 [DATA.md](DATA.md)。
+- `official-monitor.yml`：每天检查全部已登记官网页面是否变化，并写入监测记录。单源 403/412/超时只记状态，不会让整次任务失败。它不会自动发布招生数据。
+- `faculty-refresh.yml`：每周统一刷新已适配学校的教师目录，写入 `official_supervisor_snapshots`。可用 `workflow_dispatch` 指定单个 `school` 或 `all`。单校受限或改版时保留库中已核验快照，并继续其余学校。学校和脚本的对照表在 [DATA.md](DATA.md)。
 
 下面这些行为要保持原样。返回验证页或标题不匹配时，监测保留上次有效基线。
 

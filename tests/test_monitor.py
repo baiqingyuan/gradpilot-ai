@@ -24,6 +24,7 @@ class MonitorTests(unittest.TestCase):
 def only_monitor_sources(monitor, sources):
  with ExitStack() as stack:
   stack.enter_context(patch.object(monitor,'SOURCES',sources))
+  stack.enter_context(patch.object(monitor,'registered_sources',return_value=sources))
   for provider in ('bnu','recommendation','hku','cuhk','cityu','polyu','hkbu','lingnan','eduhk',
                    'um','must','cityum','mpu','ntu','nus','smu','sutd','sydney'):
    stack.enter_context(patch.object(monitor,provider+'_sources',return_value=()))
@@ -41,9 +42,55 @@ class MonitorRunTests(unittest.TestCase):
    return b'new page'
   sources=(('ok','A','https://x.example/ok'),('blocked','B','https://x.example/blocked'),('broken','C','https://x.example/broken'))
   with only_monitor_sources(monitor,sources), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'allowed',side_effect=lambda u, rules_cache=None:not u.endswith('/blocked')), patch.object(monitor,'fetch',side_effect=fetch_page), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key'}):
-   self.assertEqual(monitor.run(),1)
+   self.assertEqual(monitor.run(),0)
   self.assertEqual([r['status'] for r in records],['changed','blocked','error'])
   self.assertIsNone(records[1]['digest']); self.assertIsNone(records[2]['digest'])
+
+ def test_http_403_and_412_are_blocked_and_partial_failure_exits_zero(self):
+  from urllib.error import HTTPError
+  from service import monitor
+  records=[]
+  def db(base,key,path,method='GET',data=None,**_kwargs):
+   if method=='GET': return [{'digest':'a'*64}]
+   records.append(data)
+  def fetch_page(url,limit=monitor.MAX_BYTES):
+   if url.endswith('/forbidden'): raise HTTPError(url,403,'forbidden',{},None)
+   if url.endswith('/precondition'): raise HTTPError(url,412,'precondition',{},None)
+   return b'same page'
+  sources=(('ok','A','https://x.example/ok'),('forbidden','B','https://x.example/forbidden'),('precondition','C','https://x.example/precondition'))
+  with only_monitor_sources(monitor,sources), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'allowed',return_value=True), patch.object(monitor,'fetch',side_effect=fetch_page), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key'}):
+   self.assertEqual(monitor.run(),0)
+  self.assertEqual([r['status'] for r in records],['changed','blocked','blocked'])
+  self.assertIn('403',records[1]['detail']); self.assertIn('412',records[2]['detail'])
+
+ def test_all_sources_failing_returns_nonzero(self):
+  from service import monitor
+  def db(base,key,path,method='GET',data=None,**_kwargs):
+   if method=='GET': return None
+  sources=(('broken','C','https://x.example/broken'),)
+  with only_monitor_sources(monitor,sources), patch.object(monitor,'database_call',side_effect=db), patch.object(monitor,'allowed',return_value=True), patch.object(monitor,'fetch',side_effect=OSError('offline')), patch.object(monitor.time,'sleep'), patch.dict('os.environ',{'SUPABASE_URL':'https://testproject.supabase.co','SUPABASE_SECRET_KEY':'fake-test-key'}):
+   self.assertEqual(monitor.run(),1)
+
+ def test_registered_sources_include_every_allowlisted_page_once(self):
+  from service.monitor import registered_sources, SOURCES, BNU_CODES, RECOMMEND_SOURCES, HKU_ADMISSION_SOURCES, SYDNEY_SOURCES
+  rows=registered_sources(); keys=[row[0] for row in rows]
+  self.assertEqual(len(keys),len(set(keys)))
+  self.assertTrue(set(key for key,_,_ in SOURCES)<=set(keys))
+  self.assertTrue({'bnu-2027-dept-'+code for code in BNU_CODES}<=set(keys))
+  self.assertTrue({row[0] for row in RECOMMEND_SOURCES}<=set(keys))
+  self.assertTrue({row[0] for row in HKU_ADMISSION_SOURCES}<=set(keys))
+  self.assertTrue({row[0] for row in SYDNEY_SOURCES}<=set(keys))
+  self.assertGreater(len(rows),len(SOURCES)+len(BNU_CODES))
+
+ def test_summary_lists_changed_blocked_and_error_ids(self):
+  from service.monitor import monitor_summary
+  text=monitor_summary([
+   {'source_key':'ok','status':'unchanged'},
+   {'source_key':'moved','status':'changed'},
+   {'source_key':'walled','status':'blocked'},
+   {'source_key':'down','status':'error'},
+  ])
+  self.assertIn('总计：4',text); self.assertIn('moved',text); self.assertIn('walled',text); self.assertIn('down',text)
 
  def test_run_fetches_each_hosts_robots_policy_once(self):
   from service import monitor

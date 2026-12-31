@@ -505,6 +505,70 @@ def classify(digest, previous):
  if previous is None:return 'baseline'
  return 'unchanged' if digest==previous else 'changed'
 
+BLOCKED_HTTP_CODES=frozenset({401,403,407,412,429})
+
+def classify_http_error(exc):
+ code=getattr(exc,'code',None)
+ if code in BLOCKED_HTTP_CODES:
+  return 'blocked',f'HTTP {code}：官网限制自动访问，未绕过'
+ if code in (301,302,303,307,308):
+  return 'error',f'HTTP {code}：官网地址已跳转，未跟随重定向'
+ if isinstance(code,int):
+  return 'error',f'HTTP {code}：获取或比较失败；请查看来源与网络状态'
+ return 'error','获取或比较失败；请查看来源与网络状态'
+
+def classify_fetch_exception(exc):
+ if isinstance(exc,error.HTTPError):
+  return classify_http_error(exc)
+ if isinstance(exc,(TimeoutError,error.URLError,OSError)):
+  return 'error','请求超时或网络失败；请查看来源与网络状态'
+ return 'error','获取或比较失败；请查看来源与网络状态'
+
+def registered_sources():
+ # Check every allowlisted official page on each run; rotation helpers remain for tests and docs.
+ bnu=(BNU_INDEX,)+tuple((f'bnu-2027-dept-{code}',f'北京师范大学2027硕士目录院系{code}',f'https://yz.bnu.edu.cn/content/zyml/2027/ssxx_yxsm-{code}.html') for code in BNU_CODES)
+ sydney=tuple((key,name,SYDNEY+path) for key,name,path,_,_ in SYDNEY_SOURCES)
+ ntu=tuple((key,name,url) for key,name,url,_ in NTU_SOURCES)
+ nus=tuple((key,name,url) for key,name,url,_,_ in NUS_SOURCES)
+ smu=tuple((key,name,url) for key,name,url,_,_ in SMU_SOURCES)
+ sutd=tuple((key,name,url) for key,name,url,_,_ in SUTD_SOURCES)
+ mpu=tuple((key,name,'https://www.mpu.edu.mo/'+path) for key,name,path,_,_ in MPU_ADMISSIONS)
+ groups=(SOURCES,bnu,RECOMMEND_SOURCES,HKU_ADMISSION_SOURCES,CUHK_ADMISSION_SOURCES,CITYU_ADMISSION_SOURCES,
+         POLYU_ADMISSION_SOURCES,HKBU_ADMISSION_SOURCES,LINGNAN_ADMISSION_SOURCES,EDUHK_ADMISSION_SOURCES,
+         UM_ADMISSION_SOURCES,MUST_ADMISSION_SOURCES,CITYUM_ADMISSION_SOURCES,mpu,ntu,nus,smu,sutd,sydney)
+ seen=set(); rows=[]
+ for group in groups:
+  for item in group:
+   if item[0] in seen:continue
+   seen.add(item[0]); rows.append(item)
+ return tuple(rows)
+
+def monitor_summary(results):
+ counts={'baseline':0,'unchanged':0,'changed':0,'blocked':0,'error':0}
+ for row in results:
+  counts[row['status']]=counts.get(row['status'],0)+1
+ ok=counts['baseline']+counts['unchanged']
+ lines=['## 官网招生源监控汇总','',
+        f"- 总计：{len(results)}",
+        f"- 成功 / 无变化：{ok}（基线 {counts['baseline']}，无变化 {counts['unchanged']}）",
+        f"- 检测到变更：{counts['changed']}",
+        f"- 受限 blocked：{counts['blocked']}",
+        f"- 错误 error：{counts['error']}",
+        '']
+ changed=[row['source_key'] for row in results if row['status']=='changed']
+ blocked=[row['source_key'] for row in results if row['status']=='blocked']
+ failed=[row['source_key'] for row in results if row['status']=='error']
+ lines.append('变更来源：'+(', '.join(changed) if changed else '无'))
+ lines.append('受限来源：'+(', '.join(blocked) if blocked else '无'))
+ lines.append('错误来源：'+(', '.join(failed) if failed else '无'))
+ return '\n'.join(lines)+'\n'
+
+def write_step_summary(text):
+ print(text,end='')
+ path=os.environ.get('GITHUB_STEP_SUMMARY','').strip()
+ if path:
+  with open(path,'a',encoding='utf-8') as handle:handle.write(text if text.endswith('\n') else text+'\n')
+
 def database_url():
  value=os.environ.get('SUPABASE_URL','').strip().rstrip('/')
  u=parse.urlsplit(value)
@@ -532,12 +596,14 @@ def database_call(base,key,path,method='GET',data=None,ignore_duplicates=False,m
   except (ValueError,UnicodeDecodeError,AttributeError):pass
   raise RuntimeError(f'database HTTP {exc.code} code {code}') from None
 
-def run():
+def run(sources=None):
  key=os.environ.get('SUPABASE_SECRET_KEY','').strip()
  if not key:raise ValueError('SUPABASE_SECRET_KEY is not configured')
- base=database_url(); failures=0; rules_cache={}
- today=datetime.now(timezone.utc).date()
- for source_key,name,url in SOURCES + bnu_sources(today) + recommendation_sources(today) + hku_sources(today) + cuhk_sources(today) + cityu_sources(today) + polyu_sources(today) + hkbu_sources(today) + lingnan_sources(today) + eduhk_sources(today) + um_sources(today) + must_sources(today) + cityum_sources(today) + mpu_sources(today) + ntu_sources(today) + nus_sources(today) + smu_sources(today) + sutd_sources(today) + sydney_sources(today):
+ base=database_url(); rules_cache={}; results=[]; persist_failures=0
+ scheduled=tuple(sources) if sources is not None else registered_sources()
+ if not scheduled:raise ValueError('no official sources registered')
+ for source_key,name,url in scheduled:
+  status,digest,detail='error',None,'获取或比较失败；请查看来源与网络状态'
   try:
    rows=database_call(base,key,'monitor_checks?source_key=eq.'+parse.quote(source_key)+'&digest=not.is.null&select=digest&order=checked_at.desc&limit=1')
    previous=rows[0]['digest'] if rows else None
@@ -549,16 +615,22 @@ def run():
      candidates=extract_candidates(source_key,name,url,body)
      if candidates:
       database_call(base,key,'source_candidates?on_conflict=source_key,url',method='POST',data=candidates,ignore_duplicates=True)
-  except Exception:
-   failures+=1;status,digest,detail='error',None,'获取或比较失败；请查看来源与网络状态'
+  except Exception as exc:
+   status,detail=classify_fetch_exception(exc); digest=None
   try:database_call(base,key,'monitor_checks','POST',{'source_key':source_key,'source_name':name,'source_url':url,'status':status,'digest':digest,'detail':detail})
   except Exception as exc:
-   failures+=1
-   detail=str(exc) if isinstance(exc,RuntimeError) and str(exc).startswith('database HTTP ') else 'connection or response failure'
-   print('Unable to persist check for '+source_key+': '+detail,file=sys.stderr);continue
-  print(source_key+': '+status)
+   persist_failures+=1
+   persist_detail=str(exc) if isinstance(exc,RuntimeError) and str(exc).startswith('database HTTP ') else 'connection or response failure'
+   print('Unable to persist check for '+source_key+': '+persist_detail,file=sys.stderr)
+   results.append({'source_key':source_key,'status':'error','detail':persist_detail})
+   continue
+  results.append({'source_key':source_key,'status':status,'detail':detail})
+  print(source_key+': '+status+(f' ({detail})' if detail and status in ('blocked','error') else ''))
   time.sleep(2)
- return 1 if failures else 0
+ write_step_summary(monitor_summary(results))
+ succeeded=sum(1 for row in results if row['status'] in ('baseline','unchanged','changed'))
+ if persist_failures==len(scheduled) or succeeded==0:return 1
+ return 0
 
 if __name__=='__main__':
  try:sys.exit(run())

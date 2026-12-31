@@ -71,44 +71,44 @@
 | --- | --- | --- | --- | --- |
 | 悉尼大学 | `data/sydney-cs-faculty.json` | 无自动师资脚本 | 招生页在 `official-monitor.yml` | 人工核验子集，2026-11-23 |
 | 墨尔本大学 | `data/unimelb-cis-faculty.json` | 无自动师资脚本 | 无师资刷新 | 人工核验子集，2026-11-23 |
-| 新加坡科技设计大学 | `data/sutd-istd-faculty.json` | `service/sutd_faculty.py` | `sutd-faculty-refresh.yml` | 2026-11-23 |
-| 新加坡管理大学 | `data/smu-scis-faculty.json` | `service/smu_faculty.py` | `smu-faculty-refresh.yml` | 2026-11-23 |
-| 新加坡国立大学 | `data/nus-computing-faculty.json` | `service/nus_faculty.py` | `nus-faculty-refresh.yml` | 2026-11-23 |
-| 南洋理工大学 | `data/ntu-ccds-faculty.json` | `service/ntu_faculty.py` | `ntu-faculty-refresh.yml` | 2026-11-23 |
-| 澳门理工大学 | `data/mpu-fas-faculty.json` | `service/mpu_faculty.py` | `mpu-faculty-refresh.yml` | 2026-11-19 |
-| 澳门城市大学 | `data/cityum-fds-faculty.json` | `service/cityu_macau_faculty.py` | `cityu-macau-faculty-refresh.yml` | 2026-11-19 |
-| 澳门科技大学 | `data/must-cse-faculty.json`、`data/must-cse-supervisors.json` | `service/must_faculty.py` | `must-faculty-refresh.yml` | 教研团队和学位导师分开。工程科学系那一页没有单独快照 |
-| 澳门大学 | `data/um-csc-faculty.json`、`data/um-aix-faculty.json`、`data/um-cs-phd-supervisors.json` | `service/macau_faculty.py` | `macau-faculty-refresh.yml` | 博士潜在导师表是人工核验 |
+| 新加坡科技设计大学 | `data/sutd-istd-faculty.json` | `service/sutd_faculty.py` | `faculty-refresh.yml` | 2026-11-23 |
+| 新加坡管理大学 | `data/smu-scis-faculty.json` | `service/smu_faculty.py` | `faculty-refresh.yml` | 2026-11-23 |
+| 新加坡国立大学 | `data/nus-computing-faculty.json` | `service/nus_faculty.py` | `faculty-refresh.yml` | 2026-11-23 |
+| 南洋理工大学 | `data/ntu-ccds-faculty.json` | `service/ntu_faculty.py` | `faculty-refresh.yml` | 2026-11-23 |
+| 澳门理工大学 | `data/mpu-fas-faculty.json` | `service/mpu_faculty.py` | `faculty-refresh.yml` | 2026-11-19 |
+| 澳门城市大学 | `data/cityum-fds-faculty.json` | `service/cityu_macau_faculty.py` | `faculty-refresh.yml` | 2026-11-19 |
+| 澳门科技大学 | `data/must-cse-faculty.json`、`data/must-cse-supervisors.json` | `service/must_faculty.py` | `faculty-refresh.yml` | 教研团队和学位导师分开。工程科学系那一页没有单独快照 |
+| 澳门大学 | `data/um-csc-faculty.json`、`data/um-aix-faculty.json`、`data/um-cs-phd-supervisors.json` | `service/macau_faculty.py` | `faculty-refresh.yml` | 博士潜在导师表是人工核验 |
 | 香港教育大学 | `data/eduhk-mit-faculty.json` | 无自动师资脚本 | 无师资刷新 | 人工核验，2026-11-19 |
-| 岭南大学 | `data/lingnan-sds-faculty.json` | `service/lingnan_faculty.py` | `lingnan-faculty-refresh.yml` | 2026-11-19 |
-| 香港理工大学 | `data/polyu-comp-faculty.json`、`data/polyu-dsai-faculty.json` | `service/polyu_faculty.py` | `polyu-faculty-refresh.yml` | 两个学系 |
-| 香港城市大学 | `data/cityu-cs-faculty.json`、`data/cityu-ds-faculty.json` | `service/cityu_faculty.py` | `cityu-faculty-refresh.yml` | 两个学系 |
-| 香港中文大学 | `data/cuhk-cse-faculty.json` | `service/cuhk_faculty.py` | `cuhk-faculty-refresh.yml` | 2026-11-18 |
-| 香港大学 | `data/hku-cds-cs.json`、`data/hku-cds-ai.json` | `service/hku_faculty.py` | `hku-faculty-refresh.yml` | 计算机科学、人工智能与数据科学两个学部 |
-| 香港科技大学 | `data/hkust-cse-regular.json` | `service/hkust_faculty.py` | `hkust-faculty-refresh.yml` | 只含 Regular 栏目 |
-| 南方科技大学 | `data/sustech-cse-full-time.json` | `service/sustech_faculty.py` | `sustech-faculty-refresh.yml` | 2026-11-15 |
-| 西北工业大学 | `data/npu-1515-faculty.json` 等六个系所文件 | `service/npu_faculty.py` | `npu-faculty-refresh.yml` | 按官网树编号分文件 |
-| 北京理工大学 | `data/bit-cs-doctors.json`、`data/bit-cs-masters.json` | `service/bit_faculty.py` | `bit-faculty-refresh.yml` | 博导栏目和硕导栏目分开 |
-| 中南大学 | `data/csu-computing-directory.json` | `service/csu_faculty.py` | `csu-faculty-refresh.yml` | 研究方向待核实 |
-| 西安交通大学 | `data/xjtu-cs-homepages.json` | `service/xjtu_faculty.py` | `xjtu-faculty-refresh.yml` | 2026-11-15 |
-| 武汉大学 | `data/whu-cs-faculty.json` | `service/whu_faculty.py` | `whu-faculty-refresh.yml` | 2026-11-15 |
-| 大连理工大学 | `data/dlut-cs-roster.json` | `service/dlut_faculty.py` | `dlut-faculty-refresh.yml` | 2026-11-13 |
-| 东南大学 | `data/seu-faculty-by-research.json` | `service/seu_faculty.py` | `seu-faculty-refresh.yml` | 2026-11-13 |
-| 吉林大学 | `data/jlu-cs-tenure-track.json` | `service/jlu_faculty.py` | `jlu-faculty-refresh.yml` | 只含准聘长聘栏目 |
-| 厦门大学 | `data/xmu-cs-js.json`、`xmu-cs-fjs.json`、`xmu-cs-zljs.json` | `service/xmu_faculty.py` | `xmu-faculty-refresh.yml` | 按职称分文件 |
-| 山东大学 | `data/sdu-cs-js.json` 等五个职称文件 | `service/sdu_faculty.py` | `sdu-faculty-refresh.yml` | 2026-11-10 |
-| 华中科技大学 | `data/hust-cs-highlights.json` | `service/hust_faculty.py` | `hust-highlights-refresh.yml` | 只含首页学者风采 |
-| 北京航空航天大学 | `data/buaa-cs-faculty.json` | `service/buaa_faculty.py` | `buaa-faculty-refresh.yml` | 2026-11-10 |
-| 南开大学 | `data/nankai-cs-professors.json`、`data/nankai-cs-associate.json` | `service/nankai_faculty.py` | `nankai-faculty-refresh.yml`、`nankai-associate-refresh.yml` | 教授和副教授分开 |
-| 华东师范大学 | `data/ecnu-cs-faculty.json` | `service/ecnu_faculty.py` | `ecnu-faculty-refresh.yml` | 2026-11-10 |
-| 哈尔滨工业大学 | `data/hit-cs-faculty.json`、`hit-software-faculty.json`、`hit-cyber-faculty.json`、`hit-ai-faculty.json`、`hit-lab-faculty.json` | `service/hit_faculty.py` | `hit-faculty-refresh.yml` | 前台加载这五个单位。`data/hit-editor-faculty.json` 在仓库里，聚焦视图不展示编辑部，接口没有加载它 |
-| 上海大学 | `data/shu-cs-faculty.json` | `service/shu_faculty.py` | `shu-faculty-refresh.yml` | 2026-11-10 |
-| 四川大学 | `data/scu-ai-faculty.json` | `service/scu_faculty.py` | `scu-faculty-refresh.yml` | 只含人工智能学院教授栏目。`lib/people.ts` 另有少量人工记录，2026-12-30 又核验了人工智能学院个人页 |
-| 南京大学 | `data/nju-cs-professors.json`、`data/nju-cs-associate-list.json` | `service/nju_faculty.py` | `nju-faculty-refresh.yml`、`nju-associate-refresh.yml` | 师资队伍总入口没有单独快照，见下表 |
-| 中国科学技术大学 | `data/ustc-cs-professors.json`、`data/ustc-cs-associate-professors.json` | `service/ustc_faculty.py` | `ustc-faculty-refresh.yml`、`ustc-associate-refresh.yml` | 教授地址见下一节 |
-| 牛津大学 | `data/oxford-cs-faculty.json` | `service/oxford_faculty.py` | `oxford-faculty-refresh.yml` | 2026-11-07。另有高级计算机科学硕士的人工项目 |
-| 剑桥大学 | `data/cambridge-cs-faculty.json` | `service/cambridge_faculty.py` | `cambridge-faculty-refresh.yml` | 有教师目录。2026-12-14 另核对了 MPhil 与 PhD 招生页 |
-| 北京大学 | 随站没有快照 | `service/mentor_catalog.py` | `mentor-refresh.yml` | 只有数据库里通过校验的更新才会出现名单。`lib/people.ts` 另有少量人工记录，2026-12-30 又核验了计算机学院个人页 |
+| 岭南大学 | `data/lingnan-sds-faculty.json` | `service/lingnan_faculty.py` | `faculty-refresh.yml` | 2026-11-19 |
+| 香港理工大学 | `data/polyu-comp-faculty.json`、`data/polyu-dsai-faculty.json` | `service/polyu_faculty.py` | `faculty-refresh.yml` | 两个学系 |
+| 香港城市大学 | `data/cityu-cs-faculty.json`、`data/cityu-ds-faculty.json` | `service/cityu_faculty.py` | `faculty-refresh.yml` | 两个学系 |
+| 香港中文大学 | `data/cuhk-cse-faculty.json` | `service/cuhk_faculty.py` | `faculty-refresh.yml` | 2026-11-18 |
+| 香港大学 | `data/hku-cds-cs.json`、`data/hku-cds-ai.json` | `service/hku_faculty.py` | `faculty-refresh.yml` | 计算机科学、人工智能与数据科学两个学部 |
+| 香港科技大学 | `data/hkust-cse-regular.json` | `service/hkust_faculty.py` | `faculty-refresh.yml` | 只含 Regular 栏目 |
+| 南方科技大学 | `data/sustech-cse-full-time.json` | `service/sustech_faculty.py` | `faculty-refresh.yml` | 2026-11-15 |
+| 西北工业大学 | `data/npu-1515-faculty.json` 等六个系所文件 | `service/npu_faculty.py` | `faculty-refresh.yml` | 按官网树编号分文件 |
+| 北京理工大学 | `data/bit-cs-doctors.json`、`data/bit-cs-masters.json` | `service/bit_faculty.py` | `faculty-refresh.yml` | 博导栏目和硕导栏目分开 |
+| 中南大学 | `data/csu-computing-directory.json` | `service/csu_faculty.py` | `faculty-refresh.yml` | 研究方向待核实 |
+| 西安交通大学 | `data/xjtu-cs-homepages.json` | `service/xjtu_faculty.py` | `faculty-refresh.yml` | 2026-11-15 |
+| 武汉大学 | `data/whu-cs-faculty.json` | `service/whu_faculty.py` | `faculty-refresh.yml` | 2026-11-15 |
+| 大连理工大学 | `data/dlut-cs-roster.json` | `service/dlut_faculty.py` | `faculty-refresh.yml` | 2026-11-13 |
+| 东南大学 | `data/seu-faculty-by-research.json` | `service/seu_faculty.py` | `faculty-refresh.yml` | 2026-11-13 |
+| 吉林大学 | `data/jlu-cs-tenure-track.json` | `service/jlu_faculty.py` | `faculty-refresh.yml` | 只含准聘长聘栏目 |
+| 厦门大学 | `data/xmu-cs-js.json`、`xmu-cs-fjs.json`、`xmu-cs-zljs.json` | `service/xmu_faculty.py` | `faculty-refresh.yml` | 按职称分文件 |
+| 山东大学 | `data/sdu-cs-js.json` 等五个职称文件 | `service/sdu_faculty.py` | `faculty-refresh.yml` | 2026-11-10 |
+| 华中科技大学 | `data/hust-cs-highlights.json` | `service/hust_faculty.py` | `faculty-refresh.yml` | 只含首页学者风采 |
+| 北京航空航天大学 | `data/buaa-cs-faculty.json` | `service/buaa_faculty.py` | `faculty-refresh.yml` | 2026-11-10 |
+| 南开大学 | `data/nankai-cs-professors.json`、`data/nankai-cs-associate.json` | `service/nankai_faculty.py` | `faculty-refresh.yml` | 教授和副教授分开 |
+| 华东师范大学 | `data/ecnu-cs-faculty.json` | `service/ecnu_faculty.py` | `faculty-refresh.yml` | 2026-12-31 再次访问名录仍返回 HTTP 412，未绕过；保留原快照 |
+| 哈尔滨工业大学 | `data/hit-cs-faculty.json`、`hit-software-faculty.json`、`hit-cyber-faculty.json`、`hit-ai-faculty.json`、`hit-lab-faculty.json` | `service/hit_faculty.py` | `faculty-refresh.yml` | 前台加载这五个单位。`data/hit-editor-faculty.json` 在仓库里，聚焦视图不展示编辑部，接口没有加载它 |
+| 上海大学 | `data/shu-cs-faculty.json` | `service/shu_faculty.py` | `faculty-refresh.yml` | 2026-11-10 |
+| 四川大学 | `data/scu-ai-faculty.json` | `service/scu_faculty.py` | `faculty-refresh.yml` | 只含人工智能学院教授栏目。`lib/people.ts` 另有少量人工记录，2026-12-30 又核验了人工智能学院个人页 |
+| 南京大学 | `data/nju-cs-professors.json`、`data/nju-cs-associate-list.json` | `service/nju_faculty.py` | `faculty-refresh.yml` | 师资队伍总入口没有单独快照，见下表 |
+| 中国科学技术大学 | `data/ustc-cs-professors.json`、`data/ustc-cs-associate-professors.json` | `service/ustc_faculty.py` | `faculty-refresh.yml` | 教授地址见下一节 |
+| 牛津大学 | `data/oxford-cs-faculty.json` | `service/oxford_faculty.py` | `faculty-refresh.yml` | 2026-11-07。另有高级计算机科学硕士的人工项目 |
+| 剑桥大学 | `data/cambridge-cs-faculty.json` | `service/cambridge_faculty.py` | `faculty-refresh.yml` | 有教师目录。2026-12-14 另核对了 MPhil 与 PhD 招生页 |
+| 北京大学 | 随站没有快照 | `service/mentor_catalog.py` | `faculty-refresh.yml` | 只有数据库里通过校验的更新才会出现名单。`lib/people.ts` 另有少量人工记录，2026-12-30 又核验了计算机学院个人页 |
 
 ## 只有目录入口 / 待核实
 
@@ -142,7 +142,7 @@
 
 ## 剑桥大学招生项目
 
-教师目录仍是 `data/cambridge-cs-faculty.json`，61 条，采集于 2026-11-10，含官网标注的荣休人员。这次没有重写这份快照。
+教师目录现为 `data/cambridge-cs-faculty.json`，53 条，采集于 2026-12-31。旧地址 `https://www.cst.cam.ac.uk/people/directory/faculty` 返回 HTTP 302，跳到官网 Academic staff 名录 `https://www.cst.cam.ac.uk/people/academic.html`。这一页按姓、名列出当前学术人员，没有再标注荣休人员。
 
 2026-12-14 从计算机系首页 `https://www.cst.cam.ac.uk/` 进入招生栏目，并打开了下面两页。课程名称和学位按页面标题和正文记录。这两页没有写出学费金额，标为待核实。
 
@@ -218,13 +218,13 @@
 - 自动教师资料超过 8 天、人工教师资料超过 45 天会显示复核提醒。这描述的是资料年龄，不证明官网已经发生变化。
 - 2026 年 11 月的自动快照会触发 8 天提醒。人工核验是否触发 45 天提醒，取决于该条记录自己的核验日期。2026-12-14 这次没有重写师资快照。中国科大教授名单与 2026-11-07 的快照一致，所以采集时间保持不变。
 
-悉尼大学的授课型校级申请日历、学院费用区间和研究型 RTP 奖学金轮次分别标注。7 个官网来源按每天 2 个轮查，比较正文变化；师资是人工核验子集。
+悉尼大学的授课型校级申请日历、学院费用区间和研究型 RTP 奖学金轮次分别标注。官网招生源改为每日检查全部已登记页面，单源失败不影响其余来源；师资是人工核验子集。
 
 ## 怎样新增一所学校
 
 1. 写下学校官网、院系、学位、推免或统考，以及适用年份。
 2. 检查 robots 和访问结果。如果返回 403、412 或验证页，只在 `lib/faculty-directories.ts` 增加一条 `listing: 'entry-only'` 的入口，在 `lib/coverage.ts` 写明原因，并更新上面的「只有目录入口」表。不要写采集脚本，不要填教师姓名。
-3. 如果页面可以正常采集，再增加 `service/` 脚本、`tests/test_*.py`、`data/` 快照、`.github/workflows/` 工作流，以及 `app/api/supervisors/route.ts` 里的来源配置。快照必须带 `source_url` 和 `retrieved_at`。
+3. 如果页面可以正常采集，再增加 `service/` 脚本、`tests/test_*.py`、`data/` 快照，把学校键加入 `service/run_all_faculty_refresh.py`，以及 `app/api/supervisors/route.ts` 里的来源配置。快照必须带 `source_url` 和 `retrieved_at`。
 4. 招生项目放进 `data/verified-programs.json`，或为整本目录单独写解析脚本和快照。官网没写的字段留空或标待核实。
 5. 需要中文检索时，把规范中文名放在 `schoolChineseAliases` 的最前面，简称接在后面。不要为了页面好看删掉简称，搜索依赖整串文字。
 6. 跑文末的本地检查。发布后核对线上结果。定时任务要另外看实际运行记录。

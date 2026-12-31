@@ -156,16 +156,17 @@ def parse_comp_leaders(body):
 def parse_dsai_area(body, area):
     text = body.decode('utf-8-sig')
     title, _ = DSAI_AREAS[area]
-    heading = re.search(r'<h1[^>]+class="[^"]*\bplate-title__text\b[^"]*"[^>]*>([^<>]+)</h1>',text)
-    tables = re.findall(r'<h2[^>]*>\s*Faculty\s*</h2>\s*(?:<p[^>]*>\s*</p>\s*)?<table\b[^>]*>(.*?)</table>',text,re.S)
-    if not heading or clean(unescape(heading[1])) != title or len(tables) != 1:
+    heading = re.search(r'<h1[^>]+class="[^"]*\bplate-title__text\b[^"]*"[^>]*>(.*?)</h1>',text,re.S)
+    faculty = re.search(r'<h2[^>]*>\s*Faculty\s*</h2>(.*)',text,re.S)
+    if not heading or clean(unescape(re.sub(r'<[^>]+>','',heading[1]))) != title or not faculty:
+        raise ValueError('unrecognised PolyU DSAI research area directory')
+    section = re.split(r'<h2\b', faculty[1], maxsplit=1)[0]
+    if '<table' not in section and '<ul' not in section:
         raise ValueError('unrecognised PolyU DSAI research area directory')
     keys = set()
-    for href in re.findall(r'<a\s+[^>]*href="([^"]+)"',tables[0]):
+    for href in re.findall(r'<a\s+[^>]*href="([^"]+)"', section):
         key = profile_key(urljoin(ORIGIN,unescape(href)),'dsai')
         if key:
-            if key in keys:
-                raise ValueError('duplicate PolyU DSAI area member')
             keys.add(key)
     if not 3 <= len(keys) <= 40:
         raise ValueError('incomplete PolyU DSAI area directory')
