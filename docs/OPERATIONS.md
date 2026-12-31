@@ -32,7 +32,7 @@ Python 采集脚本的依赖在 `service/requirements.txt`。测试不需要把�
 3. 把项目 URL 和 anon／publishable key 填入 `.env.local` 或部署平台的 `SUPABASE_URL`、`SUPABASE_ANON_KEY`。
 4. 在 Supabase Auth 创建用户，由可信管理员将该用户 UUID 加入 `public.admins.user_id`，然后访问 `/admin` 登录。
 
-`supabase/first_setup.sql` 是早期初始化辅助脚本，不代替后续迁移。`supabase/seed.sql` 是演示数据。`supabase/official_seed.sql` 是早期官网试点数据，使用前要复核时效，重复导入可能产生重复记录。
+`supabase/first_setup.sql` 是早期初始化辅助脚本，不代替后续迁移。`supabase/seed.sql` 不再写入项目。`supabase/official_seed.sql` 是早期官网试点数据，使用前要复核时效，重复导入可能产生重复记录。已有数据库应执行 `202612310011_drop_demo_programs.sql`，清掉早期演示项目。
 
 管理员身份由服务端和 RLS 校验。生产环境要用普通用户和管理员分别验证访问权限。模拟测试不能证明线上 RLS 配置正确。
 

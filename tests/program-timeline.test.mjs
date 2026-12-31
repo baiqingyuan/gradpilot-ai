@@ -31,7 +31,7 @@ test('timeline keeps only explicit calendar deadlines and groups by month',()=>{
   {id:'b',school:'港大',name:'MSc',deadline:'2027-01-31'},
   {id:'c',school:'纽约大学',name:'MSCS',deadline:null},
   {id:'d',school:'UCSD',name:'MS',deadline:'2026-12-16'},
-  {id:'e',school:'示例',name:'demo',deadline:'2027-01-05',isDemo:true},
+  {id:'e',school:'夹具学校',name:'夹具项目',deadline:'2027-01-05',isDemo:true},
   {id:'f',school:'剑桥',name:'MPhil',deadline:'2027-02-25'},
  ];
  const grouped=timeline.groupProgramsByDeadlineMonth(rows,now);

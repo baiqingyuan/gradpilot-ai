@@ -8,7 +8,6 @@ import {FactText,Parenthetical,TitleName} from '@/components/reading-marks';
 import {StaggerItem} from '@/components/motion-ui';
 
 function verifiedText(p:Program){
- if(p.isDemo)return '演示数据，不是真实招生信息';
  return `${p.sourceKind==='catalogue_snapshot'?'官网目录提取':'人工核验'} ${p.verifiedAt?formatDate(p.verifiedAt):'日期待核实'}`;
 }
 function earlierRoundNote(program:Program){

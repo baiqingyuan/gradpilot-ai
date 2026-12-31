@@ -25,7 +25,7 @@ test('program action tasks stay unique and readable',()=>{
  assert.equal(again.tasks.length,1);
  assert.equal(hasActionTask(again.tasks,text),true);
  assert.equal(addUniqueTask([{text:'已有',done:false}],'  ').added,false);
- const long=programActionTask('示例大学','甲'.repeat(200));
+ const long=programActionTask('夹具学校甲','甲'.repeat(200));
  assert.equal(long.length<=120,true);
  assert.match(long,/^核对 /);
  assert.match(long,/申请材料与截止时间$/);
@@ -50,7 +50,7 @@ test('mentor action tasks stay unique and readable',()=>{
  assert.equal(again.added,false);
  assert.equal(again.exists,true);
  assert.equal(hasActionTask(again.tasks,text),true);
- const long=mentorActionTask('甲'.repeat(80),'示例大学');
+ const long=mentorActionTask('甲'.repeat(80),'夹具学校甲');
  assert.equal(long.length<=120,true);
  assert.match(long,/^查看 /);
  assert.match(long,/导师主页与套磁准备$/);
