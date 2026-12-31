@@ -1,5 +1,6 @@
 import {lookup} from 'node:dns/promises';
-import {chatCompletionsUrl,publicHttpsBaseUrl} from '@/lib/agent-api';
+import {allowedAgentBaseUrl,isLocalAgentHost} from '@/lib/agent-api';
+import {chatEndpoint} from '@/lib/agent-chat';
 
 function privateIp(address:string){
  const ip=address.toLowerCase();
@@ -12,16 +13,26 @@ function privateIp(address:string){
  return false;
 }
 
-export async function resolveChatEndpoint(baseUrl:string){
- const endpoint=chatCompletionsUrl(baseUrl);
- const root=publicHttpsBaseUrl(baseUrl);
- if(!endpoint||!root)return '';
- const host=new URL(root).hostname;
+export async function resolveAgentBase(baseUrl:string){
+ const root=allowedAgentBaseUrl(baseUrl);
+ if(!root)return '';
+ const host=new URL(root).hostname.toLowerCase();
+ if(isLocalAgentHost(host))return root;
  try{
   const records=await lookup(host,{all:true});
   if(!records.length||records.some(row=>privateIp(row.address)))return '';
  }catch{
   return '';
  }
- return endpoint;
+ return root;
+}
+
+export async function resolveChatEndpoint(baseUrl:string,provider='custom',model=''){
+ const root=await resolveAgentBase(baseUrl);
+ if(!root)return '';
+ return chatEndpoint(root,provider,model);
+}
+
+export async function resolveModelsEndpoint(baseUrl:string){
+ return resolveAgentBase(baseUrl);
 }

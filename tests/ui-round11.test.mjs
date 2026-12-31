@@ -33,8 +33,8 @@ test('settings is a centered two-pane modal and hosts faculty sources',()=>{
  assert.match(browser,/target="_blank"/);
  assert.match(css,/\.settings-layer \{[\s\S]*justify-content: center;/);
  assert.match(css,/\.settings-layer \{[\s\S]*align-items: center;/);
- assert.match(css,/\.settings-panel \{[\s\S]*width: min\(860px, 92vw\);/);
- assert.match(css,/\.settings-panel \{[\s\S]*height: min\(640px, 84vh\);/);
+ assert.match(css,/\.settings-panel \{[\s\S]*width: min\(920px, 94vw\);/);
+ assert.match(css,/\.settings-panel \{[\s\S]*height: min\(780px, 90vh\);/);
  assert.match(css,/\.settings-panel \{[\s\S]*border-radius: 22px;/);
  assert.match(css,/\.settings-body \{[\s\S]*grid-template-columns: 200px minmax\(0, 1fr\);/);
  assert.match(css,/\.settings-panel \.settings-search input \{/);

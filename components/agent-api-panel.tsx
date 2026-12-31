@@ -1,7 +1,7 @@
 'use client';
-import {useEffect,useState,type FormEvent} from 'react';
-import ChoiceSelect from '@/components/choice-select';
-import {AGENT_STORE_KEY,activeAgent,agentProviders,maskApiKey,newAgentId,providerOf,readAgentStore,removeAgent,sanitizeAgent,serializeAgentStore,upsertAgent,type AgentConnection,type AgentProviderId,type AgentStore} from '@/lib/agent-api';
+import {useEffect,useMemo,useState,type FormEvent} from 'react';
+import {AGENT_STORE_KEY,activeAgent,agentHintLabel,agentProviderGroups,agentProviders,allowedAgentBaseUrl,maskApiKey,newAgentId,providerOf,protocolOf,readAgentStore,removeAgent,sanitizeAgent,serializeAgentStore,upsertAgent,type AgentConnection,type AgentProviderId,type AgentStore} from '@/lib/agent-api';
+import {filterModels,presetModels,type AgentModelOption} from '@/lib/agent-models';
 
 function loadStore():AgentStore{
  try{return readAgentStore(localStorage.getItem(AGENT_STORE_KEY))}catch{return {activeId:'',agents:[]}}
@@ -15,6 +15,7 @@ const blankDraft=()=>({
  id:'',
  name:'',
  provider:'deepseek' as AgentProviderId,
+ protocol:providerOf('deepseek').protocol,
  baseUrl:providerOf('deepseek').baseUrl,
  apiKey:'',
  model:providerOf('deepseek').model,
@@ -25,36 +26,58 @@ export default function AgentApiPanel({compact=false}:{compact?:boolean}){
  const [draft,setDraft]=useState(blankDraft);
  const [status,setStatus]=useState('');
  const [testing,setTesting]=useState(false);
+ const [fetching,setFetching]=useState(false);
+ const [models,setModels]=useState<AgentModelOption[]>(presetModels('deepseek'));
+ const [modelQuery,setModelQuery]=useState('');
+ const [fetchedCount,setFetchedCount]=useState(0);
  useEffect(()=>{setStore(loadStore())},[]);
+ const visibleModels=useMemo(()=>filterModels(models,modelQuery),[models,modelQuery]);
  function persist(next:AgentStore){
   setStore(next);
   saveStore(next);
  }
  function chooseProvider(provider:AgentProviderId){
   const preset=providerOf(provider);
-  setDraft(current=>({...current,provider,baseUrl:preset.baseUrl||current.baseUrl,model:preset.model||current.model,name:current.name||preset.label}));
+  setDraft(current=>({
+   ...current,
+   provider,
+   protocol:protocolOf(provider,preset.baseUrl||current.baseUrl),
+   baseUrl:preset.baseUrl||current.baseUrl,
+   model:preset.model||current.model,
+   name:!current.name||current.name===providerOf(current.provider).label?preset.label:current.name,
+  }));
+  setModels(presetModels(provider));
+  setFetchedCount(0);
+  setModelQuery('');
+  setStatus('');
  }
  function edit(agent:AgentConnection){
   setDraft({...agent});
+  setModels(presetModels(agent.provider));
+  setFetchedCount(0);
+  setModelQuery('');
   setStatus('');
  }
  function save(event?:FormEvent){
   event?.preventDefault();
-  const candidate={...draft,id:draft.id||newAgentId()};
+  const candidate={...draft,id:draft.id||newAgentId(),protocol:protocolOf(draft.provider,draft.baseUrl)};
   if(!sanitizeAgent(candidate)){
-   setStatus('请填写可用的 HTTPS 接口地址、模型名和 API Key。');
+   setStatus('请填写可用的接口地址、模型名和 API Key。地址需为 HTTPS，或本机 localhost。');
    return;
   }
   const next=upsertAgent(store,candidate);
   persist(next);
   setDraft(blankDraft());
+  setModels(presetModels('deepseek'));
+  setFetchedCount(0);
+  setModelQuery('');
   setStatus('已保存到这台浏览器。');
  }
  async function testConnection(){
   setTesting(true);
   setStatus('正在测试连接…');
   try{
-   const response=await fetch('/api/agent-test',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({baseUrl:draft.baseUrl,apiKey:draft.apiKey,model:draft.model})});
+   const response=await fetch('/api/agent-test',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({provider:draft.provider,baseUrl:draft.baseUrl,apiKey:draft.apiKey,model:draft.model})});
    const data=await response.json();
    setStatus(response.ok?(data.message||'连接成功。'):(data.error||'连接失败。'));
   }catch{
@@ -63,10 +86,44 @@ export default function AgentApiPanel({compact=false}:{compact?:boolean}){
    setTesting(false);
   }
  }
+ async function fetchModels(){
+  if(!allowedAgentBaseUrl(draft.baseUrl)){
+   setStatus('请先填写可用的接口地址。');
+   return;
+  }
+  if(!draft.apiKey.trim()){
+   setStatus('请先填写 API Key。');
+   return;
+  }
+  setFetching(true);
+  setStatus('正在获取可用模型…');
+  try{
+   const response=await fetch('/api/advisor/models',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({provider:draft.provider,baseUrl:draft.baseUrl,apiKey:draft.apiKey})});
+   const data=await response.json();
+   const next=Array.isArray(data.models)?data.models.filter((item:AgentModelOption)=>item&&typeof item.id==='string'):[];
+   if(next.length)setModels(next);
+   if(response.ok){
+    const count=typeof data.count==='number'?data.count:next.length;
+    setFetchedCount(count);
+    setStatus(`已获取 ${count} 个可用模型`);
+    if(draft.model&&!next.some((item:AgentModelOption)=>item.id===draft.model)&&next[0]){
+     setDraft(current=>({...current,model:current.model||next[0].id}));
+    }
+   }else{
+    setFetchedCount(0);
+    setStatus(data.error||'暂时读不到这个接口的模型列表。仍可使用预设模型，或手动输入模型 ID。');
+   }
+  }catch{
+   setFetchedCount(0);
+   setStatus('暂时连不上这个接口。仍可使用预设模型，或手动输入模型 ID。');
+  }finally{
+   setFetching(false);
+  }
+ }
  const current=activeAgent(store);
  return <div className={compact?'agent-api-panel is-compact':'agent-api-panel'}>
   <h3>API 接入</h3>
-  <p className="muted">把各智能体的接口保存在这台浏览器。密钥不会上传保存到网站数据库。升学顾问会优先使用当前选用的接口。</p>
+  <p className="muted">接口和密钥只保存在这台浏览器。升学顾问会优先使用当前选用的接口。</p>
   {store.agents.length===0?<p className="muted">还没有接入智能体。先选一个服务商，填入 API Key。</p>:<ul className="agent-api-list">{store.agents.map(agent=><li key={agent.id} className={agent.id===store.activeId?'bubble-card agent-api-card is-active':'bubble-card agent-api-card'}>
    <div className="agent-api-card-top">
     <b>{agent.name}</b>
@@ -83,18 +140,49 @@ export default function AgentApiPanel({compact=false}:{compact?:boolean}){
   </li>)}</ul>}
   <form className="settings-profile agent-api-form" onSubmit={save}>
    <h3>{draft.id?'编辑接口':'新增接口'}</h3>
-   <div className="profile-editor-select"><span>服务商</span><ChoiceSelect label="服务商" value={draft.provider} onChange={value=>chooseProvider(value as AgentProviderId)} options={agentProviders.map(item=>({value:item.id,label:item.label}))}/></div>
+   <div className="agent-provider-groups" role="group" aria-label="服务商">
+    {agentProviderGroups.map(group=><div className="agent-provider-group" key={group}>
+     <p className="agent-provider-label">{group}</p>
+     <div className="agent-provider-grid">
+      {agentProviders.filter(item=>item.group===group).map(item=><button
+       key={item.id}
+       type="button"
+       className={draft.provider===item.id?'agent-provider-chip is-active':'agent-provider-chip'}
+       aria-pressed={draft.provider===item.id}
+       onClick={()=>chooseProvider(item.id)}
+      >{item.label}</button>)}
+     </div>
+    </div>)}
+   </div>
    <label>显示名称<input value={draft.name} maxLength={40} placeholder="例如：我的 DeepSeek" onChange={e=>setDraft({...draft,name:e.target.value})}/></label>
-   <label>接口地址<input value={draft.baseUrl} maxLength={200} placeholder="https://api.example.com/v1" onChange={e=>setDraft({...draft,baseUrl:e.target.value})}/></label>
-   <label>模型<input value={draft.model} maxLength={80} placeholder="例如：deepseek-chat" onChange={e=>setDraft({...draft,model:e.target.value})}/></label>
-   <label>API Key<input type="password" value={draft.apiKey} maxLength={200} placeholder="只保存在这台浏览器" autoComplete="off" onChange={e=>setDraft({...draft,apiKey:e.target.value})}/></label>
+   <label>接口地址<input value={draft.baseUrl} maxLength={240} placeholder="https://api.example.com/v1" onChange={e=>setDraft({...draft,baseUrl:e.target.value,protocol:protocolOf(draft.provider,e.target.value)})}/></label>
+   <label>API Key<input type="password" value={draft.apiKey} maxLength={256} placeholder="只保存在这台浏览器" autoComplete="off" onChange={e=>setDraft({...draft,apiKey:e.target.value})}/></label>
+   <div className="agent-model-block">
+    <div className="agent-model-toolbar">
+     <span>模型</span>
+     <button type="button" className="pill-btn" disabled={fetching||!draft.baseUrl||!draft.apiKey} onClick={()=>void fetchModels()}>{fetching?'正在获取…':'获取可用模型'}</button>
+    </div>
+    {fetchedCount>0&&<p className="muted">已获取 {fetchedCount} 个可用模型</p>}
+    <label className="settings-search">搜索模型<input value={modelQuery} maxLength={80} placeholder="输入关键词过滤模型" onChange={e=>setModelQuery(e.target.value)}/></label>
+    <div className="agent-model-list" role="listbox" aria-label="可用模型">
+     {visibleModels.length===0?<p className="muted">没有匹配的模型。可以改关键词，或在下方手动输入。</p>:visibleModels.map(item=><button
+      key={item.id}
+      type="button"
+      role="option"
+      aria-selected={draft.model===item.id}
+      className={draft.model===item.id?'agent-model-chip is-active':'agent-model-chip'}
+      onClick={()=>setDraft({...draft,model:item.id})}
+     >{item.name===item.id?item.id:`${item.name} · ${item.id}`}</button>)}
+    </div>
+    <label>手动输入模型 ID<input value={draft.model} maxLength={120} placeholder="例如：deepseek-chat 或火山方舟 Endpoint ID" onChange={e=>setDraft({...draft,model:e.target.value})}/></label>
+   </div>
    <p className="settings-actions">
     <button type="submit" className="action">保存接口</button>
     <button type="button" className="pill-btn" disabled={testing||!draft.baseUrl||!draft.apiKey||!draft.model} onClick={()=>void testConnection()}>{testing?'正在测试…':'测试连接'}</button>
-    {draft.id&&<button type="button" className="text-link" onClick={()=>{setDraft(blankDraft());setStatus('')}}>取消编辑</button>}
+    {draft.id&&<button type="button" className="text-link" onClick={()=>{setDraft(blankDraft());setModels(presetModels('deepseek'));setFetchedCount(0);setModelQuery('');setStatus('')}}>取消编辑</button>}
    </p>
   </form>
-  {current&&<p className="muted">当前顾问接口：{current.name} · {current.model}</p>}
+  {current&&<p className="muted">当前顾问接口：{agentHintLabel(current)}</p>}
   {status&&<p className="status-line" role="status">{status}</p>}
  </div>;
 }
