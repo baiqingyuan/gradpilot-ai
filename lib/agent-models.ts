@@ -8,7 +8,7 @@ export type AgentModelListResult=
 
 const MODEL_LIMIT=400;
 
-export function uniqueSortedModels(rows:AgentModelOption[]){
+export function uniqueModels(rows:AgentModelOption[]){
  const seen=new Map<string,AgentModelOption>();
  for(const row of rows){
   const id=clipText(row.id,120).replace(/^models\//,'');
@@ -16,7 +16,22 @@ export function uniqueSortedModels(rows:AgentModelOption[]){
   const name=clipText(row.name,120)||id;
   seen.set(id, {id,name});
  }
- return [...seen.values()].sort((a,b)=>a.id.localeCompare(b.id,'en')).slice(0,MODEL_LIMIT);
+ return [...seen.values()];
+}
+
+export function uniqueSortedModels(rows:AgentModelOption[]){
+ return uniqueModels(rows).sort((a,b)=>a.id.localeCompare(b.id,'en')).slice(0,MODEL_LIMIT);
+}
+
+export function rankFetchedModels(models:AgentModelOption[],provider:string){
+ const presets=presetModels(provider).map(item=>item.id);
+ const rank=new Map(presets.map((id,index)=>[id,index]));
+ return uniqueModels(models).sort((a,b)=>{
+  const ai=rank.has(a.id)?rank.get(a.id)!:Number.POSITIVE_INFINITY;
+  const bi=rank.has(b.id)?rank.get(b.id)!:Number.POSITIVE_INFINITY;
+  if(ai!==bi)return ai-bi;
+  return a.id.localeCompare(b.id,'en');
+ }).slice(0,MODEL_LIMIT);
 }
 
 export function parseOpenAIModels(payload:unknown):AgentModelOption[]{
@@ -50,7 +65,7 @@ export function parseGeminiModels(payload:unknown):AgentModelOption[]{
 }
 
 export function presetModels(provider:string):AgentModelOption[]{
- return uniqueSortedModels(providerOf(provider).models.map(id=>({id,name:id})));
+ return uniqueModels(providerOf(provider).models.map(id=>({id,name:id}))).slice(0,MODEL_LIMIT);
 }
 
 export function filterModels(models:AgentModelOption[],query:string){
@@ -96,7 +111,8 @@ export async function fetchProviderModels(input:{
   });
   if(!response.ok)return {ok:false,error:modelListError(response.status),status:response.status===401||response.status===403?401:502,models:fallback};
   const payload=await response.json();
-  const models=protocol==='gemini'?parseGeminiModels(payload):protocol==='anthropic'?parseAnthropicModels(payload):parseOpenAIModels(payload);
+  const parsed=protocol==='gemini'?parseGeminiModels(payload):protocol==='anthropic'?parseAnthropicModels(payload):parseOpenAIModels(payload);
+  const models=rankFetchedModels(parsed,provider);
   if(!models.length)return {ok:false,error:'这个接口没有返回可用模型。仍可使用预设模型，或手动输入模型 ID。',status:502,models:fallback};
   return {ok:true,models,count:models.length};
  }catch{

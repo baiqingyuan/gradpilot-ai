@@ -1066,6 +1066,7 @@ th { color: var(--muted); font-weight: 650; width: 7em; }
 .agent-model-block { display: grid; gap: 10px; }
 .agent-model-toolbar { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: space-between; }
 .agent-model-toolbar span { font-size: 13px; color: var(--muted); }
+.agent-model-hint { margin: 0; color: var(--faint); font-size: 12px; line-height: 1.55; }
 .agent-model-list {
   max-height: 220px;
   overflow: auto;
