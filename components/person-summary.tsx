@@ -42,14 +42,15 @@ export default function PersonSummary({
  const extraRoles=(person.listedRoles||[]).filter(item=>item!==roleRaw);
  const warning=showWarning?facultyFreshnessWarning(person.checked,person.automatic):null;
  const schoolLabel=schoolDisplayName(person.school)||person.school;
- return <>
+ const fields=person.fields.slice(0,6);
+ return <div className="mentor-card-body">
   <h3>{person.name}{/\(emeritus\)/i.test(person.name)&&<span className="name-note">官网标注荣休</span>}</h3>
   <p className="index-meta">
-   {showSchool&&(onOpenSchool?<button type="button" className="text-link" onClick={()=>onOpenSchool(person.school)}>{schoolLabel}</button>:schoolLabel)}
+   {showSchool&&(onOpenSchool?<button type="button" className="card-school" onClick={()=>onOpenSchool(person.school)}>{schoolLabel}</button>:schoolLabel)}
    {showSchool?' · ':''}
    {role?.primary||'职称待核实'} · {department}
   </p>
-  {person.fields.length===0?<p className="muted">研究方向待核实。</p>:<p>研究方向：{person.fields.join('、')}</p>}
+  {person.fields.length===0?<p className="muted">研究方向待核实。</p>:<p className="card-pills field-pills">{fields.map(field=><span className="pill" key={field}>{field}</span>)}{person.fields.length>fields.length&&<span className="pill">+{person.fields.length-fields.length}</span>}</p>}
   {warning&&<p className="status-line" role="status">{warning}</p>}
   <details className="more"><summary>核验来源</summary>
    <p className="index-meta">{kindLabel(person)} · {checkedLabel(person)}</p>
@@ -61,10 +62,10 @@ export default function PersonSummary({
    {person.listings.length>0&&<p>官网所列指导信息：{person.listings.map(item=>item.direction?`${item.direction}（${roleText(item.role)}）`:roleText(item.role)).join('；')}</p>}
    {!!sortNote&&<p className="muted">排序依据：{sortNote}</p>}
   </details>
-  <p className="entry-actions">
-   {person.listUrl&&<a href={person.listUrl} target="_blank" rel="noopener noreferrer">官网名单</a>}
-   {person.source!==person.listUrl?<a href={person.source} target="_blank" rel="noopener noreferrer">官网主页</a>:<span className="muted">个人主页待核实</span>}
-   {onAddTask&&<button type="button" className="text-link" aria-pressed={taskAdded} onClick={()=>onAddTask(person)}>{taskAdded?'已在清单':'加入行动清单'}</button>}
+  <p className="entry-actions card-actions">
+   {person.listUrl&&<a className="pill-btn" href={person.listUrl} target="_blank" rel="noopener noreferrer">官网名单</a>}
+   {person.source!==person.listUrl?<a className="pill-btn" href={person.source} target="_blank" rel="noopener noreferrer">官网主页</a>:<span className="muted">个人主页待核实</span>}
+   {onAddTask&&<button type="button" className="pill-btn" aria-pressed={taskAdded} onClick={()=>onAddTask(person)}>{taskAdded?'已在清单':'加入行动清单'}</button>}
   </p>
- </>;
+ </div>;
 }

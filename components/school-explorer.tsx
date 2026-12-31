@@ -17,7 +17,7 @@ import {directoryStatusLabel,facultyDirectories,type FacultyDirectory} from '@/l
 import {coverageKind,coverageMatches,institutionResolver,summarizeInstitutionCoverage} from '@/lib/institution-coverage';
 import {CoverageDetailSummary} from '@/components/institution-coverage-summary';
 import {catalogIsFocused,catalogSchoolHeading,focusedCatalogIncludes,schoolLightFilters,type SchoolBrowse} from '@/lib/school-browse';
-import {compareSchoolsForList,matchesSchoolLight,schoolHasSubstance,schoolLightCounts,schoolLightLabels,schoolListMetaLine,schoolListPlaceText,schoolMentorCount,schoolProgrammeCount} from '@/lib/school-list';
+import {compareSchoolsForList,matchesSchoolLight,schoolHasSubstance,schoolLightCounts,schoolLightLabels,schoolListPlaceText,schoolMentorCount,schoolProgrammeCount} from '@/lib/school-list';
 import {mentors} from '@/lib/people';
 import {defaultSchoolSection,schoolDetailStats,schoolSectionLabels,schoolSections,schoolTagBadges,type SchoolSection} from '@/lib/school-sections';
 import {ChoiceInk,Collapse,StaggerItem,ViewPane} from '@/components/motion-ui';
@@ -161,7 +161,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
   const sharedPeopleWarning=peopleWarning.length===1&&peopleWarnings.every(warning=>warning===peopleWarning[0])?peopleWarning[0]:null;
   const peopleBody=people.length?<>
    {sharedPeopleWarning&&<p className="status-line" role="status">{sharedPeopleWarning}</p>}
-   <FoldList key={`people-${selected.id}`} items={people} renderItem={(person,index)=><StaggerItem key={person.id} index={index}><PersonSummary person={person} showWarning={!sharedPeopleWarning}/></StaggerItem>}/>
+   <FoldList key={`people-${selected.id}`} className="mentor-grid" items={people} renderItem={(person,index)=><StaggerItem key={person.id} index={index} className="mentor-card"><PersonSummary person={person} showWarning={!sharedPeopleWarning}/></StaggerItem>}/>
   </>:peopleStatus!=='loading'?<p className="muted">尚未收录该校导师。</p>:null;
   const badges=schoolTagBadges(selected.tags);
   const sectionCounts:Record<SchoolSection,number>={programmes:entries.length,mentors:mentorCount,official:officialCount,radar:radarRows.length,overview:researchDirections.length};
@@ -172,7 +172,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
     {heading!==selected.name&&<p className="name-note">{selected.name}</p>}
     {!zh&&!/[\u4e00-\u9fff]/.test(selected.name)&&<p className="name-note">尚无已核对的中文校名，保留原文。</p>}
     <p className="index-meta">{placeOf(selected)}</p>
-    {!!badges.length&&<p className="school-badges">{badges.map(badge=><span className="school-badge" key={badge}>{badge}</span>)}</p>}
+    {!!badges.length&&<p className="school-badges">{badges.map(badge=><span className="school-badge pill" key={badge}>{badge}</span>)}</p>}
     <p className="school-stats">{schoolDetailStats(entries.length,mentorCount,officialCount)}</p>
    </header>
    <div className="choice-row school-tabs" role="tablist" aria-label="院校资料板块">
@@ -180,38 +180,40 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
    </div>
    <div className="detail-stack">
     {section==='programmes'&&<section>
-     {entries.length?<FoldList key={`programmes-${selected.id}`} items={entries} renderItem={(p,index)=><StaggerItem key={p.id} index={index}>
-       <b><TitleName name={p.name}/></b>
-       <span>截止：{p.deadline||'待核实'}<Parenthetical text={deadlineNoteBeside(p.intake,p.deadlineNote)}/></span>
-       {deadlineMayHavePassed(p.deadline)&&<span className="status-line is-alert">申请截止 {p.deadline} 可能已过，请对照官网是否有新一轮申请。</span>}
-       <span className="fact-line">费用：<FactText text={p.cost||'待核实'}/></span>
-       <button className="text-link" onClick={()=>onProgram(p.id)}>查看项目详情</button>
+     {entries.length?<FoldList key={`programmes-${selected.id}`} className="program-grid" items={entries} renderItem={(p,index)=><StaggerItem key={p.id} index={index} className="program-card">
+       <h2 className="entry-title"><TitleName name={p.name}/></h2>
+       <p className="card-deadline">截止 <span className="num date-keep">{p.deadline||'待核实'}</span><Parenthetical text={deadlineNoteBeside(p.intake,p.deadlineNote)}/></p>
+       {deadlineMayHavePassed(p.deadline)&&<p className="status-line is-alert">申请截止 {p.deadline} 可能已过，请对照官网是否有新一轮申请。</p>}
+       <p className="fact-line">费用：<FactText text={p.cost||'待核实'}/></p>
+       <p className="entry-actions card-actions"><button className="pill-btn" onClick={()=>onProgram(p.id)}>查看详情</button></p>
       </StaggerItem>}/>:<p className="muted">{programStatus==='loading'?'正在读取项目资料…':programsReady?'尚未收录该校项目。':'项目资料暂不可用。'}</p>}
-     {onSchoolPrograms&&<p className="entry-actions"><button className="text-link" onClick={()=>onSchoolPrograms(selected.name)}>在项目列表中查找该校</button></p>}
+     {onSchoolPrograms&&<p className="entry-actions"><button className="pill-btn" onClick={()=>onSchoolPrograms(selected.name)}>在项目列表中查找该校</button></p>}
     </section>}
     {section==='mentors'&&<section>
      {warningSchools.some(school=>resolve(school)===selected.id)&&<p role="status">部分较新资料未通过检查，正在展示其他可用资料。</p>}
      {peopleStatus==='loading'&&<p role="status">正在读取研究者资料…</p>}
      {peopleStatus==='unavailable'&&<p>自动资料暂时无法读取，以下为可用的人工整理资料。</p>}
      {peopleBody}
-     {onSchoolMentors&&<p className="entry-actions"><button className="text-link" onClick={()=>onSchoolMentors(selected.name)}>查看该校已收录名录</button></p>}
+     {onSchoolMentors&&<p className="entry-actions"><button className="pill-btn" onClick={()=>onSchoolMentors(selected.name)}>查看该校已收录名录</button></p>}
     </section>}
     {section==='official'&&<section>
-     {selected.website&&/^https?:\/\//i.test(selected.website)&&<p><a className="text-link" href={selected.website} target="_blank" rel="noopener noreferrer">学校网站</a></p>}
-     {official.length?<FoldList key={`official-${selected.id}`} items={official} renderItem={link=><li key={link.url}>
-      <a className="text-link" href={link.url} target="_blank" rel="noopener noreferrer">{link.title}</a>
-      <span className="index-meta">检查于 {link.checked}</span>
-      {('listing' in link||'gap' in link)&&directoryStatusLabel(link as FacultyDirectory)&&<span>{directoryStatusLabel(link as FacultyDirectory)}</span>}
+     {selected.website&&/^https?:\/\//i.test(selected.website)&&<p className="entry-actions"><a className="pill-btn" href={selected.website} target="_blank" rel="noopener noreferrer">学校网站</a></p>}
+     {official.length?<FoldList key={`official-${selected.id}`} className="official-grid" items={official} renderItem={link=><li key={link.url} className="official-card">
+      <h3>{link.title}</h3>
+      <p className="index-meta">检查于 {link.checked}</p>
+      {('listing' in link||'gap' in link)&&directoryStatusLabel(link as FacultyDirectory)&&<p className="card-pills"><span className="pill">{directoryStatusLabel(link as FacultyDirectory)}</span></p>}
+      <p className="entry-actions card-actions"><a className="pill-btn" href={link.url} target="_blank" rel="noopener noreferrer">访问官网</a></p>
      </li>}/>:<p className="muted">尚未收录该校专门入口。</p>}
     </section>}
     {section==='radar'&&<section>
-     {radarRows.length?<FoldList key={`radar-${selected.id}`} items={radarRows} renderItem={source=><li key={source.id}>
-      <a className="text-link" href={source.url} target="_blank" rel="noopener noreferrer">{source.title}</a>
-      <span className="index-meta">{source.kind} · 核验于 {source.verified}</span>
+     {radarRows.length?<FoldList key={`radar-${selected.id}`} className="radar-grid" items={radarRows} renderItem={source=><li key={source.id} className="radar-card">
+      <h3>{source.title}</h3>
+      <p className="card-pills"><span className="pill">{source.kind}</span><span className="pill">核验于 {source.verified}</span></p>
+      <p className="entry-actions card-actions"><a className="pill-btn" href={source.url} target="_blank" rel="noopener noreferrer">访问官网</a></p>
      </li>}/>:<p className="muted">尚未收录该校雷达来源。</p>}
     </section>}
     {section==='overview'&&<section>
-     {researchDirections.length>0?<><h2>研究方向</h2><p>{researchDirections.slice(0,20).join('、')}</p></>:<p className="muted">还没有从已收录项目里整理出方向。</p>}
+     {researchDirections.length>0?<><h2>研究方向</h2><p className="card-pills field-pills">{researchDirections.slice(0,20).map(direction=><span className="pill" key={direction}>{direction}</span>)}</p></>:<p className="muted">还没有从已收录项目里整理出方向。</p>}
      <details className="more">
       <summary>资料覆盖与时效</summary>
       <CoverageDetailSummary row={selectedCoverage} programmesReady={programsReady} facultyReady={facultyReady} facultyLoading={coverageStatus==='loading'}/>
@@ -220,10 +222,10 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
      <details className="more">
       <summary>目录来源</summary>
       <p className="muted">{sourceLabel(selected)}。{selected.source==='ror'?'快照 2026-10-20':'名单截至 2026-06-17'}。目录记录不代表研究生招生资格。</p>
-      <p className="entry-actions">
-       <a className="text-link" href={sourceLink(selected)} target="_blank" rel="noopener noreferrer">查看目录来源</a>
-       {selected.tags.some(t=>t.startsWith('985'))&&<a className="text-link" href="https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html" target="_blank" rel="noopener noreferrer">985 历史名单</a>}
-       {selected.tags.some(t=>t.includes('2005名单'))&&<a className="text-link" href="https://www.moe.gov.cn/srcsite/A22/s7065/200512/t20051223_82762.html" target="_blank" rel="noopener noreferrer">211 历史名单</a>}
+      <p className="entry-actions card-actions">
+       <a className="pill-btn" href={sourceLink(selected)} target="_blank" rel="noopener noreferrer">查看目录来源</a>
+       {selected.tags.some(t=>t.startsWith('985'))&&<a className="pill-btn" href="https://www.moe.gov.cn/srcsite/A22/s7065/200612/t20061206_128833.html" target="_blank" rel="noopener noreferrer">985 历史名单</a>}
+       {selected.tags.some(t=>t.includes('2005名单'))&&<a className="pill-btn" href="https://www.moe.gov.cn/srcsite/A22/s7065/200512/t20051223_82762.html" target="_blank" rel="noopener noreferrer">211 历史名单</a>}
       </p>
      </details>
     </section>}
@@ -233,20 +235,28 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
  const visible=schools.slice((current-1)*pageSize,current*pageSize);
  const listBody=schools.length>0?<div>
   <p className="result-count">第 {current} / {total} 页</p>
-  <ul className="index-list">{visible.map((s,index)=>{
+  <ul className="index-list school-grid">{visible.map((s,index)=>{
    const zh=cnAlias(s);const heading=zh||s.name;
    const row=coverage.get(s.id);
    const programmes=schoolProgrammeCount(row);
    const mentorCount=schoolMentorCount(mentorCounts.get(s.id),row,peopleReady);
-   return <StaggerItem key={s.id} index={index}><button className="index-row" onClick={()=>openSchool(s)}>
-    <span><span className="index-title">{heading}</span>{heading!==s.name&&<span className="name-note">校名原文：{s.name}</span>}{!zh&&!/[\u4e00-\u9fff]/.test(s.name)&&<span className="name-note">尚无已核对的中文校名，保留原文。</span>}</span>
-    <span className="index-meta">{schoolListMetaLine(schoolListPlaceText(s.country,s.subregion,s.city),programmes,mentorCount,programsReady,peopleReady)}</span>
+   const badges=schoolTagBadges(s.tags);
+   return <StaggerItem key={s.id} index={index} className="school-card"><button className="index-row school-card-btn" onClick={()=>openSchool(s)}>
+    <span className="index-title">{heading}</span>
+    {heading!==s.name&&<span className="name-note">校名原文：{s.name}</span>}
+    {!zh&&!/[\u4e00-\u9fff]/.test(s.name)&&<span className="name-note">尚无已核对的中文校名，保留原文。</span>}
+    <span className="index-meta">{schoolListPlaceText(s.country,s.subregion,s.city)}</span>
+    <span className="card-pills">
+     {badges.map(badge=><span className="pill" key={badge}>{badge}</span>)}
+     {!programsReady?<span className="pill">项目待确认</span>:programmes>0?<span className="pill">{programmes} 个项目</span>:null}
+     {!peopleReady?<span className="pill">导师待确认</span>:mentorCount>0?<span className="pill">{mentorCount} 位导师</span>:null}
+    </span>
    </button></StaggerItem>;
   })}</ul>
   <div className="pager">
-   <button className="line-btn" disabled={current===1} onClick={()=>{onBrowse({...browse,page:current-1});scrollPageTop()}}>上一页</button>
+   <button className="pill-btn" disabled={current===1} onClick={()=>{onBrowse({...browse,page:current-1});scrollPageTop()}}>上一页</button>
    <span>第 {current} 页，共 {total} 页</span>
-   <button className="line-btn" disabled={current>=total} onClick={()=>{onBrowse({...browse,page:current+1});scrollPageTop()}}>下一页</button>
+   <button className="pill-btn" disabled={current>=total} onClick={()=>{onBrowse({...browse,page:current+1});scrollPageTop()}}>下一页</button>
    {total>3&&<form onSubmit={e=>{e.preventDefault();const n=Number(jump);if(Number.isInteger(n)&&n>=1&&n<=total){onBrowse({...browse,page:n});scrollPageTop()}}}><label>转到第 <input aria-label="页码" inputMode="numeric" value={jump} onChange={e=>Jump(e.target.value)} /> 页</label><button className="text-link">前往</button></form>}
   </div>
  </div>:null;
@@ -274,7 +284,7 @@ export default function SchoolExplorer({programs,programStatus,onRetryPrograms,o
    {coverageStatus==='unavailable'&&<button className="text-link" onClick={()=>ReloadCoverage(n=>n+1)}>重试读取师资覆盖</button>}
    {programStatus==='error'&&<button className="text-link" onClick={onRetryPrograms}>重试读取项目资料</button>}
   </div>}
-  <p className="entry-actions">{focused?<button className="text-link" onClick={()=>onBrowse({...browse,catalog:'all',page:1,id:''})}>查看完整目录</button>:browse.catalog==='all'?<button className="text-link" onClick={()=>onBrowse({...browse,catalog:'focused',page:1,id:''})}>只看已有资料的学校</button>:null}</p>
+  <p className="entry-actions">{focused?<button className="pill-btn" onClick={()=>onBrowse({...browse,catalog:'all',page:1,id:''})}>查看完整目录</button>:browse.catalog==='all'?<button className="pill-btn" onClick={()=>onBrowse({...browse,catalog:'focused',page:1,id:''})}>只看已有资料的学校</button>:null}</p>
   {status==='loading'&&<p role="status">正在加载院校目录…</p>}
   {status==='error'&&<p role="alert">院校目录加载失败，请检查网络或使用较新的浏览器。 <button className="text-link" onClick={()=>Reload(reload+1)}>重试</button></p>}
   {status==='ready'&&schools.length===0&&!(focused&&!coverageReady)&&<p className="empty" role="status">没有匹配的院校。可以更换关键词，或查看完整目录。</p>}
