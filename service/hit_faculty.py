@@ -11,7 +11,7 @@ try:
  from service.monitor import fetch,database_call,database_url,USER_AGENT
 except ModuleNotFoundError:
  from monitor import fetch,database_call,database_url,USER_AGENT
-INDEX='https://cs.hit.edu.cn/jsml/list.htm'
+INDEX='https://computing.hit.edu.cn/jsml/list.htm'
 KEYS={'计算机科学与技术学院':'hit-cs-faculty','国家示范性软件学院':'hit-software-faculty','网络空间安全学院':'hit-cyber-faculty','人工智能学院':'hit-ai-faculty','实验中心':'hit-lab-faculty','智能计算机与应用编辑部':'hit-editor-faculty'}
 SECTIONS={'wp_content_w6_0','wp_content_w6_1'}
 BOUNDS={'hit-cs-faculty':(55,120),'hit-software-faculty':(25,70),'hit-cyber-faculty':(30,80),'hit-ai-faculty':(55,130),'hit-lab-faculty':(15,50),'hit-editor-faculty':(2,10)}
@@ -77,7 +77,7 @@ def parse_index(body):
  return result
 
 def collect():
- try:body=fetch('https://cs.hit.edu.cn/robots.txt',200000).decode('utf-8',errors='replace')
+ try:body=fetch('https://computing.hit.edu.cn/robots.txt',200000).decode('utf-8',errors='replace')
  except error.HTTPError as e:
   if e.code!=404:raise
   rules=None

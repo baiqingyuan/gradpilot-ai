@@ -26,6 +26,9 @@ class XJTUFacultyTests(unittest.TestCase):
   self.assertEqual(page_url(1),INDEX);self.assertTrue(page_url(2).endswith('&PAGENUM=2&pageid=2'))
   for page in (0,41,True,'2'):
    with self.assertRaises(ValueError):page_url(page)
+ def test_photo_label_is_removed_without_changing_the_published_name(self):
+  rows,_,_=parse_page(html().replace('<h3>教师一</h3>'.encode(),'<h3>教师一 博士[数字照片]</h3>'.encode(),1),1)
+  self.assertEqual(rows[0]['name'],'教师一 博士')
  def test_empty_profile_falls_back_to_directory_without_inventing_a_homepage(self):
   rows,_,_=parse_page(html().replace(b'https://gr.xjtu.edu.cn/t0/zh_CN/index.htm',b'',1),1)
   self.assertEqual(rows[0]['profile_url'],INDEX)

@@ -26,6 +26,16 @@ def area_html(title='Machine Learning'):
     return f'<h1 class="plate-title__text">{title}</h1><h2>Faculty</h2><p> </p><table>{links}</table>'.encode()
 
 
+def area_list_html(title='Machine Learning'):
+    left=''.join(f'<li><a href="/en/dsai/people/academic-staff/p{i}">Researcher {i}</a></li>' for i in range(10))
+    right=''.join(f'<li><a href="https://www.polyu.edu.hk/dsai/people/academic-staff/p{i}/">Researcher {i}</a></li>' for i in range(10,20))
+    return (
+        f'<h1 class="plate-title__text">\n {title}\n </h1>'
+        '<h2 style="margin-bottom: 3.7pt;">Faculty</h2><p style="margin-bottom: 3.7pt;">&nbsp;</p>'
+        f'<table><tbody><tr><td><ul>{left}</ul></td><td><ul>{right}<li><a href="/en/dsai/people/academic-staff/p19"></a></li></ul></td></tr></tbody></table>'
+    ).encode()
+
+
 class PolyUFacultyTests(TestCase):
     def test_directory_contains_only_public_academic_fields(self):
         rows=polyu_faculty.parse_directory(directory(),'dsai')
@@ -39,6 +49,7 @@ class PolyUFacultyTests(TestCase):
         leaders=polyu_faculty.parse_comp_leaders(group_html())
         comp=[{'name':f'Prof. Teacher {i}','direction':''} for i in range(7)]
         area=polyu_faculty.parse_dsai_area(area_html(),'machine-learning')
+        self.assertEqual(polyu_faculty.parse_dsai_area(area_list_html(),'machine-learning'), area)
         all_areas={key:area if key=='machine-learning' else set() for key in polyu_faculty.DSAI_AREAS}
         polyu_faculty.attach_directions(comp,dirs,leaders,all_areas)
         self.assertIn('组长',comp[0]['direction'])
@@ -54,7 +65,7 @@ class PolyUFacultyTests(TestCase):
         with self.assertRaises(ValueError):
             polyu_faculty.parse_dsai_area(area_html('Wrong field'),'machine-learning')
         with self.assertRaises(ValueError):
-            polyu_faculty.parse_dsai_area(area_html().replace(b'p2"',b'p1"'),'machine-learning')
+            polyu_faculty.parse_dsai_area(area_html().replace(b'/en/dsai/people/academic-staff/',b'https://evil.example/'),'machine-learning')
 
     def test_fetch_failure_does_not_write_partial_snapshots(self):
         with (patch.dict('os.environ',{'SUPABASE_SECRET_KEY':'synthetic-test-key'}),

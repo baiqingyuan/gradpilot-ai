@@ -1,7 +1,7 @@
 {
   "source_key": "polyu-dsai-faculty",
   "source_url": "https://www.polyu.edu.hk/dsai/people/academic-staff/",
-  "retrieved_at": "2026-11-18T09:44:35.225246+00:00",
+  "retrieved_at": "2026-12-31T04:36:15.179821+00:00",
   "entries": [
     {
       "name": "Prof. TAN Kay Chen",
@@ -134,6 +134,13 @@
       "role": "Assistant Professor",
       "direction": "数据技术与治理；人工智能与交叉学科",
       "profile_url": "https://www.polyu.edu.hk/dsai/people/academic-staff/li-xinfeng/",
+      "source_group": "官网 Academic Staff 栏目"
+    },
+    {
+      "name": "Prof. LIU Ziyang",
+      "role": "Assistant Professor",
+      "direction": "机器学习；人工智能与交叉学科",
+      "profile_url": "https://www.polyu.edu.hk/dsai/people/academic-staff/liu-ziyang/",
       "source_group": "官网 Academic Staff 栏目"
     },
     {

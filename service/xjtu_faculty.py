@@ -62,7 +62,7 @@ def parse_page(body,page):
  rows=[]
  for c in p.cards:
   if len(c['names'])!=1 or len(c['roles'])!=1 or len(c['paragraphs'])!=2 or c['paragraphs'][0]!=COLLEGE or len(c['links'])!=1:raise ValueError('unexpected faculty card fields')
-  name=c['names'][0];role=c['roles'][0]
+  name=re.sub(r'\[数字照片\]$','',c['names'][0]).strip();role=c['roles'][0]
   if not re.fullmatch(r'[\u4e00-\u9fff·A-Za-z .-]{2,60}',name) or len(role)>100:raise ValueError('unexpected faculty label')
   url=c['links'][0];u=urlsplit(url)
   if not url:url=INDEX  # The portal sometimes publishes a name with an empty profile href.
