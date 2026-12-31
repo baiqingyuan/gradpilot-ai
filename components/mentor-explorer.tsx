@@ -1,16 +1,13 @@
 'use client';
 import {facultyFreshnessWarning} from '@/lib/faculty-freshness';
-import FacultyCoveragePanel from '@/components/faculty-coverage-panel';
 import PersonSummary from '@/components/person-summary';
-import type {FacultyCoverage} from '@/lib/faculty-coverage';
 import ChoiceSelect from '@/components/choice-select';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {loadSupervisors,mergeSupervisors,type Person} from '@/lib/supervisor-data';
 import {relevance,textRelated} from '@/lib/relevance';
-import {directoryStatusLabel,facultyDirectories} from '@/lib/faculty-directories';
+import {facultyDirectories} from '@/lib/faculty-directories';
 import {schoolDisplayName,schoolRegion,schoolSearchTerms} from '@/lib/program';
 import {presentSchoolName} from '@/lib/role-label';
-import {facultyStatusNote} from '@/lib/data-status';
 import type {MentorSearchState} from '@/lib/search-state';
 import type {Profile} from '@/lib/profile';
 import {clampPage,pageSlice} from '@/lib/page-window';
@@ -39,11 +36,10 @@ export default function MentorExplorer({
  onAddTask?:(person:Person)=>void;
  taskAdded?:(person:Person)=>boolean;
 }){
- const [coverage,Coverage]=useState<FacultyCoverage[]>([]);
- const [automatic,Automatic]=useState<Person[]>([]),[status,Status]=useState('loading'),[database,Database]=useState(''),[warningSchools,WarningSchools]=useState<string[]>([]);
+ const [automatic,Automatic]=useState<Person[]>([]),[status,Status]=useState('loading');
  const region=browse.region||'全部',direction=browse.direction||'全部';
  const [filtersOpen,SetFiltersOpen]=useState(browse.school!=='全部'||browse.related||region!=='全部'||direction!=='全部');
- useEffect(()=>{let active=true;loadSupervisors().then(data=>{if(!active)return;Automatic(data.people);Coverage(data.coverage);Status(data.status);Database(data.database);WarningSchools(data.warningSchools)}).catch(()=>{if(active)Status('unavailable')});return()=>{active=false}},[]);
+ useEffect(()=>{let active=true;loadSupervisors().then(data=>{if(!active)return;Automatic(data.people);Status(data.status)}).catch(()=>{if(active)Status('unavailable')});return()=>{active=false}},[]);
  const majorSeen=useRef(profile.major);
  useEffect(()=>{
   if(majorSeen.current===profile.major)return;
@@ -67,9 +63,7 @@ export default function MentorExplorer({
   }
   return order.map(school=>({school,people:map.get(school)||[]}));
  },[visibleRows]);
- const directories=facultyDirectories.filter(d=>(browse.school==='全部'||d.school===browse.school)&&(!browse.q.trim()||[...schoolSearchTerms(d.school),d.title].join(' ').toLocaleLowerCase().includes(browse.q.trim().toLocaleLowerCase())));
  const filterBits=[browse.school!=='全部'?(schoolDisplayName(browse.school)||browse.school):'',region!=='全部'?region:'',direction!=='全部'?direction:'',browse.related?'只看专业相关':''].filter(Boolean);
- const facultyNote=facultyStatusNote(status,database,all.length);
  return <><header className="page-intro"><h1>导师</h1><p className="page-lead">已打开的师资名录，按学校分组。</p></header>
 <div className="filter-toolbar">
 <div className="filter-bar"><SearchField label="搜索导师" value={browse.q} onChange={q=>{onBrowse({...browse,q,page:1});if(q.trim())SetFiltersOpen(true)}} placeholder="姓名、学校、简称或研究方向"/></div>
@@ -78,6 +72,8 @@ export default function MentorExplorer({
 <ChoiceSelect label="研究方向" value={direction} onChange={next=>{onBrowse({...browse,direction:next,page:1});SetFiltersOpen(true)}} options={[{value:'全部',label:'全部方向'},...directions.map(x=>({value:x,label:x}))]}/>
 {profile.major&&<button className="pill-btn" aria-pressed={browse.related} onClick={()=>{onBrowse({...browse,related:!browse.related,page:1});SetFiltersOpen(true)}}>{browse.related?'查看全部':'只看专业相关'}</button>}</div></Collapse></div>
 </div>
-{facultyNote&&status!=='connected'&&<p className="status-line" role="status">{facultyNote}</p>}
-{rows.length>0&&<p className="result-count" role="status">当前 {rows.length} 条{rows.length>pageSize?`，第 ${current} / ${Math.ceil(rows.length/pageSize)} 页`:''}</p>}{warningSchools.length>0&&<p className="note" role="status">{warningSchools.join('、')}的部分较新资料未通过完整性或格式检查，正在展示其他可用资料。</p>}<FacultyCoveragePanel sources={coverage} school={browse.school} status={status}/><section className="fold"><details><summary>各校官方师资目录</summary><p className="muted">下面是目录入口。教师名录不等于当前招生名单。标成「只有目录入口 / 待核实」的条目没有自动名单。</p>{directories.map(d=><div className="detail-row" key={d.url}><b>{schoolDisplayName(d.school)||d.school} · {d.title}</b>{directoryStatusLabel(d)&&<span>{directoryStatusLabel(d)}</span>}<span>{d.scope} · 入口检查：<span className="num">{d.checked}</span></span><a className="text-link" href={d.url} target="_blank" rel="noopener noreferrer">查看学校官网</a></div>)}{!directories.length&&<p className="muted">没有匹配的已收录目录。</p>}</details></section>{rows.length===0?<p className="empty" role="status">没有匹配的研究者。当前覆盖有限，可以清空条件，或查阅院系官网。{browse.related&&<button className="text-link" onClick={()=>onBrowse({...browse,related:false,page:1})}>查看全部</button>}</p>:<><div className="group-stack">{groups.map(group=>{const shown=presentSchoolName(group.school,schoolDisplayName(group.school));const groupWarning=sharedWarning(group.people);return <section key={group.school}><h2>{onOpenSchool?<button type="button" className="text-link school-heading" onClick={()=>onOpenSchool(group.school)}>{shown.primary}</button>:shown.primary}</h2>{shown.note&&<p className="name-note">{shown.note}</p>}{groupWarning&&<p className="status-line" role="status">{groupWarning}</p>}<ul className="entry-list mentor-grid">{group.people.map((person,index)=>{const reasons=relevance(profile,{school:person.school,text:person.major+' '+person.fields.join(' ')}).reasons;return <StaggerItem key={person.id} index={index} className="mentor-card"><PersonSummary person={person} showSchool showWarning={!groupWarning} sortNote={reasons.length?reasons.join(' · '):undefined} onOpenSchool={onOpenSchool} onAddTask={onAddTask} taskAdded={taskAdded?.(person)}/></StaggerItem>})}</ul></section>})}</div>{rows.length>pageSize&&<div className="pager"><button className="pill-btn" disabled={current===1} onClick={()=>{onBrowse({...browse,page:current-1});scrollPageTop()}}>上一页</button><span>第 {current} 页，共 {Math.ceil(rows.length/pageSize)} 页</span><button className="pill-btn" disabled={current>=Math.ceil(rows.length/pageSize)} onClick={()=>{onBrowse({...browse,page:current+1});scrollPageTop()}}>下一页</button></div>}</>}</>;
+{status==='loading'&&<p className="status-line" role="status">正在读取师资…</p>}
+{status==='unavailable'&&<p className="status-line" role="status">师资资料暂时读不出来。</p>}
+{rows.length>0&&<p className="result-count" role="status">当前 {rows.length} 条{rows.length>pageSize?`，第 ${current} / ${Math.ceil(rows.length/pageSize)} 页`:''}</p>}
+{rows.length===0&&status!=='loading'?<p className="empty" role="status">没有匹配的研究者。当前覆盖有限，可以清空条件，或查阅院系官网。{browse.related&&<button className="text-link" onClick={()=>onBrowse({...browse,related:false,page:1})}>查看全部</button>}</p>:rows.length===0?null:<><div className="group-stack">{groups.map(group=>{const shown=presentSchoolName(group.school,schoolDisplayName(group.school));const groupWarning=sharedWarning(group.people);return <section key={group.school}><h2>{onOpenSchool?<button type="button" className="text-link school-heading" onClick={()=>onOpenSchool(group.school)}>{shown.primary}</button>:shown.primary}</h2>{shown.note&&<p className="name-note">{shown.note}</p>}{groupWarning&&<p className="status-line" role="status">{groupWarning}</p>}<ul className="entry-list mentor-grid">{group.people.map((person,index)=>{const reasons=relevance(profile,{school:person.school,text:person.major+' '+person.fields.join(' ')}).reasons;return <StaggerItem key={person.id} index={index} className="mentor-card"><PersonSummary person={person} showSchool showWarning={!groupWarning} sortNote={reasons.length?reasons.join(' · '):undefined} onOpenSchool={onOpenSchool} onAddTask={onAddTask} taskAdded={taskAdded?.(person)}/></StaggerItem>})}</ul></section>})}</div>{rows.length>pageSize&&<div className="pager"><button className="pill-btn" disabled={current===1} onClick={()=>{onBrowse({...browse,page:current-1});scrollPageTop()}}>上一页</button><span>第 {current} 页，共 {Math.ceil(rows.length/pageSize)} 页</span><button className="pill-btn" disabled={current>=Math.ceil(rows.length/pageSize)} onClick={()=>{onBrowse({...browse,page:current+1});scrollPageTop()}}>下一页</button></div>}</>}</>;
 }
