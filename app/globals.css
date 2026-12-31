@@ -1013,7 +1013,30 @@ th { color: var(--muted); font-weight: 650; width: 7em; }
 }
 .settings-actions, .settings-clears { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin: 4px 0 0; }
 .settings-clears { flex-direction: column; align-items: flex-start; }
-.settings-about { margin: 16px 0 0; }
+.settings-about { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
+.agent-api-panel { display: grid; gap: 14px; }
+.agent-api-panel h3 { margin-bottom: 0; }
+.agent-api-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.agent-api-card { display: grid; gap: 6px; padding: 16px 18px; }
+.agent-api-card span { color: var(--muted); font-size: 13px; line-height: 1.55; }
+.agent-api-card-top { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+.agent-api-card.is-active { border-color: color-mix(in srgb, var(--rule) 45%, var(--line)); }
+.agent-api-form { margin-top: 4px; }
+.agent-api-panel.is-compact .agent-api-form h3 { font-size: 16px; }
+.settings-panel .agent-api-form input {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: var(--bg);
+}
+.main-area .agent-api-form input,
+.agent-api-form input {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: var(--bg);
+}
 .settings-search { display: block; margin: 0 0 12px; }
 .settings-panel .settings-search input {
   width: 100%;
@@ -1081,6 +1104,12 @@ th { color: var(--muted); font-weight: 650; width: 7em; }
   padding: 8px 2px;
   background: transparent;
   color: var(--ink);
+}
+.main-area .agent-api-form input {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: var(--bg);
 }
 .filter-toolbar .search-field input,
 .jump-search .search-field input,

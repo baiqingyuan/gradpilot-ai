@@ -22,6 +22,8 @@ test('settings is a centered two-pane modal and hosts faculty sources',()=>{
  assert.match(settings,/升学背景/);
  assert.match(settings,/师资来源与目录/);
  assert.match(settings,/数据与关于/);
+ assert.match(settings,/API 接入/);
+ assert.match(settings,/管理后台/);
  assert.match(settings,/FacultySourceBrowser/);
  assert.match(settings,/storedTheme/);
  assert.match(settings,/settings-nav/);

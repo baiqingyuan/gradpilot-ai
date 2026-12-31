@@ -12,15 +12,17 @@ export const viewItems=[
  {id:'radar',label:'信息雷达'},
  {id:'tasks',label:'行动清单'},
  {id:'advisor',label:'升学顾问'},
+ {id:'api',label:'API 接入'},
  {id:'about',label:'关于数据'},
  {id:'admin',label:'管理后台'},
 ] as const;
 
 export const viewGroups=[
  {id:'browse',label:'核心浏览',items:['总览','院校搜索','项目探索','导师搜索','项目比较']},
- {id:'plan',label:'资讯与规划',items:['信息雷达','行动清单','升学顾问']},
- {id:'other',label:'其他',items:['关于数据','管理后台']},
+ {id:'plan',label:'资讯与规划',items:['信息雷达','行动清单','升学顾问','API 接入']},
 ] as const;
+
+export const settingsViews=['关于数据','管理后台'] as const;
 
 const regions=new Set(['国内','港澳台','海外']);
 const modes=new Set(['全日制','非全日制','未标注']);
@@ -165,7 +167,8 @@ export function pageDescription(search:Record<string,string>={}){
   mentors:'查看已打开的师资名录。名录不是当年招生名单。',
   compare:'并排查看最多 4 个已收录项目的截止日期、费用和要求。',
   radar:'查看人工整理的官网通知和申请入口，每条有核验日期。',
-  advisor:'管理员使用的问答。招生事实以官网为准。',
+  advisor:'整理升学思路。可接入自己的智能体接口。招生事实以官网为准。',
+  api:'配置各智能体的接口地址、模型和密钥。密钥只保存在这台浏览器。',
   tasks:'把准备步骤记在这台浏览器里。',
   admin:'查看监测记录和数据源。没有配置数据库时不能登录。',
   about:'说明院校目录、项目、师资快照和官网入口从哪里来，以及怎样更新。',

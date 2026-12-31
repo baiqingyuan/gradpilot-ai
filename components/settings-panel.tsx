@@ -5,15 +5,17 @@ import {blankProfile,type Profile} from '@/lib/profile';
 import {THEME_KEY,applyTheme,readStoredTheme,type Theme} from '@/lib/theme';
 import ChoiceSelect from '@/components/choice-select';
 import FacultySourceBrowser from '@/components/faculty-source-browser';
+import AgentApiPanel from '@/components/agent-api-panel';
 import {springSoft} from '@/lib/motion';
 
 type ClearKind='fav'|'compare'|'tasks'|null;
-type SettingsTab='theme'|'profile'|'faculty'|'data';
+type SettingsTab='theme'|'profile'|'faculty'|'api'|'data';
 
 const tabs:{id:SettingsTab;label:string}[]=[
  {id:'theme',label:'外观主题'},
  {id:'profile',label:'升学背景'},
  {id:'faculty',label:'师资来源与目录'},
+ {id:'api',label:'API 接入'},
  {id:'data',label:'数据与关于'},
 ];
 
@@ -33,6 +35,8 @@ export default function SettingsPanel({
  onClearCompare,
  onClearTasks,
  onOpenAbout,
+ onOpenAdmin,
+ initialTab='theme',
 }:{
  open:boolean;
  onClose:()=>void;
@@ -45,6 +49,8 @@ export default function SettingsPanel({
  onClearCompare:()=>void;
  onClearTasks:()=>void;
  onOpenAbout:()=>void;
+ onOpenAdmin:()=>void;
+ initialTab?:SettingsTab;
 }){
  const reduce=useReducedMotion();
  const [theme,setTheme]=useState<Theme>('light');
@@ -59,12 +65,12 @@ export default function SettingsPanel({
   applyTheme(next);
   setDraft(profile);
   setConfirm(null);
-  setTab('theme');
+  setTab(initialTab);
   const previous=document.body.style.overflow;
   document.body.style.overflow='hidden';
   window.setTimeout(()=>closeRef.current?.focus(),0);
   return()=>{document.body.style.overflow=previous};
- },[open,profile]);
+ },[open,profile,initialTab]);
  useEffect(()=>{
   if(!open)return;
   function onKey(event:KeyboardEvent){
@@ -145,6 +151,9 @@ export default function SettingsPanel({
       {tab==='faculty'&&<section className="settings-block">
        <FacultySourceBrowser/>
       </section>}
+      {tab==='api'&&<section className="settings-block">
+       <AgentApiPanel compact/>
+      </section>}
       {tab==='data'&&<section className="settings-block">
        <h3>数据与关于</h3>
        <p className="stat-line"><span>收藏的项目</span><b>{favCount}</b></p>
@@ -156,7 +165,8 @@ export default function SettingsPanel({
         {confirm==='tasks'?<p className="entry-actions"><button type="button" className="text-link" onClick={()=>clear('tasks')}>确认清空行动清单</button><button type="button" className="text-link" onClick={()=>setConfirm(null)}>取消</button></p>:<button type="button" className="text-link" disabled={!taskCount} onClick={()=>setConfirm('tasks')}>清空行动清单</button>}
        </div>
        <p className="settings-about">
-        <button type="button" className="pill-btn" onClick={()=>{onOpenAbout();onClose()}}>查看数据来源与更新</button>
+        <button type="button" className="pill-btn" onClick={()=>{onOpenAbout();onClose()}}>关于数据</button>
+        <button type="button" className="pill-btn" onClick={()=>{onOpenAdmin();onClose()}}>管理后台</button>
        </p>
       </section>}
      </div>
