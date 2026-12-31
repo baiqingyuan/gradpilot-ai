@@ -21,9 +21,13 @@ test('sidebar groups cover every view once and keep the original labels',()=>{
  const api=run('lib/search-state.ts',{'./school-browse':browse,'./program':program,'./radar-filter':radar,'./program-timeline':timeline});
  const labels=api.viewItems.map(item=>item.label);
  const grouped=api.viewGroups.flatMap(group=>[...group.items]);
- assert.deepEqual(grouped,labels);
- assert.equal(new Set(grouped).size,labels.length);
+ const hidden=api.settingsViews;
+ assert.deepEqual([...grouped,...hidden].sort(),[...labels].sort());
+ assert.equal(new Set([...grouped,...hidden]).size,labels.length);
  assert.equal(api.viewGroups[0].label,'核心浏览');
  assert.equal(api.viewGroups[1].label,'资讯与规划');
- assert.equal(api.viewGroups[2].label,'其他');
+ assert.equal(api.viewGroups.length,2);
+ assert.ok(grouped.includes('API 接入'));
+ assert.ok(!grouped.includes('关于数据'));
+ assert.ok(!grouped.includes('管理后台'));
 });
