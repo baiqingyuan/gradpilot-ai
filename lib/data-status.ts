@@ -3,7 +3,6 @@ export function programStatusNote(status:string){
  if(status==='partial')return '数据库暂时连不上，已改用快照。';
  if(status==='connected')return '';
  if(status==='error')return '项目资料没有加载出来。请重试。如果数据库没配好，刷新后通常仍能看到随网站发布的快照。';
- if(status==='demo')return '当前是演示数据，项目为虚构示例，不代表真实招生信息。';
  return '';
 }
 

@@ -41,10 +41,10 @@ export async function GET(){
  const c=config();
  if(!c)return NextResponse.json({status:'snapshot',database:'unconfigured',programs:focusedCatalogue},{headers:{'Cache-Control':'no-store'}});
  try{
-  const result=await fetch(`${c.url}/rest/v1/programs?select=id,school,name,region,direction,degree,requirements,cost,is_demo,deadline,deadline_url,cost_url,verified_at,intake&published=eq.true&order=school`,{headers:{apikey:c.key},cache:'no-store',signal:AbortSignal.timeout(8000)});
+  const result=await fetch(`${c.url}/rest/v1/programs?select=id,school,name,region,direction,degree,requirements,cost,is_demo,deadline,deadline_url,cost_url,verified_at,intake&published=eq.true&is_demo=eq.false&order=school`,{headers:{apikey:c.key},cache:'no-store',signal:AbortSignal.timeout(8000)});
   if(!result.ok)throw new Error('database request failed');
   const programs=await result.json();if(!Array.isArray(programs))throw new Error('invalid response');
-  const merged=mergePublishedProgrammes(programs.map(p=>focusProgram(p)).filter(p=>p!==null),focusedCatalogue);
+  const merged=mergePublishedProgrammes(programs.filter(p=>p&&p.is_demo!==true).map(p=>focusProgram(p)).filter(p=>p!==null),focusedCatalogue);
   return NextResponse.json({status:'connected',database:'connected',...merged},{headers:{'Cache-Control':'no-store'}});
  }catch{return NextResponse.json({status:'partial',database:'unreachable',programs:focusedCatalogue},{headers:{'Cache-Control':'no-store'}})}
 }

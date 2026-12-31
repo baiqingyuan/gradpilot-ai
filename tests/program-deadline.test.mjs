@@ -59,7 +59,7 @@ test('countdown and upcoming lists use only explicit calendar dates',()=>{
   {school:'纽约大学',name:'MSCS',deadline:null},
   {school:'UCSD',name:'MS',deadline:'2026-12-16'},
   {school:'港大',name:'MSc',deadline:'2027-01-04'},
-  {school:'示例',name:'demo',deadline:'2027-01-05',isDemo:true},
+  {school:'夹具学校',name:'夹具项目',deadline:'2027-01-05',isDemo:true},
  ];
  assert.deepEqual(exports.upcomingDeadlinePrograms(rows,4,now).map(row=>row.name),['MSc','ACS']);
  const verified=[

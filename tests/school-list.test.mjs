@@ -41,7 +41,7 @@ test('school light filters keep collected programmes and mentors countable',()=>
 
 test('default school order puts collected programmes or mentors first',()=>{
  const tsinghua={name:'清华大学',country:'中国内地',tags:['985']};
- const other={name:'示例学院',country:'中国内地',tags:[]};
+ const other={name:'夹具学院',country:'中国内地',tags:[]};
  const peking={name:'北京大学',country:'中国内地',tags:['985']};
  const rows=[
   {school:other,substance:false},
@@ -50,7 +50,7 @@ test('default school order puts collected programmes or mentors first',()=>{
  ].sort((a,b)=>list.compareSchoolsForList(a.school,b.school,a.substance,b.substance));
  assert.equal(rows[0].school.name,'清华大学');
  assert.equal(rows[1].school.name,'北京大学');
- assert.equal(rows[2].school.name,'示例学院');
+ assert.equal(rows[2].school.name,'夹具学院');
  assert.equal(priority.compareInstitutions(peking,tsinghua)<0,true);
 });
 

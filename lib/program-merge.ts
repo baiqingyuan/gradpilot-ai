@@ -14,9 +14,10 @@ const generalTrack='nus-mcomp-general-aug2027';
 /** Replace the earlier SQL seed for this exact intake, keeping client bookmarks resolvable. */
 export function mergePublishedProgrammes<T extends ProgrammeRow>(published:T[],catalogue:ProgrammeRow[]){
  const replacement=catalogue.find(row=>row.id===generalTrack);
- if(!replacement)return {programs:[...published,...catalogue],programAliases:{}};
+ const realPublished=published.filter(row=>row.is_demo!==true);
+ if(!replacement)return {programs:[...realPublished,...catalogue],programAliases:{}};
  const programAliases:Record<string,string>={};
- const remaining=published.filter(row=>{
+ const remaining=realPublished.filter(row=>{
   const older=Date.parse(row.verified_at||'')<Date.parse(replacement.verified_at||'');
   const legacy=older&&row.is_demo===false&&row.school===replacement.school
     &&row.name==='Master of Computing (General Track)'&&row.intake==='2027 年 8 月入学'

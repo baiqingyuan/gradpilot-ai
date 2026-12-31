@@ -27,3 +27,10 @@ test('unrelated dates and newer edits using the official links remain visible',(
  assert.equal(result.programs.length,12);
  assert.equal(Object.keys(result.programAliases).length,0);
 });
+
+test('demo programme rows from the database never reach the published list',()=>{
+ const demo={...old,id:'demo-row',school:'夹具演示学校',name:'夹具演示项目',is_demo:true};
+ const result=mergePublishedProgrammes([demo,old],catalogue);
+ assert.equal(result.programs.some(row=>row.id==='demo-row'||row.is_demo===true),false);
+ assert.equal(result.programs.find(x=>x.id===fresh.id).deadline,'2027-01-31');
+});
