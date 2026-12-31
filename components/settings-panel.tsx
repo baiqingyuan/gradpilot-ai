@@ -7,15 +7,15 @@ import ChoiceSelect from '@/components/choice-select';
 import FacultySourceBrowser from '@/components/faculty-source-browser';
 import AgentApiPanel from '@/components/agent-api-panel';
 import {springSoft} from '@/lib/motion';
+import {type SettingsTab} from '@/lib/settings-open';
 
 type ClearKind='fav'|'compare'|'tasks'|null;
-type SettingsTab='theme'|'profile'|'faculty'|'api'|'data';
 
 const tabs:{id:SettingsTab;label:string}[]=[
  {id:'theme',label:'外观主题'},
  {id:'profile',label:'升学背景'},
- {id:'faculty',label:'师资来源与目录'},
  {id:'api',label:'API 接入'},
+ {id:'faculty',label:'师资来源与目录'},
  {id:'data',label:'数据与关于'},
 ];
 

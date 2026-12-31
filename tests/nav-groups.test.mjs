@@ -27,7 +27,8 @@ test('sidebar groups cover every view once and keep the original labels',()=>{
  assert.equal(api.viewGroups[0].label,'核心浏览');
  assert.equal(api.viewGroups[1].label,'资讯与规划');
  assert.equal(api.viewGroups.length,2);
- assert.ok(grouped.includes('API 接入'));
+ assert.ok(!grouped.includes('API 接入'));
  assert.ok(!grouped.includes('关于数据'));
  assert.ok(!grouped.includes('管理后台'));
+ assert.ok(hidden.includes('API 接入'));
 });
