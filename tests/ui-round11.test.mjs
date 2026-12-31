@@ -35,6 +35,8 @@ test('settings is a centered two-pane modal and hosts faculty sources',()=>{
  assert.match(css,/\.settings-panel \{[\s\S]*height: min\(640px, 84vh\);/);
  assert.match(css,/\.settings-panel \{[\s\S]*border-radius: 22px;/);
  assert.match(css,/\.settings-body \{[\s\S]*grid-template-columns: 200px minmax\(0, 1fr\);/);
+ assert.match(css,/\.settings-panel \.settings-search input \{/);
+ assert.match(css,/\.settings-faculty \{[\s\S]*grid-template-rows: auto minmax\(0, 1fr\) minmax\(0, 1fr\);/);
  assert.match(css,/@media \(max-width: 800px\) \{[\s\S]*\.settings-nav \{[\s\S]*flex-direction: row;/);
  assert.doesNotMatch(css,/\.settings-layer \{[\s\S]*justify-content: flex-end;/);
 });
