@@ -48,20 +48,20 @@ export type AgentStore={
 export const agentProviderGroups:AgentProviderGroup[]=['国际','国内','聚合','本地'];
 
 export const agentProviders:AgentProvider[]=[
- {id:'openai',label:'OpenAI',group:'国际',protocol:'openai',baseUrl:'https://api.openai.com/v1',model:'gpt-4o-mini',models:['gpt-4o-mini','gpt-4o','gpt-4.1-mini','gpt-4.1','o4-mini']},
- {id:'anthropic',label:'Anthropic (Claude)',group:'国际',protocol:'anthropic',baseUrl:'https://api.anthropic.com/v1',model:'claude-sonnet-4-5',models:['claude-sonnet-4-5','claude-opus-4-5','claude-haiku-4-5','claude-3-5-sonnet-latest']},
- {id:'gemini',label:'Google Gemini',group:'国际',protocol:'openai',baseUrl:'https://generativelanguage.googleapis.com/v1beta/openai',model:'gemini-2.0-flash',models:['gemini-2.0-flash','gemini-2.5-flash','gemini-2.5-pro','gemini-1.5-pro']},
- {id:'xai',label:'xAI (Grok)',group:'国际',protocol:'openai',baseUrl:'https://api.x.ai/v1',model:'grok-3-mini',models:['grok-3-mini','grok-3','grok-2']},
- {id:'groq',label:'Groq',group:'国际',protocol:'openai',baseUrl:'https://api.groq.com/openai/v1',model:'llama-3.3-70b-versatile',models:['llama-3.3-70b-versatile','llama-3.1-8b-instant','mixtral-8x7b-32768']},
+ {id:'openai',label:'OpenAI',group:'国际',protocol:'openai',baseUrl:'https://api.openai.com/v1',model:'gpt-5.4',models:['gpt-5.4','gpt-5.4-pro','gpt-5.4-mini','gpt-5.4-nano','gpt-5.2']},
+ {id:'anthropic',label:'Anthropic (Claude)',group:'国际',protocol:'anthropic',baseUrl:'https://api.anthropic.com/v1',model:'claude-sonnet-5-6',models:['claude-sonnet-5-6','claude-opus-5-6','claude-sonnet-5-5','claude-opus-5-5','claude-opus-4-8','claude-sonnet-4-6']},
+ {id:'gemini',label:'Google Gemini',group:'国际',protocol:'openai',baseUrl:'https://generativelanguage.googleapis.com/v1beta/openai',model:'gemini-4-neon',models:['gemini-4-neon','gemini-4-carbon','gemini-4-hydrogen','gemini-4-argon','gemini-3.8-flash']},
+ {id:'xai',label:'xAI (Grok)',group:'国际',protocol:'openai',baseUrl:'https://api.x.ai/v1',model:'grok-4.7',models:['grok-4.7','grok-4.6','grok-4.5','grok-4.3','grok-4.1-fast']},
+ {id:'groq',label:'Groq',group:'国际',protocol:'openai',baseUrl:'https://api.groq.com/openai/v1',model:'qwen/qwen3.8-27b',models:['qwen/qwen3.8-27b','llama-3.3-70b-versatile']},
  {id:'deepseek',label:'DeepSeek',group:'国内',protocol:'openai',baseUrl:'https://api.deepseek.com/v1',model:'deepseek-chat',models:['deepseek-chat','deepseek-reasoner']},
- {id:'dashscope',label:'通义千问 / 阿里云百炼',group:'国内',protocol:'openai',baseUrl:'https://dashscope.aliyuncs.com/compatible-mode/v1',model:'qwen-plus',models:['qwen-plus','qwen-turbo','qwen-max','qwen-long']},
- {id:'moonshot',label:'月之暗面 Kimi',group:'国内',protocol:'openai',baseUrl:'https://api.moonshot.cn/v1',model:'moonshot-v1-8k',models:['moonshot-v1-8k','moonshot-v1-32k','moonshot-v1-128k','kimi-k2-0711-preview']},
- {id:'zhipu',label:'智谱 GLM',group:'国内',protocol:'openai',baseUrl:'https://open.bigmodel.cn/api/paas/v4',model:'glm-4-flash',models:['glm-4-flash','glm-4-air','glm-4-plus','glm-4.5']},
- {id:'volcengine',label:'火山方舟 / 豆包',group:'国内',protocol:'openai',baseUrl:'https://ark.cn-beijing.volces.com/api/v3',model:'doubao-pro-32k',models:['doubao-pro-32k','doubao-lite-32k','doubao-1.5-pro-32k']},
- {id:'minimax',label:'MiniMax',group:'国内',protocol:'openai',baseUrl:'https://api.minimax.chat/v1',model:'MiniMax-Text-01',models:['MiniMax-Text-01','abab6.5s-chat','abab6.5-chat']},
- {id:'siliconflow',label:'硅基流动 SiliconFlow',group:'聚合',protocol:'openai',baseUrl:'https://api.siliconflow.cn/v1',model:'deepseek-ai/DeepSeek-V3',models:['deepseek-ai/DeepSeek-V3','Qwen/Qwen2.5-72B-Instruct','deepseek-ai/DeepSeek-R1']},
- {id:'openrouter',label:'OpenRouter',group:'聚合',protocol:'openai',baseUrl:'https://openrouter.ai/api/v1',model:'openai/gpt-4o-mini',models:['openai/gpt-4o-mini','anthropic/claude-sonnet-4','google/gemini-2.0-flash-001']},
- {id:'ollama',label:'Ollama / 自定义兼容接口',group:'本地',protocol:'openai',baseUrl:'http://localhost:11434/v1',model:'llama3.2',models:['llama3.2','llama3.1','qwen2.5']},
+ {id:'dashscope',label:'通义千问 / 阿里云百炼',group:'国内',protocol:'openai',baseUrl:'https://dashscope.aliyuncs.com/compatible-mode/v1',model:'qwen4-max',models:['qwen4-max','qwen4-35b-a3b','qwen3.7-plus','qwen3.8-flash']},
+ {id:'moonshot',label:'月之暗面 Kimi',group:'国内',protocol:'openai',baseUrl:'https://api.moonshot.cn/v1',model:'kimi-k3.1-pro',models:['kimi-k3.1-pro','kimi-k3','kimi-k2.7-code']},
+ {id:'zhipu',label:'智谱 GLM',group:'国内',protocol:'openai',baseUrl:'https://open.bigmodel.cn/api/paas/v4',model:'glm-5.4',models:['glm-5.4','glm-5.3','glm-5.3-flash','glm-5.1']},
+ {id:'volcengine',label:'火山方舟 / 豆包',group:'国内',protocol:'openai',baseUrl:'https://ark.cn-beijing.volces.com/api/v3',model:'doubao-seed-2.2-turbo',models:['doubao-seed-2.2-turbo','doubao-seed-2.1-pro','doubao-seed-2.1-turbo']},
+ {id:'minimax',label:'MiniMax',group:'国内',protocol:'openai',baseUrl:'https://api.minimax.chat/v1',model:'MiniMax-M4',models:['MiniMax-M4','MiniMax-M3.1-Flash']},
+ {id:'siliconflow',label:'硅基流动 SiliconFlow',group:'聚合',protocol:'openai',baseUrl:'https://api.siliconflow.cn/v1',model:'deepseek-ai/DeepSeek-V4',models:['deepseek-ai/DeepSeek-V4','Qwen/Qwen4-35B-A3B','zai-org/GLM-5.4']},
+ {id:'openrouter',label:'OpenRouter',group:'聚合',protocol:'openai',baseUrl:'https://openrouter.ai/api/v1',model:'anthropic/claude-sonnet-5.6',models:['anthropic/claude-sonnet-5.6','anthropic/claude-opus-5.6','openai/gpt-5.4','google/gemini-4-neon','x-ai/grok-4.7','deepseek/deepseek-v4']},
+ {id:'ollama',label:'Ollama / 自定义兼容接口',group:'本地',protocol:'openai',baseUrl:'http://localhost:11434/v1',model:'qwen4:35b',models:['qwen4:35b','deepseek-r1:latest','llama3.3:latest']},
  {id:'custom',label:'自定义兼容接口',group:'本地',protocol:'openai',baseUrl:'',model:'',models:[]},
 ];
 

@@ -40,8 +40,27 @@ test('agent api store keeps public https endpoints and local ollama addresses',(
  assert.equal(api.readAgentStore(api.serializeAgentStore(saved)).agents.length,1);
  assert.equal(api.maskApiKey('sk-test-123456').includes('sk-'),true);
  assert.equal(api.removeAgent(saved,'a1').agents.length,0);
- const local=api.upsertAgent(api.emptyAgentStore(),{id:'o1',name:'本地',provider:'ollama',baseUrl:'http://localhost:11434/v1',apiKey:'ollama',model:'llama3.2'});
+ const local=api.upsertAgent(api.emptyAgentStore(),{id:'o1',name:'本地',provider:'ollama',baseUrl:'http://localhost:11434/v1',apiKey:'ollama',model:'qwen4:35b'});
  assert.equal(local.agents[0].baseUrl,'http://localhost:11434/v1');
+ assert.equal(api.providerOf('openai').model,'gpt-5.4');
+ assert.equal(api.providerOf('anthropic').model,'claude-sonnet-5-6');
+ assert.equal(api.providerOf('gemini').model,'gemini-4-neon');
+ assert.equal(api.providerOf('xai').model,'grok-4.7');
+ assert.equal(api.providerOf('groq').model,'qwen/qwen3.8-27b');
+ assert.equal(api.providerOf('deepseek').model,'deepseek-chat');
+ assert.equal(api.providerOf('dashscope').model,'qwen4-max');
+ assert.equal(api.providerOf('moonshot').model,'kimi-k3.1-pro');
+ assert.equal(api.providerOf('zhipu').model,'glm-5.4');
+ assert.equal(api.providerOf('volcengine').model,'doubao-seed-2.2-turbo');
+ assert.equal(api.providerOf('minimax').model,'MiniMax-M4');
+ assert.equal(api.providerOf('siliconflow').model,'deepseek-ai/DeepSeek-V4');
+ assert.equal(api.providerOf('openrouter').model,'anthropic/claude-sonnet-5.6');
+ assert.equal(api.providerOf('ollama').model,'qwen4:35b');
+ const stale=['gpt-4o-mini','gpt-4o','claude-sonnet-4-5','claude-3-5-sonnet-latest','gemini-2.0-flash','gemini-1.5-pro','grok-3-mini','grok-2','qwen-plus','qwen-turbo','moonshot-v1-8k','kimi-k2-0711-preview','glm-4-flash','glm-4.5','doubao-pro-32k','MiniMax-Text-01','abab6.5s-chat','deepseek-ai/DeepSeek-V3','openai/gpt-4o-mini','llama3.2','qwen2.5'];
+ for(const provider of api.agentProviders){
+  assert.equal(provider.models.includes(provider.model)||!provider.model,true);
+  for(const id of stale)assert.equal(provider.models.includes(id),false,`${provider.id} still lists ${id}`);
+ }
  const home=readFileSync('components/home-app.tsx','utf8');
  const settings=readFileSync('components/settings-panel.tsx','utf8');
  const nav=readFileSync('lib/search-state.ts','utf8');
@@ -54,6 +73,11 @@ test('agent api store keeps public https endpoints and local ollama addresses',(
  assert.match(nav,/settingsViews=\['API 接入','关于数据','管理后台'\]/);
  assert.match(nav,/items:\['信息雷达','行动清单','升学顾问'\]/);
  assert.match(panel,/获取可用模型/);
+ assert.match(panel,/刷新模型/);
+ assert.match(panel,/MODEL_FETCH_DEBOUNCE_MS=600/);
+ assert.match(panel,/以下为常用最新预设；填入 API Key 后会自动拉取该接口下的全部可用模型。/);
+ assert.match(panel,/已从接口拉取 \$\{count\} 个可用模型/);
  assert.match(panel,/agent-provider-chip/);
  assert.match(panel,/手动输入模型 ID/);
+ assert.match(panel,/搜索模型/);
 });
